@@ -31,7 +31,7 @@
 <meta name="twitter:image" content="https://fifa-2026-streaming-guide.vercel.app/og-fifa2026guide.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
 <link rel="preconnect" href="https://api.ipquery.io" crossorigin>
-<link rel="preload" href="matches.js?v=20260705" as="script">
+<link rel="preload" href="match_info.json" as="fetch" crossorigin>
 <link rel="preload" href="sources.js?v=20260705" as="script">
 <style>
   :root{
@@ -374,8 +374,6 @@
 
 <!-- QR Code Local Generation Library -->
 <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
-<!-- Fixture data — the ONLY file the daily verification routine edits. See RUNBOOK.md -->
-<script src="matches.js?v=20260705"></script>
 <!-- Broadcast/streaming sources per country (delivered by country, not language). -->
 <script src="sources.js?v=20260705"></script>
 <script>
@@ -467,11 +465,9 @@ const V = {
   "Houston":"NRG Stadium","Kansas City":"Arrowhead Stadium","Arlington":"AT&T Stadium"
 };
 
-/* Fixture data is loaded from matches.js (window.WC_MATCHES).
-   That file is the single source of truth and the only file the
-   daily verification routine edits — see RUNBOOK.md. */
-const M = Array.isArray(window.WC_MATCHES) ? window.WC_MATCHES : [];
-const LAST_VERIFIED = window.WC_LAST_VERIFIED || null;
+/* Fixture rows are loaded from match_info.json in init(). */
+let M = [];
+let LAST_VERIFIED = null;
 
 /* ---------- State & helpers ---------- */
 let lang = "en", filter = "upcoming", query = "", country = null;
@@ -783,34 +779,42 @@ async function fetchLiveData(){
   return false;
 }
 
-// Resolve match state: FIFA if authoritative, else time window heuristic
-function matchState(m, now){
-  const pair = (typeof m.h==="string" && typeof m.a==="string") ? [m.h,m.a].sort().join("|") : null;
-  const ld = pair ? liveData[pair] : null;
-  const t = new Date(m.d).getTime(), len = matchLen(m);
-  let score = m.s || null;
-  // Score direction correction: FIFA home/away might differ from our h/a
-  if(ld && ld.hs!=null && ld.as!=null) score = (ld.h===m.h) ? [ld.hs, ld.as] : [ld.as, ld.hs];
-  if(ld && ld.status!=null && ld.status!==1){          // FIFA has authoritative state (not "Not Started")
-    return { live: ld.status===3, finished: ld.status===0, score, min: ld.min };
-  }
-  // Fallback: kickoff time window
-  return { live: !score && now>=t && now<=t+len, finished: !!score || now>t+len, score, min:"" };
+const MATCH_LEN_CLUB = 120*60*1000;
+
+function esc(value){
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"
+  }[ch]));
 }
 
-/* Render one team side */
-function sideHTML(side, score, idx){
-  // side === undefined → TBD
-  if(side===undefined){
-    return `<div class="team"><img alt="" src="${flagURL('un')}" onerror="this.style.visibility='hidden'"><span class="nm tbd">—</span></div>`;
-  }
-  if(typeof side==="object"){ // knockout slot
-    const word = tt(side.k);
-    const label = side.k==="third" ? `${word} (${side.g})` : `${word} · ${tt("group")} ${side.g}`;
-    return `<div class="team"><span class="nm tbd">${label}</span></div>`;
-  }
-  // country code
-  const name = countryName(side);
+function matchKey(m){
+  return `${m.source || ""}-${m.source_match_id || ""}`;
+}
+
+function matchScore(m){
+  if(m.home_score==null || m.away_score==null || m.home_score==="" || m.away_score==="") return null;
+  const home = Number(m.home_score), away = Number(m.away_score);
+  if(!Number.isFinite(home) || !Number.isFinite(away)) return null;
+  return [home, away];
+}
+
+// Status comes from match_info.json. A still-"upcoming" row whose kickoff
+// window has passed is treated as finished so the Upcoming filter can hide it.
+function matchState(m, now){
+  const t = new Date(m.match_start_time).getTime();
+  const score = matchScore(m);
+  const status = String(m.status || "").toLowerCase();
+  if(status==="live" || status==="halftime") return { live:true, finished:false, score, min:"" };
+  if(status==="finished" || status==="postponed" || status==="cancelled") return { live:false, finished:true, score, min:"" };
+  const started = Number.isFinite(t) && now>=t;
+  const ended = Number.isFinite(t) && now>t+MATCH_LEN_CLUB;
+  return { live: started && !ended && !score, finished: !!score || ended, score, min:"" };
+}
+
+/* Render one team side from a display name and an icon URL. */
+function sideHTML(name, icon, score, idx){
+  const label = name || "TBD";
+  const src = icon || "https://flagcdn.com/w80/un.png";
   let sc = "", cls="";
   if(score){
     const val = idx===0?score[0]:score[1];
@@ -819,8 +823,15 @@ function sideHTML(side, score, idx){
     if(val<other) cls=" lose";
   }
   return `<div class="team${cls}">
-    <img alt="${name}" loading="lazy" src="${flagURL(side)}" onerror="this.src='https://flagcdn.com/w80/un.png';this.style.opacity=.4">
-    <span class="nm">${name}</span>${sc}</div>`;
+    <img alt="${esc(label)}" loading="lazy" src="${esc(src)}" onerror="this.src='https://flagcdn.com/w80/un.png';this.style.opacity=.4">
+    <span class="nm">${esc(label)}</span>${sc}</div>`;
+}
+
+function watchHTML(m){
+  const url = m.play_url || m.page_url;
+  if(!url || !/^https?:\/\//i.test(url)) return "";
+  const label = m.source || tt("watch");
+  return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span><a href="${esc(url)}" target="_blank" rel="noopener" onclick="triggerShareModal()">▶️ ${esc(label)}</a></div>`;
 }
 
 function render(){
@@ -833,12 +844,12 @@ function render(){
   const rows = M.filter(m=>{
     if(filter==="upcoming" && matchState(m, now).finished) return false;
     if(q){
-      const names = [];
-      [m.h,m.a].forEach(s=>{ if(typeof s==="string") names.push(countryName(s).toLowerCase(), s); });
+      const names = [m.home_team, m.away_team, m.title, m.competition, m.source_names]
+        .filter(Boolean).map(s=>String(s).toLowerCase());
       if(!names.some(n=>n.includes(q))) return false;
     }
     return true;
-  }).sort((a,b)=> new Date(a.d)-new Date(b.d));
+  }).sort((a,b)=> new Date(a.match_start_time)-new Date(b.match_start_time));
 
   if(!rows.length){
     empty.hidden=false; empty.textContent=tt("empty"); return;
@@ -847,22 +858,20 @@ function render(){
 
   // --- SEO: Inject JSON-LD Structured Data ---
   let jsonLdEvents = rows.slice(0, 15).map(m => {
-    let hName = typeof m.h==="string" ? countryName(m.h) : "TBD";
-    let aName = typeof m.a==="string" ? countryName(m.a) : "TBD";
+    const hName = m.home_team || "TBD";
+    const aName = m.away_team || "TBD";
+    const start = new Date(m.match_start_time);
     return {
       "@context": "https://schema.org",
       "@type": "SportsEvent",
-      "name": `${hName} vs ${aName} - FIFA World Cup 2026`,
-      "startDate": new Date(m.d).toISOString(),
-      "sport": "Soccer",
+      "name": m.title || `${hName} vs ${aName}`,
+      "startDate": Number.isFinite(start.getTime()) ? start.toISOString() : undefined,
+      "sport": m.sport || "Soccer",
       "competitor": [
         { "@type": "SportsTeam", "name": hName },
         { "@type": "SportsTeam", "name": aName }
       ],
-      "location": {
-        "@type": "Place",
-        "name": "FIFA World Cup 2026 Stadium"
-      }
+      "location": m.venue ? { "@type": "Place", "name": m.venue } : undefined
     };
   });
   let oldScript = document.getElementById("seo-jsonld");
@@ -877,7 +886,7 @@ function render(){
 
   let curDay = "", frag = document.createDocumentFragment();
   rows.forEach(m=>{
-    const dt = new Date(m.d);
+    const dt = new Date(m.match_start_time);
     const dk = dayKey(dt);
     if(dk!==curDay){
       curDay = dk;
@@ -893,7 +902,7 @@ function render(){
 
     const card = document.createElement("div");
     card.className = "match"+(live?" live":"");
-    card.dataset.matchId = m.n;
+    card.dataset.matchId = String(m.source_match_id || "");
     const parts = fmtTime(dt).split(/\s+/);
     const timeMain = parts[0], ampm = parts.slice(1).join(" ");
     
@@ -911,14 +920,14 @@ function render(){
         ${statusTag}
       </div>
       <h3 class="teams" style="margin:0; font-weight:normal; font-size:inherit;">
-        ${sideHTML(m.h,score,0)}
-        ${sideHTML(m.a,score,1)}
+        ${sideHTML(m.home_team, m.home_team_icon, score, 0)}
+        ${sideHTML(m.away_team, m.away_team_icon, score, 1)}
       </h3>
       <div class="meta">
-        <span class="chip ${m.g?"":"ko"}">${roundName(m)}</span>
-        <span class="venue"><b>${m.c}</b><br>${V[m.c]||""}</span>
+        ${m.source ? `<span class="chip">${esc(m.source)}</span>` : ""}
+        ${m.venue ? `<span class="venue"><b>${esc(m.venue)}</b></span>` : ""}
       </div>
-      ${(()=>{const s=sourcesFor(m.n);return s.length?`<div class="watch"><span class="wl">📺 ${tt("watch")}</span>${s.map(x=>`<a href="${x.url||'#'}" target="_blank" rel="noopener" onclick="triggerShareModal()">${x.isDeepLink?'▶️ ':''}${x.name}${x.lang?` <i>${x.lang}</i>`:""}</a>`).join("")}</div>`:"";})()}`;
+      ${watchHTML(m)}`;
     frag.appendChild(card);
   });
   list.appendChild(frag);
@@ -938,11 +947,10 @@ function applyStrings(){
 
   // --- SEO ROUTING: Override TDK if ?match= ID is present ---
   if (typeof targetMatchId === "string" && M && Array.isArray(M)) {
-    const matchIdNum = parseInt(targetMatchId, 10);
-    const matchObj = typeof M !== "undefined" ? M.find(m => m.n === matchIdNum) : null;
+    const matchObj = M.find(m => String(m.source_match_id) === targetMatchId || matchKey(m) === targetMatchId) || null;
     if (matchObj) {
-      const hName = typeof matchObj.h === "string" ? countryName(matchObj.h) : "TBD";
-      const aName = typeof matchObj.a === "string" ? countryName(matchObj.a) : "TBD";
+      const hName = matchObj.home_team || "TBD";
+      const aName = matchObj.away_team || "TBD";
       const watchTxt = lang.startsWith("zh") ? "免费直播" : "Live Stream Free";
       currentOgTitle = `🔴 ${watchTxt} ${hName} vs ${aName} - FIFA World Cup 2026`;
       currentOgDesc = `${currentOgDesc} Watch ${hName} vs ${aName} match today.`;
@@ -1001,8 +1009,7 @@ function applyStrings(){
 
   // --- SEO ROUTING: Auto-open modal for the target match ---
   if (targetMatchId) {
-    const matchIdNum = parseInt(targetMatchId, 10);
-    const matchCard = document.querySelector(`.match[data-match-id="${matchIdNum}"]`);
+    const matchCard = document.querySelector(`.match[data-match-id="${CSS.escape(targetMatchId)}"]`);
     if (matchCard) {
       matchCard.scrollIntoView({ behavior: "smooth", block: "center" });
       matchCard.style.boxShadow = "0 0 15px rgba(255, 215, 0, 0.8)"; // Highlight gold
@@ -1220,14 +1227,18 @@ async function init(){
 
   const streamsPromise = fetch(`streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
   const officialPromise = fetch(`official_streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
+  const matchesPromise = fetch(`match_info.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
 
   // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, streamsResult, officialResult] = await Promise.all([ipPromise, streamsPromise, officialPromise]);
+  const [ipResult, streamsResult, officialResult, matchesResult] = await Promise.all([ipPromise, streamsPromise, officialPromise, matchesPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
   if (streamsResult) window.WC_AGGREGATE_STREAMS = streamsResult;
   if (officialResult) window.WC_OFFICIAL_STREAMS = officialResult;
+  const matchPayload = matchesResult && typeof matchesResult === "object" ? matchesResult : {};
+  M = Array.isArray(matchPayload.matches) ? matchPayload.matches : [];
+  if (matchPayload.updated_at) LAST_VERIFIED = String(matchPayload.updated_at).slice(0, 10);
   
   lang = resolveLang();
   
@@ -1240,8 +1251,7 @@ async function init(){
 
   // --- SEO ROUTING: Auto-open modal for the target match ---
   if (targetMatchId) {
-    const matchIdNum = parseInt(targetMatchId, 10);
-    const matchCard = document.querySelector(`.match[data-match-id="${matchIdNum}"]`);
+    const matchCard = document.querySelector(`.match[data-match-id="${CSS.escape(targetMatchId)}"]`);
     if (matchCard) {
       matchCard.scrollIntoView({ behavior: "smooth", block: "center" });
       matchCard.style.boxShadow = "0 0 15px rgba(255, 215, 0, 0.8)"; // Highlight gold
@@ -1264,8 +1274,7 @@ async function init(){
 
   // --- SEO ROUTING: Auto-open modal for the target match ---
   if (targetMatchId) {
-    const matchIdNum = parseInt(targetMatchId, 10);
-    const matchCard = document.querySelector(`.match[data-match-id="${matchIdNum}"]`);
+    const matchCard = document.querySelector(`.match[data-match-id="${CSS.escape(targetMatchId)}"]`);
     if (matchCard) {
       matchCard.scrollIntoView({ behavior: "smooth", block: "center" });
       matchCard.style.boxShadow = "0 0 15px rgba(255, 215, 0, 0.8)"; // Highlight gold
@@ -1278,10 +1287,6 @@ async function init(){
   // ---------------------------------------------------------
                                    // ← 唯一一次渲染，首屏即正确
     reveal();                                   // ← 移除 body.booting，显示内容
-
-    // 拉取 FIFA 权威实时状态/比分，成功后重渲染；之后每 60 秒轮询
-    fetchLiveData().then(ok => { if(ok) render(); });
-    setInterval(() => fetchLiveData().then(() => render()), 60000);
 }
 
 // 兜底：任何异常/超时都不能把页面卡在转圈上
