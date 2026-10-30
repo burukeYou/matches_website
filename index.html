@@ -146,36 +146,46 @@
     color:var(--gold);background:rgba(255,210,74,.12);padding:3px 10px;border-radius:999px}
   .day .rule{flex:1;height:1px;background:var(--line)}
 
-  /* Match card */
-  .grid{display:grid;gap:12px}
+  /* Match card: poster on top, fixture details underneath */
+  .grid{display:grid;gap:16px}
+  @media(min-width:760px){
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
   .match{
     background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
-    border-radius:var(--r);padding:14px 16px;display:grid;
-    grid-template-columns:84px 1fr auto;gap:14px;align-items:center;box-shadow:var(--shadow);
-    transition:.15s;
+    border-radius:var(--r);padding:0;display:flex;flex-direction:column;overflow:hidden;
+    box-shadow:var(--shadow);transition:.15s;
   }
-  .match:hover{border-color:#33508a;transform:translateY(-1px)}
-  .match.live{border-color:rgba(255,77,94,.5);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
+  .match:hover{border-color:#33508a;transform:translateY(-2px)}
+  .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
 
-  .when{text-align:center}
-  .when .time{font-size:20px;font-weight:800;letter-spacing:-.5px}
-  .when .ampm{font-size:11px;color:var(--muted);font-weight:700}
-  .when .tag{margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.5px;padding:2px 8px;border-radius:999px;display:inline-block}
+  .poster-frame{position:relative;aspect-ratio:16/9;max-height:168px;background:#10182b}
+  .poster{width:100%;height:100%;object-fit:cover;display:block}
+  .poster-empty{background:
+    radial-gradient(circle at 30% 40%, rgba(0,217,163,.18), transparent 42%),
+    linear-gradient(160deg,#1a2744,#0d1424)}
+  .when{
+    position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;
+    padding:6px 10px;border-radius:10px;background:rgba(6,10,20,.78);
+    backdrop-filter:blur(6px)
+  }
+  .when .time{font-size:20px;font-weight:800;letter-spacing:-.5px;line-height:1}
+  .when .ampm{font-size:11px;color:#d5e2ff;font-weight:700}
+  .when .tag{font-size:10px;font-weight:800;letter-spacing:.5px;padding:3px 8px;border-radius:999px}
   .tag.live{background:var(--live);color:#fff;animation:pulse 1.4s infinite}
   .tag.ft{background:#26324d;color:var(--muted)}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
 
-  .teams{display:flex;flex-direction:column;gap:9px;min-width:0}
+  .match-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .teams{display:flex;flex-direction:column;gap:8px;min-width:0}
   .team{display:flex;align-items:center;gap:11px;min-width:0}
-  .team img{width:30px;height:22px;object-fit:cover;border-radius:3px;flex:none;
-    box-shadow:0 0 0 1px rgba(255,255,255,.12);background:#26324d}
   .team .nm{font-size:15.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team .nm.tbd{color:var(--muted);font-weight:600;font-size:14px;white-space:normal}
   .team .sc{margin-left:auto;font-size:18px;font-weight:800;color:var(--gold);padding-left:10px}
   .team.lose .nm{color:var(--muted)}
   .team.lose .sc{color:var(--muted)}
 
-  .meta{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end;max-width:200px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .chip{font-size:11px;font-weight:800;letter-spacing:.4px;padding:3px 9px;border-radius:7px;
     background:rgba(59,130,246,.16);color:#9cc0ff;white-space:nowrap}
   .chip.ko{background:rgba(255,210,74,.14);color:var(--gold)}
@@ -196,8 +206,8 @@
   footer a{color:var(--accent2);text-decoration:none}
   footer a:hover{text-decoration:underline}
 
-  .match .watch{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;
-    border-top:1px dashed var(--line);margin-top:6px;padding-top:10px}
+  .match .watch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+    border-top:1px dashed var(--line);padding-top:10px}
   .watch .wl{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.3px}
   .watch a{font-size:12.5px;font-weight:700;color:#cfe0ff;background:rgba(59,130,246,.16);
     padding:5px 11px;border-radius:8px;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
@@ -206,10 +216,7 @@
   #countrySel{max-width:160px}
 
   @media(max-width:560px){
-    .match{grid-template-columns:64px 1fr;gap:10px;padding:12px}
-    .meta{grid-column:1/-1;flex-direction:row;justify-content:flex-start;text-align:left;align-items:center;max-width:none;
-      flex-wrap:wrap;border-top:1px solid var(--line);padding-top:9px;margin-top:2px}
-    .meta .venue{order:2}
+    .meta{flex-direction:row;justify-content:flex-start;text-align:left;align-items:center;max-width:none;flex-wrap:wrap}
     .when .time{font-size:18px}
     .team .nm{font-size:14.5px}
   }
@@ -217,16 +224,14 @@
   /* TV / Landscape Large Screen Optimization (16:9 / 10-foot UI) */
   @media(min-width: 1080px) and (orientation: landscape) {
     .wrap { max-width: 1400px; padding: 0 40px 100px; }
-    .grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     h1 { font-size: 54px; margin-bottom: 8px; }
     .hero { padding-top: 50px; padding-bottom: 40px; }
     .tznote { font-size: 16px; }
     .controls-inner { max-width: 1320px; }
-    .match { padding: 20px 24px; gap: 20px; grid-template-columns: 100px 1fr auto; }
-    .when .time { font-size: 26px; }
-    .when .tag { font-size: 12px; padding: 4px 10px; }
-    .team img { width: 38px; height: 28px; }
-    .team .nm { font-size: 18px; }
+    .when .time { font-size: 18px; }
+    .match-body { padding: 10px 12px 12px; gap: 8px; }
+    .team .nm { font-size: 15px; }
     .team .sc { font-size: 22px; }
     .meta { font-size: 14px; gap: 12px; }
     .watch .wl { font-size: 14px; }
@@ -236,7 +241,7 @@
   @media(min-width: 1600px) and (orientation: landscape) {
     .wrap { max-width: 1800px; }
     .controls-inner { max-width: 1720px; }
-    .grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   }
   
   /* Focus states for Android TV D-Pad Navigation */
@@ -311,8 +316,8 @@
 <body class="booting">
 <header class="hero">
   <div class="pitch"></div>
-  <div class="crest">FIFA WORLD CUP</div>
-  <h1 id="appTitle">2026 FIFA World Cup</h1>
+  <div class="crest" id="crest">Football Matches</div>
+  <h1 id="appTitle">Football Matches</h1>
   <div class="tznote" id="tznote"></div>
 </header>
 
@@ -414,7 +419,7 @@ const LANGS = [
 ];
 
 const T = {
-  title:{en:"2026 FIFA World Cup",pt:"Copa do Mundo FIFA 2026",es:"Copa Mundial FIFA 2026","zh-Hans":"2026年国际足联世界杯","zh-Hant":"2026年國際足協世界盃",fr:"Coupe du Monde FIFA 2026",it:"Coppa del Mondo FIFA 2026",ru:"Чемпионат мира FIFA 2026",de:"FIFA Weltmeisterschaft 2026",hi:"फ़ीफ़ा विश्व कप 2026",id:"Piala Dunia FIFA 2026",tr:"2026 FIFA Dünya Kupası","bn":"२०২৬ ফিফা বিশ্বকাপ","ms":"Piala Dunia FIFA 2026","th":"ฟุตบอลโลก 2026","vi":"Giải vô địch bóng đá thế giới 2026","mr":"२०२६ फिफा विश्वचषक","te":"2026 ఫిఫా ప్రపంచ కప్","ta":"2026 ஃபிஃபா உலகக் கோப்பை","gu":"2026 ફિફા વર્લ્ડ કપ","ur":"2026 فیفا ورلڈ کپ","kn":"2026 ಫಿಫಾ ವಿಶ್ವಕಪ್","ml":"2026 ഫിഫ ലോകകപ്പ്","or":"2026 ଫିଫା ବିଶ୍ୱକପ୍","pa":"2026 ਫੀਫਾ ਵਿਸ਼ਵ ਕੱਪ","as":"2026 ফিফা বিশ্বকাপ","mai":"2026 फीफा विश्व कप","sat":"2026 FIFA World Cup","ks":"2026 FIFA World Cup","ne":"2026 फिफा विश्वकप","mni":"2026 FIFA World Cup","brx":"2026 FIFA World Cup","doi":"2026 FIFA World Cup","kok":"2026 FIFA World Cup","sd":"2026 FIFA World Cup","sa":"2026 फीफा विश्वचषकम्"},
+  title:{en:"Football Matches",pt:"Jogos de Futebol",es:"Partidos de fútbol","zh-Hans":"足球比赛","zh-Hant":"足球比賽",fr:"Matchs de football",it:"Partite di calcio",ru:"Футбольные матчи",de:"Fußballspiele",ar:"مباريات كرة القدم",hi:"फुटबॉल मैच",bn:"ফুটবল ম্যাচ",id:"Pertandingan Sepak Bola",ms:"Perlawanan Bola Sepak",th:"การแข่งขันฟุตบอล",vi:"Trận đấu bóng đá",tr:"Futbol Maçları",mr:"फुटबॉल सामने",te:"ఫుట్‌బాల్ మ్యాచ్‌లు",ta:"கால்பந்து போட்டிகள்",gu:"ફૂટબોલ મેચ",ur:"فٹبال میچ",kn:"ಫುಟ್ಬಾಲ್ ಪಂದ್ಯಗಳು",ml:"ഫുട്ബോൾ മത്സരങ്ങൾ",or:"ଫୁଟବଲ ମ୍ୟାଚ୍",pa:"ਫੁੱਟਬਾਲ ਮੈਚ",as:"ফুটবল মেচ",mai:"फुटबॉल मैच",sat:"ᱯᱷᱩᱴᱵᱚᱞ ᱢᱮᱪ",ks:"فٹبال میچ",ne:"फुटबल खेल",mni:"ꯐꯨꯠꯕꯣꯜ",brx:"फुटबल",doi:"फुटबॉल मैच",kok:"फुटबॉल सामने",sd:"فٽبال ميچ",sa:"पादकन्दुकक्रीडा"},
   tz:{en:"All times in your local zone:",pt:"Horários no seu fuso local:",es:"Horarios en tu zona local:","zh-Hans":"时间已转换为您的当地时区：","zh-Hant":"時間已轉換為您的當地時區：",fr:"Heures dans votre fuseau local :",it:"Orari nel tuo fuso locale:",ru:"Время в вашем часовом поясе:",de:"Alle Zeiten in Ihrer lokalen Zone:",hi:"समय आपके स्थानीय क्षेत्र में:",id:"Waktu dalam zona lokal Anda:",tr:"Saatler yerel saat diliminizde:","bn":"আপনার স্থানীয় সময় অঞ্চলে সব সময়:","ms":"Semua masa dalam zon tempatan anda:","th":"เวลาทั้งหมดในโซนเวลาท้องถิ่นของคุณ:","vi":"Tất cả thời gian theo múi giờ địa phương của bạn:","mr":"स्थानिक वेळेनुसार:","te":"స్థానిక సమయాలు:","ta":"உள்ளூர் நேரங்கள்:","gu":"સ્થાનિક સમય:","ur":"مقامی اوقات:","kn":"ಸ್ಥಳೀಯ ಸಮಯ:","ml":"പ്രാദേശിക സമയം:","or":"ସ୍ଥାନୀୟ ସମୟ:","pa":"ਸਥਾਨਕ ਸਮਾਂ:","as":"স্থানীয় সময়:","mai":"Local Time:","sat":"Local Time:","ks":"Local Time:","ne":"Local Time:","mni":"Local Time:","brx":"Local Time:","doi":"Local Time:","kok":"Local Time:","sd":"Local Time:","sa":"Local Time:"},
   upcoming:{en:"Upcoming",pt:"Próximos",es:"Próximos","zh-Hans":"即将开始","zh-Hant":"即將開始",fr:"À venir",it:"Prossime",ru:"Предстоящие",de:"Bevorstehend",hi:"आगामी",id:"Akan datang",tr:"Yaklaşan","bn":"আসন্ন","ms":"Akan Datang","th":"กำลังจะมาถึง","vi":"Sắp tới","mr":"आगामी","te":"రాబోయే","ta":"வரவிருக்கும்","gu":"આગામી","ur":"آنے والے","kn":"ಮುಂಬರುವ","ml":"വരാനിരിക്കുന്നവ","or":"ଆଗାମୀ","pa":"ਆਉਣ ਵਾਲੇ","as":"আগন্তুক","mai":"Upcoming","sat":"Upcoming","ks":"Upcoming","ne":"Upcoming","mni":"Upcoming","brx":"Upcoming","doi":"Upcoming","kok":"Upcoming","sd":"Upcoming","sa":"Upcoming"},
   all:{en:"All matches",pt:"Todos os jogos",es:"Todos los partidos","zh-Hans":"全部比赛","zh-Hant":"全部賽事",fr:"Tous les matchs",it:"Tutte le partite",ru:"Все матчи",de:"Alle Spiele",hi:"सभी मैच",id:"Semua pertandingan",tr:"Tüm maçlar","bn":"সব ম্যাচ","ms":"Semua Perlawanan","th":"การแข่งขันทั้งหมด","vi":"Tất cả các trận đấu","mr":"सर्व सामने","te":"అన్ని మ్యాచ్‌లు","ta":"அனைத்து போட்டிகளும்","gu":"તમામ મેચો","ur":"تمام میچز","kn":"ಎಲ್ಲಾ ಪಂದ್ಯಗಳು","ml":"എല്ലാ മത്സരങ്ങളും","or":"ସମସ୍ତ ମ୍ୟାଚ୍","pa":"ਸਾਰੇ ਮੈਚ","as":"সকলো মেচ","mai":"All Matches","sat":"All Matches","ks":"All Matches","ne":"All Matches","mni":"All Matches","brx":"All Matches","doi":"All Matches","kok":"All Matches","sd":"All Matches","sa":"All Matches"},
@@ -468,6 +473,8 @@ const V = {
 /* Fixture rows are loaded from match_info.json in init(). */
 let M = [];
 let LAST_VERIFIED = null;
+/* Team names keyed by the original home_team / away_team string. */
+let TEAM_I18N = {};
 
 /* ---------- State & helpers ---------- */
 let lang = "en", filter = "upcoming", query = "", country = null;
@@ -811,10 +818,35 @@ function matchState(m, now){
   return { live: started && !ended && !score, finished: !!score || ended, score, min:"" };
 }
 
+function teamEntry(name){
+  if(!name) return null;
+  return TEAM_I18N[name] || null;
+}
+
+/* Current language, otherwise the crawled original name. */
+function teamLabel(name){
+  const entry = teamEntry(name);
+  const translated = entry && entry[lang];
+  return (translated && String(translated).trim()) || name || "";
+}
+
+/* Original name plus every stored translation, so search is not limited to the current language. */
+function teamNames(name){
+  const names = [];
+  if(name) names.push(String(name));
+  const entry = teamEntry(name);
+  if(entry){
+    Object.keys(entry).forEach(key=>{
+      const value = entry[key];
+      if(typeof value === "string" && value.trim()) names.push(value);
+    });
+  }
+  return names;
+}
+
 /* Render one team side from a display name and an icon URL. */
-function sideHTML(name, icon, score, idx){
+function sideHTML(name, score, idx){
   const label = name || "TBD";
-  const src = icon || "https://flagcdn.com/w80/un.png";
   let sc = "", cls="";
   if(score){
     const val = idx===0?score[0]:score[1];
@@ -823,8 +855,15 @@ function sideHTML(name, icon, score, idx){
     if(val<other) cls=" lose";
   }
   return `<div class="team${cls}">
-    <img alt="${esc(label)}" loading="lazy" src="${esc(src)}" onerror="this.src='https://flagcdn.com/w80/un.png';this.style.opacity=.4">
     <span class="nm">${esc(label)}</span>${sc}</div>`;
+}
+
+function posterHTML(m, timeHTML){
+  const src = String(m.match_poster || "").trim();
+  const image = /^https?:\/\//i.test(src)
+    ? `<img class="poster" alt="" loading="lazy" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'poster poster-empty'}))">`
+    : `<div class="poster poster-empty"></div>`;
+  return `<div class="poster-frame">${image}<div class="when">${timeHTML}</div></div>`;
 }
 
 function watchHTML(m){
@@ -844,8 +883,11 @@ function render(){
   const rows = M.filter(m=>{
     if(filter==="upcoming" && matchState(m, now).finished) return false;
     if(q){
-      const names = [m.home_team, m.away_team, m.title, m.competition, m.source_names]
-        .filter(Boolean).map(s=>String(s).toLowerCase());
+      const names = [
+        ...teamNames(m.home_team),
+        ...teamNames(m.away_team),
+        m.title, m.competition, m.source_names
+      ].filter(Boolean).map(s=>String(s).toLowerCase());
       if(!names.some(n=>n.includes(q))) return false;
     }
     return true;
@@ -858,8 +900,8 @@ function render(){
 
   // --- SEO: Inject JSON-LD Structured Data ---
   let jsonLdEvents = rows.slice(0, 15).map(m => {
-    const hName = m.home_team || "TBD";
-    const aName = m.away_team || "TBD";
+    const hName = teamLabel(m.home_team) || "TBD";
+    const aName = teamLabel(m.away_team) || "TBD";
     const start = new Date(m.match_start_time);
     return {
       "@context": "https://schema.org",
@@ -913,21 +955,23 @@ function render(){
     }
     else if(finished) statusTag = `<span class="tag ft">${tt("ft")}</span>`;
 
-    card.innerHTML = `
-      <div class="when">
+    const timeHTML = `
         <div class="time">${timeMain}</div>
         ${ampm?`<div class="ampm">${ampm}</div>`:""}
-        ${statusTag}
-      </div>
-      <h3 class="teams" style="margin:0; font-weight:normal; font-size:inherit;">
-        ${sideHTML(m.home_team, m.home_team_icon, score, 0)}
-        ${sideHTML(m.away_team, m.away_team_icon, score, 1)}
-      </h3>
-      <div class="meta">
-        ${m.source ? `<span class="chip">${esc(m.source)}</span>` : ""}
-        ${m.venue ? `<span class="venue"><b>${esc(m.venue)}</b></span>` : ""}
-      </div>
-      ${watchHTML(m)}`;
+        ${statusTag}`;
+    card.innerHTML = `
+      ${posterHTML(m, timeHTML)}
+      <div class="match-body">
+        <h3 class="teams" style="margin:0; font-weight:normal; font-size:inherit;">
+          ${sideHTML(teamLabel(m.home_team), score, 0)}
+          ${sideHTML(teamLabel(m.away_team), score, 1)}
+        </h3>
+        <div class="meta">
+          ${m.source ? `<span class="chip">${esc(m.source)}</span>` : ""}
+          ${m.venue ? `<span class="venue"><b>${esc(m.venue)}</b></span>` : ""}
+        </div>
+        ${watchHTML(m)}
+      </div>`;
     frag.appendChild(card);
   });
   list.appendChild(frag);
@@ -949,8 +993,8 @@ function applyStrings(){
   if (typeof targetMatchId === "string" && M && Array.isArray(M)) {
     const matchObj = M.find(m => String(m.source_match_id) === targetMatchId || matchKey(m) === targetMatchId) || null;
     if (matchObj) {
-      const hName = matchObj.home_team || "TBD";
-      const aName = matchObj.away_team || "TBD";
+      const hName = teamLabel(matchObj.home_team) || "TBD";
+      const aName = teamLabel(matchObj.away_team) || "TBD";
       const watchTxt = lang.startsWith("zh") ? "免费直播" : "Live Stream Free";
       currentOgTitle = `🔴 ${watchTxt} ${hName} vs ${aName} - FIFA World Cup 2026`;
       currentOgDesc = `${currentOgDesc} Watch ${hName} vs ${aName} match today.`;
@@ -973,6 +1017,7 @@ function applyStrings(){
   const twDesc = document.querySelector('meta[name="twitter:description"]');
   if (twDesc) twDesc.content = currentOgDesc;
 
+  document.getElementById("crest").textContent = tt("title");
   document.getElementById("appTitle").textContent = tt("title");
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
   const loc = country ? ` &nbsp;·&nbsp; 📍 <b>${countryEndonym(country)}</b>` : "";
@@ -1228,9 +1273,10 @@ async function init(){
   const streamsPromise = fetch(`streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
   const officialPromise = fetch(`official_streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
   const matchesPromise = fetch(`match_info.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
+  const i18nPromise = fetch(`translations.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
 
   // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, streamsResult, officialResult, matchesResult] = await Promise.all([ipPromise, streamsPromise, officialPromise, matchesPromise]);
+  const [ipResult, streamsResult, officialResult, matchesResult, i18nResult] = await Promise.all([ipPromise, streamsPromise, officialPromise, matchesPromise, i18nPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
@@ -1239,6 +1285,7 @@ async function init(){
   const matchPayload = matchesResult && typeof matchesResult === "object" ? matchesResult : {};
   M = Array.isArray(matchPayload.matches) ? matchPayload.matches : [];
   if (matchPayload.updated_at) LAST_VERIFIED = String(matchPayload.updated_at).slice(0, 10);
+  TEAM_I18N = (i18nResult && i18nResult.teams && typeof i18nResult.teams === "object") ? i18nResult.teams : {};
   
   lang = resolveLang();
   
