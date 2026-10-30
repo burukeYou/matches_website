@@ -205,23 +205,62 @@ def merge_matches(existing: list, records: list[dict]) -> list[dict]:
     return combined
 
 
-def write_match_info(records: list[dict], crawled_at: str) -> int:
+def match_key(match: dict) -> tuple[str, str]:
+    return (str(match.get("source") or ""), str(match.get("source_match_id") or ""))
+
+
+def match_body(match: dict) -> dict:
+    """比较比赛内容时不计抓取时间。"""
+    return {key: value for key, value in match.items() if key != "crawled_at"}
+
+
+def keep_unchanged_timestamps(existing: list, merged: list[dict]) -> tuple[list[dict], bool]:
+    """没变的比赛沿用原来的 crawled_at。返回是否有新增、删除或字段变化。"""
+    previous = {
+        match_key(match): match
+        for match in existing
+        if isinstance(match, dict)
+    }
+    changed = {match_key(match) for match in merged} != set(previous)
+    stamped = []
+    for record in merged:
+        old = previous.get(match_key(record))
+        if isinstance(old, dict) and match_body(old) == match_body(record):
+            record = dict(record)
+            if "crawled_at" in old:
+                record["crawled_at"] = old["crawled_at"]
+            else:
+                record.pop("crawled_at", None)
+        else:
+            changed = True
+        stamped.append(record)
+    return stamped, changed
+
+
+def write_match_info(records: list[dict], crawled_at: str) -> tuple[int, bool]:
     if not records:
         raise FeedError("没有解析到足球比赛，不覆盖现有 match_info.json")
+    current = {}
     if MATCH_INFO_PATH.exists():
-        current = json.loads(MATCH_INFO_PATH.read_text(encoding="utf-8"))
+        loaded = json.loads(MATCH_INFO_PATH.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict):
+            current = loaded
         existing = current.get("matches") if isinstance(current, dict) else []
         if not isinstance(existing, list):
             existing = []
     else:
         existing = []
+    matches, changed = keep_unchanged_timestamps(existing, merge_matches(existing, records))
+    if not changed and MATCH_INFO_PATH.exists():
+        print("match info unchanged, keep crawled_at and updated_at")
+        return len(matches), False
     payload = {
         "updated_at": crawled_at,
-        "matches": merge_matches(existing, records),
+        "matches": matches,
     }
     text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     MATCH_INFO_PATH.write_text(text, encoding="utf-8")
-    return len(payload["matches"])
+    return len(payload["matches"]), True
 
 
 def main() -> None:
@@ -234,8 +273,9 @@ def main() -> None:
     print(f"football matches {len(records)}")
     if dry_run:
         return
-    total = write_match_info(records, crawled_at)
-    print(f"wrote {MATCH_INFO_PATH} ({total} matches)")
+    total, wrote = write_match_info(records, crawled_at)
+    if wrote:
+        print(f"wrote {MATCH_INFO_PATH} ({total} matches)")
 
 
 if __name__ == "__main__":
