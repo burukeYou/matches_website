@@ -14,19 +14,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- High-CTR SEO & Open Graph Meta Tags -->
-<title>🔴 Watch FIFA World Cup 2026: Free Live Streams</title>
+<title>Football Matches</title>
 <meta name="description" content="Don't miss a single goal! Get the complete 2026 World Cup schedule, live scores, and 100% FREE streaming links in your time zone.">
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="World Cup 2026 Guide">
-<meta property="og:title" content="🔴 Watch FIFA World Cup 2026: Free Live Streams">
+<meta property="og:title" content="Football Matches">
 <meta property="og:description" content="Don't miss a single goal! Get the complete 2026 World Cup schedule, live scores, and 100% FREE streaming links in your time zone.">
 <meta property="og:image" content="https://fifa-2026-streaming-guide.vercel.app/og-fifa2026guide.png">
 
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="🔴 Watch FIFA World Cup 2026: Free Live Streams">
+<meta name="twitter:title" content="Football Matches">
 <meta name="twitter:description" content="Don't miss a single goal! Get the complete 2026 World Cup schedule, live scores, and 100% FREE streaming links in your time zone.">
 <meta name="twitter:image" content="https://fifa-2026-streaming-guide.vercel.app/og-fifa2026guide.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
@@ -986,34 +986,32 @@ function applyStrings(){
   
 
   // Update Meta Tags Dynamically based on current language
-  let currentOgTitle = tt("ogTitle");
+  const pageTitle = tt("title");
   let currentOgDesc = tt("ogDesc");
 
-  // --- SEO ROUTING: Override TDK if ?match= ID is present ---
+  // --- SEO ROUTING: Override description if ?match= ID is present ---
   if (typeof targetMatchId === "string" && M && Array.isArray(M)) {
     const matchObj = M.find(m => String(m.source_match_id) === targetMatchId || matchKey(m) === targetMatchId) || null;
     if (matchObj) {
       const hName = teamLabel(matchObj.home_team) || "TBD";
       const aName = teamLabel(matchObj.away_team) || "TBD";
-      const watchTxt = lang.startsWith("zh") ? "免费直播" : "Live Stream Free";
-      currentOgTitle = `🔴 ${watchTxt} ${hName} vs ${aName} - FIFA World Cup 2026`;
       currentOgDesc = `${currentOgDesc} Watch ${hName} vs ${aName} match today.`;
     }
   }
   // --------------------------------------------------------
 
   
-  document.title = currentOgTitle;
+  document.title = pageTitle;
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.content = currentOgDesc;
   
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.content = currentOgTitle;
+  if (ogTitle) ogTitle.content = pageTitle;
   const ogDesc = document.querySelector('meta[property="og:description"]');
   if (ogDesc) ogDesc.content = currentOgDesc;
   
   const twTitle = document.querySelector('meta[name="twitter:title"]');
-  if (twTitle) twTitle.content = currentOgTitle;
+  if (twTitle) twTitle.content = pageTitle;
   const twDesc = document.querySelector('meta[name="twitter:description"]');
   if (twDesc) twDesc.content = currentOgDesc;
 
@@ -1197,7 +1195,7 @@ function openShareModal(isExplicit = false) {
   }
 
   // Setup Native Social Share URLs
-  const title = document.title || "2026 FIFA World Cup — Live Streams, Schedule & Scores";
+  const title = document.title || tt("title");
   const encodedUrl = encodeURIComponent(currentUrl);
   const encodedTitle = encodeURIComponent(title);
   
