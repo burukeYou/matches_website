@@ -1,9 +1,9 @@
 name: Update Official Broadcaster Links
 
 on:
-  schedule:
-    # Run at 02:00 UTC daily (approx. 10:00 AM Beijing Time)
-    - cron: '0 2 * * *'
+  # 旧官方转播定时任务已停用。
+  # schedule:
+  #   - cron: '0 2 * * *'
   workflow_dispatch:
 
 jobs:

@@ -1,9 +1,9 @@
 name: Update Schedule & Live Status
 
 on:
-  schedule:
-    # Run every 15 minutes (GitHub Actions cron can be delayed, 15 is a safe minimum)
-    - cron: '*/15 * * * *'
+  # 赛程已改由 match_info.json 提供，暂停改写 matches.js。
+  # schedule:
+  #   - cron: '*/15 * * * *'
   workflow_dispatch: # Allow manual trigger
 
 jobs:

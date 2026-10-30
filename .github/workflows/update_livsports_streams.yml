@@ -1,9 +1,9 @@
 name: Update Livsports Streaming Links
 
 on:
-  schedule:
-    # Run every hour at minute 10 and 40
-    - cron: '10,40 * * * *'
+  # 旧 Livsports 定时任务已停用。
+  # schedule:
+  #   - cron: '10,40 * * * *'
   workflow_dispatch:
 
 jobs:

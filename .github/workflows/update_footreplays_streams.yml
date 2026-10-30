@@ -1,9 +1,9 @@
 name: Update Footreplays Streaming Links
 
 on:
-  schedule:
-    # Run once a day at 03:00 UTC for match replays
-    - cron: '0 3 * * *'
+  # 旧 Footreplays 定时任务已停用。
+  # schedule:
+  #   - cron: '0 3 * * *'
   workflow_dispatch:
 
 jobs:

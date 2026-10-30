@@ -1,9 +1,9 @@
 name: Update Streaming Deep Links
 
 on:
-  schedule:
-    # Run every 30 minutes for third-party aggregators
-    - cron: '*/30 * * * *'
+  # 旧世界杯流媒体数据源已停用，避免推送后继续改 streams.json。
+  # schedule:
+  #   - cron: '*/30 * * * *'
   workflow_dispatch:
 
 jobs:
