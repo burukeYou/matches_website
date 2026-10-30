@@ -2,6 +2,8 @@
 .claude/
 fifa_2026_matches.json
 *.py
+!match_info_craw_script/livetv/crawl.py
+!match_info_craw_script/livetv/flags.py
 __pycache__/
 
 .idea
