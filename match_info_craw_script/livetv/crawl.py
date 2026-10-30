@@ -8,6 +8,7 @@
 HTTPS_PROXY 或 HTTP_PROXY，再用代理试一次。
 """
 
+
 from __future__ import annotations
 
 import json
