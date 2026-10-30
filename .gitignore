@@ -1,9 +1,28 @@
 .DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
 .claude/
-fifa_2026_matches.json
+
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.python-version
+
+node_modules/
+
+.env
+.env.*
+python/proxy/proxies.txt
+
+*.log
+
+# 本地 Python 脚本默认不入库，赛程爬虫除外
 *.py
 !match_info_craw_script/livetv/crawl.py
 !match_info_craw_script/livetv/flags.py
-__pycache__/
 
-.idea
+fifa_2026_matches.json
