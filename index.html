@@ -1029,10 +1029,6 @@ function render(){
           ${sideHTML(teamLabel(m.home_team, m.home_team_aliases), score, 0)}
           ${sideHTML(teamLabel(m.away_team, m.away_team_aliases), score, 1)}
         </h3>
-        <div class="meta">
-          ${m.competition ? `<span class="chip">${esc(competitionLabel(m.competition))}</span>` : ""}
-          ${m.venue ? `<span class="venue"><b>${esc(m.venue)}</b></span>` : ""}
-        </div>
         ${watchHTML(m)}
       </div>`;
     card.querySelectorAll("img.team-crest").forEach(img=>{
