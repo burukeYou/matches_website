@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""抓取 LiveXTV 足球赛程，写回仓库根目录的 match_info.json。
+"""抓取 LiveXTV 足球赛程，写入 database/feeds/livextv.json。
 
-这个脚本不部署到 Vercel。GitHub Actions 每天跑它，有变更就提交，
-推送后由仓库现有的 Vercel 集成重新部署静态站。
-
+正式的 match_info.json 由 unify.py 发布，这个脚本不改那份文件。
 直连 https://api.ppv.st/api/streams。直连失败时，如果设置了
 HTTPS_PROXY 或 HTTP_PROXY，再用代理试一次。
 """
@@ -23,7 +21,7 @@ from pathlib import Path
 import flags
 
 ROOT = Path(__file__).resolve().parents[2]
-MATCH_INFO_PATH = ROOT / "match_info.json"
+FEED_PATH = ROOT / "database" / "feeds" / "livextv.json"
 
 SOURCE = "livextv"
 SPORT = "football"
@@ -35,15 +33,6 @@ FOOTBALL_LIVE_LEAD_MS = 95 * 60 * 1000
 ENDED_AFTER_MS = 4 * 60 * 60 * 1000
 
 TEAM_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|@)\s+", re.IGNORECASE)
-PRESERVE_FIELDS = (
-    "competition",
-    "competition_country",
-    "season",
-    "round_name",
-    "venue",
-    "home_score",
-    "away_score",
-)
 
 
 class FeedError(RuntimeError):
@@ -186,26 +175,6 @@ def parse_stream(stream, now_ms: int, crawled_at: str) -> dict | None:
     }
 
 
-def merge_matches(existing: list, records: list[dict]) -> list[dict]:
-    """替换 livextv 的比赛，保留其他来源。同一场已有的比分和赛事字段继续留着。"""
-    previous = {
-        str(match.get("source_match_id") or ""): match
-        for match in existing
-        if match.get("source") == SOURCE
-    }
-    merged = []
-    for record in records:
-        old = previous.get(record["source_match_id"], {})
-        for field in PRESERVE_FIELDS:
-            if record[field] is None and old.get(field) not in (None, ""):
-                record[field] = old[field]
-        merged.append(record)
-    others = [match for match in existing if match.get("source") != SOURCE]
-    combined = others + merged
-    combined.sort(key=lambda item: (item.get("match_start_time") or "", str(item.get("source_match_id") or "")))
-    return combined
-
-
 def match_key(match: dict) -> tuple[str, str]:
     return (str(match.get("source") or ""), str(match.get("source_match_id") or ""))
 
@@ -238,29 +207,24 @@ def keep_unchanged_timestamps(existing: list, merged: list[dict]) -> tuple[list[
     return stamped, changed
 
 
-def write_match_info(records: list[dict], crawled_at: str) -> tuple[int, bool]:
+def write_feed(records: list[dict], crawled_at: str) -> tuple[int, bool]:
     if not records:
-        raise FeedError("没有解析到足球比赛，不覆盖现有 match_info.json")
-    current = {}
-    if MATCH_INFO_PATH.exists():
-        loaded = json.loads(MATCH_INFO_PATH.read_text(encoding="utf-8"))
-        if isinstance(loaded, dict):
-            current = loaded
-        existing = current.get("matches") if isinstance(current, dict) else []
-        if not isinstance(existing, list):
-            existing = []
-    else:
-        existing = []
-    matches, changed = keep_unchanged_timestamps(existing, merge_matches(existing, records))
-    if not changed and MATCH_INFO_PATH.exists():
-        print("match info unchanged, keep crawled_at and updated_at")
+        raise FeedError("没有解析到足球比赛，不覆盖现有 livextv 赛程")
+    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    existing = []
+    if FEED_PATH.exists():
+        loaded = json.loads(FEED_PATH.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict) and isinstance(loaded.get("matches"), list):
+            existing = loaded["matches"]
+    matches, changed = keep_unchanged_timestamps(existing, records)
+    if not changed and FEED_PATH.exists():
+        print("livextv feed unchanged, keep crawled_at and updated_at")
         return len(matches), False
-    payload = {
-        "updated_at": crawled_at,
-        "matches": matches,
-    }
+    payload = {"updated_at": crawled_at, "matches": matches}
     text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    MATCH_INFO_PATH.write_text(text, encoding="utf-8")
+    temporary = FEED_PATH.with_suffix(".json.tmp")
+    temporary.write_text(text, encoding="utf-8")
+    temporary.replace(FEED_PATH)
     return len(payload["matches"]), True
 
 
@@ -274,9 +238,9 @@ def main() -> None:
     print(f"football matches {len(records)}")
     if dry_run:
         return
-    total, wrote = write_match_info(records, crawled_at)
+    total, wrote = write_feed(records, crawled_at)
     if wrote:
-        print(f"wrote {MATCH_INFO_PATH} ({total} matches)")
+        print(f"wrote {FEED_PATH} ({total} matches)")
 
 
 if __name__ == "__main__":

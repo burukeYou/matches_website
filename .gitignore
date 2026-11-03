@@ -20,9 +20,8 @@ python/proxy/proxies.txt
 
 *.log
 
-# 本地 Python 脚本默认不入库，赛程爬虫除外
+# 本地 Python 脚本默认不入库，赛程爬虫目录除外
 *.py
-!match_info_craw_script/livetv/crawl.py
-!match_info_craw_script/livetv/flags.py
+!match_info_craw_script/**/*.py
 
 fifa_2026_matches.json

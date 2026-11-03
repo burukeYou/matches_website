@@ -131,6 +131,12 @@
   .poster-empty{background:
     radial-gradient(circle at 30% 40%, rgba(0,217,163,.18), transparent 42%),
     linear-gradient(160deg,#1a2744,#0d1424)}
+  .poster-crests{display:flex;align-items:stretch;padding:0;gap:0;background:#10182b}
+  .crest-half{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .team-crest{position:relative;z-index:1;width:auto;height:86%;max-width:82%;object-fit:contain;
+    background:transparent;padding:0;border-radius:0;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
+  .team-crest-empty{display:block;width:42%;height:42%;border-radius:50%;
+    border:1px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
   .when{
     position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;
     padding:6px 10px;border-radius:10px;background:rgba(6,10,20,.78);
@@ -408,6 +414,7 @@ let M = [];
 let LAST_VERIFIED = null;
 /* Team names keyed by the original home_team / away_team string. */
 let TEAM_I18N = {};
+let COMP_I18N = {};
 
 /* ---------- State & helpers ---------- */
 let lang = "en", filter = "upcoming", query = "", country = null;
@@ -751,23 +758,56 @@ function matchState(m, now){
   return { live: started && !ended && !score, finished: !!score || ended, score, min:"" };
 }
 
-function teamEntry(name){
-  if(!name) return null;
-  return TEAM_I18N[name] || null;
+function lookupNames(name, aliases){
+  const names = [];
+  if(name) names.push(String(name));
+  if(Array.isArray(aliases)){
+    aliases.forEach(alias=>{
+      if(alias && !names.includes(String(alias))) names.push(String(alias));
+    });
+  }
+  return names;
+}
+
+function dictionaryEntry(table, names){
+  if(!table) return null;
+  for(const name of names){
+    if(table[name]) return table[name];
+  }
+  return null;
 }
 
 /* Current language, otherwise the crawled original name. */
-function teamLabel(name){
-  const entry = teamEntry(name);
+function teamLabel(name, aliases){
+  const names = lookupNames(name, aliases);
+  const entry = dictionaryEntry(TEAM_I18N, names);
+  const translated = entry && entry[lang];
+  return (translated && String(translated).trim()) || name || "";
+}
+
+function competitionLabel(name){
+  const entry = name && COMP_I18N[name];
   const translated = entry && entry[lang];
   return (translated && String(translated).trim()) || name || "";
 }
 
 /* Original name plus every stored translation, so search is not limited to the current language. */
-function teamNames(name){
+function teamNames(name, aliases){
+  const names = lookupNames(name, aliases);
+  const entry = dictionaryEntry(TEAM_I18N, names);
+  if(entry){
+    Object.keys(entry).forEach(key=>{
+      const value = entry[key];
+      if(typeof value === "string" && value.trim()) names.push(value);
+    });
+  }
+  return names;
+}
+
+function competitionNames(name){
   const names = [];
   if(name) names.push(String(name));
-  const entry = teamEntry(name);
+  const entry = name && COMP_I18N[name];
   if(entry){
     Object.keys(entry).forEach(key=>{
       const value = entry[key];
@@ -791,19 +831,106 @@ function sideHTML(name, score, idx){
     <span class="nm">${esc(label)}</span>${sc}</div>`;
 }
 
+function httpUrl(value){
+  const src = String(value || "").trim();
+  return /^https?:\/\//i.test(src) ? src : "";
+}
+
+function crestSlot(url){
+  const src = httpUrl(url);
+  if(!src) return `<div class="crest-half"><span class="team-crest team-crest-empty"></span></div>`;
+  return `<div class="crest-half"><img class="team-crest" alt="" crossorigin="anonymous" loading="lazy" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'team-crest team-crest-empty'}))"></div>`;
+}
+
+function crestColor(img){
+  const canvas = document.createElement("canvas");
+  const size = 36;
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0, size, size);
+  let pixels;
+  try { pixels = ctx.getImageData(0, 0, size, size).data; }
+  catch { return ""; }
+  const buckets = Array.from({length: 12}, () => ({r: 0, g: 0, b: 0, w: 0}));
+  for(let i = 0; i < pixels.length; i += 4){
+    if(pixels[i + 3] < 90) continue;
+    const R = pixels[i], G = pixels[i + 1], B = pixels[i + 2];
+    const max = Math.max(R, G, B), min = Math.min(R, G, B);
+    const sat = max - min;
+    if(sat < 32 || max < 48) continue;
+    let hue = max === R ? (G - B) / sat : max === G ? (B - R) / sat + 2 : (R - G) / sat + 4;
+    if(hue < 0) hue += 6;
+    const bucket = buckets[Math.floor(hue / 6 * 12) % 12];
+    const weight = sat * (pixels[i + 3] / 255);
+    bucket.r += R * weight;
+    bucket.g += G * weight;
+    bucket.b += B * weight;
+    bucket.w += weight;
+  }
+  const best = buckets.reduce((a, b) => b.w > a.w ? b : a);
+  if(best.w < 8) return "";
+  let R = best.r / best.w, G = best.g / best.w, B = best.b / best.w;
+  const peak = Math.max(R, G, B);
+  if(peak > 0 && peak < 110){
+    const lift = 150 / peak;
+    R *= lift; G *= lift; B *= lift;
+  }
+  return `rgb(${Math.round(R)}, ${Math.round(G)}, ${Math.round(B)})`;
+}
+
+function paintCrest(img){
+  const color = crestColor(img);
+  const half = img.closest(".crest-half");
+  if(color && half) half.dataset.color = color;
+  const frame = img.closest(".poster-crests");
+  if(!frame) return;
+  const colors = [...frame.querySelectorAll(".crest-half")].map(side => side.dataset.color).filter(Boolean);
+  if(colors.length === 2){
+    frame.style.background = `linear-gradient(90deg, ${colors[0]} 0%, ${colors[0]} 36%, ${colors[1]} 64%, ${colors[1]} 100%)`;
+  }else if(colors.length === 1){
+    frame.style.background = colors[0];
+  }
+}
+
 function posterHTML(m, timeHTML){
-  const src = String(m.match_poster || "").trim();
-  const image = /^https?:\/\//i.test(src)
-    ? `<img class="poster" alt="" loading="lazy" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'poster poster-empty'}))">`
-    : `<div class="poster poster-empty"></div>`;
+  const src = httpUrl(m.match_poster);
+  let image;
+  if(src){
+    image = `<img class="poster" alt="" loading="lazy" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'poster poster-empty'}))">`;
+  }else if(httpUrl(m.home_team_icon) || httpUrl(m.away_team_icon)){
+    image = `<div class="poster poster-crests">${crestSlot(m.home_team_icon)}${crestSlot(m.away_team_icon)}</div>`;
+  }else{
+    image = `<div class="poster poster-empty"></div>`;
+  }
   return `<div class="poster-frame">${image}<div class="when">${timeHTML}</div></div>`;
 }
 
-function watchHTML(m){
+function watchLinks(m){
+  const links = [];
+  const sources = Array.isArray(m.watch_sources) ? m.watch_sources : [];
+  sources.forEach(source=>{
+    const url = source && source.url;
+    const provider = source && source.provider;
+    if(!url || !provider || !/^https?:\/\//i.test(url)) return;
+    links.push({url, label: String(provider)});
+  });
+  if(links.length) return links;
   const url = m.play_url || m.page_url;
-  if(!url || !/^https?:\/\//i.test(url)) return "";
-  const label = m.source || tt("watch");
-  return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span><a href="${esc(url)}" target="_blank" rel="noopener">▶️ ${esc(label)}</a></div>`;
+  if(!url || !/^https?:\/\//i.test(url)) return [];
+  let label = m.source || tt("watch");
+  if(label === "livextv") label = "liveTV";
+  if(label === "apple") label = "appleTv";
+  return [{url, label}];
+}
+
+function watchHTML(m){
+  const links = watchLinks(m);
+  if(!links.length) return "";
+  const anchors = links.map(link =>
+    `<a href="${esc(link.url)}" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`
+  ).join("");
+  return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span>${anchors}</div>`;
 }
 
 function render(){
@@ -814,12 +941,15 @@ function render(){
   list.innerHTML = "";
 
   const rows = M.filter(m=>{
+    if(!watchLinks(m).length) return false;
     if(filter==="upcoming" && matchState(m, now).finished) return false;
     if(q){
       const names = [
-        ...teamNames(m.home_team),
-        ...teamNames(m.away_team),
-        m.title, m.competition, m.source_names
+        ...teamNames(m.home_team, m.home_team_aliases),
+        ...teamNames(m.away_team, m.away_team_aliases),
+        ...competitionNames(m.competition),
+        ...(Array.isArray(m.watch_sources) ? m.watch_sources.map(source=>source && source.provider) : []),
+        m.title, m.source_names
       ].filter(Boolean).map(s=>String(s).toLowerCase());
       if(!names.some(n=>n.includes(q))) return false;
     }
@@ -833,8 +963,8 @@ function render(){
 
   // --- SEO: Inject JSON-LD Structured Data ---
   let jsonLdEvents = rows.slice(0, 15).map(m => {
-    const hName = teamLabel(m.home_team) || "TBD";
-    const aName = teamLabel(m.away_team) || "TBD";
+    const hName = teamLabel(m.home_team, m.home_team_aliases) || "TBD";
+    const aName = teamLabel(m.away_team, m.away_team_aliases) || "TBD";
     const start = new Date(m.match_start_time);
     return {
       "@context": "https://schema.org",
@@ -896,15 +1026,19 @@ function render(){
       ${posterHTML(m, timeHTML)}
       <div class="match-body">
         <h3 class="teams" style="margin:0; font-weight:normal; font-size:inherit;">
-          ${sideHTML(teamLabel(m.home_team), score, 0)}
-          ${sideHTML(teamLabel(m.away_team), score, 1)}
+          ${sideHTML(teamLabel(m.home_team, m.home_team_aliases), score, 0)}
+          ${sideHTML(teamLabel(m.away_team, m.away_team_aliases), score, 1)}
         </h3>
         <div class="meta">
-          ${m.source ? `<span class="chip">${esc(m.source)}</span>` : ""}
+          ${m.competition ? `<span class="chip">${esc(competitionLabel(m.competition))}</span>` : ""}
           ${m.venue ? `<span class="venue"><b>${esc(m.venue)}</b></span>` : ""}
         </div>
         ${watchHTML(m)}
       </div>`;
+    card.querySelectorAll("img.team-crest").forEach(img=>{
+      if(img.complete && img.naturalWidth) paintCrest(img);
+      else img.addEventListener("load", ()=>paintCrest(img), {once:true});
+    });
     frag.appendChild(card);
   });
   list.appendChild(frag);
@@ -926,8 +1060,8 @@ function applyStrings(){
   if (typeof targetMatchId === "string" && M && Array.isArray(M)) {
     const matchObj = M.find(m => String(m.source_match_id) === targetMatchId || matchKey(m) === targetMatchId) || null;
     if (matchObj) {
-      const hName = teamLabel(matchObj.home_team) || "TBD";
-      const aName = teamLabel(matchObj.away_team) || "TBD";
+      const hName = teamLabel(matchObj.home_team, matchObj.home_team_aliases) || "TBD";
+      const aName = teamLabel(matchObj.away_team, matchObj.away_team_aliases) || "TBD";
       currentOgDesc = `${currentOgDesc} Watch ${hName} vs ${aName} match today.`;
     }
   }
@@ -1119,6 +1253,7 @@ async function init(){
   M = Array.isArray(matchPayload.matches) ? matchPayload.matches : [];
   if (matchPayload.updated_at) LAST_VERIFIED = String(matchPayload.updated_at).slice(0, 10);
   TEAM_I18N = (i18nResult && i18nResult.teams && typeof i18nResult.teams === "object") ? i18nResult.teams : {};
+  COMP_I18N = (i18nResult && i18nResult.competitions && typeof i18nResult.competitions === "object") ? i18nResult.competitions : {};
   
   lang = resolveLang();
   
