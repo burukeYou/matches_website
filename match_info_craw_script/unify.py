@@ -2,7 +2,8 @@
 """把 Apple 与 liveTV 两份赛程合成 match_info.json。
 
 同一场比赛只留一张卡片。队名能对上、开球相差不超过 15 分钟就合并。
-只发布 upcoming 和 live。Apple 提供队名、联赛、球场、比分和状态。
+发布 upcoming、live，以及开球时间在抓取时刻之前 3 天内的 finished。
+Apple 提供队名、联赛、球场、比分和状态。
 """
 
 from __future__ import annotations
@@ -10,7 +11,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,6 +22,7 @@ MATCH_INFO_PATH = ROOT / "match_info.json"
 
 KICKOFF_TOLERANCE_SECONDS = 15 * 60
 ACTIVE_STATUS = {"upcoming", "live"}
+FINISHED_KEEP = timedelta(days=3)
 CLUB_TOKENS = {"fc", "afc", "cf", "sc", "ac", "club"}
 
 
@@ -283,6 +285,19 @@ def active(record: dict) -> bool:
     return str(record.get("status") or "") in ACTIVE_STATUS
 
 
+def publishable(record: dict, crawled_at: str) -> bool:
+    """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 3 天内的比赛。"""
+    if active(record):
+        return True
+    if str(record.get("status") or "") != "finished":
+        return False
+    kickoff = parse_kickoff(record.get("match_start_time"))
+    crawled = parse_kickoff(crawled_at)
+    if kickoff is None or crawled is None:
+        return False
+    return crawled - FINISHED_KEEP <= kickoff
+
+
 def unify(apple_matches: list[dict], live_matches: list[dict], alias_rows: list, crawled_at: str) -> list[dict]:
     index = build_name_index(apple_matches, alias_rows)
     merged = []
@@ -291,7 +306,7 @@ def unify(apple_matches: list[dict], live_matches: list[dict], alias_rows: list,
             record = from_apple(apple, live, crawled_at)
         else:
             record = from_live(live or {}, crawled_at)
-        if active(record):
+        if publishable(record, crawled_at):
             merged.append(record)
     merged.sort(key=lambda item: (item.get("match_start_time") or "", str(item.get("source_match_id") or "")))
     return merged
@@ -342,7 +357,7 @@ def write_match_info(records: list[dict], crawled_at: str) -> bool:
 
 def main() -> None:
     crawled_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    apple_matches = [match for match in load_matches(APPLE_FEED) if active(match)]
+    apple_matches = [match for match in load_matches(APPLE_FEED) if publishable(match, crawled_at)]
     live_matches = load_matches(LIVE_FEED)
     if not APPLE_FEED.exists() and not LIVE_FEED.exists():
         raise SystemExit("没有 Apple 或 liveTV 赛程文件，不覆盖 match_info.json")

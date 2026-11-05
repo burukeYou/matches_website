@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """抓取 Apple Sports 足球赛程，写入 database/feeds/apple.json。
 
-只保留足球，并且只要进行中和未开赛。完场、推迟、取消、中断直接丢掉。
-smart-play 只给还没有 Apple TV 链接的新比赛请求。429/403 时不覆盖已有赛程。
+只保留足球。未开赛和进行中都留下。完场只留开球时间在抓取时刻之前 3 天内的比赛，并写入比分。
+推迟、取消、中断直接丢掉。smart-play 只给还没有 Apple TV 链接的新比赛请求。429/403 时不覆盖已有赛程。
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode, urlparse
 
@@ -31,7 +31,13 @@ SMART_PLAY_URL = "https://uts-api.itunes.apple.com/uts/v3/sporting-events/{event
 # 空元组表示收录目录里全部有赛程的足球子联赛。要收成少数联赛时填 abbr 或 umc.csl.*。
 LEAGUE_ALLOWLIST: tuple[str, ...] = ()
 
-KEEP_STATUS = {"PreGame": "upcoming", "Delayed": "upcoming", "InProgress": "live"}
+KEEP_STATUS = {
+    "PreGame": "upcoming",
+    "Delayed": "upcoming",
+    "InProgress": "live",
+    "Final": "finished",
+}
+FINISHED_KEEP = timedelta(days=3)
 EVENT_ID_PREFIX = "umc.cse."
 BATCH_SIZE = 4
 REQUEST_GAP_SECONDS = 0.35
@@ -259,6 +265,15 @@ def team_side(row: dict, teams: dict, image_base: str) -> dict | None:
     }
 
 
+def crawled_clock(crawled_at: str) -> datetime:
+    return datetime.strptime(crawled_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+
+def keep_finished(kickoff: datetime, crawled_at: str) -> bool:
+    """完场只留开球时间落在抓取时刻往前 3 天之内的比赛。"""
+    return crawled_clock(crawled_at) - FINISHED_KEEP <= kickoff
+
+
 def venue_text(event: dict) -> str | None:
     venues = event.get("venues") if isinstance(event.get("venues"), list) else []
     if not venues or not isinstance(venues[0], dict):
@@ -302,12 +317,15 @@ def parse_event(event: dict, league: dict, teams: dict, image_base: str, crawled
             away = team_side(row, teams, image_base)
     if not home or not away:
         return None
-    kickoff = datetime.fromtimestamp(start, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    kickoff_at = datetime.fromtimestamp(start, tz=timezone.utc)
+    if status == "finished" and not keep_finished(kickoff_at, crawled_at):
+        return None
+    kickoff = kickoff_at.strftime("%Y-%m-%dT%H:%M:%SZ")
     competition = str(league.get("name") or league.get("short_name") or league.get("abbr") or "").strip()
     title = plain_text(event.get("shortName")) or f"{home['name']} vs {away['name']}"
-    # 未开赛时 Score 经常是 0，写进去会让页面把 0-0 当成已结束。
-    home_score = home["score"] if status == "live" else None
-    away_score = away["score"] if status == "live" else None
+    # 未开赛时 Score 经常是 0，写进去会让页面把 0-0 当成已结束。完场和进行中保留真实比分。
+    home_score = home["score"] if status in {"live", "finished"} else None
+    away_score = away["score"] if status in {"live", "finished"} else None
     return {
         "source": "apple",
         "source_match_id": event_id,
