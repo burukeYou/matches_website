@@ -1,4 +1,4 @@
-const { appleJson, liveRow } = require("./apple");
+const { appleJson, liveRow } = require("../lib/apple-scores");
 
 module.exports = async function handler(req, res) {
   if (req.method && req.method !== "GET") {

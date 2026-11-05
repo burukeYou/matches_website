@@ -105,7 +105,7 @@
     </div>
     <section class="panel" id="panel" role="tabpanel"></section>
   </main>
-<script src="api/apple.js"></script>
+<script src="lib/apple-scores.js"></script>
 <script>
 const params = new URLSearchParams(location.search);
 const matchId = params.get("id") || "";
@@ -376,12 +376,12 @@ async function loadNames(){
   teams = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
 }
 async function loadDetail(){
-  if(!EVENT_ID.test(matchId) || document.hidden || typeof AppleScores === "undefined") return;
+  if(!EVENT_ID.test(matchId) || document.hidden) return;
   try{
     let payload = null;
     const local = await fetch(`/api/event?id=${encodeURIComponent(matchId)}`, {cache:"no-store"}).catch(() => null);
     if(local && local.ok) payload = await local.json();
-    if(!payload || payload.id !== matchId){
+    if((!payload || payload.id !== matchId) && typeof AppleScores !== "undefined"){
       const remote = await fetch(`https://api.sports.apple.com/v3/en-us/query/${encodeURIComponent(matchId)}`, {cache:"no-store"});
       if(!remote.ok) throw new Error(String(remote.status));
       const eventDocument = await remote.json();
@@ -389,6 +389,7 @@ async function loadDetail(){
       if(!event || event.canonicalId !== matchId) throw new Error("mismatch");
       payload = AppleScores.eventView(event);
     }
+    if(!payload || payload.id !== matchId) throw new Error("unavailable");
     detail = payload;
     detailError = "";
   }catch(error){

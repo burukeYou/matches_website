@@ -325,7 +325,7 @@
 
 <!-- Broadcast/streaming sources per country (delivered by country, not language). -->
 <script src="sources.js?v=20260705"></script>
-<script src="api/apple.js"></script>
+<script src="lib/apple-scores.js"></script>
 <script>
 /* ============================================================
    FIFA World Cup 2026 — multilingual, timezone-aware schedule
@@ -727,7 +727,7 @@ function applyLive(payload){
 }
 
 async function refreshLive(){
-  if(document.hidden || typeof AppleScores === "undefined") return;
+  if(document.hidden) return;
   try{
     let payload = null;
     const local = await fetch("/api/live", {cache:"no-store"}).catch(() => null);
@@ -735,7 +735,7 @@ async function refreshLive(){
       const body = await local.json();
       if(body && body.matches) payload = body;
     }
-    if(!payload){
+    if(!payload && typeof AppleScores !== "undefined"){
       const remote = await fetch("https://api.sports.apple.com/v3/en-us/query/live", {cache:"no-store"});
       if(!remote.ok) return;
       const liveDocument = await remote.json();
@@ -746,7 +746,7 @@ async function refreshLive(){
       });
       payload = { matches };
     }
-    applyLive(payload);
+    if(payload) applyLive(payload);
   }catch(e){ /* keep the scores already on the card */ }
 }
 
@@ -761,6 +761,7 @@ function startLive(){
   });
 }
 
+const EVENT_ID = /^umc\.cse\.[a-z0-9]{15,40}$/;
 const SCORE_CACHE = "wc26-score-cache";
 const scoreSeen = new Set();
 let scoreRenderTimer = 0;
@@ -834,12 +835,12 @@ async function fetchEventScore(id){
 }
 
 async function fillPastScores(){
-  if(fillingScores || document.hidden || typeof AppleScores === "undefined") return;
+  if(fillingScores || document.hidden) return;
   const now = Date.now();
   const queue = M.filter(match => {
     if(scoreSeen.has(match.source_match_id) || matchScore(match)) return false;
     const kickoff = new Date(match.match_start_time).getTime();
-    return Number.isFinite(kickoff) && now >= kickoff && AppleScores.EVENT_ID.test(match.source_match_id || "");
+    return Number.isFinite(kickoff) && now >= kickoff && EVENT_ID.test(match.source_match_id || "");
   }).sort((a, b) => new Date(b.match_start_time) - new Date(a.match_start_time))
     .map(match => match.source_match_id);
   if(!queue.length) return;

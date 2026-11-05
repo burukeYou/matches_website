@@ -1,4 +1,4 @@
-const { EVENT_ID, appleJson, eventView } = require("./apple");
+const { EVENT_ID, appleJson, eventView } = require("../lib/apple-scores");
 
 function eventId(req) {
   const host = req.headers && (req.headers.host || req.headers.Host) || "localhost";
