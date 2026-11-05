@@ -526,129 +526,6 @@ function sourcesFor(matchNo){
 
   let fallbacks = (window.WC_SOURCES_FALLBACK || []).map(f => ({...f}));
 
-  if (window.WC_AGGREGATE_STREAMS && window.WC_AGGREGATE_STREAMS[matchNo]) {
-    const specificStreams = window.WC_AGGREGATE_STREAMS[matchNo];
-    let newFallbacks = [];
-    let matchedSpecifics = new Set();
-
-    // 1. Replace fallbacks with their corresponding specific streams (deep links)
-    fallbacks.forEach(fallback => {
-      let fallbackHost = "";
-      try { fallbackHost = new URL(fallback.url).hostname.replace('www.', ''); } catch(e) {}
-      
-      const specifics = specificStreams.filter(s => {
-        try { return new URL(s.source).hostname.replace('www.', '') === fallbackHost; } catch(e) { return false; }
-      });
-      
-      if (specifics.length > 0) {
-        specifics.forEach((spec, idx) => {
-          matchedSpecifics.add(spec);
-          newFallbacks.push({
-            name: specifics.length > 1 ? `${fallback.name} #${idx+1}` : fallback.name,
-            url: spec.url,
-            isDeepLink: true
-          });
-        });
-      } else {
-        newFallbacks.push(fallback);
-      }
-    });
-
-    // 2. Append any specific streams that didn't match a fallback
-    specificStreams.forEach((spec, idx) => {
-      if (!matchedSpecifics.has(spec)) {
-        let specHost = "Stream";
-        try { specHost = new URL(spec.source).hostname.replace(/^www\./, ''); } catch(e) {}
-        
-        let name = "";
-        // CRITICAL RULE: DO NOT REMOVE OR OVERWRITE the "Full Match Replay" condition.
-        // It guarantees the internationalization (tt("replay")) applies correctly for match replays.
-        if (spec.text === "Full Match Replay") {
-          name = `${specHost} — ${tt("replay")}`;
-        } else if (spec.text) {
-          name = `${specHost} — ${spec.text}`;
-        } else {
-          name = `${specHost} (Link)`;
-        }
-        
-        newFallbacks.push({
-          name: name,
-          url: spec.url,
-          isDeepLink: true
-        });
-      }
-    });
-
-    fallbacks = newFallbacks;
-  }
-
-  if (window.WC_OFFICIAL_STREAMS && window.WC_OFFICIAL_STREAMS[matchNo]) {
-    const specificOfficials = window.WC_OFFICIAL_STREAMS[matchNo];
-    let newValidLocal = [];
-    let matchedOfficials = new Set();
-
-    validLocal.forEach(localSrc => {
-      let localHost = "";
-      try { localHost = new URL(localSrc.url).hostname.replace('www.', ''); } catch(e) {}
-      const specifics = specificOfficials.filter(s => {
-        try { return new URL(s.source).hostname.replace('www.', '') === localHost; } catch(e) { return false; }
-      });
-      
-      if (specifics.length > 0) {
-        specifics.forEach((spec, idx) => {
-          matchedOfficials.add(spec);
-          newValidLocal.push({
-            name: specifics.length > 1 ? `${localSrc.name} #${idx+1}` : localSrc.name,
-            url: spec.url,
-            isDeepLink: true
-          });
-        });
-      } else {
-        newValidLocal.push(localSrc);
-      }
-    });
-
-    specificOfficials.forEach((spec, idx) => {
-      if (!matchedOfficials.has(spec)) {
-        let specHost = "Official";
-        try { specHost = new URL(spec.source).hostname.replace('www.', ''); } catch(e) {}
-        newValidLocal.push({
-          name: `${specHost} (Link)`,
-          url: spec.url,
-          isDeepLink: true
-        });
-      }
-    });
-
-    validLocal = newValidLocal;
-  }
-
-  // If WC_SOURCES_FALLBACK was cached out or missing, but we HAVE streams.json,
-  // we still want to show the streams!
-  if (fallbacks.length === 0 && window.WC_AGGREGATE_STREAMS && window.WC_AGGREGATE_STREAMS[matchNo]) {
-    window.WC_AGGREGATE_STREAMS[matchNo].forEach((spec, idx) => {
-      let specHost = "Stream";
-      try { specHost = new URL(spec.source).hostname.replace(/^www\./, ''); } catch(e) {}
-      
-      // Override text for specific tags to make them stand out and localized
-      let name = "";
-      if (spec.text === "Full Match Replay") {
-        name = `${specHost} — ${tt("replay")}`;
-      } else if (spec.text) {
-        // If there's text but it's not the exact replay string, just show it
-        name = `${specHost} — ${spec.text}`;
-      } else {
-        name = `${specHost} (Link)`;
-      }
-      
-      fallbacks.push({
-        name: name,
-        url: spec.url,
-        isDeepLink: true
-      });
-    });
-  }
-
   return [...validLocal, ...fallbacks];
 }
 
@@ -1386,7 +1263,7 @@ async function init(){
   const d = new Date();
   const cacheHash = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${d.getHours()}`;
 
-  // 发起并行的网络请求：IP 定位、第三方流媒体 JSON、官方流媒体 JSON
+  // 发起并行的网络请求：IP 定位、赛程、译名
   const ipPromise = new Promise(async resolve => {
     const savedCountry = localStorage.getItem("wc26country");
     if (savedCountry) {
@@ -1398,18 +1275,14 @@ async function init(){
     }
   });
 
-  const streamsPromise = fetch(`streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
-  const officialPromise = fetch(`official_streams.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
   const matchesPromise = fetch(`match_info.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
   const i18nPromise = fetch(`translations.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
 
   // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, streamsResult, officialResult, matchesResult, i18nResult] = await Promise.all([ipPromise, streamsPromise, officialPromise, matchesPromise, i18nPromise]);
+  const [ipResult, matchesResult, i18nResult] = await Promise.all([ipPromise, matchesPromise, i18nPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
-  if (streamsResult) window.WC_AGGREGATE_STREAMS = streamsResult;
-  if (officialResult) window.WC_OFFICIAL_STREAMS = officialResult;
   const matchPayload = matchesResult && typeof matchesResult === "object" ? matchesResult : {};
   M = Array.isArray(matchPayload.matches) ? matchPayload.matches : [];
   if (matchPayload.updated_at) LAST_VERIFIED = String(matchPayload.updated_at).slice(0, 10);
