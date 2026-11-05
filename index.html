@@ -121,7 +121,7 @@
   .match{
     background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
     border-radius:var(--r);padding:0;display:flex;flex-direction:column;overflow:hidden;
-    box-shadow:var(--shadow);transition:.15s;
+    box-shadow:var(--shadow);transition:.15s;cursor:pointer;
   }
   .match:hover{border-color:#33508a;transform:translateY(-2px)}
   .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
@@ -154,7 +154,8 @@
   .team{display:flex;align-items:center;gap:11px;min-width:0}
   .team .nm{font-size:15.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team .nm.tbd{color:var(--muted);font-weight:600;font-size:14px;white-space:normal}
-  .team .sc{margin-left:auto;font-size:18px;font-weight:800;color:var(--gold);padding-left:10px}
+  .team .sc{margin-left:auto;min-width:1.6em;text-align:right;font-size:18px;font-weight:800;color:var(--gold);padding-left:10px;font-variant-numeric:tabular-nums}
+  .team .sc.pending{color:var(--muted2)}
   .team.lose .nm{color:var(--muted)}
   .team.lose .sc{color:var(--muted)}
 
@@ -324,6 +325,7 @@
 
 <!-- Broadcast/streaming sources per country (delivered by country, not language). -->
 <script src="sources.js?v=20260705"></script>
+<script src="api/apple.js"></script>
 <script>
 /* ============================================================
    FIFA World Cup 2026 — multilingual, timezone-aware schedule
@@ -695,35 +697,184 @@ function dayLabel(date){
 }
 function roundName(m){ return m.g ? `${tt("group")} ${m.g}` : tt(m.r); }
 
-/* ---------- Live status & scores from the official FIFA API (runtime) ----------
-   Authoritative LIVE/Full-time badge + live scores. Polled every 60s; degrades
-   gracefully to the kickoff-time-window heuristic when offline/unreachable.
-   FIFA MatchStatus: 0 = finished, 1 = not started, 3 = live. */
-const FIFA3_ISO = {MEX:"mx",RSA:"za",KOR:"kr",CZE:"cz",CAN:"ca",BIH:"ba",QAT:"qa",SUI:"ch",BRA:"br",MAR:"ma",HAI:"ht",SCO:"gb-sct",USA:"us",PAR:"py",AUS:"au",TUR:"tr",GER:"de",CUW:"cw",CIV:"ci",ECU:"ec",NED:"nl",JPN:"jp",SWE:"se",TUN:"tn",IRN:"ir",NZL:"nz",BEL:"be",EGY:"eg",ESP:"es",CPV:"cv",KSA:"sa",URU:"uy",FRA:"fr",SEN:"sn",IRQ:"iq",NOR:"no",ARG:"ar",ALG:"dz",AUT:"at",JOR:"jo",POR:"pt",COD:"cd",UZB:"uz",COL:"co",ENG:"gb-eng",CRO:"hr",GHA:"gh",PAN:"pa"};
-const FIFA_API = "https://api.fifa.com/api/v3/calendar/matches?idCompetition=17&idSeason=285023&count=120&language=en";
-let liveData = {};   // sorted-iso-pair -> { h, hs, as, status, min }
+/* ---------- Live scores from /api/live (Apple soccer, via our proxy) ---------- */
+function scoreMinute(m){
+  if(m.period === "HT") return "HT";
+  const minutes = String(m.clock || "").split(":")[0];
+  return /^\d+$/.test(minutes) ? `${minutes}'` : "";
+}
 
-async function fetchLiveData(){
+function applyLive(payload){
+  const matches = payload && payload.matches;
+  if(!matches || typeof matches !== "object") return;
+  let changed = false;
+  M.forEach(match=>{
+    const row = matches[match.source_match_id];
+    if(!row) return;
+    const next = {
+      status: row.status || match.status,
+      home_score: row.home_score == null ? match.home_score : row.home_score,
+      away_score: row.away_score == null ? match.away_score : row.away_score,
+      clock: row.clock || "",
+      period: row.period || "",
+    };
+    if(match.status !== next.status || match.home_score !== next.home_score || match.away_score !== next.away_score || match.clock !== next.clock || match.period !== next.period){
+      Object.assign(match, next);
+      changed = true;
+    }
+  });
+  if(changed) render();
+}
+
+async function refreshLive(){
+  if(document.hidden || typeof AppleScores === "undefined") return;
   try{
-    const ctrl = new AbortController();
-    const t = setTimeout(()=>ctrl.abort(), 6000);          // 6s timeout
-    const res = await fetch(FIFA_API, {cache:"no-store", signal:ctrl.signal});
-    clearTimeout(t);
-    if(!res.ok) return false;
-    const rows = (await res.json()).Results || [];
-    const ab = x => x && (x.Abbreviation || x.IdCountry);
-    const next = {};
-    rows.forEach(m=>{
-      const h = FIFA3_ISO[ab(m.Home)], a = FIFA3_ISO[ab(m.Away)];
-      if(!h || !a) return;                                  // Skip placeholder knockouts
-      next[[h,a].sort().join("|")] = {
-        h, hs: m.Home && m.Home.Score, as: m.Away && m.Away.Score,
-        status: m.MatchStatus, min: m.MatchTime || ""
-      };
-    });
-    if(Object.keys(next).length){ liveData = next; return true; }
-  }catch(e){ /* offline / unreachable → keep heuristic */ }
-  return false;
+    let payload = null;
+    const local = await fetch("/api/live", {cache:"no-store"}).catch(() => null);
+    if(local && local.ok){
+      const body = await local.json();
+      if(body && body.matches) payload = body;
+    }
+    if(!payload){
+      const remote = await fetch("https://api.sports.apple.com/v3/en-us/query/live", {cache:"no-store"});
+      if(!remote.ok) return;
+      const liveDocument = await remote.json();
+      const matches = {};
+      (Array.isArray(liveDocument.live) ? liveDocument.live : []).forEach(event => {
+        const row = AppleScores.liveRow(event);
+        if(row && event && event.canonicalId) matches[event.canonicalId] = row;
+      });
+      payload = { matches };
+    }
+    applyLive(payload);
+  }catch(e){ /* keep the scores already on the card */ }
+}
+
+function startLive(){
+  refreshLive();
+  fillPastScores();
+  setInterval(refreshLive, 30000);
+  document.addEventListener("visibilitychange", ()=>{
+    if(document.hidden) return;
+    refreshLive();
+    fillPastScores();
+  });
+}
+
+const SCORE_CACHE = "wc26-score-cache";
+const scoreSeen = new Set();
+let scoreRenderTimer = 0;
+let fillingScores = false;
+let eventApi = null;
+
+function readScoreCache(){
+  try{ return JSON.parse(sessionStorage.getItem(SCORE_CACHE) || "{}"); }
+  catch(e){ return {}; }
+}
+
+function writeScoreCache(cache){
+  try{ sessionStorage.setItem(SCORE_CACHE, JSON.stringify(cache)); }
+  catch(e){}
+}
+
+function applyScoreRow(match, row){
+  if(!row || row.home_score == null || row.away_score == null) return false;
+  const status = row.status || match.status;
+  if(match.home_score === row.home_score && match.away_score === row.away_score && match.status === status && match.clock === (row.clock || "") && match.period === (row.period || "")) return false;
+  match.home_score = row.home_score;
+  match.away_score = row.away_score;
+  match.status = status;
+  match.clock = row.clock || "";
+  match.period = row.period || "";
+  return true;
+}
+
+function restoreScores(){
+  const cache = readScoreCache();
+  M.forEach(match => {
+    const row = cache[match.source_match_id];
+    if(!row) return;
+    applyScoreRow(match, row);
+    scoreSeen.add(match.source_match_id);
+  });
+}
+
+function scheduleScoreRender(){
+  clearTimeout(scoreRenderTimer);
+  scoreRenderTimer = setTimeout(() => { if(typeof render === "function") render(); }, 150);
+}
+
+function eventToScore(view){
+  if(!view) return null;
+  const home = (view.competitors || []).find(item => item && item.qualifier === "Home");
+  const away = (view.competitors || []).find(item => item && item.qualifier === "Away");
+  if(!home || !away || home.score == null || away.score == null) return null;
+  if((view.status === "scheduled" || view.status === "delayed" || view.status === "postponed") && Number(home.score) === 0 && Number(away.score) === 0) return null;
+  const status = view.status === "live" ? "live" : (view.status === "final" || view.status === "suspended" ? "finished" : (view.status || "finished"));
+  return { status, home_score: home.score, away_score: away.score, clock: view.clock || "", period: view.period || "" };
+}
+
+async function fetchEventScore(id){
+  if(eventApi !== false){
+    const local = await fetch(`/api/event?id=${encodeURIComponent(id)}`, {cache:"no-store"}).catch(() => null);
+    if(local && local.ok){
+      eventApi = true;
+      const body = await local.json();
+      if(body && body.id === id) return eventToScore(body);
+    }else if(!local || local.status === 404){
+      eventApi = false;
+    }
+  }
+  const remote = await fetch(`https://api.sports.apple.com/v3/en-us/query/${encodeURIComponent(id)}`, {cache:"no-store"});
+  if(!remote.ok) return null;
+  const eventDocument = await remote.json();
+  const event = eventDocument && eventDocument.content && eventDocument.content.event;
+  if(!event || event.canonicalId !== id || typeof AppleScores === "undefined") return null;
+  return eventToScore(AppleScores.eventView(event));
+}
+
+async function fillPastScores(){
+  if(fillingScores || document.hidden || typeof AppleScores === "undefined") return;
+  const now = Date.now();
+  const queue = M.filter(match => {
+    if(scoreSeen.has(match.source_match_id) || matchScore(match)) return false;
+    const kickoff = new Date(match.match_start_time).getTime();
+    return Number.isFinite(kickoff) && now >= kickoff && AppleScores.EVENT_ID.test(match.source_match_id || "");
+  }).sort((a, b) => new Date(b.match_start_time) - new Date(a.match_start_time))
+    .map(match => match.source_match_id);
+  if(!queue.length) return;
+  fillingScores = true;
+  const cache = readScoreCache();
+  async function worker(){
+    while(queue.length && !document.hidden){
+      const id = queue.shift();
+      scoreSeen.add(id);
+      try{
+        const row = await fetchEventScore(id);
+        const match = M.find(item => item.source_match_id === id);
+        if(row && match && applyScoreRow(match, row)){
+          cache[id] = row;
+          writeScoreCache(cache);
+          scheduleScoreRender();
+        }
+      }catch(e){}
+      await new Promise(resolve => setTimeout(resolve, 120));
+    }
+  }
+  try{
+    await Promise.all([worker(), worker(), worker(), worker()]);
+  }finally{
+    fillingScores = false;
+  }
+}
+
+function openMatch(m){
+  const id = m && m.source_match_id;
+  if(!id) return;
+  const params = new URLSearchParams();
+  params.set("id", id);
+  if(lang) params.set("lang", lang);
+  location.href = `match.html?${params.toString()}`;
 }
 
 const MATCH_LEN_CLUB = 120*60*1000;
@@ -751,7 +902,7 @@ function matchState(m, now){
   const t = new Date(m.match_start_time).getTime();
   const score = matchScore(m);
   const status = String(m.status || "").toLowerCase();
-  if(status==="live" || status==="halftime") return { live:true, finished:false, score, min:"" };
+  if(status==="live" || status==="halftime") return { live:true, finished:false, score, min:scoreMinute(m) };
   if(status==="finished" || status==="postponed" || status==="cancelled") return { live:false, finished:true, score, min:"" };
   const started = Number.isFinite(t) && now>=t;
   const ended = Number.isFinite(t) && now>t+MATCH_LEN_CLUB;
@@ -820,15 +971,16 @@ function competitionNames(name){
 /* Render one team side from a display name and an icon URL. */
 function sideHTML(name, score, idx){
   const label = name || "TBD";
-  let sc = "", cls="";
+  let text = "—", pending = true, cls = "";
   if(score){
     const val = idx===0?score[0]:score[1];
-    sc = `<span class="sc">${val}</span>`;
+    text = String(val);
+    pending = false;
     const other = idx===0?score[1]:score[0];
     if(val<other) cls=" lose";
   }
   return `<div class="team${cls}">
-    <span class="nm">${esc(label)}</span>${sc}</div>`;
+    <span class="nm">${esc(label)}</span><span class="sc${pending?" pending":""}">${esc(text)}</span></div>`;
 }
 
 function httpUrl(value){
@@ -1008,6 +1160,18 @@ function render(){
     const card = document.createElement("div");
     card.className = "match"+(live?" live":"");
     card.dataset.matchId = String(m.source_match_id || "");
+    card.tabIndex = 0;
+    card.setAttribute("role", "link");
+    card.addEventListener("click", event=>{
+      if(event.target.closest("a,button")) return;
+      openMatch(m);
+    });
+    card.addEventListener("keydown", event=>{
+      if(event.target !== card) return;
+      if(event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
+      openMatch(m);
+    });
     const parts = fmtTime(dt).split(/\s+/);
     const timeMain = parts[0], ampm = parts.slice(1).join(" ");
     
@@ -1252,6 +1416,7 @@ async function init(){
   COMP_I18N = (i18nResult && i18nResult.competitions && typeof i18nResult.competitions === "object") ? i18nResult.competitions : {};
   
   lang = resolveLang();
+  restoreScores();
   
   document.getElementById("filterSeg").addEventListener("click",e=>{
     const b=e.target.closest("button"); if(!b) return;
@@ -1292,6 +1457,7 @@ async function init(){
   // ---------------------------------------------------------
                                    // ← 唯一一次渲染，首屏即正确
     reveal();                                   // ← 移除 body.booting，显示内容
+    startLive();
 }
 
 // 兜底：任何异常/超时都不能把页面卡在转圈上
