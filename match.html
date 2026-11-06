@@ -22,7 +22,7 @@
   a{color:inherit}
   :focus{outline:3px solid var(--accent);outline-offset:3px}
   :focus:not(:focus-visible){outline:none}
-  .wrap{max-width:980px;margin:0 auto;padding:22px 16px 80px}
+  .wrap{max-width:1080px;margin:0 auto;padding:22px 16px 80px}
   .top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
   .back{
     display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;
@@ -59,27 +59,76 @@
     background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;
   }
   .panel h2{font-size:16px;margin-bottom:12px}
-  .venue{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
-  .venue span{color:var(--muted);font-size:13px;font-weight:800}
-  .venue small{display:block;color:var(--muted)}
+  .overview{display:grid;gap:12px}
+  .venue-card,.lines{
+    border:1px solid var(--line);border-radius:14px;padding:14px;
+    background:linear-gradient(180deg,#1b2744,#121a2e);
+  }
+  .venue-card{display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .venue-card span{color:var(--muted);font-size:12px;font-weight:800}
+  .venue-card strong{display:block;text-align:right}
+  .venue-card small{display:block;color:var(--muted);text-align:right}
+  .casts{display:flex;flex-wrap:wrap;gap:6px}
+  .casts span{
+    background:#1a2541;border-radius:8px;padding:4px 8px;font-size:12px;font-weight:700;color:#cfe0ff;
+  }
+  .lines table th{color:var(--muted);font-size:12px;font-weight:800}
+  .lines td,.lines th{padding:10px 8px}
+  .lines tbody th{color:var(--text);font-size:14px}
+  .lines .total{color:var(--gold);font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+  .line-team{display:flex;align-items:center;gap:8px}
+  .line-team img{width:22px;height:22px;object-fit:contain}
   .note{color:var(--muted);margin-top:8px}
   table{width:100%;border-collapse:collapse;font-size:14px}
   th,td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line);vertical-align:top}
   th:first-child,td:first-child{text-align:left}
   table.players th:first-child,table.players td:nth-child(2){white-space:nowrap}
   table.players td:last-child{text-align:left}
-  .compare{display:grid;gap:8px}
-  .compare div{display:grid;grid-template-columns:72px 1fr 72px;align-items:center;gap:8px}
-  .compare strong{font-size:18px}
-  .compare strong:last-child{text-align:right}
-  .compare span{text-align:center;color:var(--muted);font-size:13px;font-weight:700}
-  .player small{display:block;color:var(--muted);font-weight:600}
+  .compare{display:grid;gap:10px}
+  .compare-row{
+    display:grid;grid-template-columns:76px minmax(0,1fr) 76px;gap:2px 12px;align-items:center;
+    padding:12px 14px 10px;border:1px solid var(--line);border-radius:14px;
+    background:linear-gradient(180deg,#1b2744,#121a2e);
+  }
+  .compare-row strong{font-size:22px;font-variant-numeric:tabular-nums;letter-spacing:-.3px}
+  .compare-row strong.home{color:var(--gold)}
+  .compare-row strong.away{color:#b9d2ff;text-align:right}
+  .compare-row .label{text-align:center;font-size:13px;font-weight:800}
+  .meter{grid-column:1 / -1;display:flex;height:6px;border-radius:99px;overflow:hidden;background:#0b1222}
+  .meter i{display:block;height:100%}
+  .meter i.home{background:linear-gradient(90deg,#b8891a,var(--gold))}
+  .meter i.away{background:linear-gradient(90deg,#2563eb,#93c5fd)}
+  .squad{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .squad-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .squad-col.away .squad-head{flex-direction:row-reverse;text-align:right}
+  .squad-head img{width:32px;height:32px;object-fit:contain}
+  .squad-head h2{font-size:16px;margin:0}
+  .squad-head small{display:block;color:var(--muted);font-size:12px;font-weight:700}
+  .squad-col{min-width:0}
+  .squad-col.home{border-top:3px solid var(--gold);padding-top:10px}
+  .squad-col.away{border-top:3px solid var(--accent2);padding-top:10px}
+  .player-card{
+    border:1px solid var(--line);border-radius:12px;background:#10182b;
+    padding:10px 12px;margin-bottom:8px;
+  }
+  .player-card header{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+  .player-card strong{font-size:14px}
+  .player-card em{flex:none;color:var(--muted);font-style:normal;font-size:12px;font-weight:800}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .chip{
+    display:inline-flex;align-items:baseline;gap:4px;
+    background:#1a2541;border-radius:8px;padding:4px 8px;font-size:12px;color:var(--muted);font-weight:700;
+  }
+  .chip b{color:var(--text);font-size:13px;font-variant-numeric:tabular-nums}
   .missing{color:var(--muted)}
   .recorded{margin-top:12px;color:var(--muted2);font-size:12px}
   @media(max-width:640px){
     .side img{width:56px;height:56px}
     .hero-score{font-size:34px}
-    .compare div{grid-template-columns:56px 1fr 56px}
+    .compare-row{grid-template-columns:56px minmax(0,1fr) 56px;padding:10px}
+    .compare-row strong{font-size:18px}
+    .squad{grid-template-columns:1fr}
+    .squad-col.away .squad-head{flex-direction:row;text-align:left}
   }
 </style>
 </head>
@@ -199,6 +248,8 @@ const LANGS = new Set([
 let lang = "en";
 let teams = {};
 let competitions = {};
+let statPack = {statistics:{}, positions:{}};
+let statPackEn = {statistics:{}, positions:{}};
 let catalog = null;
 let detail = null;
 let tab = "overview";
@@ -240,14 +291,26 @@ function humanize(name){
   return String(name || "").replace(/:/g, " ").replace(/([a-z0-9])([A-Z])/g, "$1 $2");
 }
 function statLabel(name){
-  const table = STATS[lang] || STATS.en;
-  return table[name] || STATS.en[name] || humanize(name);
+  if(STATS[lang] && STATS[lang][name]) return STATS[lang][name];
+  const pack = statPack.statistics || {};
+  if(pack[name]) return pack[name];
+  const english = statPackEn.statistics || {};
+  if(english[name]) return english[name];
+  if(STATS.en && STATS.en[name]) return STATS.en[name];
+  return humanize(name);
 }
 function positionLabel(code){
   if(!code) return "";
-  const key = String(code).toLowerCase();
-  const table = POSITIONS[lang] || POSITIONS.en;
-  return table[key] || POSITIONS.en[key] || code;
+  const raw = String(code);
+  const key = raw.toLowerCase();
+  const curated = POSITIONS[lang] || {};
+  if(curated[key] || curated[raw]) return curated[key] || curated[raw];
+  const pack = statPack.positions || {};
+  if(pack[raw] || pack[key]) return pack[raw] || pack[key];
+  const english = statPackEn.positions || {};
+  if(english[raw] || english[key]) return english[raw] || english[key];
+  const fallback = POSITIONS.en || {};
+  return fallback[key] || fallback[raw] || raw;
 }
 function formatStat(name, value){
   if(value == null || value === "") return "—";
@@ -366,21 +429,52 @@ function panelHTML(){
   if(tab === "players") return playersHTML();
   return overviewHTML();
 }
+function periodHead(index, total){
+  const words = {
+    en:["1st half","2nd half","Extra time","ET 1st half","ET 2nd half","Penalties"],
+    pt:["1.ª parte","2.ª parte","Prolongamento","1.ª prol.","2.ª prol.","Penáltis"],
+    es:["1.er tiempo","2.º tiempo","Prórroga","1.ª prórroga","2.ª prórroga","Penales"],
+    "zh-Hans":["上半场","下半场","加时","加时上半场","加时下半场","点球"],
+    "zh-Hant":["上半場","下半場","加時","加時上半場","加時下半場","點球"],
+    fr:["1re mi-temps","2e mi-temps","Prolongation","1re prol.","2e prol.","Tirs au but"],
+    it:["1° tempo","2° tempo","Supplementari","1° supp.","2° supp.","Rigori"],
+    ru:["1-й тайм","2-й тайм","Доп. время","1-й доп.","2-й доп.","Пенальти"],
+    de:["1. Halbzeit","2. Halbzeit","Verlängerung","1. Verl.","2. Verl.","Elfmeterschießen"],
+    ar:["الشوط الأول","الشوط الثاني","الوقت الإضافي","الإضافي 1","الإضافي 2","ركلات الترجيح"],
+    hi:["पहला हाफ","दूसरा हाफ","अतिरिक्त समय","अतिरिक्त 1","अतिरिक्त 2","पेनल्टी"],
+    ja:["前半","後半","延長","延長前半","延長後半","PK"],
+    ko:["전반","후반","연장","연장 전반","연장 후반","승부차기"],
+    th:["ครึ่งแรก","ครึ่งหลัง","ต่อเวลา","ต่อเวลาครึ่งแรก","ต่อเวลาครึ่งหลัง","จุดโทษ"],
+    vi:["Hiệp 1","Hiệp 2","Hiệp phụ","Hiệp phụ 1","Hiệp phụ 2","Luân lưu"],
+    id:["Babak 1","Babak 2","Perpanjangan","Perpanjangan 1","Perpanjangan 2","Adu penalti"],
+    tr:["İlk yarı","İkinci yarı","Uzatma","Uzatma 1","Uzatma 2","Penaltı"]
+  };
+  const labels = words[lang] || words.en;
+  const order = total <= 2 ? [0, 1] : total === 3 ? [0, 1, 2] : [0, 1, 3, 4, 5];
+  const key = order[index];
+  return labels[key] || words.en[key] || String(index + 1);
+}
 function overviewHTML(){
   const venue = venueView();
   const lines = detail && Array.isArray(detail.lineScores) ? detail.lineScores : [];
   const columns = lines.reduce((max, row) => Math.max(max, Array.isArray(row.values) ? row.values.length : 0), 0);
   let table = "";
   if(columns){
-    const heads = Array.from({length: columns}, (_, index) => `<th>${index + 1}</th>`).join("");
-    const body = lines.map(row => `<tr><th>${esc(namesFor(row))}</th>${row.values.map(value => `<td>${esc(value == null ? "—" : value)}</td>`).join("")}<td>${esc(scoreText((detail.competitors || []).find(item => item.qualifier === row.qualifier)?.score))}</td></tr>`).join("");
-    table = `<div style="overflow:auto"><table><thead><tr><th>${esc(ui("team"))}</th>${heads}<th>${esc(ui("total"))}</th></tr></thead><tbody>${body}</tbody></table></div>`;
+    const heads = Array.from({length: columns}, (_, index) => `<th>${esc(periodHead(index, columns))}</th>`).join("");
+    const body = lines.map(row => {
+      const qualifier = row.qualifier === "Away" ? "Away" : "Home";
+      const side = sideView(qualifier);
+      const logo = side.logo ? `<img alt="" src="${esc(side.logo)}">` : "";
+      const total = scoreText((detail.competitors || []).find(item => item.qualifier === row.qualifier)?.score);
+      return `<tr><th><span class="line-team">${logo}${esc(side.name)}</span></th>${row.values.map(value => `<td>${esc(value == null ? "—" : value)}</td>`).join("")}<td class="total">${esc(total)}</td></tr>`;
+    }).join("");
+    table = `<div class="lines"><table><thead><tr><th>${esc(ui("team"))}</th>${heads}<th class="total">${esc(ui("total"))}</th></tr></thead><tbody>${body}</tbody></table></div>`;
   }
-  const venueHTML = venue ? `<div class="venue"><span>${esc(ui("venue"))}</span><div><strong>${esc(venue.name || "—")}</strong><small>${esc([venue.city, venue.country].filter(Boolean).join(" · "))}</small></div></div>` : "";
-  const casts = detail && Array.isArray(detail.broadcasts) && detail.broadcasts.length ? `<p class="note">${esc(detail.broadcasts.join(" · "))}</p>` : "";
+  const venueHTML = venue ? `<div class="venue-card"><span>${esc(ui("venue"))}</span><div><strong>${esc(venue.name || "—")}</strong><small>${esc([venue.city, venue.country].filter(Boolean).join(" · "))}</small></div></div>` : "";
+  const casts = detail && Array.isArray(detail.broadcasts) && detail.broadcasts.length ? `<div class="casts">${detail.broadcasts.map(name => `<span>${esc(name)}</span>`).join("")}</div>` : "";
   const recorded = detail && detail.fetchedAt ? `<p class="recorded">${esc(ui("recorded"))} ${esc(new Intl.DateTimeFormat(lang,{dateStyle:"medium",timeStyle:"short"}).format(new Date(detail.fetchedAt)))}</p>` : "";
   const error = detailError ? `<p class="note">${esc(detailError)}</p>` : "";
-  return `<h2>${esc(ui("overview"))}</h2>${error}${venueHTML}${casts}${table}${recorded}`;
+  return `<h2>${esc(ui("overview"))}</h2><div class="overview">${error}${venueHTML}${casts}${table}${recorded}</div>`;
 }
 function statsHTML(){
   const rows = detail && Array.isArray(detail.teamStats) ? detail.teamStats : [];
@@ -394,16 +488,47 @@ function statsHTML(){
     return (ai < 0 ? 99 : ai) - (bi < 0 ? 99 : bi);
   });
   if(!shared.length) return `<h2>${esc(ui("stats"))}</h2><p class="missing">${esc(ui("noStats"))}</p>`;
-  return `<h2>${esc(ui("stats"))}</h2><div class="compare">${shared.map(item => `<div><strong>${esc(formatStat(item.name, item.value))}</strong><span>${esc(statLabel(item.name))}</span><strong>${esc(formatStat(item.name, awayStats.get(item.name)))}</strong></div>`).join("")}</div>`;
+  return `<h2>${esc(ui("stats"))}</h2><div class="compare">${shared.map(item => {
+    const awayValue = awayStats.get(item.name);
+    const [homeShare, awayShare] = statShare(item.value, awayValue);
+    return `<div class="compare-row"><strong class="home">${esc(formatStat(item.name, item.value))}</strong><span class="label">${esc(statLabel(item.name))}</span><strong class="away">${esc(formatStat(item.name, awayValue))}</strong><div class="meter" aria-hidden="true"><i class="home" style="width:${homeShare}%"></i><i class="away" style="width:${awayShare}%"></i></div></div>`;
+  }).join("")}</div>`;
+}
+function statShare(home, away){
+  const left = Number(home);
+  const right = Number(away);
+  if(!Number.isFinite(left) || !Number.isFinite(right) || Math.abs(left) + Math.abs(right) === 0) return [50, 50];
+  const homeShare = Math.round(Math.abs(left) / (Math.abs(left) + Math.abs(right)) * 100);
+  return [homeShare, 100 - homeShare];
+}
+function playerCards(players){
+  const rank = name => {
+    const index = STAT_ORDER.indexOf(name);
+    return index < 0 ? 40 : index;
+  };
+  return players.map(player => {
+    const stats = (player.stats || []).filter(item => {
+      const value = Number(item.value);
+      if(!Number.isFinite(value)) return item.value != null && item.value !== "";
+      if(value !== 0) return true;
+      return /Goals|Assist|Yellow|Red/i.test(item.name);
+    }).sort((a, b) => rank(a.name) - rank(b.name) || String(a.name).localeCompare(String(b.name)));
+    const chips = stats.map(item => `<span class="chip"><b>${esc(formatStat(item.name, item.value))}</b>${esc(statLabel(item.name))}</span>`).join("");
+    return `<article class="player-card"><header><strong>${esc(player.name)}</strong><em>${esc(positionLabel(player.position))}</em></header><div class="chips">${chips || `<span class="chip">—</span>`}</div></article>`;
+  }).join("");
+}
+function squadColumn(qualifier, players){
+  const side = sideView(qualifier);
+  const mark = qualifier === "Home" ? "home" : "away";
+  return `<section class="squad-col ${mark}"><div class="squad-head">${side.logo ? `<img alt="" src="${esc(side.logo)}">` : ""}<div><h2>${esc(side.name)}</h2><small>${esc(ui(mark))}</small></div></div>${players.length ? playerCards(players) : `<p class="missing">${esc(ui("noPlayers"))}</p>`}</section>`;
 }
 function playersHTML(){
   const players = detail && Array.isArray(detail.players) ? detail.players : [];
   if(!players.length) return `<h2>${esc(ui("players"))}</h2><p class="missing">${esc(ui("noPlayers"))}</p>`;
-  const body = players.map(player => {
-    const facts = (player.stats || []).map(item => `${statLabel(item.name)}: ${formatStat(item.name, item.value)}`).join(" · ");
-    return `<tr><th class="player">${esc(player.name)}<small>${esc(positionLabel(player.position))}</small></th><td>${esc(namesFor(player))}</td><td>${esc(facts || "—")}</td></tr>`;
-  }).join("");
-  return `<h2>${esc(ui("players"))}</h2><div style="overflow:auto"><table class="players"><thead><tr><th>${esc(ui("players"))}</th><th>${esc(ui("team"))}</th><th>${esc(ui("stats"))}</th></tr></thead><tbody>${body}</tbody></table></div>`;
+  const home = players.filter(player => player.qualifier === "Home");
+  const away = players.filter(player => player.qualifier === "Away");
+  const rest = players.filter(player => player.qualifier !== "Home" && player.qualifier !== "Away");
+  return `<div class="squad">${squadColumn("Home", home.concat(rest))}${squadColumn("Away", away)}</div>`;
 }
 async function loadCatalog(){
   const response = await fetch("match_info.json", {cache:"no-store"});
@@ -418,6 +543,21 @@ async function loadNames(){
   const payload = await response.json();
   teams = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
   competitions = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
+}
+async function readStatPack(code){
+  const response = await fetch(`i18n/stats/${encodeURIComponent(code)}.json`, {cache:"no-store"});
+  if(!response.ok) return {statistics:{}, positions:{}};
+  const payload = await response.json();
+  return payload && typeof payload === "object" ? payload : {statistics:{}, positions:{}};
+}
+async function loadStatLabels(){
+  try{
+    statPack = await readStatPack(lang);
+    statPackEn = lang === "en" ? statPack : await readStatPack("en");
+  }catch(error){
+    statPack = {statistics:{}, positions:{}};
+    statPackEn = {statistics:{}, positions:{}};
+  }
 }
 async function loadDetail(){
   if(!EVENT_ID.test(matchId) || document.hidden) return;
@@ -456,7 +596,7 @@ document.getElementById("back").addEventListener("click", event => {
 lang = detectLang();
 paint();
 document.getElementById("back").focus();
-Promise.all([loadCatalog(), loadNames()]).then(() => { paint(); return loadDetail(); }).catch(() => paint());
+Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => { paint(); return loadDetail(); }).catch(() => paint());
 setInterval(() => { if(!document.hidden) loadDetail(); }, 45000);
 document.addEventListener("visibilitychange", () => { if(!document.hidden) loadDetail(); });
 </script>
