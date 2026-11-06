@@ -746,9 +746,57 @@ async function fillPastScores(){
   }
 }
 
+const HOME_VIEW = "wc26-home-view";
+
+function saveHomeView(){
+  try{
+    sessionStorage.setItem(HOME_VIEW, JSON.stringify({
+      y: window.scrollY,
+      filter,
+      query
+    }));
+  }catch(e){}
+}
+
+function navigationType(){
+  const entry = performance.getEntriesByType("navigation")[0];
+  return entry ? entry.type : "";
+}
+
+function restoreHomeView(){
+  if(navigationType() !== "back_forward"){
+    try{ sessionStorage.removeItem(HOME_VIEW); }catch(e){}
+    return;
+  }
+  let saved = null;
+  try{ saved = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null"); }catch(e){}
+  if(!saved || typeof saved !== "object") return;
+  if(saved.filter === "upcoming" || saved.filter === "all"){
+    filter = saved.filter;
+    document.querySelectorAll("#filterSeg button").forEach(button => {
+      button.classList.toggle("on", button.dataset.f === filter);
+    });
+  }
+  if(typeof saved.query === "string"){
+    query = saved.query;
+    const search = document.getElementById("search");
+    if(search) search.value = query;
+  }
+  const y = Number(saved.y);
+  if(!Number.isFinite(y) || y <= 0) return;
+  requestAnimationFrame(() => {
+    const root = document.documentElement;
+    const previous = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, y);
+    root.style.scrollBehavior = previous;
+  });
+}
+
 function openMatch(m){
   const id = m && m.source_match_id;
   if(!id) return;
+  saveHomeView();
   const params = new URLSearchParams();
   params.set("id", id);
   if(lang) params.set("lang", lang);
@@ -1316,6 +1364,7 @@ async function init(){
   applyStrings();
     populateCountrySelect();
     populateLangSelect();
+  restoreHomeView();
   
   render();
 
@@ -1333,6 +1382,8 @@ async function init(){
     reveal();                                   // ← 移除 body.booting，显示内容
     startLive();
 }
+
+window.addEventListener("pagehide", saveHomeView);
 
 // 兜底：任何异常/超时都不能把页面卡在转圈上
 setTimeout(reveal, 6000);

@@ -111,37 +111,39 @@ const params = new URLSearchParams(location.search);
 const matchId = params.get("id") || "";
 const EVENT_ID = /^umc\.cse\.[a-z0-9]{15,40}$/;
 const UI = {
-  back:{en:"Back","zh-Hans":"返回","zh-Hant":"返回"},
-  overview:{en:"Overview","zh-Hans":"总览","zh-Hant":"總覽"},
-  stats:{en:"Stats","zh-Hans":"技术统计","zh-Hant":"技術統計"},
-  players:{en:"Players","zh-Hans":"球员","zh-Hant":"球員"},
-  home:{en:"Home","zh-Hans":"主队","zh-Hant":"主隊"},
-  away:{en:"Away","zh-Hans":"客队","zh-Hant":"客隊"},
-  venue:{en:"Venue","zh-Hans":"场地","zh-Hant":"場地"},
-  team:{en:"Team","zh-Hans":"球队","zh-Hant":"球隊"},
-  total:{en:"Total","zh-Hans":"全场","zh-Hant":"全場"},
-  watch:{en:"Watch","zh-Hans":"观看","zh-Hant":"觀看"},
-  scheduled:{en:"Upcoming","zh-Hans":"未开赛","zh-Hant":"未開賽"},
-  live:{en:"In progress","zh-Hans":"进行中","zh-Hant":"進行中"},
-  final:{en:"Full-time","zh-Hans":"已结束","zh-Hant":"已結束"},
-  suspended:{en:"Suspended","zh-Hans":"中断","zh-Hant":"中斷"},
-  postponed:{en:"Postponed","zh-Hans":"推迟","zh-Hant":"推遲"},
-  canceled:{en:"Canceled","zh-Hans":"取消","zh-Hant":"取消"},
-  delayed:{en:"Delayed","zh-Hans":"延迟","zh-Hant":"延遲"},
-  unknown:{en:"Status unavailable","zh-Hans":"状态未知","zh-Hant":"狀態未知"},
-  noStats:{en:"This source doesn’t include team statistics for this event.","zh-Hans":"这份数据里没有球队技术统计。","zh-Hant":"這份資料裡沒有球隊技術統計。"},
-  noPlayers:{en:"Player statistics aren’t available in this event’s verified response.","zh-Hans":"这份数据里没有球员数据。","zh-Hant":"這份資料裡沒有球員資料。"},
-  missing:{en:"This match could not be found.","zh-Hans":"没有找到这场比赛。","zh-Hant":"沒有找到這場比賽。"},
-  unavailable:{en:"Match details are unavailable right now.","zh-Hans":"比赛详情暂时没有拿到。","zh-Hant":"比賽詳情暫時沒有拿到。"},
-  recorded:{en:"Recorded","zh-Hans":"记录于","zh-Hant":"記錄於"}
+  back:{en:"Back",pt:"Voltar",es:"Volver","zh-Hans":"返回","zh-Hant":"返回",fr:"Retour",it:"Indietro",ru:"Назад",de:"Zurück",ar:"رجوع",hi:"वापस",bn:"ফিরে যান",id:"Kembali",ms:"Kembali",th:"กลับ",vi:"Quay lại",tr:"Geri",ja:"戻る",ko:"뒤로",mr:"मागे",te:"వెనుకకు",ta:"பின்செல்",gu:"પાછા",ur:"واپس",kn:"ಹಿಂದೆ",ml:"പുറകോട്ട്",or:"ପଛକୁ",pa:"ਵਾਪਸ",as:"উভতি",ne:"पछाडि"},
+  overview:{en:"Overview",pt:"Visão geral",es:"Resumen","zh-Hans":"总览","zh-Hant":"總覽",fr:"Aperçu",it:"Panoramica",ru:"Обзор",de:"Übersicht",ar:"نظرة عامة",hi:"अवलोकन",bn:"সারাংশ",id:"Ringkasan",ms:"Gambaran",th:"ภาพรวม",vi:"Tổng quan",tr:"Genel bakış",ja:"概要",ko:"개요",mr:"आढावा",te:"అవలోకనం",ta:"மேலோட்டம்",gu:"ઝાંખી",ur:"جائزہ",kn:"ಅವಲೋಕನ",ml:"അവലോകനം",or:"ସାରାଂଶ",pa:"ਸਾਰ",as:"সাৰাংশ",ne:"अवलोकन"},
+  stats:{en:"Stats",pt:"Estatísticas",es:"Estadísticas","zh-Hans":"技术统计","zh-Hant":"技術統計",fr:"Statistiques",it:"Statistiche",ru:"Статистика",de:"Statistik",ar:"إحصائيات",hi:"आँकड़े",bn:"পরিসংখ্যান",id:"Statistik",ms:"Statistik",th:"สถิติ",vi:"Thống kê",tr:"İstatistik",ja:"スタッツ",ko:"기록",mr:"आकडेवारी",te:"గణాంకాలు",ta:"புள்ளிவிவரம்",gu:"આંકડા",ur:"اعداد",kn:"ಅಂಕಿಅಂಶ",ml:"സ്ഥിതിവിവരം",or:"ପରିସଂଖ୍ୟା",pa:"ਅੰਕੜੇ",as:"পৰিসংখ্যা",ne:"तथ्याङ्क"},
+  players:{en:"Players",pt:"Jogadores",es:"Jugadores","zh-Hans":"球员","zh-Hant":"球員",fr:"Joueurs",it:"Giocatori",ru:"Игроки",de:"Spieler",ar:"اللاعبون",hi:"खिलाड़ी",bn:"খেলোয়াড়",id:"Pemain",ms:"Pemain",th:"ผู้เล่น",vi:"Cầu thủ",tr:"Oyuncular",ja:"選手",ko:"선수",mr:"खेळाडू",te:"ఆటగాళ్లు",ta:"வீரர்கள்",gu:"ખેલાડીઓ",ur:"کھلاڑی",kn:"ಆಟಗಾರರು",ml:"കളിക്കാർ",or:"ଖେଳାଳି",pa:"ਖਿਡਾਰੀ",as:"খেলুৱৈ",ne:"खेलाडी"},
+  home:{en:"Home",pt:"Casa",es:"Local","zh-Hans":"主队","zh-Hant":"主隊",fr:"Domicile",it:"Casa",ru:"Хозяева",de:"Heim",ar:"المضيف",hi:"घरेलू",bn:"স্বাগতিক",id:"Tuan rumah",ms:"Tuan rumah",th:"เจ้าบ้าน",vi:"Đội nhà",tr:"Ev sahibi",ja:"ホーム",ko:"홈",mr:"यजमान",te:"స్వగృహం",ta:"அகக்குழு",gu:"ઘરેલુ",ur:"ہوم",kn:"ಹೋಮ್",ml:"ഹോം",or:"ଘରେ",pa:"ਘਰੇਲੂ",as:"ঘৰুৱা",ne:"घरेलु"},
+  away:{en:"Away",pt:"Fora",es:"Visitante","zh-Hans":"客队","zh-Hant":"客隊",fr:"Extérieur",it:"Trasferta",ru:"Гости",de:"Auswärts",ar:"الضيف",hi:"अतिथि",bn:"অতিথি",id:"Tamu",ms:"Pelawat",th:"ทีมเยือน",vi:"Đội khách",tr:"Deplasman",ja:"アウェイ",ko:"원정",mr:"पाहुणे",te:"అతిథి",ta:"வெளியூர்",gu:"મહેમાન",ur:"مہمان",kn:"ಅತಿಥಿ",ml:"അതിഥി",or:"ଅତିଥି",pa:"ਬਾਹਰੀ",as:"অতিথি",ne:"पाहुना"},
+  venue:{en:"Venue",pt:"Estádio",es:"Estadio","zh-Hans":"场地","zh-Hant":"場地",fr:"Stade",it:"Stadio",ru:"Стадион",de:"Spielort",ar:"الملعب",hi:"मैदान",bn:"মাঠ",id:"Stadion",ms:"Venue",th:"สนาม",vi:"Sân",tr:"Saha",ja:"会場",ko:"경기장",mr:"मैदान",te:"మైదానం",ta:"மைதானம்",gu:"મેદાન",ur:"میدان",kn:"ಮೈದಾನ",ml:"വേദി",or:"ମୈଦାନ",pa:"ਮੈਦਾਨ",as:"পথাৰ",ne:"मैदान"},
+  team:{en:"Team",pt:"Equipe",es:"Equipo","zh-Hans":"球队","zh-Hant":"球隊",fr:"Équipe",it:"Squadra",ru:"Команда",de:"Team",ar:"الفريق",hi:"टीम",bn:"দল",id:"Tim",ms:"Pasukan",th:"ทีม",vi:"Đội",tr:"Takım",ja:"チーム",ko:"팀",mr:"संघ",te:"జట్టు",ta:"அணி",gu:"ટીમ",ur:"ٹیم",kn:"ತಂಡ",ml:"ടീം",or:"ଦଳ",pa:"ਟੀਮ",as:"দল",ne:"टोली"},
+  total:{en:"Total",pt:"Total",es:"Total","zh-Hans":"全场","zh-Hant":"全場",fr:"Total",it:"Totale",ru:"Итог",de:"Gesamt",ar:"المجموع",hi:"कुल",bn:"মোট",id:"Total",ms:"Jumlah",th:"รวม",vi:"Tổng",tr:"Toplam",ja:"合計",ko:"합계",mr:"एकूण",te:"మొత్తం",ta:"மொத்தம்",gu:"કુલ",ur:"کل",kn:"ಒಟ್ಟು",ml:"ആകെ",or:"ମୋଟ",pa:"ਕੁੱਲ",as:"মুঠ",ne:"जम्मा"},
+  watch:{en:"Watch",pt:"Assistir",es:"Ver","zh-Hans":"观看","zh-Hant":"觀看",fr:"Regarder",it:"Guarda",ru:"Смотреть",de:"Ansehen",ar:"شاهد",hi:"देखें",bn:"দেখুন",id:"Tonton",ms:"Tonton",th:"ดู",vi:"Xem",tr:"İzle",ja:"視聴",ko:"시청",mr:"पाहा",te:"చూడండి",ta:"பார்க்க",gu:"જુઓ",ur:"دیکھیں",kn:"ನೋಡಿ",ml:"കാണുക",or:"ଦେଖନ୍ତୁ",pa:"ਦੇਖੋ",as:"চাওক",ne:"हेर्नुस्"},
+  scheduled:{en:"Upcoming",pt:"Próximo",es:"Próximo","zh-Hans":"未开赛","zh-Hant":"未開賽",fr:"À venir",it:"In programma",ru:"Не начался",de:"Anstehend",ar:"لم تبدأ",hi:"शुरू नहीं",bn:"শুরু হয়নি",id:"Belum mulai",ms:"Belum bermula",th:"ยังไม่เริ่ม",vi:"Chưa bắt đầu",tr:"Başlamadı",ja:"開始前",ko:"시작 전",mr:"सुरू नाही",te:"ప్రారంభం కాలేదు",ta:"தொடங்கவில்லை",gu:"શરૂ નથી",ur:"شروع نہیں",kn:"ಆರಂಭವಾಗಿಲ್ಲ",ml:"തുടങ്ങിയിട്ടില്ല",or:"ଆରମ୍ଭ ହୋଇନାହିଁ",pa:"ਸ਼ੁਰੂ ਨਹੀਂ",as:"আৰম্ভ হোৱা নাই",ne:"सुरु भएको छैन"},
+  live:{en:"In progress",pt:"Em andamento",es:"En juego","zh-Hans":"进行中","zh-Hant":"進行中",fr:"En cours",it:"In corso",ru:"Идёт",de:"Live",ar:"جارية",hi:"चल रहा है",bn:"চলছে",id:"Berlangsung",ms:"Sedang berlangsung",th:"กำลังแข่ง",vi:"Đang diễn ra",tr:"Devam ediyor",ja:"進行中",ko:"진행 중",mr:"सुरू आहे",te:"జరుగుతోంది",ta:"நடைபெறுகிறது",gu:"ચાલુ છે",ur:"جاری",kn:"ನಡೆಯುತ್ತಿದೆ",ml:"നടക്കുന്നു",or:"ଚାଲିଛି",pa:"ਜਾਰੀ",as:"চলি আছে",ne:"भइरहेको"},
+  final:{en:"Full-time",pt:"Encerrado",es:"Final","zh-Hans":"已结束","zh-Hant":"已結束",fr:"Terminé",it:"Finale",ru:"Матч окончен",de:"Beendet",ar:"انتهت",hi:"समाप्त",bn:"শেষ",id:"Selesai",ms:"Tamat",th:"จบเกม",vi:"Kết thúc",tr:"Bitti",ja:"試合終了",ko:"종료",mr:"संपली",te:"ముగిసింది",ta:"முடிந்தது",gu:"પૂર્ણ",ur:"ختم",kn:"ಮುಗಿದಿದೆ",ml:"കഴിഞ്ഞു",or:"ଶେଷ",pa:"ਖਤਮ",as:"শেষ",ne:"समाप्त"},
+  suspended:{en:"Suspended",pt:"Suspenso",es:"Suspendido","zh-Hans":"中断","zh-Hant":"中斷",fr:"Suspendu",it:"Sospesa",ru:"Прерван",de:"Unterbrochen",ar:"معلقة",hi:"स्थगित",bn:"স্থগিত",id:"Ditunda sementara",ms:"Digantung",th:"หยุดชั่วคราว",vi:"Tạm dừng",tr:"Durduruldu",ja:"中断",ko:"중단",mr:"स्थगित",te:"నిలిపివేయబడింది",ta:"இடைநிறுத்தம்",gu:"સ્થગિત",ur:"معطل",kn:"ಸ್ಥಗಿತ",ml:"നിർത്തിവെച്ചു",or:"ସ୍ଥଗିତ",pa:"ਮੁਅੱਤਲ",as:"স্থগিত",ne:"स्थगित"},
+  postponed:{en:"Postponed",pt:"Adiado",es:"Aplazado","zh-Hans":"推迟","zh-Hant":"推遲",fr:"Reporté",it:"Rinviata",ru:"Перенесён",de:"Verlegt",ar:"مؤجلة",hi:"स्थगित",bn:"মুলতবি",id:"Ditunda",ms:"Ditangguh",th:"เลื่อน",vi:"Hoãn",tr:"Ertelendi",ja:"延期",ko:"연기",mr:"पुढे ढकलले",te:"వాయిదా",ta:"ஒத்திவைப்பு",gu:"મુલતવી",ur:"ملتوی",kn:"ಮುಂದೂಡಲಾಗಿದೆ",ml:"മാറ്റിവച്ചു",or:"ସ୍ଥଗିତ",pa:"ਮੁਲਤਵੀ",as:"স্থগিত",ne:"स्थगित"},
+  canceled:{en:"Canceled",pt:"Cancelado",es:"Cancelado","zh-Hans":"取消","zh-Hant":"取消",fr:"Annulé",it:"Annullata",ru:"Отменён",de:"Abgesagt",ar:"أُلغيت",hi:"रद्द",bn:"বাতিল",id:"Dibatalkan",ms:"Dibatalkan",th:"ยกเลิก",vi:"Hủy",tr:"İptal",ja:"中止",ko:"취소",mr:"रद्द",te:"రద్దు",ta:"ரத்து",gu:"રદ",ur:"منسوخ",kn:"ರದ್ದು",ml:"റദ്ദാക്കി",or:"ବାତିଲ",pa:"ਰੱਦ",as:"বাতিল",ne:"रद्द"},
+  delayed:{en:"Delayed",pt:"Atrasado",es:"Retrasado","zh-Hans":"延迟","zh-Hant":"延遲",fr:"Retardé",it:"In ritardo",ru:"Задержан",de:"Verspätet",ar:"متأخرة",hi:"देरी",bn:"বিলম্ব",id:"Tertunda",ms:"Lewat",th:"ล่าช้า",vi:"Bị trễ",tr:"Gecikti",ja:"遅延",ko:"지연",mr:"उशीर",te:"ఆలస్యం",ta:"தாமதம்",gu:"મોડું",ur:"تاخیر",kn:"ವಿಳಂಬ",ml:"വൈകി",or:"ବିଳମ୍ବ",pa:"ਦੇਰੀ",as:"পলম",ne:"ढिलो"},
+  unknown:{en:"Status unavailable",pt:"Estado indisponível",es:"Estado no disponible","zh-Hans":"状态未知","zh-Hant":"狀態未知",fr:"Statut indisponible",it:"Stato non disponibile",ru:"Статус неизвестен",de:"Status nicht verfügbar",ar:"الحالة غير متاحة",hi:"स्थिति उपलब्ध नहीं",bn:"অবস্থা জানা যায়নি",id:"Status tidak tersedia",ms:"Status tidak tersedia",th:"ไม่ทราบสถานะ",vi:"Không rõ trạng thái",tr:"Durum yok",ja:"状態不明",ko:"상태 없음",mr:"स्थिती उपलब्ध नाही",te:"స్థితి లేదు",ta:"நிலை இல்லை",gu:"સ્થિતિ ઉપલબ્ધ નથી",ur:"حالت دستیاب نہیں",kn:"ಸ್ಥಿತಿ ಇಲ್ಲ",ml:"നില ലഭ്യമല്ല",or:"ସ୍ଥିତି ନାହିଁ",pa:"ਸਥਿਤੀ ਨਹੀਂ",as:"অৱস্থা নাই",ne:"स्थिति उपलब्ध छैन"},
+  noStats:{en:"This source doesn’t include team statistics for this event.",pt:"Esta fonte não traz estatísticas das equipes.",es:"Esta fuente no incluye estadísticas de los equipos.",fr:"Cette source ne contient pas les statistiques des équipes.",it:"Questa fonte non include le statistiche delle squadre.",ru:"В этих данных нет статистики команд.",de:"Diese Quelle enthält keine Teamstatistiken.","zh-Hans":"这份数据里没有球队技术统计。","zh-Hant":"這份資料裡沒有球隊技術統計。",ar:"لا تتضمن هذه البيانات إحصائيات الفريق.",hi:"इस डेटा में टीम आँकड़े नहीं हैं।",ja:"このデータにチームスタッツはありません。",ko:"이 데이터에는 팀 기록이 없습니다."},
+  noPlayers:{en:"Player statistics aren’t available in this event’s verified response.",pt:"Não há dados de jogadores nesta resposta.",es:"No hay datos de jugadores en esta respuesta.",fr:"Les données des joueurs ne sont pas disponibles.",it:"I dati dei giocatori non sono disponibili.",ru:"В этих данных нет статистики игроков.",de:"Spielerdaten sind nicht vorhanden.","zh-Hans":"这份数据里没有球员数据。","zh-Hant":"這份資料裡沒有球員資料。",ar:"لا تتوفر بيانات اللاعبين.",hi:"इस डेटा में खिलाड़ी आँकड़े नहीं हैं।",ja:"このデータに選手データはありません。",ko:"이 데이터에는 선수 기록이 없습니다."},
+  missing:{en:"This match could not be found.",pt:"Esta partida não foi encontrada.",es:"No se encontró este partido.",fr:"Ce match est introuvable.",it:"Questa partita non è stata trovata.",ru:"Матч не найден.",de:"Dieses Spiel wurde nicht gefunden.","zh-Hans":"没有找到这场比赛。","zh-Hant":"沒有找到這場比賽。",ar:"لم يتم العثور على هذه المباراة.",hi:"यह मैच नहीं मिला।",ja:"この試合は見つかりません。",ko:"이 경기를 찾을 수 없습니다."},
+  unavailable:{en:"Match details are unavailable right now.",pt:"Os detalhes da partida não estão disponíveis agora.",es:"Los detalles del partido no están disponibles ahora.",fr:"Les détails du match sont indisponibles pour le moment.",it:"I dettagli della partita non sono disponibili ora.",ru:"Сведения о матче сейчас недоступны.",de:"Spieldetails sind derzeit nicht verfügbar.","zh-Hans":"比赛详情暂时没有拿到。","zh-Hant":"比賽詳情暫時沒有拿到。",ar:"تفاصيل المباراة غير متاحة الآن.",hi:"मैच विवरण अभी उपलब्ध नहीं है।",ja:"試合詳細は今取得できません。",ko:"경기 상세를 지금 가져올 수 없습니다."},
+  recorded:{en:"Recorded",pt:"Registrado",es:"Registrado","zh-Hans":"记录于","zh-Hant":"記錄於",fr:"Enregistré",it:"Registrato",ru:"Записано",de:"Erfasst",ar:"سُجّل",hi:"दर्ज",bn:"রেকর্ড",id:"Dicatat",ms:"Direkod",th:"บันทึกเมื่อ",vi:"Ghi lúc",tr:"Kayıt",ja:"記録",ko:"기록",mr:"नोंद",te:"నమోదు",ta:"பதிவு",gu:"નોંધ",ur:"ریکارڈ",kn:"ದಾಖಲೆ",ml:"രേഖ",or:"ନଥିଭୁକ୍ତ",pa:"ਰਿਕਾਰਡ",as:"লিপিবদ্ধ",ne:"रेकर्ड"}
 };
 const STATS = {
   en:{
-    Goals:"Goals", Assists:"Assists", Shots:"Shots", ShotsOnGoal:"Shots on target",
-    PossessionPercentage:"Possession", "Passing:Accuracy":"Pass accuracy", CornerKicks:"Corners",
-    FoulsCommitted:"Fouls", YellowCards:"Yellow cards", RedCards:"Red cards", Offsides:"Offsides",
-    Saves:"Saves", Tackles:"Tackles", MinutesPlayed:"Minutes", "Touches:Passes":"Passes", Points:"Points"
+    Goals:"Goal", Assists:"Assist", Shots:"Shots", ShotsOnGoal:"Shots on target",
+    PossessionPercentage:"Ball possession", "Passing:Accuracy":"Pass completion rate", CornerKicks:"Corner kick",
+    FoulsCommitted:"Foul", YellowCards:"Yellow card", RedCards:"Red card", Offsides:"Offside",
+    Saves:"Saves", Tackles:"Tackles", MinutesPlayed:"Playing time", "Touches:Passes":"Pass", Points:"Points"
   },
+  pt:{Goals:"Golo",Assists:"Assistência",ShotsOnGoal:"Remates enquadrados",PossessionPercentage:"Posse de bola","Passing:Accuracy":"Taxa de passes certos",CornerKicks:"Pontapé de canto",FoulsCommitted:"Falta",YellowCards:"Cartão amarelo",RedCards:"Cartão vermelho",Offsides:"Fora de jogo",Points:"Pontos","Touches:Passes":"Passe",MinutesPlayed:"Tempo de jogo"},
+  es:{Goals:"Gol",Assists:"Asistencia",ShotsOnGoal:"Tiros a puerta",PossessionPercentage:"Posesión","Passing:Accuracy":"Precisión de pase",CornerKicks:"Córner",FoulsCommitted:"Falta",YellowCards:"Tarjeta amarilla",RedCards:"Tarjeta roja",Offsides:"Fuera de juego",Points:"Puntos","Touches:Passes":"Pase",MinutesPlayed:"Tiempo de juego"},
   "zh-Hans":{
     Goals:"进球", Assists:"助攻", Shots:"射门", ShotsOnGoal:"射正",
     PossessionPercentage:"控球率", "Passing:Accuracy":"传球成功率", CornerKicks:"角球",
@@ -153,7 +155,32 @@ const STATS = {
     PossessionPercentage:"控球率", "Passing:Accuracy":"傳球成功率", CornerKicks:"角球",
     FoulsCommitted:"犯規", YellowCards:"黃牌", RedCards:"紅牌", Offsides:"越位",
     Saves:"撲救", Tackles:"搶斷", MinutesPlayed:"出場時間", "Touches:Passes":"傳球", Points:"積分"
-  }
+  },
+  fr:{Goals:"But",Assists:"Passe décisive",ShotsOnGoal:"Tirs cadrés",PossessionPercentage:"Possession","Passing:Accuracy":"Taux de passes réussies",CornerKicks:"Corner",FoulsCommitted:"Faute",YellowCards:"Carton jaune",RedCards:"Carton rouge",Offsides:"Hors-jeu",Points:"Points","Touches:Passes":"Passe",MinutesPlayed:"Temps de jeu"},
+  it:{Goals:"Gol",Assists:"Assist",ShotsOnGoal:"Tiri in porta",PossessionPercentage:"Possesso","Passing:Accuracy":"Precisione dei passaggi",CornerKicks:"Calcio d'angolo",FoulsCommitted:"Fallo",YellowCards:"Cartellino giallo",RedCards:"Cartellino rosso",Offsides:"Fuorigioco",Points:"Punti","Touches:Passes":"Passaggio",MinutesPlayed:"Tempo di gioco"},
+  ru:{Goals:"Гол",Assists:"Голевая передача",ShotsOnGoal:"Удары в створ",PossessionPercentage:"Владение мячом","Passing:Accuracy":"Точность передач",CornerKicks:"Угловой",FoulsCommitted:"Фол",YellowCards:"Жёлтая карточка",RedCards:"Красная карточка",Offsides:"Офсайд",Points:"Очки","Touches:Passes":"Пас",MinutesPlayed:"Игровое время"},
+  de:{Goals:"Tor",Assists:"Vorlage",ShotsOnGoal:"Schüsse aufs Tor",PossessionPercentage:"Ballbesitz","Passing:Accuracy":"Passquote",CornerKicks:"Ecke",FoulsCommitted:"Foul",YellowCards:"Gelbe Karte",RedCards:"Rote Karte",Offsides:"Abseits",Points:"Punkte","Touches:Passes":"Pass",MinutesPlayed:"Spielzeit"},
+  ar:{Goals:"هدف",Assists:"تمريرة حاسمة",ShotsOnGoal:"تسديدات على المرمى",PossessionPercentage:"استحواذ","Passing:Accuracy":"دقة التمرير",CornerKicks:"ركنية",FoulsCommitted:"خطأ",YellowCards:"بطاقة صفراء",RedCards:"بطاقة حمراء",Offsides:"تسلل",Points:"نقاط","Touches:Passes":"تمريرة",MinutesPlayed:"وقت اللعب"},
+  hi:{Goals:"गोल",Assists:"असिस्ट",ShotsOnGoal:"लक्ष्य पर शॉट",PossessionPercentage:"गेंद पर कब्जा","Passing:Accuracy":"पास सटीकता",CornerKicks:"कॉर्नर",FoulsCommitted:"फाउल",YellowCards:"पीला कार्ड",RedCards:"लाल कार्ड",Offsides:"ऑफसाइड",Points:"अंक","Touches:Passes":"पास",MinutesPlayed:"खेलने का समय"},
+  bn:{Goals:"গোল",Assists:"অ্যাসিস্ট",ShotsOnGoal:"লক্ষ্যে শট",PossessionPercentage:"বল দখল","Passing:Accuracy":"পাস সফলতার হার",CornerKicks:"কর্নার",FoulsCommitted:"ফাউল",YellowCards:"হলুদ কার্ড",RedCards:"লাল কার্ড",Offsides:"অফসাইড",Points:"পয়েন্ট","Touches:Passes":"পাস",MinutesPlayed:"খেলার সময়"},
+  id:{Goals:"Gol",Assists:"Asis",ShotsOnGoal:"Tembakan tepat sasaran",PossessionPercentage:"Penguasaan bola","Passing:Accuracy":"Akurasi umpan",CornerKicks:"Tendangan sudut",FoulsCommitted:"Pelanggaran",YellowCards:"Kartu kuning",RedCards:"Kartu merah",Offsides:"Offside",Points:"Poin","Touches:Passes":"Umpan",MinutesPlayed:"Waktu bermain"},
+  ms:{Goals:"Gol",Assists:"Assist",ShotsOnGoal:"Sepakan tepat",PossessionPercentage:"Penguasaan bola","Passing:Accuracy":"Kadar hantaran berjaya",CornerKicks:"Sepakan sudut",FoulsCommitted:"Faul",YellowCards:"Kad kuning",RedCards:"Kad merah",Offsides:"Ofsaid",Points:"Mata","Touches:Passes":"Hantaran",MinutesPlayed:"Masa bermain"},
+  th:{Goals:"ประตู",Assists:"แอสซิสต์",ShotsOnGoal:"ยิงตรงกรอบ",PossessionPercentage:"การครองบอล","Passing:Accuracy":"อัตราจ่ายบอลสำเร็จ",CornerKicks:"เตะมุม",FoulsCommitted:"ฟาวล์",YellowCards:"ใบเหลือง",RedCards:"ใบแดง",Offsides:"ล้ำหน้า",Points:"คะแนน","Touches:Passes":"จ่ายบอล",MinutesPlayed:"เวลาลงเล่น"},
+  vi:{Goals:"Bàn thắng",Assists:"Kiến tạo",ShotsOnGoal:"Sút trúng đích",PossessionPercentage:"Kiểm soát bóng","Passing:Accuracy":"Tỷ lệ chuyền thành công",CornerKicks:"Phạt góc",FoulsCommitted:"Phạm lỗi",YellowCards:"Thẻ vàng",RedCards:"Thẻ đỏ",Offsides:"Việt vị",Points:"Điểm","Touches:Passes":"Đường chuyền",MinutesPlayed:"Thời gian thi đấu"},
+  tr:{Goals:"Gol",Assists:"Asist",ShotsOnGoal:"İsabetli şut",PossessionPercentage:"Topa sahip olma","Passing:Accuracy":"Pas isabeti",CornerKicks:"Korner",FoulsCommitted:"Faul",YellowCards:"Sarı kart",RedCards:"Kırmızı kart",Offsides:"Ofsayt",Points:"Puan","Touches:Passes":"Pas",MinutesPlayed:"Oynama süresi"},
+  ja:{Goals:"ゴール",Assists:"アシスト",ShotsOnGoal:"枠内シュート",PossessionPercentage:"ボール支配率","Passing:Accuracy":"パス成功率",CornerKicks:"コーナーキック",FoulsCommitted:"ファウル",YellowCards:"イエローカード",RedCards:"レッドカード",Offsides:"オフサイド",Points:"ポイント","Touches:Passes":"パス",MinutesPlayed:"出場時間"},
+  ko:{Goals:"골",Assists:"어시스트",ShotsOnGoal:"유효 슈팅",PossessionPercentage:"볼 점유율","Passing:Accuracy":"패스 성공률",CornerKicks:"코너킥",FoulsCommitted:"파울",YellowCards:"경고",RedCards:"퇴장",Offsides:"오프사이드",Points:"승점","Touches:Passes":"패스",MinutesPlayed:"출전 시간"},
+  mr:{Goals:"गोल",Assists:"असिस्ट",ShotsOnGoal:"लक्ष्यावर शॉट",PossessionPercentage:"चेंडू ताबा","Passing:Accuracy":"पास यश दर",CornerKicks:"कॉर्नर",FoulsCommitted:"फाउल",YellowCards:"पिवळे कार्ड",RedCards:"लाल कार्ड",Offsides:"ऑफसाइड",Points:"गुण","Touches:Passes":"पास",MinutesPlayed:"खेळण्याचा वेळ"},
+  te:{Goals:"గోల్",Assists:"అసిస్ట్",ShotsOnGoal:"గోల్‌పై షాట్",PossessionPercentage:"బంతి స్వాధీనం","Passing:Accuracy":"పాస్ విజయ రేటు",CornerKicks:"కార్నర్",FoulsCommitted:"ఫౌల్",YellowCards:"పసుపు కార్డు",RedCards:"ఎరుపు కార్డు",Offsides:"ఆఫ్‌సైడ్",Points:"పాయింట్లు","Touches:Passes":"పాస్",MinutesPlayed:"ఆడిన సమయం"},
+  ta:{Goals:"கோல்",Assists:"அசிஸ்ட்",ShotsOnGoal:"இலக்கு நோக்கிய அடி",PossessionPercentage:"பந்து கட்டுப்பாடு","Passing:Accuracy":"பாஸ் வெற்றி விகிதம்",CornerKicks:"கார்னர்",FoulsCommitted:"ஃபவுல்",YellowCards:"மஞ்சள் அட்டை",RedCards:"சிவப்பு அட்டை",Offsides:"ஆஃப்சைடு",Points:"புள்ளிகள்","Touches:Passes":"பாஸ்",MinutesPlayed:"விளையாடிய நேரம்"},
+  gu:{Goals:"ગોલ",Assists:"આસિસ્ટ",ShotsOnGoal:"લક્ષ્ય પર શોટ",PossessionPercentage:"બોલ કબજો","Passing:Accuracy":"પાસ સફળતા દર",CornerKicks:"કોર્નર",FoulsCommitted:"ફાઉલ",YellowCards:"પીળું કાર્ડ",RedCards:"લાલ કાર્ડ",Offsides:"ઑફસાઇડ",Points:"પોઇન્ટ","Touches:Passes":"પાસ",MinutesPlayed:"રમતનો સમય"},
+  ur:{Goals:"گول",Assists:"اسسٹ",ShotsOnGoal:"ہدف پر شاٹ",PossessionPercentage:"بال پر قبضہ","Passing:Accuracy":"پاس کامیابی",CornerKicks:"کارنر",FoulsCommitted:"فاؤل",YellowCards:"پیلا کارڈ",RedCards:"سرخ کارڈ",Offsides:"آف سائیڈ",Points:"پوائنٹس","Touches:Passes":"پاس",MinutesPlayed:"کھیلنے کا وقت"},
+  kn:{Goals:"ಗೋಲ್",Assists:"ಅಸಿಸ್ಟ್",ShotsOnGoal:"ಗುರಿ ಶಾಟ್",PossessionPercentage:"ಚೆಂಡು ಹಿಡಿತ","Passing:Accuracy":"ಪಾಸ್ ಯಶಸ್ಸು",CornerKicks:"ಕಾರ್ನರ್",FoulsCommitted:"ಫೌಲ್",YellowCards:"ಹಳದಿ ಕಾರ್ಡ್",RedCards:"ಕೆಂಪು ಕಾರ್ಡ್",Offsides:"ಆಫ್‌ಸೈಡ್",Points:"ಅಂಕಗಳು","Touches:Passes":"ಪಾಸ್",MinutesPlayed:"ಆಟದ ಸಮಯ"},
+  ml:{Goals:"ഗോൾ",Assists:"അസിസ്റ്റ്",ShotsOnGoal:"ലക്ഷ്യത്തിലേക്കുള്ള ഷോട്ട്",PossessionPercentage:"പന്ത് നിയന്ത്രണം","Passing:Accuracy":"പാസ് വിജയ നിരക്ക്",CornerKicks:"കോർണർ",FoulsCommitted:"ഫൗൾ",YellowCards:"മഞ്ഞ കാർഡ്",RedCards:"ചുവന്ന കാർഡ്",Offsides:"ഓഫ്‌സൈഡ്",Points:"പോയിന്റ്","Touches:Passes":"പാസ്",MinutesPlayed:"കളിച്ച സമയം"},
+  or:{Goals:"ଗୋଲ",Assists:"ଆସିଷ୍ଟ",ShotsOnGoal:"ଲକ୍ଷ୍ୟରେ ଶଟ",PossessionPercentage:"ବଲ ଅଧିକାର","Passing:Accuracy":"ପାସ ସଫଳତା",CornerKicks:"କର୍ଣ୍ଣର",FoulsCommitted:"ଫାଉଲ",YellowCards:"ହଳଦିଆ କାର୍ଡ",RedCards:"ନାଲି କାର୍ଡ",Offsides:"ଅଫସାଇଡ",Points:"ପଏଣ୍ଟ","Touches:Passes":"ପାସ",MinutesPlayed:"ଖେଳ ସମୟ"},
+  pa:{Goals:"ਗੋਲ",Assists:"ਅਸਿਸਟ",ShotsOnGoal:"ਟੀਚੇ 'ਤੇ ਸ਼ਾਟ",PossessionPercentage:"ਗੇਂਦ ਕਬਜ਼ਾ","Passing:Accuracy":"ਪਾਸ ਕਾਮਯਾਬੀ",CornerKicks:"ਕਾਰਨਰ",FoulsCommitted:"ਫਾਊਲ",YellowCards:"ਪੀਲਾ ਕਾਰਡ",RedCards:"ਲਾਲ ਕਾਰਡ",Offsides:"ਆਫਸਾਈਡ",Points:"ਅੰਕ","Touches:Passes":"ਪਾਸ",MinutesPlayed:"ਖੇਡਣ ਦਾ ਸਮਾਂ"},
+  as:{Goals:"গ'ল",Assists:"এছিষ্ট",ShotsOnGoal:"লক্ষ্যত শ্বট",PossessionPercentage:"বল দখল","Passing:Accuracy":"পাছ সফলতা",CornerKicks:"কৰ্ণাৰ",FoulsCommitted:"ফাউল",YellowCards:"হালধীয়া কাৰ্ড",RedCards:"ৰঙা কাৰ্ড",Offsides:"অফছাইড",Points:"পইণ্ট","Touches:Passes":"পাছ",MinutesPlayed:"খেলাৰ সময়"},
+  ne:{Goals:"गोल",Assists:"असिस्ट",ShotsOnGoal:"लक्ष्यमा शट",PossessionPercentage:"बल नियन्त्रण","Passing:Accuracy":"पास सफलता",CornerKicks:"कर्नर",FoulsCommitted:"फल",YellowCards:"पहेँलो कार्ड",RedCards:"रातो कार्ड",Offsides:"अफसाइड",Points:"अंक","Touches:Passes":"पास",MinutesPlayed:"खेलेको समय"}
 };
 const POSITIONS = {
   en:{g:"Goalkeeper",gk:"Goalkeeper",goalkeeper:"Goalkeeper",d:"Defender",df:"Defender",defender:"Defender",m:"Midfielder",mf:"Midfielder",midfielder:"Midfielder",f:"Forward",fw:"Forward",a:"Forward",forward:"Forward"},
@@ -162,8 +189,16 @@ const POSITIONS = {
 };
 const STAT_ORDER = ["Goals","Shots","ShotsOnGoal","PossessionPercentage","Passing:Accuracy","CornerKicks","FoulsCommitted","YellowCards","RedCards","Offsides","Assists","Saves","Tackles"];
 
+const LANGS = new Set([
+  "en","pt","es","zh-Hans","zh-Hant","fr","it","ru","de","ar",
+  "hi","bn","id","ms","th","vi","tr","mr","te","ta","gu","ur",
+  "kn","ml","or","pa","as","mai","sat","ks","ne","mni","brx",
+  "doi","kok","sd","sa","ja","ko"
+]);
+
 let lang = "en";
 let teams = {};
+let competitions = {};
 let catalog = null;
 let detail = null;
 let tab = "overview";
@@ -178,21 +213,28 @@ function ui(key){
 }
 function detectLang(){
   const requested = params.get("lang") || localStorage.getItem("wc26lang") || "";
-  if(UI.back[requested]) return requested;
-  const raw = (navigator.language || "en").toLowerCase();
-  if(raw.startsWith("zh")) return /hant|tw|hk|mo/.test(raw) ? "zh-Hant" : "zh-Hans";
-  return "en";
+  return LANGS.has(requested) ? requested : "en";
+}
+function translatedName(entry){
+  if(!entry || typeof entry !== "object") return "";
+  const current = lang === "en" ? "" : entry[lang];
+  if(current && String(current).trim()) return String(current).trim();
+  if(entry.en && String(entry.en).trim()) return String(entry.en).trim();
+  return "";
 }
 function teamLabel(name, aliases){
   const names = [];
   if(name) names.push(String(name));
   (Array.isArray(aliases) ? aliases : []).forEach(alias => { if(alias && !names.includes(String(alias))) names.push(String(alias)); });
   for(const item of names){
-    const entry = teams[item];
-    const translated = entry && entry[lang];
-    if(translated && String(translated).trim()) return String(translated).trim();
+    const translated = translatedName(teams[item]);
+    if(translated) return translated;
   }
   return name || "";
+}
+function competitionLabel(name){
+  if(!name) return "";
+  return translatedName(competitions[name]) || String(name);
 }
 function humanize(name){
   return String(name || "").replace(/:/g, " ").replace(/([a-z0-9])([A-Z])/g, "$1 $2");
@@ -282,11 +324,12 @@ function paint(){
   document.title = title;
   document.documentElement.lang = lang === "zh-Hans" ? "zh-CN" : lang === "zh-Hant" ? "zh-TW" : lang;
   document.documentElement.dir = ["ar","ur","fa","he","sd","ks"].includes(lang) ? "rtl" : "ltr";
-  document.getElementById("back").href = `./?lang=${encodeURIComponent(lang)}`;
-  document.getElementById("back").setAttribute("aria-label", ui("back"));
+  const back = document.getElementById("back");
+  back.href = history.length > 1 ? location.href : `./?lang=${encodeURIComponent(lang)}`;
+  back.setAttribute("aria-label", ui("back"));
   document.getElementById("title").textContent = title;
   const league = (catalog && catalog.competition) || (detail && detail.league) || "";
-  document.getElementById("crumbs").textContent = league;
+  document.getElementById("crumbs").textContent = competitionLabel(league);
   const status = document.getElementById("status");
   status.className = "status" + (statusKey() === "live" ? " live" : "");
   status.innerHTML = (statusKey() === "live" ? "<i></i>" : "") + esc(clockLine());
@@ -374,6 +417,7 @@ async function loadNames(){
   if(!response.ok) return;
   const payload = await response.json();
   teams = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
+  competitions = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
 }
 async function loadDetail(){
   if(!EVENT_ID.test(matchId) || document.hidden) return;
@@ -404,8 +448,7 @@ document.getElementById("tabs").addEventListener("click", event => {
   paint();
 });
 document.getElementById("back").addEventListener("click", event => {
-  const ref = document.referrer;
-  if(ref && new URL(ref).origin === location.origin && history.length > 1){
+  if(history.length > 1){
     event.preventDefault();
     history.back();
   }
