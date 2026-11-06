@@ -202,6 +202,10 @@ procedure manually — it's just: pull official data → diff → fix `matches.j
 
 ## 10. Quick orientation for an AI agent
 
+- 俱乐部赛程（liveTV + Apple TV → `match_info.json`）的配对规则在
+  [`docs/match-aggregation.md`](docs/match-aggregation.md)。
+  不要把队名收成「一个名字只能对应一个球队 ID」：男足和女足会共用英文全名。比赛主键保持
+  Apple 赛事 ID（`umc.cse.*`）。不要用句向量或大模型做实时合并。
 - Start at `README.md` (what it is) → this file (how it works) → `UPDATE_LOG.md` (what's
   been changed and what's still open) → `CONVERSATION_LOG.md` (why decisions were made).
 - The single most valuable improvement is **task #1** (FIFA JSON API as source of truth).

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """把 Apple 与 liveTV 两份赛程合成 match_info.json。
 
-同一场比赛只留一张卡片。队名能对上、开球相差不超过 15 分钟就合并。
+同一场比赛只留一张卡片。队名先精确对上候选球队，开球相差不超过 15 分钟就合并。
+男足和女足同名时，用开球时间和联赛名拆开。精确对不上的，只在这个时间窗里做高阈值相似度。
 发布 upcoming、live，以及开球时间在抓取时刻之前 3 天内的 finished。
 Apple 提供队名、联赛、球场、比分和状态。
 """
@@ -9,21 +10,25 @@ Apple 提供队名、联赛、球场、比分和状态。
 from __future__ import annotations
 
 import json
-import re
-import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import team_registry
 
 ROOT = Path(__file__).resolve().parents[1]
 APPLE_FEED = ROOT / "database" / "feeds" / "apple.json"
 LIVE_FEED = ROOT / "database" / "feeds" / "livextv.json"
-ALIAS_PATH = ROOT / "database" / "team_dict" / "team_aliases.json"
 MATCH_INFO_PATH = ROOT / "match_info.json"
+REVIEW_PATH = ROOT / "database" / "team_dict" / "match_review.json"
 
 KICKOFF_TOLERANCE_SECONDS = 15 * 60
+AUTO_SCORE = 92.0
+REVIEW_SCORE = 80.0
 ACTIVE_STATUS = {"upcoming", "live"}
 FINISHED_KEEP = timedelta(days=3)
-CLUB_TOKENS = {"fc", "afc", "cf", "sc", "ac", "club"}
+BROADCAST_TOKENS = {"hd", "sd", "uhd", "4k", "tv", "and"}
+
+normalize_name = team_registry.normalize_name
 
 
 def load_matches(path: Path) -> list[dict]:
@@ -39,17 +44,6 @@ def load_matches(path: Path) -> list[dict]:
     return [match for match in matches if isinstance(match, dict)]
 
 
-def normalize_name(value: str) -> str:
-    text = unicodedata.normalize("NFKD", value or "")
-    text = "".join(char for char in text if not unicodedata.combining(char))
-    text = text.lower().replace("&", " and ")
-    text = re.sub(r"[^a-z0-9]+", " ", text)
-    parts = [part for part in text.split() if part not in CLUB_TOKENS]
-    if not parts:
-        parts = text.split()
-    return " ".join(parts)
-
-
 def parse_kickoff(value) -> datetime | None:
     if not isinstance(value, str) or not value:
         return None
@@ -57,59 +51,6 @@ def parse_kickoff(value) -> datetime | None:
         return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     except ValueError:
         return None
-
-
-def build_name_index(apple_matches: list[dict], alias_rows: list) -> dict[str, str]:
-    owners: dict[str, set[str]] = {}
-
-    def claim(name: str, team_id: str) -> None:
-        key = normalize_name(name)
-        if key and team_id:
-            owners.setdefault(key, set()).add(team_id)
-
-    for match in apple_matches:
-        for side in ("home", "away"):
-            team_id = str(match.get(f"{side}_team_id") or "")
-            claim(str(match.get(f"{side}_team") or ""), team_id)
-            for name in match.get(f"{side}_lookup_names") or []:
-                if isinstance(name, str):
-                    claim(name, team_id)
-
-    direct = {key: next(iter(ids)) for key, ids in owners.items() if len(ids) == 1}
-    grouped: dict[str, set[str]] = {}
-    for row in alias_rows:
-        if not isinstance(row, dict):
-            continue
-        canonical = str(row.get("canonical_id") or "")
-        alias = str(row.get("alias") or "")
-        if canonical and alias:
-            grouped.setdefault(canonical, set()).add(alias)
-
-    for names in grouped.values():
-        found = {direct[normalize_name(name)] for name in names if normalize_name(name) in direct}
-        if len(found) != 1:
-            continue
-        team_id = next(iter(found))
-        for name in names:
-            key = normalize_name(name)
-            owners.setdefault(key, set()).add(team_id)
-
-    return {key: next(iter(ids)) for key, ids in owners.items() if len(ids) == 1 and key}
-
-
-def load_alias_rows() -> list:
-    if not ALIAS_PATH.exists():
-        return []
-    try:
-        loaded = json.loads(ALIAS_PATH.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return []
-    rows = loaded.get("aliases") if isinstance(loaded, dict) else None
-    return rows if isinstance(rows, list) else []
-
-
-def resolve_team(name: str, index: dict[str, str]) -> str | None:
-    return index.get(normalize_name(name or ""))
 
 
 def http_url(value) -> str:
@@ -234,51 +175,236 @@ def from_live(live: dict, crawled_at: str) -> dict:
     }
 
 
-def pair_matches(apple_matches: list[dict], live_matches: list[dict], index: dict[str, str]) -> list[tuple[dict, dict | None]]:
-    by_teams: dict[frozenset, list[dict]] = {}
-    for match in apple_matches:
-        home_id = str(match.get("home_team_id") or "")
-        away_id = str(match.get("away_team_id") or "")
-        if home_id and away_id:
-            by_teams.setdefault(frozenset((home_id, away_id)), []).append(match)
+def kickoff_delta(live: dict, apple: dict) -> float | None:
+    live_kick = parse_kickoff(live.get("match_start_time"))
+    apple_kick = parse_kickoff(apple.get("match_start_time"))
+    if live_kick is None or apple_kick is None:
+        return None
+    return abs((apple_kick - live_kick).total_seconds())
 
-    candidates = []
-    for live in live_matches:
-        home_id = resolve_team(str(live.get("home_team") or ""), index)
-        away_id = resolve_team(str(live.get("away_team") or ""), index)
-        if not home_id or not away_id:
-            continue
-        live_kick = parse_kickoff(live.get("match_start_time"))
-        if live_kick is None:
-            continue
-        for apple in by_teams.get(frozenset((home_id, away_id)), []):
-            apple_kick = parse_kickoff(apple.get("match_start_time"))
-            if apple_kick is None:
-                continue
-            delta = abs((apple_kick - live_kick).total_seconds())
-            if delta <= KICKOFF_TOLERANCE_SECONDS:
-                candidates.append((delta, str(live.get("source_match_id") or ""), str(apple.get("apple_event_id") or ""), live, apple))
 
-    candidates.sort(key=lambda item: (item[0], item[1], item[2]))
-    used_live: set[str] = set()
-    used_apple: set[str] = set()
-    paired: dict[str, dict] = {}
-    for _delta, live_id, apple_id, live, apple in candidates:
+def competition_score(live: dict, apple: dict) -> int:
+    live_text = " ".join(str(live.get(key) or "") for key in ("source_names", "competition"))
+    live_tokens = set(normalize_name(live_text).split()) - BROADCAST_TOKENS - team_registry.STOPWORDS
+    apple_tokens = set(normalize_name(str(apple.get("competition") or "")).split()) - BROADCAST_TOKENS - team_registry.STOPWORDS
+    if not live_tokens or not apple_tokens:
+        return 0
+    return len(live_tokens & apple_tokens)
+
+
+def team_surfaces(team_id: str, match: dict, side: str, teams_by_id: dict[str, dict]) -> list[str]:
+    team = teams_by_id.get(team_id)
+    if team:
+        return team_registry.surface_names(team)
+    names = [str(match.get(f"{side}_team") or "")]
+    for name in match.get(f"{side}_lookup_names") or []:
+        if isinstance(name, str):
+            names.append(name)
+    return names
+
+
+def ids_cover(home_ids: set[str], away_ids: set[str], apple: dict) -> bool:
+    home_id = str(apple.get("home_team_id") or "")
+    away_id = str(apple.get("away_team_id") or "")
+    if not home_id or not away_id:
+        return False
+    direct = home_id in home_ids and away_id in away_ids
+    swapped = home_id in away_ids and away_id in home_ids
+    return direct or swapped
+
+
+def choose_candidate(options: list[dict]) -> dict | None:
+    """分数高的优先，其次联赛名重合，再其次开球更近。三项都相同则不自动合并。"""
+    if not options:
+        return None
+    options.sort(key=lambda item: (-item["score"], -item["comp"], item["delta"], item["apple_id"]))
+    best = options[0]
+    if len(options) == 1:
+        return best
+    nxt = options[1]
+    if nxt["score"] == best["score"] and nxt["comp"] == best["comp"] and nxt["delta"] == best["delta"]:
+        return None
+    return best
+
+
+def side_scores(live: dict, apple: dict, teams_by_id: dict[str, dict]) -> tuple[float, float, float, float]:
+    home_id = str(apple.get("home_team_id") or "")
+    away_id = str(apple.get("away_team_id") or "")
+    home_names = team_surfaces(home_id, apple, "home", teams_by_id)
+    away_names = team_surfaces(away_id, apple, "away", teams_by_id)
+    live_home = str(live.get("home_team") or "")
+    live_away = str(live.get("away_team") or "")
+    direct_home = team_registry.best_name_scores(live_home, home_names, AUTO_SCORE)
+    direct_away = team_registry.best_name_scores(live_away, away_names, AUTO_SCORE)
+    swap_home = team_registry.best_name_scores(live_home, away_names, AUTO_SCORE)
+    swap_away = team_registry.best_name_scores(live_away, home_names, AUTO_SCORE)
+    direct = (min(direct_home[0], direct_away[0]), min(direct_home[1], direct_away[1]), direct_home[0], direct_away[0], direct_home[1], direct_away[1])
+    swapped = (min(swap_home[0], swap_away[0]), min(swap_home[1], swap_away[1]), swap_home[0], swap_away[0], swap_home[1], swap_away[1])
+    chosen = direct if (direct[0], direct[1]) >= (swapped[0], swapped[1]) else swapped
+    return chosen[2], chosen[3], chosen[4], chosen[5]
+
+
+def candidate(live: dict, apple: dict, teams_by_id: dict[str, dict], strong: float, raw: float) -> dict:
+    return {
+        "delta": kickoff_delta(live, apple),
+        "comp": competition_score(live, apple),
+        "score": strong,
+        "raw": raw,
+        "live_id": str(live.get("source_match_id") or ""),
+        "apple_id": str(apple.get("apple_event_id") or apple.get("source_match_id") or ""),
+        "live": live,
+        "apple": apple,
+        "home_score": strong,
+        "away_score": strong,
+    }
+
+
+def assign_winners(winners: list[dict], used_live: set[str], used_apple: set[str], paired: dict[str, dict], methods: dict[str, str], method: str) -> None:
+    winners.sort(key=lambda item: (item["delta"], -item["score"], item["live_id"], item["apple_id"]))
+    for item in winners:
+        live_id = item["live_id"]
+        apple_id = item["apple_id"]
         if not live_id or not apple_id or live_id in used_live or apple_id in used_apple:
             continue
         used_live.add(live_id)
         used_apple.add(apple_id)
-        paired[apple_id] = live
+        paired[apple_id] = item["live"]
+        methods[apple_id] = method
+
+
+def review_item(option: dict, reason: str) -> dict:
+    live = option["live"]
+    apple = option["apple"]
+    return {
+        "live_id": option["live_id"],
+        "title": live.get("title") or f"{live.get('home_team')} vs {live.get('away_team')}",
+        "kickoff": live.get("match_start_time"),
+        "apple_event_id": option["apple_id"],
+        "apple_title": apple.get("title"),
+        "apple_competition": apple.get("competition"),
+        "score": round(option["raw"], 1),
+        "reason": reason,
+    }
+
+
+def unmatched_item(live: dict) -> dict:
+    return {
+        "live_id": str(live.get("source_match_id") or ""),
+        "title": live.get("title") or f"{live.get('home_team')} vs {live.get('away_team')}",
+        "home_team": live.get("home_team"),
+        "away_team": live.get("away_team"),
+        "kickoff": live.get("match_start_time"),
+        "source_names": live.get("source_names") or "",
+    }
+
+
+def pair_matches(
+    apple_matches: list[dict],
+    live_matches: list[dict],
+    index: dict[str, set[str]],
+    teams_by_id: dict[str, dict],
+) -> tuple[list[tuple[dict, dict | None]], dict]:
+    used_live: set[str] = set()
+    used_apple: set[str] = set()
+    paired: dict[str, dict] = {}
+    methods: dict[str, str] = {}
+    review: list[dict] = []
+
+    exact_winners = []
+    for live in live_matches:
+        home_ids = index.get(normalize_name(str(live.get("home_team") or "")), set())
+        away_ids = index.get(normalize_name(str(live.get("away_team") or "")), set())
+        if not home_ids or not away_ids:
+            continue
+        options = []
+        for apple in apple_matches:
+            if not ids_cover(home_ids, away_ids, apple):
+                continue
+            delta = kickoff_delta(live, apple)
+            if delta is None or delta > KICKOFF_TOLERANCE_SECONDS:
+                continue
+            item = candidate(live, apple, teams_by_id, 100.0, 100.0)
+            item["delta"] = delta
+            options.append(item)
+        chosen = choose_candidate(options)
+        if chosen:
+            exact_winners.append(chosen)
+        elif options:
+            review.append(review_item(options[0], "ambiguous"))
+    assign_winners(exact_winners, used_live, used_apple, paired, methods, "exact")
+
+    fuzzy_winners = []
+    fuzzy_near: dict[str, dict] = {}
+    for live in live_matches:
+        live_id = str(live.get("source_match_id") or "")
+        if not live_id or live_id in used_live:
+            continue
+        options = []
+        near = []
+        for apple in apple_matches:
+            apple_id = str(apple.get("apple_event_id") or apple.get("source_match_id") or "")
+            if not apple_id or apple_id in used_apple:
+                continue
+            delta = kickoff_delta(live, apple)
+            if delta is None or delta > KICKOFF_TOLERANCE_SECONDS:
+                continue
+            home_strong, away_strong, home_raw, away_raw = side_scores(live, apple, teams_by_id)
+            strong = min(home_strong, away_strong)
+            raw = min(home_raw, away_raw)
+            item = candidate(live, apple, teams_by_id, strong, raw)
+            item["delta"] = delta
+            item["home_score"] = home_strong
+            item["away_score"] = away_strong
+            if strong >= AUTO_SCORE:
+                options.append(item)
+            if raw >= REVIEW_SCORE:
+                near.append(item)
+        chosen = choose_candidate(options)
+        if chosen:
+            fuzzy_winners.append(chosen)
+        elif options:
+            review.append(review_item(options[0], "ambiguous"))
+        elif near:
+            near.sort(key=lambda item: (-item["raw"], item["delta"], item["apple_id"]))
+            fuzzy_near[live_id] = near[0]
+    assign_winners(fuzzy_winners, used_live, used_apple, paired, methods, "fuzzy")
+
+    for live in live_matches:
+        live_id = str(live.get("source_match_id") or "")
+        if not live_id or live_id in used_live or any(item["live_id"] == live_id for item in review):
+            continue
+        near = fuzzy_near.get(live_id)
+        if near and near["raw"] >= REVIEW_SCORE:
+            reason = "below_auto_threshold" if near["raw"] < AUTO_SCORE else "not_strong_enough"
+            review.append(review_item(near, reason))
+
+    seen_review: set[str] = set()
+    kept_review = []
+    for item in review:
+        live_id = item["live_id"]
+        if not live_id or live_id in used_live or live_id in seen_review:
+            continue
+        seen_review.add(live_id)
+        kept_review.append(item)
+    review = kept_review
 
     rows: list[tuple[dict, dict | None]] = []
     for apple in apple_matches:
         apple_id = str(apple.get("apple_event_id") or "")
         rows.append((apple, paired.get(apple_id)))
+    unmatched = []
     for live in live_matches:
         live_id = str(live.get("source_match_id") or "")
         if live_id not in used_live:
             rows.append(({}, live))
-    return rows
+            unmatched.append(unmatched_item(live))
+    report = {
+        "paired_exact": sum(1 for method in methods.values() if method == "exact"),
+        "paired_fuzzy": sum(1 for method in methods.values() if method == "fuzzy"),
+        "review": review,
+        "unmatched": unmatched,
+    }
+    return rows, report
 
 
 def active(record: dict) -> bool:
@@ -298,10 +424,17 @@ def publishable(record: dict, crawled_at: str) -> bool:
     return crawled - FINISHED_KEEP <= kickoff
 
 
-def unify(apple_matches: list[dict], live_matches: list[dict], alias_rows: list, crawled_at: str) -> list[dict]:
-    index = build_name_index(apple_matches, alias_rows)
+def unify_with_report(
+    apple_matches: list[dict],
+    live_matches: list[dict],
+    crawled_at: str,
+    teams: list[dict],
+) -> tuple[list[dict], dict]:
+    index = team_registry.build_name_index(teams)
+    teams_by_id = {str(team.get("id") or ""): team for team in teams}
     merged = []
-    for apple, live in pair_matches(apple_matches, live_matches, index):
+    rows, report = pair_matches(apple_matches, live_matches, index, teams_by_id)
+    for apple, live in rows:
         if apple:
             record = from_apple(apple, live, crawled_at)
         else:
@@ -309,7 +442,14 @@ def unify(apple_matches: list[dict], live_matches: list[dict], alias_rows: list,
         if publishable(record, crawled_at):
             merged.append(record)
     merged.sort(key=lambda item: (item.get("match_start_time") or "", str(item.get("source_match_id") or "")))
-    return merged
+    return merged, report
+
+
+def unify(apple_matches: list[dict], live_matches: list[dict], alias_rows: list, crawled_at: str) -> list[dict]:
+    """兼容旧调用。别名行已改由球队表承担，这里忽略 alias_rows。"""
+    teams = team_registry.build_teams(apple_matches, team_registry.load_json(team_registry.TRANSLATIONS_PATH), team_registry.load_overrides())
+    records, _report = unify_with_report(apple_matches, live_matches, crawled_at, teams)
+    return records
 
 
 def match_key(match: dict) -> tuple[str, str]:
@@ -357,12 +497,30 @@ def write_match_info(records: list[dict], crawled_at: str) -> bool:
 
 def main() -> None:
     crawled_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    apple_matches = [match for match in load_matches(APPLE_FEED) if publishable(match, crawled_at)]
+    apple_all = load_matches(APPLE_FEED)
     live_matches = load_matches(LIVE_FEED)
     if not APPLE_FEED.exists() and not LIVE_FEED.exists():
         raise SystemExit("没有 Apple 或 liveTV 赛程文件，不覆盖 match_info.json")
-    records = unify(apple_matches, live_matches, load_alias_rows(), crawled_at)
-    print(f"unified matches {len(records)} (apple {len(apple_matches)}, livextv {len(live_matches)})")
+    teams = team_registry.build_teams(
+        apple_all,
+        team_registry.load_json(team_registry.TRANSLATIONS_PATH),
+        team_registry.load_overrides(),
+    )
+    if team_registry.write_teams(teams):
+        print(f"wrote {team_registry.TEAMS_PATH} ({len(teams)} teams)")
+    apple_matches = [match for match in apple_all if publishable(match, crawled_at)]
+    records, report = unify_with_report(apple_matches, live_matches, crawled_at, teams)
+    review_payload = {"review": report["review"], "unmatched": report["unmatched"]}
+    if team_registry.write_json(REVIEW_PATH, review_payload):
+        print(f"wrote {REVIEW_PATH}")
+    print(
+        f"unified matches {len(records)} "
+        f"(apple {len(apple_matches)}, livextv {len(live_matches)}, "
+        f"exact {report['paired_exact']}, fuzzy {report['paired_fuzzy']}, "
+        f"review {len(report['review'])}, unmatched {len(report['unmatched'])})"
+    )
+    for item in report["unmatched"]:
+        print(f"UNMATCHED {item['kickoff']} {item['title']} | {item['source_names']}")
     if write_match_info(records, crawled_at):
         print(f"wrote {MATCH_INFO_PATH} ({len(records)} matches)")
 

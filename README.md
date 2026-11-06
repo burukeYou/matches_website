@@ -67,6 +67,9 @@ FIFA2026/
 (broadcasters). `index.html` holds only logic + presentation. Never inline data into
 `index.html`.
 
+俱乐部联赛（liveTV 与 Apple TV）走另一条数据流，合成 `match_info.json`。配对规则见
+[`docs/match-aggregation.md`](docs/match-aggregation.md)。
+
 ---
 
 ## 🧩 Data models
