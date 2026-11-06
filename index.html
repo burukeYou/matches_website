@@ -415,9 +415,11 @@ const V = {
 /* Fixture rows are loaded from match_info.json in init(). */
 let M = [];
 let LAST_VERIFIED = null;
-/* Team names keyed by the original home_team / away_team string. */
+/* Current-language names for the cards. Search uses the full translations table. */
 let TEAM_I18N = {};
 let COMP_I18N = {};
+let SEARCH_TEAMS = {};
+let SEARCH_COMPS = {};
 
 /* ---------- State & helpers ---------- */
 let lang = "en", filter = "upcoming", query = "", country = null;
@@ -868,9 +870,18 @@ function competitionLabel(name){
   return localizedText(name && COMP_I18N[name]) || name || "";
 }
 
-/* Original name plus the current language, so search matches what is on screen. */
+function addEntryNames(names, entry){
+  if(!entry || typeof entry !== "object") return;
+  Object.keys(entry).forEach(key => {
+    const value = typeof entry[key] === "string" ? entry[key].trim() : "";
+    if(value && !names.includes(value)) names.push(value);
+  });
+}
+
+/* Original name plus every stored translation, same as searching translations.json. */
 function teamNames(name, aliases){
   const names = lookupNames(name, aliases);
+  addEntryNames(names, dictionaryEntry(SEARCH_TEAMS, names));
   const translated = localizedText(dictionaryEntry(TEAM_I18N, names));
   if(translated && !names.includes(translated)) names.push(translated);
   return names;
@@ -879,6 +890,7 @@ function teamNames(name, aliases){
 function competitionNames(name){
   const names = [];
   if(name) names.push(String(name));
+  addEntryNames(names, name && SEARCH_COMPS[name]);
   const translated = localizedText(name && COMP_I18N[name]);
   if(translated && !names.includes(translated)) names.push(translated);
   return names;
@@ -1311,6 +1323,13 @@ async function loadTeamNames(code){
   COMP_I18N = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
 }
 
+async function loadSearchNames(){
+  const response = await fetch(`translations.json?v=${nameCacheKey()}`).catch(() => null);
+  const payload = response && response.ok ? await response.json().catch(() => null) : null;
+  SEARCH_TEAMS = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
+  SEARCH_COMPS = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
+}
+
 async function init(){
   // 发起并行的网络请求：IP 定位、赛程。队名等语言确定后再拉当前语言。
   const ipPromise = new Promise(async resolve => {
@@ -1328,9 +1347,10 @@ async function init(){
   const preset = localStorage.getItem("wc26lang");
   const presetOk = !!(preset && LANGS.some(item => item[0] === preset));
   const namesPromise = presetOk ? loadTeamNames(preset) : Promise.resolve();
+  const searchNamesPromise = loadSearchNames();
 
   // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, matchesResult] = await Promise.all([ipPromise, matchesPromise, namesPromise]);
+  const [ipResult, matchesResult] = await Promise.all([ipPromise, matchesPromise, namesPromise, searchNamesPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
