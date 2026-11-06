@@ -2,7 +2,7 @@
 
 liveTV 和 Apple TV 各爬一份赛程。同一场比赛在页面上只留一张卡片，播出来源叠在一起。配对在 `match_info_craw_script/unify.py` 里完成，页面只负责把已经合并好的记录翻译出来。
 
-页面上的中文队名不是配对用的名字。`index.html` 的 `teamLabel()` 用 `translations.json` 把英文原名换成当前语言。两张卡片看起来队名一样，要先看 `match_info.json` 里是不是两条记录。
+页面上的中文队名不是配对用的名字。`index.html` 的 `teamLabel()` 用 `i18n/teams/{语言}.json` 把英文原名换成当前语言。`translations.json` 仍是爬虫用的总表。两张卡片看起来队名一样，要先看 `match_info.json` 里是不是两条记录。
 
 ## 数据流
 

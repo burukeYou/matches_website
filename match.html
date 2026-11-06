@@ -266,12 +266,8 @@ function detectLang(){
   const requested = params.get("lang") || localStorage.getItem("wc26lang") || "";
   return LANGS.has(requested) ? requested : "en";
 }
-function translatedName(entry){
-  if(!entry || typeof entry !== "object") return "";
-  const current = lang === "en" ? "" : entry[lang];
-  if(current && String(current).trim()) return String(current).trim();
-  if(entry.en && String(entry.en).trim()) return String(entry.en).trim();
-  return "";
+function translatedName(value){
+  return typeof value === "string" && value.trim() ? value.trim() : "";
 }
 function teamLabel(name, aliases){
   const names = [];
@@ -538,7 +534,7 @@ async function loadCatalog(){
   catalog = matches.find(match => match.source_match_id === matchId || match.apple_event_id === matchId) || null;
 }
 async function loadNames(){
-  const response = await fetch("translations.json", {cache:"no-store"});
+  const response = await fetch(`i18n/teams/${encodeURIComponent(lang)}.json`, {cache:"no-store"});
   if(!response.ok) return;
   const payload = await response.json();
   teams = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};

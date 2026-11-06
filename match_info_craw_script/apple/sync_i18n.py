@@ -269,4 +269,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        sys.path.insert(0, str(ROOT / "match_info_craw_script"))
+        from split_team_i18n import write_language_files
+
+        write_language_files()

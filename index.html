@@ -854,43 +854,32 @@ function dictionaryEntry(table, names){
   return null;
 }
 
+function localizedText(value){
+  return typeof value === "string" && value.trim() ? value.trim() : "";
+}
+
 /* Current language, otherwise the crawled original name. */
 function teamLabel(name, aliases){
-  const names = lookupNames(name, aliases);
-  const entry = dictionaryEntry(TEAM_I18N, names);
-  const translated = entry && entry[lang];
-  return (translated && String(translated).trim()) || name || "";
+  return localizedText(dictionaryEntry(TEAM_I18N, lookupNames(name, aliases))) || name || "";
 }
 
 function competitionLabel(name){
-  const entry = name && COMP_I18N[name];
-  const translated = entry && entry[lang];
-  return (translated && String(translated).trim()) || name || "";
+  return localizedText(name && COMP_I18N[name]) || name || "";
 }
 
-/* Original name plus every stored translation, so search is not limited to the current language. */
+/* Original name plus the current language, so search matches what is on screen. */
 function teamNames(name, aliases){
   const names = lookupNames(name, aliases);
-  const entry = dictionaryEntry(TEAM_I18N, names);
-  if(entry){
-    Object.keys(entry).forEach(key=>{
-      const value = entry[key];
-      if(typeof value === "string" && value.trim()) names.push(value);
-    });
-  }
+  const translated = localizedText(dictionaryEntry(TEAM_I18N, names));
+  if(translated && !names.includes(translated)) names.push(translated);
   return names;
 }
 
 function competitionNames(name){
   const names = [];
   if(name) names.push(String(name));
-  const entry = name && COMP_I18N[name];
-  if(entry){
-    Object.keys(entry).forEach(key=>{
-      const value = entry[key];
-      if(typeof value === "string" && value.trim()) names.push(value);
-    });
-  }
+  const translated = localizedText(name && COMP_I18N[name]);
+  if(translated && !names.includes(translated)) names.push(translated);
   return names;
 }
 
@@ -1285,14 +1274,16 @@ document.getElementById("countryList").addEventListener("click", e => {
   country = b.dataset.val; localStorage.setItem("wc26country", country);
   if(!localStorage.getItem("wc26lang")){ lang = langForCountry(country); }
   closeModal();
-  applyStrings(); populateCountrySelect(); populateLangSelect(); render();
+  applyStrings(); populateCountrySelect(); populateLangSelect();
+  loadTeamNames(lang).then(render);
 });
 document.getElementById("langList").addEventListener("click", e => {
   const b = e.target.closest(".modal-btn");
   if(!b) return;
   lang = b.dataset.val; localStorage.setItem("wc26lang", lang);
   closeModal();
-  applyStrings(); populateCountrySelect(); populateLangSelect(); render();
+  applyStrings(); populateCountrySelect(); populateLangSelect();
+  loadTeamNames(lang).then(render);
 });
 
 document.getElementById("countryBtn").addEventListener("click", () => openModal("countryModal"));
@@ -1306,12 +1297,22 @@ function reveal(){ document.body.classList.remove("booting"); }
 const urlParams = new URLSearchParams(window.location.search);
 const targetMatchId = urlParams.get("match");
 
-async function init(){
-  // 使用按小时变化的缓存 Hash (例如 20260620-10)，允许 1 小时的浏览器缓存，避免每次强制拉取
+let nameCache = "";
+function nameCacheKey(){
+  if(nameCache) return nameCache;
   const d = new Date();
-  const cacheHash = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${d.getHours()}`;
+  nameCache = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}-${d.getHours()}`;
+  return nameCache;
+}
+async function loadTeamNames(code){
+  const response = await fetch(`i18n/teams/${encodeURIComponent(code)}.json?v=${nameCacheKey()}`).catch(() => null);
+  const payload = response && response.ok ? await response.json().catch(() => null) : null;
+  TEAM_I18N = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
+  COMP_I18N = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
+}
 
-  // 发起并行的网络请求：IP 定位、赛程、译名
+async function init(){
+  // 发起并行的网络请求：IP 定位、赛程。队名等语言确定后再拉当前语言。
   const ipPromise = new Promise(async resolve => {
     const savedCountry = localStorage.getItem("wc26country");
     if (savedCountry) {
@@ -1323,21 +1324,21 @@ async function init(){
     }
   });
 
-  const matchesPromise = fetch(`match_info.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
-  const i18nPromise = fetch(`translations.json?v=${cacheHash}`).then(res => res.ok ? res.json() : null).catch(() => null);
+  const matchesPromise = fetch(`match_info.json?v=${nameCacheKey()}`).then(res => res.ok ? res.json() : null).catch(() => null);
+  const preset = localStorage.getItem("wc26lang");
+  const presetOk = !!(preset && LANGS.some(item => item[0] === preset));
+  const namesPromise = presetOk ? loadTeamNames(preset) : Promise.resolve();
 
   // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, matchesResult, i18nResult] = await Promise.all([ipPromise, matchesPromise, i18nPromise]);
+  const [ipResult, matchesResult] = await Promise.all([ipPromise, matchesPromise, namesPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
   const matchPayload = matchesResult && typeof matchesResult === "object" ? matchesResult : {};
   M = Array.isArray(matchPayload.matches) ? matchPayload.matches : [];
   if (matchPayload.updated_at) LAST_VERIFIED = String(matchPayload.updated_at).slice(0, 10);
-  TEAM_I18N = (i18nResult && i18nResult.teams && typeof i18nResult.teams === "object") ? i18nResult.teams : {};
-  COMP_I18N = (i18nResult && i18nResult.competitions && typeof i18nResult.competitions === "object") ? i18nResult.competitions : {};
-  
   lang = resolveLang();
+  if(!presetOk || lang !== preset) await loadTeamNames(lang);
   restoreScores();
   
   document.getElementById("filterSeg").addEventListener("click",e=>{
