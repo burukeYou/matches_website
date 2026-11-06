@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-06T01:32:28Z",
+  "updated_at": "2026-11-06T17:29:16Z",
   "matches": [
     {
       "source": "livextv",
@@ -16,15 +16,15 @@
       "away_team": "IF Elfsborg",
       "away_team_icon": "",
       "match_start_time": "2026-11-06T18:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31678",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31678",
-      "source_names": "HD | TV4 Play",
+      "source_names": "HD | TV4 Fotboll",
       "match_poster": "https://static.ppvservices.st/assets/thumb/14f297ca0d1d271c39090472039674a9-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -41,15 +41,15 @@
       "away_team": "PEC Zwolle",
       "away_team_icon": "",
       "match_start_time": "2026-11-06T19:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31668",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31668",
-      "source_names": "HD | ESPN",
+      "source_names": "HD | ESPN2",
       "match_poster": "https://static.ppvservices.st/assets/thumb/88422bbdad34469deb2e742379ac9818-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -72,9 +72,9 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31551",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31551",
-      "source_names": "HD | Bundesliga",
+      "source_names": "HD | Fandango",
       "match_poster": "https://static.ppvservices.st/assets/thumb/bc93b37e7183c8e2e26c46df095e51ee-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -172,9 +172,34 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31560",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31560",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/2e43512085e38e6df8fcf11e3b05b175-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "31874",
+      "title": "Derby County vs Bolton Wanderers",
+      "sport": "football",
+      "competition": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Derby County",
+      "home_team_icon": "",
+      "away_team": "Bolton Wanderers",
+      "away_team_icon": "",
+      "match_start_time": "2026-11-06T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/31874",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/31874",
+      "source_names": "HD | Sky Sports Football",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/731fec14971660797efeada711a625ae-thumbnail.jpg",
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -197,9 +222,9 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31659",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31659",
-      "source_names": "HD | Liga MX",
+      "source_names": "HD | ViX Premium Deportes 3",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f30dce7148ef4e1ee748987ab3991ec6-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -222,9 +247,9 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31660",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31660",
-      "source_names": "HD | Liga MX",
+      "source_names": "HD | FOX Deportes",
       "match_poster": "https://static.ppvservices.st/assets/thumb/92cef88e72021103df5c775e3b3f336d-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -247,9 +272,9 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/31661",
       "play_url": "https://livextv.hybrows.workers.dev/watch/31661",
-      "source_names": "HD | Liga MX",
+      "source_names": "HD | TUDN",
       "match_poster": "https://static.ppvservices.st/assets/thumb/b898d339d9088948c64d727ec2361e24-thumbnail.jpg",
-      "crawled_at": "2026-11-02T10:22:46Z"
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
@@ -500,6 +525,31 @@
       "source_names": "HD | Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/1ed1e3c8981d0dbdb7ba8530d5f83b6b-thumbnail.jpg",
       "crawled_at": "2026-11-02T10:22:46Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "31875",
+      "title": "West Bromwich Albion vs Millwall",
+      "sport": "football",
+      "competition": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "West Bromwich Albion",
+      "home_team_icon": "",
+      "away_team": "Millwall",
+      "away_team_icon": "",
+      "match_start_time": "2026-11-07T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/31875",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/31875",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/e3c08946735960beaa12511fb893b7ca-thumbnail.jpg",
+      "crawled_at": "2026-11-06T17:29:16Z"
     },
     {
       "source": "livextv",
