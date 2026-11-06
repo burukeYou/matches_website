@@ -126,27 +126,27 @@
   .match:hover{border-color:#33508a;transform:translateY(-2px)}
   .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
 
-  .poster-frame{position:relative;width:100%;height:168px;overflow:hidden;background:#10182b}
-  .poster{width:100%;height:100%;object-fit:cover;display:block}
+  .poster-frame{position:relative;width:100%;height:196px;overflow:hidden;background:#10182b}
+  .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
   .poster-empty{background:
     radial-gradient(circle at 30% 40%, rgba(0,217,163,.18), transparent 42%),
     linear-gradient(160deg,#1a2744,#0d1424)}
   .poster-crests{display:flex;align-items:stretch;padding:0;gap:0;background:#10182b}
-  .crest-half{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
-  .team-crest{position:relative;z-index:1;width:auto;height:86%;max-width:82%;object-fit:contain;
+  .crest-half{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:12px 8px 62px}
+  .team-crest{position:relative;z-index:1;width:auto;height:100%;max-height:118px;max-width:78%;object-fit:contain;
     background:transparent;padding:0;border-radius:0;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
   .team-crest-empty{display:block;width:42%;height:42%;border-radius:50%;
     border:1px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
-  .when{
-    position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;
-    padding:6px 10px;border-radius:10px;background:rgba(6,10,20,.78);
-    backdrop-filter:blur(6px)
-  }
-  .when .time{font-size:20px;font-weight:800;letter-spacing:-.5px;line-height:1}
-  .when .ampm{font-size:11px;color:#d5e2ff;font-weight:700}
-  .when .tag{font-size:10px;font-weight:800;letter-spacing:.5px;padding:3px 8px;border-radius:999px}
+  .fixture{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;
+    padding:34px 14px 12px;
+    background:linear-gradient(to top, rgba(6,10,20,.78) 0%, rgba(6,10,20,.42) 58%, rgba(6,10,20,0) 100%)}
+  .fixture .kick{display:flex;align-items:baseline;gap:6px;min-width:0}
+  .fixture .time{font-size:26px;font-weight:800;letter-spacing:-.6px;line-height:1;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+  .fixture .ampm{font-size:13px;color:#f3f7ff;font-weight:800}
+  .fixture .tag{flex:none;font-size:13px;font-weight:800;letter-spacing:.3px;line-height:1;
+    padding:6px 11px;border-radius:999px;backdrop-filter:blur(8px)}
   .tag.live{background:var(--live);color:#fff;animation:pulse 1.4s infinite}
-  .tag.ft{background:#26324d;color:var(--muted)}
+  .tag.ft{background:rgba(8,12,22,.42);color:#f4f7ff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
 
   .match-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
@@ -191,7 +191,8 @@
 
   @media(max-width:560px){
     .meta{flex-direction:row;justify-content:flex-start;text-align:left;align-items:center;max-width:none;flex-wrap:wrap}
-    .when .time{font-size:18px}
+    .fixture .time{font-size:22px}
+    .fixture .tag{font-size:12px;padding:5px 9px}
     .team .nm{font-size:14.5px}
   }
 
@@ -203,7 +204,7 @@
     .hero { padding-top: 50px; padding-bottom: 40px; }
     .tznote { font-size: 16px; }
     .controls-inner { max-width: 1320px; }
-    .when .time { font-size: 18px; }
+    .fixture .time { font-size: 24px; }
     .match-body { padding: 10px 12px 12px; gap: 8px; }
     .team .nm { font-size: 15px; }
     .team .sc { font-size: 22px; }
@@ -970,7 +971,7 @@ function posterHTML(m, timeHTML){
   }else{
     image = `<div class="poster poster-empty"></div>`;
   }
-  return `<div class="poster-frame">${image}<div class="when">${timeHTML}</div></div>`;
+  return `<div class="poster-frame">${image}<div class="fixture">${timeHTML}</div></div>`;
 }
 
 function watchLinks(m){
@@ -1098,8 +1099,7 @@ function render(){
     else if(finished) statusTag = `<span class="tag ft">${tt("ft")}</span>`;
 
     const timeHTML = `
-        <div class="time">${timeMain}</div>
-        ${ampm?`<div class="ampm">${ampm}</div>`:""}
+        <div class="kick"><div class="time">${timeMain}</div>${ampm?`<div class="ampm">${ampm}</div>`:""}</div>
         ${statusTag}`;
     card.innerHTML = `
       ${posterHTML(m, timeHTML)}
