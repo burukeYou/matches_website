@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """用 Apple 目录补 translations.json 里的队名和联赛名。
 
-只补空缺，或仍等于英文原名的格子。已经有的译名不覆盖。
-目录每天或出现新球队时才重新拉取。
+只保存和英文原名不同的译名。没有译名时，读取方使用英文。
+已经有的译名不覆盖。目录每天或出现新球队时才重新拉取。
 """
 
 from __future__ import annotations
@@ -142,19 +142,41 @@ def clean_name(value: str) -> str:
 
 def should_fill(current, english: str, new_value: str) -> bool:
     new_value = clean_name(new_value)
-    if not new_value:
+    if not new_value or new_value == clean_name(english):
         return False
     current_text = "" if current is None else clean_name(str(current))
-    english_text = clean_name(english)
-    if not current_text:
-        return True
-    if english_text and current_text == english_text and new_value != current_text:
+    if not current_text or current_text == clean_name(english):
         return True
     return False
 
 
+def compact_entry(entry: dict, fallback_english: str = "") -> dict:
+    """只留下和英文不同的译名。缺的语言在查询时回退到英文。"""
+    english = clean_name(str(entry.get("en") or fallback_english))
+    compacted: dict[str, str] = {}
+    if english:
+        compacted["en"] = english
+    for key, value in entry.items():
+        if key == "en" or not isinstance(value, str):
+            continue
+        text = clean_name(value)
+        if text and text != english:
+            compacted[key] = text
+    return compacted
+
+
+def compact_table(table: dict) -> dict:
+    if not isinstance(table, dict):
+        return {}
+    compacted = {}
+    for key, entry in table.items():
+        if isinstance(entry, dict):
+            compacted[key] = compact_entry(entry, str(key))
+    return compacted
+
+
 def blank_entry(english: str) -> dict:
-    return {locale: english for locale in LOCALE_KEYS}
+    return {"en": english}
 
 
 def find_entry(table: dict, key: str, lookups: list[str]) -> dict | None:
@@ -181,13 +203,22 @@ def apply_names(table: dict, items: dict[str, dict], localized: dict[str, dict[s
             if not str(entry.get("en") or "").strip():
                 entry["en"] = english
         touched = created or key not in table
+        english_text = clean_name(english)
         for locale, _routes in LOCALE_ROUTES:
             if locale == "en":
                 continue
             new_value = clean_name((localized.get(locale) or {}).get(entity_id) or "")
+            if not new_value:
+                continue
+            if new_value == english_text:
+                if locale in entry and clean_name(str(entry.get(locale) or "")) == english_text:
+                    entry.pop(locale, None)
+                    touched = True
+                continue
             if should_fill(entry.get(locale), english, new_value) and entry.get(locale) != new_value:
                 entry[locale] = new_value
                 touched = True
+        entry = compact_entry(entry, english)
         if touched and table.get(key) != entry:
             table[key] = entry
             changed += 1
@@ -200,6 +231,20 @@ def write_json(path: Path, payload: dict) -> None:
     temporary = path.with_suffix(".json.tmp")
     temporary.write_text(text, encoding="utf-8")
     temporary.replace(path)
+
+
+def compact_stored_translations() -> bool:
+    payload = load_json(TRANSLATIONS_PATH)
+    if not payload:
+        return False
+    teams = compact_table(payload.get("teams") if isinstance(payload.get("teams"), dict) else {})
+    competitions = compact_table(payload.get("competitions") if isinstance(payload.get("competitions"), dict) else {})
+    if teams == payload.get("teams") and competitions == payload.get("competitions"):
+        return False
+    payload["teams"] = teams
+    payload["competitions"] = competitions
+    write_json(TRANSLATIONS_PATH, payload)
+    return True
 
 
 def main() -> None:
@@ -272,6 +317,8 @@ if __name__ == "__main__":
     try:
         main()
     finally:
+        if compact_stored_translations():
+            print("removed translations identical to English")
         sys.path.insert(0, str(ROOT / "match_info_craw_script"))
         from split_team_i18n import write_language_files
 

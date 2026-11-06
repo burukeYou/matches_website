@@ -230,6 +230,17 @@ def _ordered_names(names: dict[str, str]) -> dict[str, str]:
     return {key: names[key] for key in keys if key in names and names[key]}
 
 
+def translated_name(entry: dict, locale: str) -> str:
+    """没有该语言，或译名和英文相同，都使用英文。"""
+    english = clean_text(entry.get("en"))
+    if locale == "en":
+        return english
+    text = clean_text(entry.get(locale))
+    if text and normalize_name(text) != normalize_name(english):
+        return text
+    return english
+
+
 def _add_alias(aliases: list[str], text: str, english: str) -> None:
     if text and text != english and text not in aliases:
         aliases.append(text)
@@ -286,15 +297,13 @@ def build_teams(apple_matches: list[dict], translations: dict, overrides: dict |
             if entry is None:
                 continue
             english = record["names"]["en"]
-            english_key = normalize_name(english)
-            for locale, value in entry.items():
-                text = clean_text(value)
-                if not text:
-                    continue
-                if normalize_name(text) == english_key:
-                    continue
+            for locale in entry:
+                text = translated_name(entry, locale)
                 if locale == "en":
-                    _add_alias(record["aliases"], text, english)
+                    if text and normalize_name(text) != normalize_name(english):
+                        _add_alias(record["aliases"], text, english)
+                    continue
+                if not text or normalize_name(text) == normalize_name(english):
                     continue
                 current = record["names"].get(locale)
                 if not current:
