@@ -4,6 +4,7 @@
 同一场比赛只留一张卡片。队名先精确对上候选球队，开球相差不超过 15 分钟就合并。
 男足和女足同名时，用开球时间和联赛名拆开。精确对不上的，只在这个时间窗里做高阈值相似度。
 发布 upcoming、live，以及开球时间在抓取时刻之前 3 天内的 finished。
+只有 appleTv 这类官方播放源、没有 liveTV 这类第三方播放源的比赛不写入首页赛程。
 Apple 提供队名、联赛、球场、比分和状态。
 """
 
@@ -26,6 +27,8 @@ AUTO_SCORE = 92.0
 REVIEW_SCORE = 80.0
 ACTIVE_STATUS = {"upcoming", "live"}
 FINISHED_KEEP = timedelta(days=3)
+OFFICIAL_PROVIDERS = {"appletv", "apple"}
+THIRD_PARTY_PROVIDERS = {"livetv", "livextv"}
 BROADCAST_TOKENS = {"hd", "sd", "uhd", "4k", "tv", "and"}
 
 normalize_name = team_registry.normalize_name
@@ -89,9 +92,9 @@ def from_apple(apple: dict, live: dict | None, crawled_at: str) -> dict:
     apple_url = http_url(apple.get("play_url") or apple.get("page_url"))
     watch_sources = []
     if live_url:
-        watch_sources.append({"provider": "liveTV", "url": live_url})
+        watch_sources.append({"provider": "LivexTV", "url": live_url})
     if apple_url and "tv.apple.com" in apple_url:
-        watch_sources.append({"provider": "appleTv", "url": apple_url})
+        watch_sources.append({"provider": "AppleTV", "url": apple_url})
     home = str(apple.get("home_team") or live.get("home_team") or "")
     away = str(apple.get("away_team") or live.get("away_team") or "")
     record = {
@@ -140,7 +143,7 @@ def from_live(live: dict, crawled_at: str) -> dict:
     live_url = http_url(live.get("play_url") or live.get("page_url"))
     home = str(live.get("home_team") or "")
     away = str(live.get("away_team") or "")
-    watch_sources = [{"provider": "liveTV", "url": live_url}] if live_url else []
+    watch_sources = [{"provider": "LivexTV", "url": live_url}] if live_url else []
     return {
         "source": "livextv",
         "source_match_id": str(live.get("source_match_id") or ""),
@@ -411,6 +414,23 @@ def active(record: dict) -> bool:
     return str(record.get("status") or "") in ACTIVE_STATUS
 
 
+def watch_providers(record: dict) -> set[str]:
+    providers = set()
+    for source in record.get("watch_sources") or []:
+        if not isinstance(source, dict):
+            continue
+        provider = str(source.get("provider") or "").strip().lower()
+        if provider:
+            providers.add(provider)
+    return providers
+
+
+def official_only(record: dict) -> bool:
+    """只有官方播放源、没有第三方播放源。这类比赛不进入首页赛程。"""
+    providers = watch_providers(record)
+    return bool(providers & OFFICIAL_PROVIDERS) and not (providers & THIRD_PARTY_PROVIDERS)
+
+
 def publishable(record: dict, crawled_at: str) -> bool:
     """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 3 天内的比赛。"""
     if active(record):
@@ -510,6 +530,9 @@ def main() -> None:
         print(f"wrote {team_registry.TEAMS_PATH} ({len(teams)} teams)")
     apple_matches = [match for match in apple_all if publishable(match, crawled_at)]
     records, report = unify_with_report(apple_matches, live_matches, crawled_at, teams)
+    before = len(records)
+    records = [record for record in records if not official_only(record)]
+    print(f"dropped official-only matches {before - len(records)}")
     review_payload = {"review": report["review"], "unmatched": report["unmatched"]}
     if team_registry.write_json(REVIEW_PATH, review_payload):
         print(f"wrote {REVIEW_PATH}")

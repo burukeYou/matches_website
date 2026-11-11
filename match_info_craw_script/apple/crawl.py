@@ -144,7 +144,7 @@ def cached_play_urls() -> dict[str, str]:
                 event_id = str(match.get("source_match_id") or "")
             candidates = [match.get("play_url"), match.get("page_url")]
             for source in match.get("watch_sources") or []:
-                if isinstance(source, dict) and source.get("provider") == "appleTv":
+                if isinstance(source, dict) and str(source.get("provider") or "").lower() == "appletv":
                     candidates.append(source.get("url"))
             for candidate in candidates:
                 accepted = accept_content_url(candidate, event_id)
@@ -353,7 +353,7 @@ def parse_event(event: dict, league: dict, teams: dict, image_base: str, crawled
         "popular": 0,
         "page_url": "",
         "play_url": "",
-        "source_names": "appleTv",
+        "source_names": "AppleTV",
         "match_poster": "",
         "crawled_at": crawled_at,
     }

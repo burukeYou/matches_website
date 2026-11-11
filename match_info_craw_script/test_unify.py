@@ -87,12 +87,25 @@ class PairTests(unittest.TestCase):
         self.assertIn("men", genders)
         self.assertIn("women", genders)
 
+    def test_home_feed_drops_official_sources_without_livetv(self):
+        official = {"watch_sources": [{"provider": "AppleTV", "url": "https://tv.apple.com/x"}]}
+        both = {"watch_sources": [
+            {"provider": "LivexTV", "url": "https://livextv.example/watch/1"},
+            {"provider": "AppleTV", "url": "https://tv.apple.com/x"},
+        ]}
+        third = {"watch_sources": [{"provider": "LivexTV", "url": "https://livextv.example/watch/1"}]}
+        self.assertTrue(unify.official_only(official))
+        self.assertFalse(unify.official_only(both))
+        self.assertFalse(unify.official_only(third))
+        self.assertFalse(unify.official_only({"watch_sources": []}))
+        self.assertFalse(unify.official_only(self.by_source[("apple", MEN_EVENT)]))
+
     def test_manchester_united_merges_mens_match_only(self):
         merged = self.by_source[("apple", MEN_EVENT)]
         self.assertEqual(merged["match_start_time"], "2026-11-08T16:30:00Z")
         self.assertEqual(merged["competition"], "Premier League")
         providers = {item["provider"] for item in merged["watch_sources"]}
-        self.assertEqual(providers, {"liveTV", "appleTv"})
+        self.assertEqual(providers, {"LivexTV", "AppleTV"})
         self.assertIn("/watch/31569", merged["play_url"] + merged["page_url"])
         self.assertNotIn(("livextv", LIVE_MU), self.by_source)
         women = self.by_source[("apple", WOMEN_EVENT)]
@@ -105,7 +118,7 @@ class PairTests(unittest.TestCase):
         for record in self.records:
             if record["source"] != "apple":
                 continue
-            if "liveTV" not in {item["provider"] for item in record.get("watch_sources") or []}:
+            if "LivexTV" not in {item["provider"] for item in record.get("watch_sources") or []}:
                 continue
             names = {
                 record.get("home_team"),
@@ -137,7 +150,7 @@ class PairTests(unittest.TestCase):
         for record in self.records:
             if record["source"] != "apple":
                 continue
-            if "liveTV" not in {item["provider"] for item in record.get("watch_sources") or []}:
+            if "LivexTV" not in {item["provider"] for item in record.get("watch_sources") or []}:
                 continue
             pair = {record.get("home_team"), record.get("away_team")}
             self.assertFalse("Manchester United" in pair and "Manchester City" in pair)

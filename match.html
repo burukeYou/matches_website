@@ -347,18 +347,21 @@ function venueView(){
   if(catalog && catalog.venue) return { name: catalog.venue, city: "", country: "" };
   return null;
 }
+function sourceLabel(provider){
+  const key = String(provider || "").toLowerCase();
+  if(key === "livetv" || key === "livextv") return "LivexTV";
+  if(key === "appletv" || key === "apple") return "AppleTV";
+  return String(provider || "");
+}
 function watchLinks(){
   if(!catalog) return [];
   const sources = Array.isArray(catalog.watch_sources) ? catalog.watch_sources : [];
   const links = sources.filter(source => source && source.url && source.provider && /^https?:\/\//i.test(source.url))
-    .map(source => ({ url: source.url, label: String(source.provider) }));
+    .map(source => ({ url: source.url, label: sourceLabel(source.provider) }));
   if(links.length) return links;
   const url = catalog.play_url || catalog.page_url;
   if(!url || !/^https?:\/\//i.test(url)) return [];
-  let label = catalog.source || ui("watch");
-  if(label === "livextv") label = "liveTV";
-  if(label === "apple") label = "appleTv";
-  return [{ url, label }];
+  return [{ url, label: sourceLabel(catalog.source || ui("watch")) }];
 }
 function clockLine(){
   const key = statusKey();

@@ -986,6 +986,13 @@ function posterHTML(m, timeHTML){
   return `<div class="poster-frame">${image}<div class="fixture">${timeHTML}</div></div>`;
 }
 
+function sourceLabel(provider){
+  const key = String(provider || "").toLowerCase();
+  if(key === "livetv" || key === "livextv") return "LivexTV";
+  if(key === "appletv" || key === "apple") return "AppleTV";
+  return String(provider || "");
+}
+
 function watchLinks(m){
   const links = [];
   const sources = Array.isArray(m.watch_sources) ? m.watch_sources : [];
@@ -993,15 +1000,20 @@ function watchLinks(m){
     const url = source && source.url;
     const provider = source && source.provider;
     if(!url || !provider || !/^https?:\/\//i.test(url)) return;
-    links.push({url, label: String(provider)});
+    links.push({url, label: sourceLabel(provider)});
   });
   if(links.length) return links;
   const url = m.play_url || m.page_url;
   if(!url || !/^https?:\/\//i.test(url)) return [];
-  let label = m.source || tt("watch");
-  if(label === "livextv") label = "liveTV";
-  if(label === "apple") label = "appleTv";
-  return [{url, label}];
+  return [{url, label: sourceLabel(m.source || tt("watch"))}];
+}
+
+function officialOnly(m){
+  const labels = watchLinks(m).map(link => String(link.label || "").toLowerCase());
+  if(!labels.length) return false;
+  const thirdParty = labels.some(label => label === "livetv" || label === "livextv");
+  const official = labels.some(label => label === "appletv" || label === "apple");
+  return official && !thirdParty;
 }
 
 function watchHTML(m){
@@ -1021,7 +1033,7 @@ function render(){
   list.innerHTML = "";
 
   const rows = M.filter(m=>{
-    if(!watchLinks(m).length) return false;
+    if(!watchLinks(m).length || officialOnly(m)) return false;
     if(filter==="upcoming" && matchState(m, now).finished) return false;
     if(q){
       const names = [
