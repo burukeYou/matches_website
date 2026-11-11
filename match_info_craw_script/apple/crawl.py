@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """抓取 Apple Sports 足球赛程，写入 database/feeds/apple.json。
 
-只保留足球。未开赛和进行中都留下。完场只留开球时间在抓取时刻之前 3 天内的比赛，并写入比分。
+只保留足球。未开赛和进行中都留下。完场只留开球时间在抓取时刻之前 7 天内的比赛，并写入比分。
 推迟、取消、中断直接丢掉。smart-play 只给还没有 Apple TV 链接的新比赛请求。429/403 时不覆盖已有赛程。
 """
 
@@ -37,7 +37,7 @@ KEEP_STATUS = {
     "InProgress": "live",
     "Final": "finished",
 }
-FINISHED_KEEP = timedelta(days=3)
+FINISHED_KEEP = timedelta(days=7)
 EVENT_ID_PREFIX = "umc.cse."
 BATCH_SIZE = 4
 REQUEST_GAP_SECONDS = 0.35
@@ -270,7 +270,7 @@ def crawled_clock(crawled_at: str) -> datetime:
 
 
 def keep_finished(kickoff: datetime, crawled_at: str) -> bool:
-    """完场只留开球时间落在抓取时刻往前 3 天之内的比赛。"""
+    """完场只留开球时间落在抓取时刻往前 7 天之内的比赛。"""
     return crawled_clock(crawled_at) - FINISHED_KEEP <= kickoff
 
 

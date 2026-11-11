@@ -3,7 +3,8 @@
 
 同一场比赛只留一张卡片。队名先精确对上候选球队，开球相差不超过 15 分钟就合并。
 男足和女足同名时，用开球时间和联赛名拆开。精确对不上的，只在这个时间窗里做高阈值相似度。
-发布 upcoming、live，以及开球时间在抓取时刻之前 3 天内的 finished。
+发布 upcoming、live，以及开球时间在抓取时刻之前 7 天内的 finished。
+上一份首页赛程里、开球时间仍落在这 7 天内的比赛会留下来。
 只有 appleTv 这类官方播放源、没有 liveTV 这类第三方播放源的比赛不写入首页赛程。
 Apple 提供队名、联赛、球场、比分和状态。
 """
@@ -26,7 +27,7 @@ KICKOFF_TOLERANCE_SECONDS = 15 * 60
 AUTO_SCORE = 92.0
 REVIEW_SCORE = 80.0
 ACTIVE_STATUS = {"upcoming", "live"}
-FINISHED_KEEP = timedelta(days=3)
+FINISHED_KEEP = timedelta(days=7)
 OFFICIAL_PROVIDERS = {"appletv", "apple"}
 THIRD_PARTY_PROVIDERS = {"livetv", "livextv"}
 BROADCAST_TOKENS = {"hd", "sd", "uhd", "4k", "tv", "and"}
@@ -431,8 +432,67 @@ def official_only(record: dict) -> bool:
     return bool(providers & OFFICIAL_PROVIDERS) and not (providers & THIRD_PARTY_PROVIDERS)
 
 
+def within_week(record: dict, crawled_at: str) -> bool:
+    """开球时间不早于本次抓取时刻往前 7 天，含未开赛。"""
+    kickoff = parse_kickoff(record.get("match_start_time"))
+    crawled = parse_kickoff(crawled_at)
+    if kickoff is None or crawled is None:
+        return False
+    return kickoff >= crawled - FINISHED_KEEP
+
+
+def saved_third_party_sources(record: dict) -> list[dict]:
+    sources = []
+    for source in record.get("watch_sources") or []:
+        if not isinstance(source, dict):
+            continue
+        provider = str(source.get("provider") or "").strip().lower()
+        if provider in THIRD_PARTY_PROVIDERS and source.get("url"):
+            sources.append(dict(source))
+    return sources
+
+
+def with_saved_streams(fresh: dict, previous: dict) -> dict:
+    """新抓取丢掉 LivexTV 时，沿用上一份首页赛程里的第三方播放源。"""
+    if watch_providers(fresh) & THIRD_PARTY_PROVIDERS:
+        return fresh
+    saved = saved_third_party_sources(previous)
+    if not saved:
+        return fresh
+    record = dict(fresh)
+    current = [source for source in (record.get("watch_sources") or []) if isinstance(source, dict)]
+    record["watch_sources"] = saved + current
+    saved_url = saved[0]["url"]
+    if not record.get("play_url") or "tv.apple.com" in str(record.get("play_url") or ""):
+        record["play_url"] = saved_url
+    if not record.get("page_url") or "tv.apple.com" in str(record.get("page_url") or ""):
+        record["page_url"] = saved_url
+    return record
+
+
+def retain_recent(fresh: list[dict], existing: list, crawled_at: str) -> tuple[list[dict], int]:
+    """新赛程覆盖同场比赛。上一份里最近 7 天、这次没再抓到的比赛继续保留。"""
+    previous = {match_key(match): match for match in existing if isinstance(match, dict)}
+    merged = []
+    kept = set()
+    for record in fresh:
+        old = previous.get(match_key(record))
+        if isinstance(old, dict):
+            record = with_saved_streams(record, old)
+        merged.append(record)
+        kept.add(match_key(record))
+    restored = 0
+    for key, old in previous.items():
+        if key in kept or official_only(old) or not within_week(old, crawled_at):
+            continue
+        merged.append(old)
+        restored += 1
+    merged.sort(key=lambda item: (item.get("match_start_time") or "", str(item.get("source_match_id") or "")))
+    return merged, restored
+
+
 def publishable(record: dict, crawled_at: str) -> bool:
-    """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 3 天内的比赛。"""
+    """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 7 天内的比赛。"""
     if active(record):
         return True
     if str(record.get("status") or "") != "finished":
@@ -530,9 +590,10 @@ def main() -> None:
         print(f"wrote {team_registry.TEAMS_PATH} ({len(teams)} teams)")
     apple_matches = [match for match in apple_all if publishable(match, crawled_at)]
     records, report = unify_with_report(apple_matches, live_matches, crawled_at, teams)
+    records, restored = retain_recent(records, load_matches(MATCH_INFO_PATH), crawled_at)
     before = len(records)
     records = [record for record in records if not official_only(record)]
-    print(f"dropped official-only matches {before - len(records)}")
+    print(f"kept recent matches {restored}; dropped official-only matches {before - len(records)}")
     review_payload = {"review": report["review"], "unmatched": report["unmatched"]}
     if team_registry.write_json(REVIEW_PATH, review_payload):
         print(f"wrote {REVIEW_PATH}")
