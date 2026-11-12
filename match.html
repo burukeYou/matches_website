@@ -558,8 +558,45 @@ async function loadStatLabels(){
     statPackEn = {statistics:{}, positions:{}};
   }
 }
+const DETAIL_CACHE = "wc26-event-detail";
+let detailTimer = 0;
+
+function readDetailCache(id){
+  try{
+    const row = JSON.parse(localStorage.getItem(DETAIL_CACHE) || "{}")[id];
+    if(row && row.id === id && row.status === "final") return row;
+  }catch(error){}
+  return null;
+}
+
+function writeDetailCache(payload){
+  if(!payload || payload.id !== matchId || payload.status !== "final") return;
+  try{
+    const all = JSON.parse(localStorage.getItem(DETAIL_CACHE) || "{}");
+    all[payload.id] = payload;
+    const ids = Object.keys(all);
+    ids.slice(0, Math.max(0, ids.length - 30)).forEach(key => delete all[key]);
+    localStorage.setItem(DETAIL_CACHE, JSON.stringify(all));
+  }catch(error){}
+}
+
+function stopDetailRefresh(){
+  if(!detailTimer) return;
+  clearInterval(detailTimer);
+  detailTimer = 0;
+}
+
 async function loadDetail(){
-  if(!EVENT_ID.test(matchId) || document.hidden) return;
+  if(!EVENT_ID.test(matchId)) return;
+  const cached = readDetailCache(matchId);
+  if(cached){
+    detail = cached;
+    detailError = "";
+    stopDetailRefresh();
+    paint();
+    return;
+  }
+  if(document.hidden) return;
   try{
     let payload = null;
     const local = await fetch(`/api/event?id=${encodeURIComponent(matchId)}`, {cache:"no-store"}).catch(() => null);
@@ -575,6 +612,10 @@ async function loadDetail(){
     if(!payload || payload.id !== matchId) throw new Error("unavailable");
     detail = payload;
     detailError = "";
+    if(payload.status === "final"){
+      writeDetailCache(payload);
+      stopDetailRefresh();
+    }
   }catch(error){
     detailError = ui("unavailable");
   }
@@ -596,7 +637,10 @@ lang = detectLang();
 paint();
 document.getElementById("back").focus();
 Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => { paint(); return loadDetail(); }).catch(() => paint());
-setInterval(() => { if(!document.hidden) loadDetail(); }, 45000);
+detailTimer = setInterval(() => {
+  if(detail && detail.status === "final"){ stopDetailRefresh(); return; }
+  if(!document.hidden) loadDetail();
+}, 45000);
 document.addEventListener("visibilitychange", () => { if(!document.hidden) loadDetail(); });
 </script>
 </body>
