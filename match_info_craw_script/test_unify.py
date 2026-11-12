@@ -3,8 +3,12 @@
 
 from __future__ import annotations
 
+import sys
 import unittest
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "livetv"))
+import crawl as livetv_crawl
 import team_registry
 import unify
 
@@ -59,6 +63,45 @@ class RetainRecentTests(unittest.TestCase):
         self.assertNotIn("ancient", by_id)
         self.assertEqual(by_id["new"]["play_url"], "https://livextv.example/watch/1")
         self.assertFalse(unify.official_only(by_id["new"]))
+
+    def test_dropped_stream_is_finished_and_keeps_watch_links(self):
+        crawled = "2026-11-12T09:00:00Z"
+        sources = [
+            {"provider": "LivexTV", "url": "https://livextv.hybrows.workers.dev/watch/32085"},
+            {"provider": "AppleTV", "url": "https://tv.apple.com/x"},
+        ]
+        previous = [{
+            "source": "livextv",
+            "source_match_id": "32085",
+            "match_start_time": "2026-11-12T06:10:00Z",
+            "status": "live",
+            "play_url": "https://livextv.hybrows.workers.dev/watch/32085",
+            "page_url": "https://livextv.hybrows.workers.dev/watch/32085",
+            "watch_sources": sources,
+        }, {
+            "source": "livextv",
+            "source_match_id": "future",
+            "match_start_time": "2026-11-12T19:45:00Z",
+            "status": "upcoming",
+            "play_url": "https://livextv.hybrows.workers.dev/watch/future",
+            "watch_sources": [{"provider": "LivexTV", "url": "https://livextv.hybrows.workers.dev/watch/future"}],
+        }]
+        merged, restored = unify.retain_recent([], previous, crawled)
+        by_id = {record["source_match_id"]: record for record in merged}
+        self.assertEqual(restored, 2)
+        self.assertEqual(by_id["32085"]["status"], "finished")
+        self.assertEqual(by_id["32085"]["watch_sources"], sources)
+        self.assertEqual(by_id["32085"]["play_url"], "https://livextv.hybrows.workers.dev/watch/32085")
+        self.assertEqual(by_id["future"]["status"], "upcoming")
+        self.assertEqual(by_id["future"]["play_url"], "https://livextv.hybrows.workers.dev/watch/future")
+
+
+class LiveStatusTests(unittest.TestCase):
+    def test_listed_stream_follows_kickoff_not_a_fixed_window(self):
+        kickoff = 1_700_000_000_000
+        self.assertEqual(livetv_crawl.match_status(kickoff, kickoff - 60_000), "upcoming")
+        self.assertEqual(livetv_crawl.match_status(kickoff, kickoff), "live")
+        self.assertEqual(livetv_crawl.match_status(kickoff, kickoff + 6 * 60 * 60 * 1000), "live")
 
 
 class NormalizeTests(unittest.TestCase):

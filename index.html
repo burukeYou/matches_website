@@ -1076,8 +1076,11 @@ function render(){
   list.innerHTML = "";
 
   const rows = M.filter(m=>{
-    if(!watchLinks(m).length || officialOnly(m)) return false;
-    if(filter==="upcoming" && matchState(m, now).finished) return false;
+    if(officialOnly(m)) return false;
+    const state = matchState(m, now);
+    const keptFinished = !watchLinks(m).length && String(m.source || "") === "livextv" && state.finished;
+    if(!watchLinks(m).length && !keptFinished) return false;
+    if(filter==="upcoming" && state.finished) return false;
     if(q){
       const names = [
         ...teamNames(m.home_team, m.home_team_aliases),

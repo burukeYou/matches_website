@@ -28,10 +28,6 @@ SPORT = "football"
 SITE_BASE_URL = "https://livextv.hybrows.workers.dev"
 STREAMS_API_URL = "https://api.ppv.st/api/streams"
 
-# 与原爬虫一致：开球前 95 分钟到开球后 4 小时视为直播。
-FOOTBALL_LIVE_LEAD_MS = 95 * 60 * 1000
-ENDED_AFTER_MS = 4 * 60 * 60 * 1000
-
 TEAM_SPLIT = re.compile(r"\s+(?:vs\.?|v\.?|@)\s+", re.IGNORECASE)
 
 
@@ -82,11 +78,11 @@ def load_feed(proxy: str | None = None) -> dict:
 
 
 def match_status(kickoff_ms: int, now_ms: int) -> str:
-    """页面使用 upcoming、live、finished。原爬虫的 ended 记为 finished。"""
-    delta_ms = kickoff_ms - now_ms
-    if delta_ms <= -ENDED_AFTER_MS:
-        return "finished"
-    if delta_ms <= FOOTBALL_LIVE_LEAD_MS:
+    """接口只返回还在列表里的流。未开球是 upcoming，已开球仍在列表里是 live。
+
+    完场后的流会从接口消失，不在这里用开球后几小时猜 finished。
+    """
+    if kickoff_ms <= now_ms:
         return "live"
     return "upcoming"
 

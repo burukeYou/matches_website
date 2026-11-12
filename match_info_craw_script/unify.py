@@ -5,6 +5,7 @@
 男足和女足同名时，用开球时间和联赛名拆开。精确对不上的，只在这个时间窗里做高阈值相似度。
 发布 upcoming、live，以及开球时间在抓取时刻之前 7 天内的 finished。
 上一份首页赛程里、开球时间仍落在这 7 天内的比赛会留下来。
+LivexTV 这次没再返回、并且已经开球的比赛改为 finished。观看链接保持原样。
 只有 appleTv 这类官方播放源、没有 liveTV 这类第三方播放源的比赛不写入首页赛程。
 Apple 提供队名、联赛、球场、比分和状态。
 """
@@ -470,6 +471,25 @@ def with_saved_streams(fresh: dict, previous: dict) -> dict:
     return record
 
 
+def stream_left_feed(record: dict, crawled_at: str) -> bool:
+    """这次 LivexTV 没有再返回这场，且比赛已经开球或上次状态是直播。"""
+    status = str(record.get("status") or "")
+    if status in {"finished", "postponed", "cancelled"}:
+        return False
+    if status == "live":
+        return True
+    kickoff = parse_kickoff(record.get("match_start_time"))
+    crawled = parse_kickoff(crawled_at)
+    return status == "upcoming" and kickoff is not None and crawled is not None and kickoff <= crawled
+
+
+def close_dropped_stream(record: dict) -> dict:
+    """流已经不在接口里。只把状态改为完场，LivexTV 和 AppleTV 链接都保留。"""
+    closed = dict(record)
+    closed["status"] = "finished"
+    return closed
+
+
 def retain_recent(fresh: list[dict], existing: list, crawled_at: str) -> tuple[list[dict], int]:
     """新赛程覆盖同场比赛。上一份里最近 7 天、这次没再抓到的比赛继续保留。"""
     previous = {match_key(match): match for match in existing if isinstance(match, dict)}
@@ -485,6 +505,8 @@ def retain_recent(fresh: list[dict], existing: list, crawled_at: str) -> tuple[l
     for key, old in previous.items():
         if key in kept or official_only(old) or not within_week(old, crawled_at):
             continue
+        if stream_left_feed(old, crawled_at):
+            old = close_dropped_stream(old)
         merged.append(old)
         restored += 1
     merged.sort(key=lambda item: (item.get("match_start_time") or "", str(item.get("source_match_id") or "")))
