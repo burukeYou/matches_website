@@ -849,10 +849,50 @@ function lookupNames(name, aliases){
   return names;
 }
 
+const CLUB_WORDS = new Set(["fc", "afc", "cf", "sc", "ac", "club", "football", "soccer"]);
+const EXTRA_ALIASES = {
+  "barcelona": ["barcelona", "barca", "barça", "fcb", "巴萨", "巴薩"]
+};
+const nameIndex = new WeakMap();
+
+function clubKey(value){
+  const text = String(value || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ");
+  const parts = text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const kept = parts.filter(part => !CLUB_WORDS.has(part));
+  return (kept.length ? kept : parts).join(" ");
+}
+
+function nameIndexFor(table){
+  const cached = nameIndex.get(table);
+  if(cached) return cached;
+  const groups = new Map();
+  Object.keys(table).forEach(key => {
+    const token = clubKey(key);
+    if(!token) return;
+    if(!groups.has(token)) groups.set(token, []);
+    groups.get(token).push(key);
+  });
+  const index = new Map();
+  groups.forEach((keys, token) => {
+    if(keys.length === 1) index.set(token, table[keys[0]]);
+  });
+  const barcelonaKey = ["fc barcelona", "barcelona"].map(token => (groups.get(token) || [])[0]).find(Boolean);
+  if(barcelonaKey){
+    EXTRA_ALIASES.barcelona.forEach(alias => index.set(clubKey(alias), table[barcelonaKey]));
+  }
+  nameIndex.set(table, index);
+  return index;
+}
+
 function dictionaryEntry(table, names){
   if(!table) return null;
   for(const name of names){
     if(table[name]) return table[name];
+  }
+  const index = nameIndexFor(table);
+  for(const name of names){
+    const found = index.get(clubKey(name));
+    if(found) return found;
   }
   return null;
 }
@@ -884,6 +924,9 @@ function teamNames(name, aliases){
   addEntryNames(names, dictionaryEntry(SEARCH_TEAMS, names));
   const translated = localizedText(dictionaryEntry(TEAM_I18N, names));
   if(translated && !names.includes(translated)) names.push(translated);
+  if(names.some(item => clubKey(item) === "barcelona")){
+    EXTRA_ALIASES.barcelona.forEach(alias => { if(!names.includes(alias)) names.push(alias); });
+  }
   return names;
 }
 

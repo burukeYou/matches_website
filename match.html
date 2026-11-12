@@ -269,12 +269,49 @@ function detectLang(){
 function translatedName(value){
   return typeof value === "string" && value.trim() ? value.trim() : "";
 }
+const CLUB_WORDS = new Set(["fc", "afc", "cf", "sc", "ac", "club", "football", "soccer"]);
+const EXTRA_ALIASES = {
+  "barcelona": ["barcelona", "barca", "barça", "fcb", "巴萨", "巴薩"]
+};
+const nameIndex = new WeakMap();
+function clubKey(value){
+  const text = String(value || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ");
+  const parts = text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const kept = parts.filter(part => !CLUB_WORDS.has(part));
+  return (kept.length ? kept : parts).join(" ");
+}
+function nameIndexFor(table){
+  const cached = nameIndex.get(table);
+  if(cached) return cached;
+  const groups = new Map();
+  Object.keys(table || {}).forEach(key => {
+    const token = clubKey(key);
+    if(!token) return;
+    if(!groups.has(token)) groups.set(token, []);
+    groups.get(token).push(key);
+  });
+  const index = new Map();
+  groups.forEach((keys, token) => {
+    if(keys.length === 1) index.set(token, table[keys[0]]);
+  });
+  const barcelonaKey = ["fc barcelona", "barcelona"].map(token => (groups.get(token) || [])[0]).find(Boolean);
+  if(barcelonaKey){
+    EXTRA_ALIASES.barcelona.forEach(alias => index.set(clubKey(alias), table[barcelonaKey]));
+  }
+  nameIndex.set(table, index);
+  return index;
+}
 function teamLabel(name, aliases){
   const names = [];
   if(name) names.push(String(name));
   (Array.isArray(aliases) ? aliases : []).forEach(alias => { if(alias && !names.includes(String(alias))) names.push(String(alias)); });
   for(const item of names){
     const translated = translatedName(teams[item]);
+    if(translated) return translated;
+  }
+  const index = nameIndexFor(teams);
+  for(const item of names){
+    const translated = translatedName(index.get(clubKey(item)));
     if(translated) return translated;
   }
   return name || "";
