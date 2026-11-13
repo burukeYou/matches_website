@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-13T00:24:57Z",
+  "updated_at": "2026-11-13T07:59:11Z",
   "matches": [
     {
       "source": "apple",
@@ -2114,16 +2114,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1TURrLA7DiiTYLXyWiGNLQ/120x120.png",
       "match_start_time": "2026-11-12T23:00:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-13T07:59:11Z"
     },
     {
       "source": "apple",
@@ -2152,7 +2152,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IWXhWdTk4z0HO8U3cl9UzA/120x120.png",
       "match_start_time": "2026-11-12T23:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -2161,7 +2161,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-13T07:59:11Z"
     },
     {
       "source": "apple",
@@ -2190,7 +2190,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cqC2V3wwaO9ujJANzehXUQ/120x120.png",
       "match_start_time": "2026-11-13T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -2199,7 +2199,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-13T07:59:11Z"
     },
     {
       "source": "apple",
@@ -5578,7 +5578,7 @@
       "home_team_aliases": [
         "LSK"
       ],
-      "home_team_icon": "",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vT0QMWubpXvIcbyHN63Ktg/120x120.png",
       "away_team": "Lokeren",
       "away_team_id": "umc.cst.3dw8zzezjtnwjbwp953kdeijb",
       "away_team_aliases": [
@@ -5595,7 +5595,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-13T07:59:11Z"
     },
     {
       "source": "apple",
@@ -5801,7 +5801,7 @@
       "home_team_aliases": [
         "CB2"
       ],
-      "home_team_icon": "",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l875e_6ZAkuGSpCwEPRb8w/120x120.png",
       "away_team": "Excelsior Virton",
       "away_team_id": "umc.cst.3gjff9a4racy9p5byidvkcoj2",
       "away_team_aliases": [
@@ -5818,7 +5818,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-13T07:59:11Z"
     },
     {
       "source": "apple",
@@ -6108,44 +6108,6 @@
         "WES"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OV6Mb8Z4l1rnk5DrzarEcA/120x120.png",
-      "match_start_time": "2026-11-20T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.305pb4dirrzvefupplt17y0ms",
-      "apple_event_id": "umc.cse.305pb4dirrzvefupplt17y0ms",
-      "title": "ES Troyes AC vs Le Havre FC",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade de l'Aube, Troyes",
-      "home_team": "ES Troyes AC",
-      "home_team_id": "umc.cst.fp0itpn6z6xt21vl2kmmn3b",
-      "home_team_aliases": [
-        "Troyes",
-        "TROY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hxmY7cx2CXoPI4kLzfWsPQ/120x120.png",
-      "away_team": "Le Havre FC",
-      "away_team_id": "umc.cst.57rv897vsruwx415rb41bkyug",
-      "away_team_aliases": [
-        "Le Havre",
-        "HAC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/U4YsCBzyyCNRNIk5Eh71pw/120x120.png",
       "match_start_time": "2026-11-20T19:45:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -7090,44 +7052,6 @@
         "DER"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dv6VwCvYCVyaGJczl0_IRA/120x120.png",
-      "match_start_time": "2026-11-21T12:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6yywm9eqt98nwrggqwrvx1ofv",
-      "apple_event_id": "umc.cse.6yywm9eqt98nwrggqwrvx1ofv",
-      "title": "Manchester City vs Fulham FC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Etihad Stadium, Manchester",
-      "home_team": "Manchester City",
-      "home_team_id": "umc.cst.184a5s97yhb7k4mgkt66wvamo",
-      "home_team_aliases": [
-        "Man City",
-        "MCI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zsudBtQ9EjQWFD9-hv15vA/120x120.png",
-      "away_team": "Fulham FC",
-      "away_team_id": "umc.cst.5enc8iy8cp7ixymi6nz3gz2kp",
-      "away_team_aliases": [
-        "Fulham",
-        "FUL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NGfzVLcXXVN3ITdkwRvQsA/120x120.png",
       "match_start_time": "2026-11-21T12:30:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -8352,44 +8276,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4wd9n3uxi5qqondhh9619t18f",
-      "apple_event_id": "umc.cse.4wd9n3uxi5qqondhh9619t18f",
-      "title": "Tottenham Hotspur vs Ipswich Town",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Tottenham Hotspur Stadium, London",
-      "home_team": "Tottenham Hotspur",
-      "home_team_id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
-      "home_team_aliases": [
-        "Spurs",
-        "TOT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
-      "away_team": "Ipswich Town",
-      "away_team_id": "umc.cst.4i8i3tfixiwolx62q9v620ecu",
-      "away_team_aliases": [
-        "Ipswich",
-        "IPS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OwA2Jjloi_vIRzuHjEgmXw/120x120.png",
-      "match_start_time": "2026-11-21T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.4yy4nlp46s7th2g2g3v3kqekp",
       "apple_event_id": "umc.cse.4yy4nlp46s7th2g2g3v3kqekp",
       "title": "Wolverhampton Wanderers vs Charlton Athletic",
@@ -9253,43 +9139,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4irbs9lsx1jkrh1y0961joddr",
-      "apple_event_id": "umc.cse.4irbs9lsx1jkrh1y0961joddr",
-      "title": "Kocaelispor vs Fenerbahçe SK",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Turka Kocaeli Stadium, Kocaeli",
-      "home_team": "Kocaelispor",
-      "home_team_id": "umc.cst.7b9cwyxih4jk2kozd0flkn6g1",
-      "home_team_aliases": [
-        "KOC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_EtLXJIjvHn1f_QJ9ugpcA/120x120.png",
-      "away_team": "Fenerbahçe SK",
-      "away_team_id": "umc.cst.4zy320ilp6b91r738ejs6u7fk",
-      "away_team_aliases": [
-        "Fenerbahçe",
-        "FB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5cCUF9tLTf4-bTYXiiHv0A/120x120.png",
-      "match_start_time": "2026-11-21T16:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.5u3p6khf6jmvevyz055o935kl",
       "apple_event_id": "umc.cse.5u3p6khf6jmvevyz055o935kl",
       "title": "LASK vs TSV Hartberg",
@@ -9686,44 +9535,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
       "match_start_time": "2026-11-21T17:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3xbzsmkduac2xlty8knfx2n6z",
-      "apple_event_id": "umc.cse.3xbzsmkduac2xlty8knfx2n6z",
-      "title": "Newcastle United vs Arsenal FC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "St. James' Park, Newcastle upon Tyne",
-      "home_team": "Newcastle United",
-      "home_team_id": "umc.cst.432bgmfmkjske4itjswcz2rts",
-      "home_team_aliases": [
-        "Newcastle",
-        "NEW"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SfMqTuw9mW1BSpxkeoLYhQ/120x120.png",
-      "away_team": "Arsenal FC",
-      "away_team_id": "umc.cst.5gx97l2c8jun1ibioji2x3i0y",
-      "away_team_aliases": [
-        "Arsenal",
-        "ARS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
-      "match_start_time": "2026-11-21T17:30:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
@@ -10304,44 +10115,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2wr4dadpk4nswn8qwlk2pgrct",
-      "apple_event_id": "umc.cse.2wr4dadpk4nswn8qwlk2pgrct",
-      "title": "RC Strasbourg vs Stade Brestois 29",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade de la Meinau, Strasbourg",
-      "home_team": "RC Strasbourg",
-      "home_team_id": "umc.cst.zz6efvc1xipyickxs3r992n7",
-      "home_team_aliases": [
-        "Strasbourg",
-        "RCS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1FVluRObS0orhPOvpQ6QBg/120x120.png",
-      "away_team": "Stade Brestois 29",
-      "away_team_id": "umc.cst.6ppz7dda9mtieq2afbczqnczp",
-      "away_team_aliases": [
-        "Brest",
-        "SB29"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OiXZzRr7yRZJiVZLPggsBg/120x120.png",
-      "match_start_time": "2026-11-21T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.3g28whhvlita3zlzsnp19vwdj",
       "apple_event_id": "umc.cse.3g28whhvlita3zlzsnp19vwdj",
       "title": "SV Zulte Waregem vs Royal Antwerp FC",
@@ -10366,44 +10139,6 @@
         "ANT"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DX7HAh2Vacfg8VwzHv6iTA/120x120.png",
-      "match_start_time": "2026-11-21T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7ko7j72joyvyr6f0bko2bltst",
-      "apple_event_id": "umc.cse.7ko7j72joyvyr6f0bko2bltst",
-      "title": "RC Lens vs Toulouse FC",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Bollaert-Delelis, Lens",
-      "home_team": "RC Lens",
-      "home_team_id": "umc.cst.471a1pw2xtb9ylg957k6n6ard",
-      "home_team_aliases": [
-        "Lens",
-        "LENS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dBqAEZWagtiU52cwFv_5wQ/120x120.png",
-      "away_team": "Toulouse FC",
-      "away_team_id": "umc.cst.1dju6apt0tnb8jh8kiku0dbo7",
-      "away_team_aliases": [
-        "Toulouse",
-        "TOU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZP1WuQrozATHqzYmbQRGqQ/120x120.png",
       "match_start_time": "2026-11-21T19:45:00Z",
       "status": "upcoming",
       "home_score": null,
