@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-14T03:17:09Z",
+  "updated_at": "2026-11-14T10:32:28Z",
   "matches": [
     {
       "source": "apple",
@@ -3062,6 +3062,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.29kfota8egtm8impl06vo3out",
+      "apple_event_id": "umc.cse.29kfota8egtm8impl06vo3out",
+      "title": "Internacional de Bogotá vs Independiente Santa Fe",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Metropolitano de Techo, Bogotá",
+      "home_team": "Internacional de Bogotá",
+      "home_team_id": "umc.cst.5uluqm07by10r65a5r4daeyc6",
+      "home_team_aliases": [
+        "Inter Bogotá",
+        "IDB"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5Jzmpal405XSec_UmXFVSg/120x120.png",
+      "away_team": "Independiente Santa Fe",
+      "away_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
+      "away_team_aliases": [
+        "Santa Fe",
+        "SFE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
+      "match_start_time": "2026-11-14T01:30:00Z",
+      "status": "finished",
+      "home_score": 0,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.qce2067afek0gknp2bb9ppli",
       "apple_event_id": "umc.cse.qce2067afek0gknp2bb9ppli",
       "title": "RCD Espanyol vs CD Tenerife",
@@ -3097,6 +3135,51 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-09T02:28:21Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.448dm9t2nq63y7tycxh7xesn9",
+      "apple_event_id": "umc.cse.448dm9t2nq63y7tycxh7xesn9",
+      "title": "Kosovo vs Israel",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadiumi Fadil Vokrri, Pristina",
+      "home_team": "Kosovo",
+      "home_team_id": "umc.cst.4sdsw2m51cvrbizj0pss5wg3r",
+      "home_team_aliases": [
+        "KOS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GDwIE4tyQgKpOLUb-C5V0w/120x120.png",
+      "away_team": "Israel",
+      "away_team_id": "umc.cst.2crrp8ig4zvsx3y24zh7hgssu",
+      "away_team_aliases": [
+        "ISR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zahEtqYoNK_lHCnDqPGjMA/120x120.png",
+      "match_start_time": "2026-11-14T14:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32204",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32204",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/74c0225869c96b98022613c52978c835-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32204"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/kosovo-vs-israel/umc.cse.448dm9t2nq63y7tycxh7xesn9"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
@@ -3514,12 +3597,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-09T02:28:21Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32217",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32217",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/916e5251721d26e12ce75c29f3bd8001-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32217"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
@@ -3596,6 +3684,43 @@
       "crawled_at": "2026-11-09T02:28:21Z"
     },
     {
+      "source": "livextv",
+      "source_match_id": "32212",
+      "apple_event_id": null,
+      "title": "Uganda vs Botswana",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Uganda",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/ug.png",
+      "away_team": "Botswana",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/bw.png",
+      "match_start_time": "2026-11-14T16:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32212",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32212",
+      "source_names": "HD | beIN SPORTS 3",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/7b22156557092f1881beb5f409c55090-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32212"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
       "source": "apple",
       "source_match_id": "umc.cse.4lge79du842e0qkq9cee0yacs",
       "apple_event_id": "umc.cse.4lge79du842e0qkq9cee0yacs",
@@ -3632,6 +3757,170 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-09T02:28:21Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4x74znp85b9jefr8q51zertdd",
+      "apple_event_id": "umc.cse.4x74znp85b9jefr8q51zertdd",
+      "title": "Norway vs Wales",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Ullevaal Stadion, Oslo",
+      "home_team": "Norway",
+      "home_team_id": "umc.cst.5bw4wlkzlem5ijtiehyq7tjkv",
+      "home_team_aliases": [
+        "NOR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BqsZmp-umPfZ45lL0c9qMw/120x120.png",
+      "away_team": "Wales",
+      "away_team_id": "umc.cst.1y8k58ep1dapf9w2j3389kyz4",
+      "away_team_aliases": [
+        "WAL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_8bvHaXcLAzsTM1YXaEP2Q/120x120.png",
+      "match_start_time": "2026-11-14T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32206",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32206",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/07a334681f728044ed3055aa38b9dae3-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32206"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/norway-vs-wales/umc.cse.4x74znp85b9jefr8q51zertdd"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.70z4jru9oqog4kfuh59sc3its",
+      "apple_event_id": "umc.cse.70z4jru9oqog4kfuh59sc3its",
+      "title": "Georgia vs Hungary",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Boris Paichadze Dinamo Arena, Tbilisi",
+      "home_team": "Georgia",
+      "home_team_id": "umc.cst.6rjtzjulg10x8udbs7wm1a2e8",
+      "home_team_aliases": [
+        "GEO"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nfZsG9bS7QevuojVDwPSkA/120x120.png",
+      "away_team": "Hungary",
+      "away_team_id": "umc.cst.3igd84ksujdhjydpb6e30mfi9",
+      "away_team_aliases": [
+        "HUN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YXxefB6XDDNP5nXh957myQ/120x120.png",
+      "match_start_time": "2026-11-14T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32205",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32205",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/79324e14b078a394d59e27dc80c6a574-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32205"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/georgia-vs-hungary/umc.cse.70z4jru9oqog4kfuh59sc3its"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "32213",
+      "apple_event_id": null,
+      "title": "Algeria vs Togo",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Algeria",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/dz.png",
+      "away_team": "Togo",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/tg.png",
+      "match_start_time": "2026-11-14T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32213",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32213",
+      "source_names": "HD | beIN SPORTS 3",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/f1db1a30a96a2ac945d6f0bb898bd2e7-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32213"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "32214",
+      "apple_event_id": null,
+      "title": "Angola vs South Sudan",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Angola",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/ao.png",
+      "away_team": "South Sudan",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/ss.png",
+      "match_start_time": "2026-11-14T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32214",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32214",
+      "source_names": "HD | beIN SPORTS 4",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/af77c541084e89ab431b30be12933572-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32214"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
@@ -4155,6 +4444,232 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.2asivyek5710q61nv6y83zp5u",
+      "apple_event_id": "umc.cse.2asivyek5710q61nv6y83zp5u",
+      "title": "Austria vs Republic of Ireland",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Raiffeisen Arena, Linz",
+      "home_team": "Austria",
+      "home_team_id": "umc.cst.57xpyedivfkt5g1sdzhg2j9bv",
+      "home_team_aliases": [
+        "AUT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hnL80ccLMi7lxfeBAje7aA/120x120.png",
+      "away_team": "Republic of Ireland",
+      "away_team_id": "umc.cst.6w9df7vx8dsmvz9ike5lu8z2w",
+      "away_team_aliases": [
+        "IRL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sTdS-_HapEC0p61_VoM8bw/120x120.png",
+      "match_start_time": "2026-11-14T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32207",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32207",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/c694b087c1f462e3bed7c274a61490d6-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32207"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/austria-vs-republic-of-ireland/umc.cse.2asivyek5710q61nv6y83zp5u"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.37qshbt6o73ho95dbmdiu3i7l",
+      "apple_event_id": "umc.cse.37qshbt6o73ho95dbmdiu3i7l",
+      "title": "Romania vs Poland",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "National Arena, Bucharest",
+      "home_team": "Romania",
+      "home_team_id": "umc.cst.35oc9d5ag6jzba1nk2j7kfnm4",
+      "home_team_aliases": [
+        "ROU"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9Sfijj0bNeNq_G18orZigQ/120x120.png",
+      "away_team": "Poland",
+      "away_team_id": "umc.cst.342ijl1dxieor25vfaslw9gs1",
+      "away_team_aliases": [
+        "POL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7qf83NBIdiv_Wp2buLajYg/120x120.png",
+      "match_start_time": "2026-11-14T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32210",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32210",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/4751b82fa0e48517c63a9d1aa6168d93-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32210"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/romania-vs-poland/umc.cse.37qshbt6o73ho95dbmdiu3i7l"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4o1cdj46f3brrujbfn7crtqg5",
+      "apple_event_id": "umc.cse.4o1cdj46f3brrujbfn7crtqg5",
+      "title": "Northern Ireland vs Ukraine",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Clearer Twist National Stadium at Windsor Park, Belfast",
+      "home_team": "Northern Ireland",
+      "home_team_id": "umc.cst.2b16x5cl2q90b9fk1b358pvsy",
+      "home_team_aliases": [
+        "NIR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jDqBq_ysjluYTPRUZwbiOA/120x120.png",
+      "away_team": "Ukraine",
+      "away_team_id": "umc.cst.4k5y030nyixerhnok709zsu5e",
+      "away_team_aliases": [
+        "UKR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bbZYJFsejz0KNIvlWqpjnA/120x120.png",
+      "match_start_time": "2026-11-14T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32208",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32208",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/018e9e2c26d998017ecb74e6c18f00d4-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32208"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/northern-ireland-vs-ukraine/umc.cse.4o1cdj46f3brrujbfn7crtqg5"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4oqom1sw6jb9ihz82jyctmz0n",
+      "apple_event_id": "umc.cse.4oqom1sw6jb9ihz82jyctmz0n",
+      "title": "Sweden vs Bosnia and Herzegovina",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Strawberry Arena, Solna",
+      "home_team": "Sweden",
+      "home_team_id": "umc.cst.3ktpwvy9p87w4e616lbvdnp60",
+      "home_team_aliases": [
+        "SWE"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hGimlXUbl-BQHa9O3CSqaQ/120x120.png",
+      "away_team": "Bosnia and Herzegovina",
+      "away_team_id": "umc.cst.foiqai8bi37nmk6rihhza625",
+      "away_team_aliases": [
+        "Bosnia-Herzegovina",
+        "BIH"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bZ8Y7Y3MK1L-T1mkpomPQQ/120x120.png",
+      "match_start_time": "2026-11-14T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32211",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32211",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/eaeac30e84385f5d590e5ad247dad9d1-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32211"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/sweden-vs-bosnia-and-herzegovina/umc.cse.4oqom1sw6jb9ihz82jyctmz0n"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6xqkt57pniowlh3u44eelx9e3",
+      "apple_event_id": "umc.cse.6xqkt57pniowlh3u44eelx9e3",
+      "title": "Portugal vs Denmark",
+      "sport": "football",
+      "competition": "UEFA Nations League",
+      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Braga Municipal, Braga",
+      "home_team": "Portugal",
+      "home_team_id": "umc.cst.6bogxiv5wuj1v4wjjqi56whpr",
+      "home_team_aliases": [
+        "POR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Kivm5Pj6iQh0Rl3B6IiyNg/120x120.png",
+      "away_team": "Denmark",
+      "away_team_id": "umc.cst.49p3psway98iscsbd2cp6dhtu",
+      "away_team_aliases": [
+        "DEN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/k-5XqHHMs2C4HIrFAk6Xnw/120x120.png",
+      "match_start_time": "2026-11-14T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32209",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32209",
+      "source_names": "HD | DAZN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/e652a3f6b3622eb4eb143f098f3315f8-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32209"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/portugal-vs-denmark/umc.cse.6xqkt57pniowlh3u44eelx9e3"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.1e8iem3yu1cocgjcn2h9iuwt",
       "apple_event_id": "umc.cse.1e8iem3yu1cocgjcn2h9iuwt",
       "title": "Deportivo Cali vs Deportes Tolima",
@@ -4341,6 +4856,43 @@
       "crawled_at": "2026-11-11T02:01:53Z"
     },
     {
+      "source": "livextv",
+      "source_match_id": "32215",
+      "apple_event_id": null,
+      "title": "Haiti vs United States",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Haiti",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/ht.png",
+      "away_team": "United States",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/us.png",
+      "match_start_time": "2026-11-14T21:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32215",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32215",
+      "source_names": "HD | TBS",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/6997fb4449b4f022c2a12ce044221461-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32215"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
+    },
+    {
       "source": "apple",
       "source_match_id": "umc.cse.3qr7f03lq5nadjgidr3zhe8yp",
       "apple_event_id": "umc.cse.3qr7f03lq5nadjgidr3zhe8yp",
@@ -4411,7 +4963,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32015",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32015",
-      "source_names": "HD | Liga MX",
+      "source_names": "HD | ViX Premium Deportes 3",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a351016af671c9b82c33072f7768dee9-thumbnail.jpg",
       "watch_sources": [
         {
@@ -4423,7 +4975,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-queretaro-vs-cf-monterrey/umc.cse.nf96ch61rrj1clqg389iogwk"
         }
       ],
-      "crawled_at": "2026-11-11T02:01:53Z"
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
@@ -4462,6 +5014,43 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-09T02:28:21Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "32216",
+      "apple_event_id": null,
+      "title": "Jamaica vs Mexico",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Jamaica",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/jm.png",
+      "away_team": "Mexico",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/mx.png",
+      "match_start_time": "2026-11-15T01:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/32216",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/32216",
+      "source_names": "HD | TUDN",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/4ee82a4bea518c56a0c883ed5ed59cef-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/32216"
+        }
+      ],
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
@@ -5807,44 +6396,6 @@
         "FCH"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Nqw6cey71nTBOs0vTeUq7g/120x120.png",
-      "match_start_time": "2026-11-20T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4ya0o8f3agvmc76nlc2ecpa9m",
-      "apple_event_id": "umc.cse.4ya0o8f3agvmc76nlc2ecpa9m",
-      "title": "Al Ahli Saudi FC vs Al Nassr FC",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Alinma Stadium at KASC, Jeddah",
-      "home_team": "Al Ahli Saudi FC",
-      "home_team_id": "umc.cst.1u4mqmb5w3823tsbcqywd54rk",
-      "home_team_aliases": [
-        "Al Ahli",
-        "AHL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HRIeLLPAojpHZtQc__1IIA/120x120.png",
-      "away_team": "Al Nassr FC",
-      "away_team_id": "umc.cst.3usfi3pvx8lpf1k5ntug4xqms",
-      "away_team_aliases": [
-        "Al Nassr",
-        "NAS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Akx78wLAGFRiGd9W_wkTIA/120x120.png",
       "match_start_time": "2026-11-20T17:30:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -9816,7 +10367,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "VISANA STADION, Thun",
+      "venue": "Stadion Wankdorf, Bern",
       "home_team": "BSC Young Boys",
       "home_team_id": "umc.cst.7hyfazlth28a79r0orc04qwik",
       "home_team_aliases": [
@@ -9841,7 +10392,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-14T10:32:28Z"
     },
     {
       "source": "apple",
