@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-15T13:54:40Z",
+  "updated_at": "2026-11-15T17:12:31Z",
   "matches": [
     {
       "source": "apple",
@@ -5819,6 +5819,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4cff0ztmcj2c57c6cjnl66j18",
+      "apple_event_id": "umc.cse.4cff0ztmcj2c57c6cjnl66j18",
+      "title": "CD Tenerife vs AD Ceuta FC",
+      "sport": "football",
+      "competition": "Segunda División",
+      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Heliodoro Rodríguez López, Santa Cruz de Tenerife",
+      "home_team": "CD Tenerife",
+      "home_team_id": "umc.cst.35un93y1jqi3pnun42fz7vaol",
+      "home_team_aliases": [
+        "Tenerife",
+        "TEN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xF6BRMjg_nFtFk1Oi67wmA/120x120.png",
+      "away_team": "AD Ceuta FC",
+      "away_team_id": "umc.cst.6tdk38l949da3usqlmp2642l8",
+      "away_team_aliases": [
+        "Ceuta",
+        "ADC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/asz4Ha5i7O97T3Tjg1g9Yw/120x120.png",
+      "match_start_time": "2026-11-15T13:00:00Z",
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-15T17:12:31Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.3yvdvnesd9s06r0cybus58ywy",
       "apple_event_id": "umc.cse.3yvdvnesd9s06r0cybus58ywy",
       "title": "MVV vs SBV Vitesse",
@@ -5841,16 +5879,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WTERFeGGWGr0k4Un1U8UcQ/120x120.png",
       "match_start_time": "2026-11-15T13:30:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-15T13:54:40Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -5877,14 +5915,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hpmXog0KsEBMPqpJ-EEebg/120x120.png",
       "match_start_time": "2026-11-15T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32244",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32244",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f8a5249a7668c97766cb9e952ce9b27b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5895,7 +5933,7 @@
           "url": "https://tv.apple.com/us/sporting-event/latvia-vs-armenia/umc.cse.1x0poa4xdophwm8eu4u06we89"
         }
       ],
-      "crawled_at": "2026-11-15T13:54:40Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -5922,14 +5960,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/swF_y7lS7_9D3zAmvZuOAw/120x120.png",
       "match_start_time": "2026-11-15T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 4,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32243",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32243",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/558f9661258cf10b307d13df0aba28e6-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5940,7 +5978,82 @@
           "url": "https://tv.apple.com/us/sporting-event/cyprus-vs-montenegro/umc.cse.3iz13l02vnum29otbufoaltfw"
         }
       ],
-      "crawled_at": "2026-11-15T13:54:40Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4pav5ujwkhg2z789nxet1dbch",
+      "apple_event_id": "umc.cse.4pav5ujwkhg2z789nxet1dbch",
+      "title": "West Ham United vs Charlton Athletic",
+      "sport": "football",
+      "competition": "English Women's Super League",
+      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Victoria Road Stadium, Dagenham",
+      "home_team": "West Ham United",
+      "home_team_id": "umc.cst.5cnrw0f2ixhfzp84xby8q89m4",
+      "home_team_aliases": [
+        "West Ham",
+        "WHU"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dmL2pcmZ6Fn5yIAhKj2CkQ/120x120.png",
+      "away_team": "Charlton Athletic",
+      "away_team_id": "umc.cst.4bjk7kugi1vfs60jvaw4vk0bu",
+      "away_team_aliases": [
+        "Charlton",
+        "CHA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eH-wLmeQJO_jP51jhggcBA/120x120.png",
+      "match_start_time": "2026-11-15T14:00:00Z",
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-15T17:12:31Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6wl44sn4vbze50q56b7d5i954",
+      "apple_event_id": "umc.cse.6wl44sn4vbze50q56b7d5i954",
+      "title": "Aston Villa vs Birmingham City",
+      "sport": "football",
+      "competition": "English Women's Super League",
+      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Villa Park, Birmingham",
+      "home_team": "Aston Villa",
+      "home_team_id": "umc.cst.4al1si3k7vaa8upiin45tnu1d",
+      "home_team_aliases": [
+        "AST"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
+      "away_team": "Birmingham City",
+      "away_team_id": "umc.cst.67dbslfzgvfzbvesoj5f5btr3",
+      "away_team_aliases": [
+        "Birmingham",
+        "BIR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9UU53NB2SfkOHG_dXQ3rcg/120x120.png",
+      "match_start_time": "2026-11-15T14:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -5969,16 +6082,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BpW7bXUf5CIz5YUPYraPuA/120x120.png",
       "match_start_time": "2026-11-15T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-09T02:28:21Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -6007,16 +6120,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rxo-ASbxD-P4wwHk9RbsSQ/120x120.png",
       "match_start_time": "2026-11-15T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-09T02:28:21Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -6043,9 +6156,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RJItgBTxihf_dU55KudO3w/120x120.png",
       "match_start_time": "2026-11-15T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32245",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32245",
@@ -6061,7 +6174,7 @@
           "url": "https://tv.apple.com/us/sporting-event/belarus-vs-albania/umc.cse.2g1eetvuzdj7e1a5skjr3hsup"
         }
       ],
-      "crawled_at": "2026-11-15T13:54:40Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
@@ -6088,9 +6201,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkyR81RVGN65_LyKbn1UKw/120x120.png",
       "match_start_time": "2026-11-15T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32246",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32246",
@@ -6106,7 +6219,7 @@
           "url": "https://tv.apple.com/us/sporting-event/finland-vs-san-marino/umc.cse.2tvjsdrzajoli135ijxgq312v"
         }
       ],
-      "crawled_at": "2026-11-15T13:54:40Z"
+      "crawled_at": "2026-11-15T17:12:31Z"
     },
     {
       "source": "apple",
