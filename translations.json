@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-14T03:17:15Z",
+  "updated_at": "2026-11-15T01:57:51Z",
   "teams": {
     "1. CfR Pforzheim": {
       "en": "1. CfR Pforzheim",
@@ -42449,6 +42449,56 @@
     },
     "Liege": {
       "en": "Liege"
+    },
+    "El Gouna FC": {
+      "en": "El Gouna FC",
+      "zh-Hans": "艾尔古纳足球俱乐部",
+      "zh-Hant": "艾高娜足球俱樂部",
+      "ru": "ФК «Эль-Гуна»",
+      "ja": "エル・グーナFC",
+      "ko": "엘 구나 FC"
+    },
+    "Zamalek SC": {
+      "en": "Zamalek SC",
+      "zh-Hans": "扎马雷克足球俱乐部",
+      "zh-Hant": "薩馬雷克體育俱樂部",
+      "ru": "СК «Замалек»",
+      "ja": "ザマレクSC",
+      "ko": "자말렉 SC"
+    },
+    "Wadi Degla FC": {
+      "en": "Wadi Degla FC",
+      "zh-Hans": "瓦迪德格拉足球俱乐部",
+      "zh-Hant": "瓦迪德格拉足球俱樂部",
+      "ru": "ФК «Вади Дегла»",
+      "ja": "ワディ・デグラFC",
+      "ko": "와디 데글라 FC"
+    },
+    "Al Ittihad Alexandria SC": {
+      "en": "Al Ittihad Alexandria SC",
+      "zh-Hans": "亚历山大联足球俱乐部",
+      "zh-Hant": "亞歷山大伊蒂哈德體育俱樂部",
+      "it": "Al-Ittihad Alessandria SC",
+      "ru": "ФК «Аль-Иттихад» Александрия",
+      "ja": "アル・イテハド・アレクサンドリアSC",
+      "ko": "알 이티하드 알렉산드리아 SC"
+    },
+    "Al Ahly SC": {
+      "en": "Al Ahly SC",
+      "zh-Hans": "开罗国民足球俱乐部",
+      "zh-Hant": "阿赫利體育俱樂部",
+      "it": "Al-Ahly SC",
+      "ru": "ФК «Аль-Ахли»",
+      "ja": "アル・アハリSC",
+      "ko": "알 아흘리 SC"
+    },
+    "Pyramids FC": {
+      "en": "Pyramids FC",
+      "zh-Hans": "金字塔足球俱乐部",
+      "zh-Hant": "金字塔足球俱樂部",
+      "ru": "ФК «Пирамидз»",
+      "ja": "ピラミッドFC",
+      "ko": "피라미드 FC"
     }
   },
   "competitions": {
@@ -43027,6 +43077,18 @@
       "ru": "Лига наций УЕФА",
       "ja": "UEFAネーションズリーグ",
       "ko": "UEFA 네이션스 리그"
+    },
+    "Egyptian Premier League": {
+      "en": "Egyptian Premier League",
+      "zh-Hans": "埃及足球超级联赛",
+      "zh-Hant": "埃及超級足球聯賽",
+      "es": "Liga Premier de Egipto",
+      "fr": "Championnat d’Égypte",
+      "it": "Premier League egiziana",
+      "pt": "Premier League do Egito",
+      "ru": "Египетская премьер-лига",
+      "ja": "エジプトプレミアリーグ",
+      "ko": "이집트 프리미어리그"
     }
   }
 }
