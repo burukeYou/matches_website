@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T13:19:01Z",
+  "updated_at": "2026-11-16T17:41:57Z",
   "matches": [
     {
       "source": "apple",
@@ -6573,7 +6573,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/cm.png",
       "match_start_time": "2026-11-16T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6610,7 +6610,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/sn.png",
       "match_start_time": "2026-11-16T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6647,7 +6647,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/gq.png",
       "match_start_time": "2026-11-16T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6684,7 +6684,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/gh.png",
       "match_start_time": "2026-11-16T15:00:00Z",
-      "status": "upcoming",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6725,14 +6725,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Bg5A4hOSlAy3pdymsli5kw/120x120.png",
       "match_start_time": "2026-11-16T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32409",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32409",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/fad58e5c89d4169e5b9f5d810dd81d44-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6743,7 +6743,7 @@
           "url": "https://tv.apple.com/us/sporting-event/kazakhstan-vs-slovakia/umc.cse.28j17r4847lsh0z3vzufbhxeu"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "apple",
@@ -6770,14 +6770,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3EQL_tSQnBbmAVNV950BvA/120x120.png",
       "match_start_time": "2026-11-16T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32408",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32408",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e912375e5e67af411c8810f797762541-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6788,7 +6788,7 @@
           "url": "https://tv.apple.com/us/sporting-event/faroe-islands-vs-moldova/umc.cse.5cffjar3sbmz58b7hhryvk2s8"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "livextv",
@@ -6811,7 +6811,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/bj.png",
       "match_start_time": "2026-11-16T16:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6825,7 +6825,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32422"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "livextv",
@@ -6848,7 +6848,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/gn.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6862,7 +6862,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32423"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "apple",
@@ -6889,9 +6889,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nQc6NYpeElihmkeUlh-O7A/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32411",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32411",
@@ -6907,7 +6907,7 @@
           "url": "https://tv.apple.com/us/sporting-event/iceland-vs-luxembourg/umc.cse.4c2a0phk9im7qgbsix9xd8pj5"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "apple",
@@ -6934,9 +6934,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzEM_O4F9sbEJpU-ceFIsg/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32412",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32412",
@@ -6952,7 +6952,7 @@
           "url": "https://tv.apple.com/us/sporting-event/lithuania-vs-liechtenstein/umc.cse.5cl8tsasgbumtlhbo39shs4f1"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "apple",
@@ -6979,9 +6979,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KO3YqLglwXFzxWMTGO7m3w/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32410",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32410",
@@ -6997,7 +6997,7 @@
           "url": "https://tv.apple.com/us/sporting-event/estonia-vs-bulgaria/umc.cse.os0ovhfwb069ryjvs61e3zec"
         }
       ],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-16T17:41:57Z"
     },
     {
       "source": "apple",
