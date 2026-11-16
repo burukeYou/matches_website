@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T20:42:01Z",
+  "updated_at": "2026-11-16T21:42:01Z",
   "matches": [
     {
       "source": "apple",
@@ -6736,6 +6736,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5c1pqoqst3h8eosz4u607iluh",
+      "apple_event_id": "umc.cse.5c1pqoqst3h8eosz4u607iluh",
+      "title": "Albacete Balompié vs Celta de Vigo Fortuna",
+      "sport": "football",
+      "competition": "Segunda División",
+      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Carlos Belmonte, Albacete",
+      "home_team": "Albacete Balompié",
+      "home_team_id": "umc.cst.731298f6sqtrx4n4wgvfc3pzb",
+      "home_team_aliases": [
+        "Albacete",
+        "ALB"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LB8xfEzadmbGBZgC37RFMA/120x120.png",
+      "away_team": "Celta de Vigo Fortuna",
+      "away_team_id": "umc.cst.723uug9ie7jot6t9y53f2vprc",
+      "away_team_aliases": [
+        "Celta Fortuna",
+        "CVF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ETKJAA-IY7Hppdue1J7whQ/120x120.png",
+      "match_start_time": "2026-11-16T19:30:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.31wzeqox1nkvy9xai0fjns1so",
       "apple_event_id": "umc.cse.31wzeqox1nkvy9xai0fjns1so",
       "title": "Switzerland vs Scotland",
@@ -6759,8 +6797,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/r5JXEIdeDTveZkk1nW2Sew/120x120.png",
       "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32416",
@@ -6777,7 +6815,7 @@
           "url": "https://tv.apple.com/us/sporting-event/switzerland-vs-scotland/umc.cse.31wzeqox1nkvy9xai0fjns1so"
         }
       ],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -6804,8 +6842,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Kx1U865G7GEdlvY8qOQiTA/120x120.png",
       "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32414",
@@ -6822,7 +6860,7 @@
           "url": "https://tv.apple.com/us/sporting-event/greece-vs-serbia/umc.cse.3m2sz2b5yyl15xixg5xpy1u1u"
         }
       ],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -6849,8 +6887,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Wjh5zAiTgAQwBUj47g6y1Q/120x120.png",
       "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 5,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32417",
@@ -6867,7 +6905,7 @@
           "url": "https://tv.apple.com/us/sporting-event/germany-vs-netherlands/umc.cse.57lv9w41sds9byd1zfgztvv1k"
         }
       ],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -6894,8 +6932,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vQKur4h4uXTjlnJSUNhgoA/120x120.png",
       "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32413",
@@ -6912,7 +6950,7 @@
           "url": "https://tv.apple.com/us/sporting-event/gibraltar-vs-malta/umc.cse.60uh8fb1u0uzisv3ggpzsk4ok"
         }
       ],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -6939,9 +6977,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_EvQRZGuvVVCSOb4G1z7ag/120x120.png",
       "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32415",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32415",
@@ -6957,7 +6995,7 @@
           "url": "https://tv.apple.com/us/sporting-event/north-macedonia-vs-slovenia/umc.cse.64p21i354ri2zrrz9cy71f7f4"
         }
       ],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -6986,15 +7024,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Ain2iE1Kfvfi4rn3MVxNtg/120x120.png",
       "match_start_time": "2026-11-16T20:15:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T20:31:30Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -7023,7 +7061,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1BD0_P33PZs3ZpQ7EsyZXw/120x120.png",
       "match_start_time": "2026-11-16T20:15:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -7031,7 +7069,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T20:42:01Z"
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -8967,6 +9005,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.55h1sbzeegv7neb5w72ot1ggp",
+      "apple_event_id": "umc.cse.55h1sbzeegv7neb5w72ot1ggp",
+      "title": "Independiente Medellín vs Independiente Santa Fe",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Atanasio Girardot, Medellín",
+      "home_team": "Independiente Medellín",
+      "home_team_id": "umc.cst.4edqum8fgtx452236ufiaxbjc",
+      "home_team_aliases": [
+        "DIM"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
+      "away_team": "Independiente Santa Fe",
+      "away_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
+      "away_team_aliases": [
+        "Santa Fe",
+        "SFE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
+      "match_start_time": "2026-11-20T21:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.3kncy5v8mh2ofg0au44oowdr3",
       "apple_event_id": "umc.cse.3kncy5v8mh2ofg0au44oowdr3",
       "title": "CD Palestino vs Unión La Calera",
@@ -9002,6 +9077,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-12T06:47:45Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2s9dmc1tdlzay5x0bxc2cta65",
+      "apple_event_id": "umc.cse.2s9dmc1tdlzay5x0bxc2cta65",
+      "title": "Atlético Bucaramanga vs América de Cali",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Américo Montanini, Bucaramanga",
+      "home_team": "Atlético Bucaramanga",
+      "home_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "home_team_aliases": [
+        "Bucaramanga",
+        "BUC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "away_team": "América de Cali",
+      "away_team_id": "umc.cst.5w5ua6ev4hsyq819nawadjb30",
+      "away_team_aliases": [
+        "América",
+        "AME"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZKkiAVrqHyNnMDVQWBnemg/120x120.png",
+      "match_start_time": "2026-11-20T23:35:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -9045,6 +9158,43 @@
         }
       ],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3pqy82pew9cbmbt8nzod0wna3",
+      "apple_event_id": "umc.cse.3pqy82pew9cbmbt8nzod0wna3",
+      "title": "Deportivo Cali vs Millonarios FC",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Deportivo Cali, Palmira",
+      "home_team": "Deportivo Cali",
+      "home_team_id": "umc.cst.44dg365i5jmpvkjkcwbomplbp",
+      "home_team_aliases": [
+        "CAL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
+      "away_team": "Millonarios FC",
+      "away_team_id": "umc.cst.3w0ij9a50jz5djrs8cka0is54",
+      "away_team_aliases": [
+        "Millonarios",
+        "MIL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
+      "match_start_time": "2026-11-21T01:40:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
     },
     {
       "source": "apple",
@@ -14831,6 +14981,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.2g7qel74zvoi02l5dwggolgcs",
+      "apple_event_id": "umc.cse.2g7qel74zvoi02l5dwggolgcs",
+      "title": "Once Caldas DAF vs Atlético Nacional",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Palogrande, Manizales",
+      "home_team": "Once Caldas DAF",
+      "home_team_id": "umc.cst.2t1bc8kxe4clw4897duy7remy",
+      "home_team_aliases": [
+        "Once Caldas",
+        "ONC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LIP1Sjm2xgZPtpyXTXKWcw/120x120.png",
+      "away_team": "Atlético Nacional",
+      "away_team_id": "umc.cst.4g87uwappdvnbk7kxt4pgiavd",
+      "away_team_aliases": [
+        "Atl. Nacional",
+        "NAC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
+      "match_start_time": "2026-11-22T01:15:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.cq9orsgijlvhc5dyf4awsfvb",
       "apple_event_id": "umc.cse.cq9orsgijlvhc5dyf4awsfvb",
       "title": "Club Tigres vs Club América",
@@ -20352,6 +20540,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.imu0gcuthvevd4w3uwkwm57s",
+      "apple_event_id": "umc.cse.imu0gcuthvevd4w3uwkwm57s",
+      "title": "Millonarios FC vs Atlético Bucaramanga",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
+      "home_team": "Millonarios FC",
+      "home_team_id": "umc.cst.3w0ij9a50jz5djrs8cka0is54",
+      "home_team_aliases": [
+        "Millonarios",
+        "MIL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
+      "away_team": "Atlético Bucaramanga",
+      "away_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "away_team_aliases": [
+        "Bucaramanga",
+        "BUC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "match_start_time": "2026-11-24T23:20:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-16T21:42:01Z"
     }
   ]
 }
