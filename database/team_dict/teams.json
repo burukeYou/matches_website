@@ -389,29 +389,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.13o6mxlrxcg9taye5yt13swj0",
-      "apple_team_ids": [
-        "umc.cst.13o6mxlrxcg9taye5yt13swj0"
-      ],
-      "gender": "men",
-      "competitions": [
-        "UEFA Nations League"
-      ],
-      "names": {
-        "en": "Andorra",
-        "fr": "Andorre",
-        "ja": "アンドラ",
-        "ko": "안도라",
-        "ru": "Андорра",
-        "zh-Hans": "安道尔",
-        "zh-Hant": "安道爾"
-      },
-      "aliases": [
-        "AND"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.142zul4axuit059r56p3md396",
       "apple_team_ids": [
         "umc.cst.142zul4axuit059r56p3md396"
@@ -508,49 +485,6 @@
       "aliases": [
         "Spurs",
         "TOT"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.145ms4maf8mjby9wqairbqi0w",
-      "apple_team_ids": [
-        "umc.cst.145ms4maf8mjby9wqairbqi0w"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Colombian Primera A"
-      ],
-      "names": {
-        "en": "Boyacá Chicó FC",
-        "ar": "بوياكا شيكو",
-        "as": "বয়াকা চিকো এফ চি",
-        "bn": "বয়াকা চিকো এফসি",
-        "doi": "बोयाका चिको एफसी",
-        "gu": "બોયાકા ચિકો એફસી",
-        "hi": "बोयाका चिको एफ़सी",
-        "ja": "ボヤカ・チコFC",
-        "kn": "ಬೊಯاكا ಚಿಕೊ ಎಫ್‌ಸಿ",
-        "ko": "보야카 치코 FC",
-        "kok": "बोयाका चिको एफसी",
-        "mai": "बोयाका चिको एफसी",
-        "ml": "ബൊയാക്ക ചിക്കോ എഫ്.സി.",
-        "mr": "बोयाका शिको एफसी",
-        "ne": "बोयाका चिको एफसी",
-        "or": "ବୋୟାକା ଚିକୋ ଏଫ୍‌ସି",
-        "pa": "ਬੋਯਾਕਾ ਚਿਕੋ ਐਫਸੀ",
-        "ru": "ФК «Бояка Чико»",
-        "sa": "बोयाका चीको एफसी",
-        "sd": "بوياڪا چيڪو ايف سي",
-        "ta": "பொயாகா சிகோ எஃப்.சி.",
-        "te": "బొయాకా చికో FC",
-        "th": "โบยาก้า ชิโก้",
-        "ur": "بویاکا چیکو ایف سی",
-        "zh-Hans": "博亚卡奇科足球俱乐部",
-        "zh-Hant": "博亞卡奇科足球俱樂部"
-      },
-      "aliases": [
-        "BOY",
-        "Boyacá Chicó"
       ],
       "wikidata": null
     },
@@ -1573,7 +1507,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Manchester City",
@@ -2678,6 +2613,24 @@
         "HAM",
         "Hammarby Fotboll",
         "Hammarby IF"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
+      "apple_team_ids": [
+        "umc.cst.1g7hvwu6zuyl5vebyhl4sf36"
+      ],
+      "gender": "men",
+      "competitions": [
+        "South African Premiership"
+      ],
+      "names": {
+        "en": "Durban City FC"
+      },
+      "aliases": [
+        "DBN",
+        "Durban City"
       ],
       "wikidata": null
     },
@@ -4168,7 +4121,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Bundesliga"
+        "Bundesliga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Borussia Dortmund",
@@ -4804,6 +4758,24 @@
       "aliases": [
         "BEN",
         "Benevento"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
+      "apple_team_ids": [
+        "umc.cst.20ver5dve2gq2o7kjufrcbffe"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Asyut Petroleum SC"
+      },
+      "aliases": [
+        "ASP",
+        "Petrol Asyut"
       ],
       "wikidata": null
     },
@@ -5821,6 +5793,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
+      "apple_team_ids": [
+        "umc.cst.2cib36j2kvk36fsqeskzo107h"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Al Qanah FC"
+      },
+      "aliases": [
+        "Al Qanah",
+        "QAN"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2crrp8ig4zvsx3y24zh7hgssu",
       "apple_team_ids": [
         "umc.cst.2crrp8ig4zvsx3y24zh7hgssu"
@@ -5840,6 +5830,53 @@
       },
       "aliases": [
         "ISR"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.2dawsmn6z7a77otpog04jowi8",
+      "apple_team_ids": [
+        "umc.cst.2dawsmn6z7a77otpog04jowi8"
+      ],
+      "gender": "men",
+      "competitions": [
+        "MLS"
+      ],
+      "names": {
+        "en": "Los Angeles Football Club",
+        "ar": "نادي لوس أنجلوس",
+        "as": "এল এ এফ চি",
+        "bn": "লস অ্যাঞ্জেলেস ফুটবল ক্লাব",
+        "brx": "एलएएफसी",
+        "doi": "एलएएफसी",
+        "gu": "એલએએફસી",
+        "hi": "एलएएफ़सी",
+        "ja": "ロサンゼルス・フットボールクラブ",
+        "kn": "LAFC",
+        "ko": "로스앤젤레스 FC",
+        "kok": "एलएएफसी",
+        "ks": "ایل اے ایف سی",
+        "mai": "एलएएफसी",
+        "ml": "എൽ.എ.എഫ്.സി.",
+        "mni": "ꯑꯦꯜ.ꯑꯦ.ꯑꯦꯐ.ꯁꯤ.",
+        "mr": "एलएएफसी",
+        "ms": "LAFC",
+        "ne": "लस एन्जलस फुटबल क्लब",
+        "or": "LAFC",
+        "pa": "LAFC",
+        "ru": "Лос-Анджелес",
+        "sa": "एल् ए एफ् सी",
+        "sat": "ᱮᱞ.ᱮ.ᱮᱯᱷ.ᱥᱤ.",
+        "sd": "ايل اي ايف سي",
+        "ta": "எல்.ஏ.எஃப்.சி.",
+        "te": "LAFC",
+        "th": "สโมสรฟุตบอลลอสแอนเจลิส",
+        "ur": "ایل اے ایف سی",
+        "zh-Hans": "洛杉矶FC",
+        "zh-Hant": "洛杉磯足球會"
+      },
+      "aliases": [
+        "LAFC"
       ],
       "wikidata": null
     },
@@ -7102,6 +7139,41 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2o3eomz0zzn39i318w6d8czlw",
+      "apple_team_ids": [
+        "umc.cst.2o3eomz0zzn39i318w6d8czlw"
+      ],
+      "gender": "men",
+      "competitions": [
+        "South African Premiership"
+      ],
+      "names": {
+        "en": "Lamontville Golden Arrows"
+      },
+      "aliases": [
+        "ARR",
+        "Golden Arrows"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
+      "apple_team_ids": [
+        "umc.cst.2op8pwbknef3xr5hyi7em7tby"
+      ],
+      "gender": "men",
+      "competitions": [
+        "South African Premiership"
+      ],
+      "names": {
+        "en": "Orlando Pirates"
+      },
+      "aliases": [
+        "PIR"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2ov6yll3c1bg7c8xf8gld4l5",
       "apple_team_ids": [
         "umc.cst.2ov6yll3c1bg7c8xf8gld4l5"
@@ -7477,7 +7549,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Dutch Eredivisie"
+        "Dutch Eredivisie",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "PSV Eindhoven",
@@ -11146,33 +11219,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.3k5k284xm1qf41muelfozgyjf",
-      "apple_team_ids": [
-        "umc.cst.3k5k284xm1qf41muelfozgyjf"
-      ],
-      "gender": "men",
-      "competitions": [
-        "UEFA Nations League"
-      ],
-      "names": {
-        "en": "Azerbaijan",
-        "de": "Aserbaidschan",
-        "es": "Azerbaiyán",
-        "fr": "Azerbaïdjan",
-        "it": "Azerbaigian",
-        "ja": "アゼルバイジャン",
-        "ko": "아제르바이잔",
-        "pt": "Azerbaijão",
-        "ru": "Азербайджан",
-        "zh-Hans": "阿塞拜疆",
-        "zh-Hant": "亞塞拜然"
-      },
-      "aliases": [
-        "AZE"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.3k7ry9ve76mggo3iq5iew80qf",
       "apple_team_ids": [
         "umc.cst.3k7ry9ve76mggo3iq5iew80qf"
@@ -11223,7 +11269,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Turkish Süper Lig"
+        "Turkish Süper Lig",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Galatasaray A.Ş",
@@ -11937,7 +11984,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Serie A"
+        "Serie A",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Como 1907",
@@ -12983,7 +13031,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "LaLiga"
+        "LaLiga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Real Madrid CF",
@@ -13539,6 +13588,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.42szkzeaq5vgy4lc0q6kyv7ov",
+      "apple_team_ids": [
+        "umc.cst.42szkzeaq5vgy4lc0q6kyv7ov"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Smouha SC"
+      },
+      "aliases": [
+        "SMO",
+        "Smouha"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.432bgmfmkjske4itjswcz2rts",
       "apple_team_ids": [
         "umc.cst.432bgmfmkjske4itjswcz2rts"
@@ -13786,7 +13853,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Bundesliga"
+        "Bundesliga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "RB Leipzig",
@@ -14282,7 +14350,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Ligue 1"
+        "Ligue 1",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "RC Lens",
@@ -17826,51 +17895,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4sqwpc4b66vh4wb8al019vu5b",
-      "apple_team_ids": [
-        "umc.cst.4sqwpc4b66vh4wb8al019vu5b"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Colombian Primera A"
-      ],
-      "names": {
-        "en": "Llaneros FC",
-        "ar": "يانيروس",
-        "as": "লানেৰ'ছ এফ চি",
-        "bn": "ল্যানেরোস এফসি",
-        "brx": "यानेरस एफसी",
-        "doi": "लानेरोस एफसी",
-        "gu": "લાનેરોસ એફસી",
-        "hi": "लानेरोस एफसी",
-        "ja": "ジャネロスFC",
-        "kn": "ಲಾನೆರೋಸ್ ಎಫ್‌ಸಿ",
-        "ko": "야네로스 FC",
-        "kok": "यानेरोस FC",
-        "ks": "یانیروس ایف سی",
-        "mai": "लानेरोस एफसी",
-        "ml": "ലാനെറോസ് എഫ്.സി.",
-        "mr": "यानेरोस एफसी",
-        "ne": "यानेरोस एफसी",
-        "or": "ଲାନେରୋସ୍ FC",
-        "pa": "ਲਾਨੇਰੋਸ ਐਫ.ਸੀ.",
-        "ru": "ФК «Льянерос»",
-        "sa": "यानेरोस एफ़ सी",
-        "sd": "ليانيروس ايف سي",
-        "ta": "லானெரோஸ் எஃப்சி",
-        "te": "లానెరోస్ FC",
-        "th": "ยาเนรอส เอฟซี",
-        "ur": "یانروس ایف سی",
-        "zh-Hans": "利亚内罗斯足球俱乐部",
-        "zh-Hant": "利亞內羅斯足球俱樂部"
-      },
-      "aliases": [
-        "LLA",
-        "Llaneros"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.4tclxan90djp77kl5h8kh8nzb",
       "apple_team_ids": [
         "umc.cst.4tclxan90djp77kl5h8kh8nzb"
@@ -18054,7 +18078,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Dutch Eredivisie"
+        "Dutch Eredivisie",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Feyenoord Rotterdam",
@@ -20241,6 +20266,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
+      "apple_team_ids": [
+        "umc.cst.5fkbat52sqh8kwb16hyz1ysuq"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Abu Qir Fertilizers Club"
+      },
+      "aliases": [
+        "Abu Qir",
+        "AQF"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.5fogdbjtut9ebcwn700hfkzsx",
       "apple_team_ids": [
         "umc.cst.5fogdbjtut9ebcwn700hfkzsx"
@@ -20427,7 +20470,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Arsenal FC",
@@ -24961,24 +25005,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.6de4s325clvq5nhoaaydk63wa",
-      "apple_team_ids": [
-        "umc.cst.6de4s325clvq5nhoaaydk63wa"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Salamanca CF UDS"
-      },
-      "aliases": [
-        "SAL",
-        "Salamanca UDS"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.6e1xxfxxopppl3pac71lukff3",
       "apple_team_ids": [
         "umc.cst.6e1xxfxxopppl3pac71lukff3"
@@ -25215,7 +25241,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "LaLiga"
+        "LaLiga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Real Betis Balompié",
@@ -25874,7 +25901,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Austrian Bundesliga"
+        "Austrian Bundesliga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "LASK",
@@ -27294,7 +27322,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Greek Super League"
+        "Greek Super League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "AEK Athens FC",
@@ -27571,6 +27600,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.6yk2a74168909lx87vabz9qpq",
+      "apple_team_ids": [
+        "umc.cst.6yk2a74168909lx87vabz9qpq"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "National Bank of Egypt"
+      },
+      "aliases": [
+        "National Bank",
+        "NBE"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.6zqw8ciifr27mtc38hxy67sco",
       "apple_team_ids": [
         "umc.cst.6zqw8ciifr27mtc38hxy67sco"
@@ -27658,6 +27705,24 @@
       "aliases": [
         "ARG",
         "Argentinos Juniors"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.70attbddsbkuvvi123ics0w38",
+      "apple_team_ids": [
+        "umc.cst.70attbddsbkuvvi123ics0w38"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Al Masry SC"
+      },
+      "aliases": [
+        "Al Masry",
+        "MAS"
       ],
       "wikidata": null
     },
@@ -27901,7 +27966,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Aston Villa",
@@ -28169,6 +28235,50 @@
         "SAN",
         "Santos",
         "Santos Laguna"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.73v9jdn11quasynjmtavj6r5f",
+      "apple_team_ids": [
+        "umc.cst.73v9jdn11quasynjmtavj6r5f"
+      ],
+      "gender": "men",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "names": {
+        "en": "ŠK Slovan Bratislava",
+        "as": "এছ কে শ্লোভান ব্ৰাটিছলাভা",
+        "bn": "এসকে স্লোভান ব্রাতিস্লাভা",
+        "brx": "एसके स्ल'भान ब्रातिस्लाभा",
+        "doi": "एसके स्लोवान ब्रातिस्लावा",
+        "gu": "ŠK સ્લોવન બ્રાતિસ્લાવા",
+        "hi": "स्लोवान ब्रातिस्लावा",
+        "ja": "ŠKスロヴァン・ブラチスラヴァ",
+        "kn": "ಎಸ್‌ಕೆ ಸ್ಲೋವನ್ ಬ್ರಾಟಿಸ್ಲಾವಾ",
+        "ko": "ŠK 슬로반 브라티슬라바",
+        "kok": "एसके स्लोव्हन ब्रातिस्लाव्हा",
+        "ks": "ایس کے سلووان براٹِسلاوا",
+        "mai": "एसके स्लोभान ब्रातिस्लाभा",
+        "ml": "എസ്.കെ. സ്ലോവൻ ബ്രാറ്റിസ്ലാവ",
+        "mr": "एसके स्लोव्हान ब्रातिस्लाव्हा",
+        "ne": "एसके स्लोभान ब्रातिस्लाभा",
+        "or": "ଏସ୍‌.କେ. ସ୍ଲୋଭାନ୍ ବ୍ରାଟିସ୍ଲାଭା",
+        "pa": "ŠK ਸਲੋਵਾਨ ਬ੍ਰਾਤੀਸਲਾਵਾ",
+        "ru": "ФК «Слован» Братислава",
+        "sa": "एस्.के. स्लोवान् ब्रातिस्लावा",
+        "sd": "سلووان براتسلاوا",
+        "ta": "ஸ்லோவன் பிராடிஸ்லாவா",
+        "te": "ఎస్‌కె స్లోవన్ బ్రాటిస్లావా",
+        "tr": "Slovan Bratislava",
+        "ur": "سلووان براٹیسلاوا",
+        "zh-Hans": "布拉迪斯拉发斯拉夫人足球俱乐部",
+        "zh-Hant": "布拉迪斯拉發斯洛萬體育會"
+      },
+      "aliases": [
+        "SLB",
+        "Slovan Bratislava"
       ],
       "wikidata": null
     },
@@ -29662,6 +29772,52 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.7d17qr6f7cdtd2pok0m84gyoz",
+      "apple_team_ids": [
+        "umc.cst.7d17qr6f7cdtd2pok0m84gyoz"
+      ],
+      "gender": "men",
+      "competitions": [
+        "MLS"
+      ],
+      "names": {
+        "en": "St. Louis CITY SC",
+        "ar": "نادي سانت لويس أس سي",
+        "as": "চেণ্ট লুইছ চিটি এছ চি",
+        "bn": "সেন্ট লুইস সিটি সকার ক্লাব",
+        "brx": "सेन्ट लुइस सिटि एस.सि.",
+        "doi": "सेंट लुइस सिटी एससी",
+        "gu": "સેન્ટ લુઇસ સિટી એસસી",
+        "hi": "सेंट लुइस सिटी एससी",
+        "it": "Saint Louis City SC",
+        "ja": "セントルイス・シティSC",
+        "kn": "ಸೇಂಟ್ ಲೂಯಿಸ್ ಸಿಟಿ ಎಸ್‌ಸಿ",
+        "ko": "세인트루이스 시티 SC",
+        "kok": "सेंट लुईस सिटी एससी",
+        "ks": "سینٹ لُوئس سِٹی ایس سی",
+        "mai": "सेंट लुइस सिटी एससी",
+        "ml": "സെന്റ് ലൂയിസ് സിറ്റി എസ്‌സി",
+        "mr": "सेंट लुईस सिटी एससी",
+        "ne": "सेन्ट लुइस सिटी एससी",
+        "or": "ସେଣ୍ଟ ଲୁଇସ୍ ସିଟି ଏସ୍.ସି.",
+        "pa": "ਸੇਂਟ ਲੁਈਸ ਸਿਟੀ ਐਸਸੀ",
+        "ru": "Сент-Луис Сити",
+        "sa": "सेण्ट् लुईस् सिटी एस्.सी.",
+        "sd": "سينٽ لوئس سٽي ايس سي",
+        "ta": "செயின்ட் லூயிஸ் சிட்டி எஸ்சி",
+        "te": "సెయింట్ లూయిస్ సిటీ SC",
+        "th": "เซนต์หลุยส์ ซิตี้",
+        "ur": "سینٹ لوئس سٹی ایس سی",
+        "zh-Hans": "圣路易斯城",
+        "zh-Hant": "聖路易斯城"
+      },
+      "aliases": [
+        "St. Louis",
+        "STL"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.7dfq0v9jxnw78ko0yxxes927k",
       "apple_team_ids": [
         "umc.cst.7dfq0v9jxnw78ko0yxxes927k"
@@ -29759,7 +29915,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -30214,6 +30369,24 @@
       },
       "aliases": [
         "PAOK"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.7j15uwgvdf8je2fh9iq5i0tex",
+      "apple_team_ids": [
+        "umc.cst.7j15uwgvdf8je2fh9iq5i0tex"
+      ],
+      "gender": "men",
+      "competitions": [
+        "South African Premiership"
+      ],
+      "names": {
+        "en": "Polokwane City"
+      },
+      "aliases": [
+        "PLK",
+        "Polokwane"
       ],
       "wikidata": null
     },
@@ -30816,7 +30989,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Norwegian Eliteserien"
+        "Norwegian Eliteserien",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "FK Bodø/Glimt",
@@ -31952,6 +32126,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
+      "apple_team_ids": [
+        "umc.cst.jgna4zb93nx52ks37x0e66xt"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Al Mokawloon Al Arab"
+      },
+      "aliases": [
+        "Al Mokawloon",
+        "MOK"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.ji5tlvw24xzt9t5lxt24fp1n",
       "apple_team_ids": [
         "umc.cst.ji5tlvw24xzt9t5lxt24fp1n"
@@ -32132,6 +32324,56 @@
       "aliases": [
         "BOC",
         "Bochum"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.kigrdh9981eh8ix3o1fjzd4u",
+      "apple_team_ids": [
+        "umc.cst.kigrdh9981eh8ix3o1fjzd4u"
+      ],
+      "gender": "men",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "names": {
+        "en": "FC Porto",
+        "ar": "نادي بورتو",
+        "as": "এফ চি পৰ্টো",
+        "bn": "এফসি পোর্তো",
+        "brx": "एफ.सि. पर्ट'",
+        "doi": "एफसी पोर्टो",
+        "es": "Fútbol Club Oporto",
+        "fr": "Futebol Clube do Porto",
+        "gu": "એફસી પોર્ટો",
+        "hi": "एफसी पोर्टो",
+        "it": "Futebol Clube do Porto",
+        "ja": "FCポルト",
+        "kn": "ಎಫ್.ಸಿ. ಪೋರ್ಟೊ",
+        "ko": "FC 포르투",
+        "kok": "एफसी पोर्तो",
+        "ks": "ایف سی پورتو",
+        "mai": "एफसी पोर्टो",
+        "ml": "എഫ്.സി. പോർട്ടോ",
+        "mr": "एफ.सी. पोर्तो",
+        "ne": "एफसी पोर्टो",
+        "or": "ଏଫସି ପୋର୍ଟୋ",
+        "pa": "ਐਫਸੀ ਪੋਰਟੋ",
+        "pt": "Futebol Clube do Porto",
+        "ru": "Порту",
+        "sa": "एफ.सी. पोर्टो",
+        "sat": "ᱮᱯᱷ.ᱥᱤ. ᱯᱳᱨᱴᱳ",
+        "sd": "ايف سي پورٽو",
+        "ta": "FC போர்டோ",
+        "te": "ఎఫ్.సి. పోర్టో",
+        "th": "สโมสรฟุตบอลโปร์ตู",
+        "ur": "ایف سی پورٹو",
+        "zh-Hans": "波尔图",
+        "zh-Hant": "波多足球俱樂部"
+      },
+      "aliases": [
+        "POR",
+        "Porto"
       ],
       "wikidata": null
     },
@@ -33114,7 +33356,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Serie A"
+        "Serie A",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "SSC Napoli",
@@ -34521,6 +34764,23 @@
       "aliases": [
         "DMK",
         "Dynamo Makhachkala"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.zoftapez12kz5qtwzer03fu7",
+      "apple_team_ids": [
+        "umc.cst.zoftapez12kz5qtwzer03fu7"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "ZED FC"
+      },
+      "aliases": [
+        "ZED"
       ],
       "wikidata": null
     },
