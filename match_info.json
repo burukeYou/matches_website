@@ -1,118 +1,6 @@
 {
-  "updated_at": "2026-11-16T18:42:02Z",
+  "updated_at": "2026-11-16T19:41:57Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.19c6fm2laisrvmmoge295jis",
-      "apple_event_id": "umc.cse.19c6fm2laisrvmmoge295jis",
-      "title": "Plymouth Parkway vs Berkhamsted FC",
-      "sport": "football",
-      "competition": "FA Cup",
-      "competition_id": "umc.csl.xy11racrafhufs6haaesq5ea",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Manadon Sports Hub, Plymouth, Devon",
-      "home_team": "Plymouth Parkway",
-      "home_team_id": "umc.cst.4u6gw9xqxjqmg1qpkn5yjfzy6",
-      "home_team_aliases": [
-        "PLP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HFOIHLnb6oHqs2E4rYZt7A/120x120.png",
-      "away_team": "Berkhamsted FC",
-      "away_team_id": "umc.cst.6y88cav39hhf615u5anpnmkla",
-      "away_team_aliases": [
-        "Berkhamsted",
-        "BFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yBk0rykTPVOekYvb8tqD6A/120x120.png",
-      "match_start_time": "2026-11-09T19:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1g9gxrkyjkf5995ucx09a15gk",
-      "apple_event_id": "umc.cse.1g9gxrkyjkf5995ucx09a15gk",
-      "title": "UD Las Palmas vs CD Eldense",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Gran Canaria, Las Palmas",
-      "home_team": "UD Las Palmas",
-      "home_team_id": "umc.cst.4haj7u87ny57fi85fzbdwspwv",
-      "home_team_aliases": [
-        "Las Palmas",
-        "LP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/etiz5Xs3TM6zo4dLSmPBiQ/120x120.png",
-      "away_team": "CD Eldense",
-      "away_team_id": "umc.cst.5x2vv455n7raiopw83kncytfe",
-      "away_team_aliases": [
-        "Eldense",
-        "ELD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1r8r7ZxrjPFLfWu0leXUjg/120x120.png",
-      "match_start_time": "2026-11-09T19:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.26j7g2eytfekt9x08bab7h0is",
-      "apple_event_id": "umc.cse.26j7g2eytfekt9x08bab7h0is",
-      "title": "CE Sabadell FC vs Real Sociedad B",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadi Municipal de la Nova Creu Alta, Sabadell",
-      "home_team": "CE Sabadell FC",
-      "home_team_id": "umc.cst.2segob44xo0mopg2d8pr5bnn7",
-      "home_team_aliases": [
-        "Sabadell",
-        "SAB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T6dFlFYqitoPeBGvKeZ20Q/120x120.png",
-      "away_team": "Real Sociedad B",
-      "away_team_id": "umc.cst.lq6m0eq1d8cyfrtu3x7rjykb",
-      "away_team_aliases": [
-        "RSB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zEwZH5d9SNJhG3AsWzpNUg/120x120.png",
-      "match_start_time": "2026-11-09T19:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6zyrazv9muezmqa6ajasne2ko",
@@ -6734,7 +6622,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/gn.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -6775,14 +6663,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nQc6NYpeElihmkeUlh-O7A/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32411",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32411",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/ca7c4e351a35338743c8e0a8c67595a8-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6793,7 +6681,7 @@
           "url": "https://tv.apple.com/us/sporting-event/iceland-vs-luxembourg/umc.cse.4c2a0phk9im7qgbsix9xd8pj5"
         }
       ],
-      "crawled_at": "2026-11-16T18:42:02Z"
+      "crawled_at": "2026-11-16T19:41:57Z"
     },
     {
       "source": "apple",
@@ -6820,14 +6708,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzEM_O4F9sbEJpU-ceFIsg/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32412",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32412",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f1efddf20db4d2b355108a6201e7d2d6-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6838,7 +6726,7 @@
           "url": "https://tv.apple.com/us/sporting-event/lithuania-vs-liechtenstein/umc.cse.5cl8tsasgbumtlhbo39shs4f1"
         }
       ],
-      "crawled_at": "2026-11-16T18:42:02Z"
+      "crawled_at": "2026-11-16T19:41:57Z"
     },
     {
       "source": "apple",
@@ -6865,14 +6753,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KO3YqLglwXFzxWMTGO7m3w/120x120.png",
       "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32410",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32410",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/4341f2be818a6c5e4b1cfe01ce5fe927-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6883,7 +6771,7 @@
           "url": "https://tv.apple.com/us/sporting-event/estonia-vs-bulgaria/umc.cse.os0ovhfwb069ryjvs61e3zec"
         }
       ],
-      "crawled_at": "2026-11-16T18:42:02Z"
+      "crawled_at": "2026-11-16T19:41:57Z"
     },
     {
       "source": "apple",
@@ -6912,15 +6800,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gxF9O8AJaPKIR8KpT8U6lg/120x120.png",
       "match_start_time": "2026-11-16T18:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "home_score": 3,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T18:42:02Z"
+      "crawled_at": "2026-11-16T19:41:57Z"
     },
     {
       "source": "apple",
