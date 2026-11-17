@@ -1,157 +1,6 @@
 {
-  "updated_at": "2026-11-17T19:41:57Z",
+  "updated_at": "2026-11-17T20:41:49Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2u7c752y723i7gfgxcibxa6wn",
-      "apple_event_id": "umc.cse.2u7c752y723i7gfgxcibxa6wn",
-      "title": "CF UE Tavernes vs Valencia CF",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio de Mestalla, Valencia",
-      "home_team": "CF UE Tavernes",
-      "home_team_id": "umc.cst.2xix23m2tv13aw230ydgtuhrx",
-      "home_team_aliases": [
-        "Tavernes",
-        "TAV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rTqmZ0A2uSr1LaGsh5p1Ow/120x120.png",
-      "away_team": "Valencia CF",
-      "away_team_id": "umc.cst.51f77io1v991lsw0zf7nz6k12",
-      "away_team_aliases": [
-        "Valencia",
-        "VAL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nDfAJkRU80whe4dN14rEPA/120x120.png",
-      "match_start_time": "2026-11-10T20:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 6,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4ripvzsjeq9uldo4i1fwoq7gt",
-      "apple_event_id": "umc.cse.4ripvzsjeq9uldo4i1fwoq7gt",
-      "title": "Paris Saint-Germain vs FC Bayern München",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Parc des Princes, Paris",
-      "home_team": "Paris Saint-Germain",
-      "home_team_id": "umc.cst.10718vro2a4jdmdwqtmgcbvgb",
-      "home_team_aliases": [
-        "PSG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fgVupzt2NteYHkSiAUF3TQ/120x120.png",
-      "away_team": "FC Bayern München",
-      "away_team_id": "umc.cst.awrmswrchs184lv9903ibcjx",
-      "away_team_aliases": [
-        "Bayern",
-        "FCB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CN6jrc7a7RfhmshVkOkGtA/120x120.png",
-      "match_start_time": "2026-11-10T20:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5wfw7oq1933nbsskdxkk5vo0j",
-      "apple_event_id": "umc.cse.5wfw7oq1933nbsskdxkk5vo0j",
-      "title": "AS Roma vs Servette FC Chênois Féminin",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Tre Fontane, Roma",
-      "home_team": "AS Roma",
-      "home_team_id": "umc.cst.4g64it50vkmegl8xnx46y46dx",
-      "home_team_aliases": [
-        "Roma",
-        "ROM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zv0e9LxnhpZzTYU4zKJykw/120x120.png",
-      "away_team": "Servette FC Chênois Féminin",
-      "away_team_id": "umc.cst.1zjwzyeory52nwdjw7toxjs16",
-      "away_team_aliases": [
-        "Servette",
-        "SFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NAHclXawHh72XODDrhcnWQ/120x120.png",
-      "match_start_time": "2026-11-10T20:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.g03ifh4t7rv6u5wv1q1j5jr6",
-      "apple_event_id": "umc.cse.g03ifh4t7rv6u5wv1q1j5jr6",
-      "title": "FC Internazionale Milano vs Manchester City",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Brianteo, Monza",
-      "home_team": "FC Internazionale Milano",
-      "home_team_id": "umc.cst.78m3ivhfwwr49jg84ln8f8jc3",
-      "home_team_aliases": [
-        "Inter",
-        "INT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/m7WwQmbS7iTgNBitF6L9cQ/120x120.png",
-      "away_team": "Manchester City",
-      "away_team_id": "umc.cst.3gefaik41ehw8k629nbvsfj8o",
-      "away_team_aliases": [
-        "Man City",
-        "MCI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GRBqThToVU4QDFQ1YORvjA/120x120.png",
-      "match_start_time": "2026-11-10T20:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 4,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5m9x44xv9aunt41jukxl6edpw",
@@ -7423,9 +7272,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hnL80ccLMi7lxfeBAje7aA/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32519",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32519",
@@ -7441,7 +7290,7 @@
           "url": "https://tv.apple.com/us/sporting-event/israel-vs-austria/umc.cse.1puw5w34604zwxs8cgizx9zu1"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7468,9 +7317,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Kivm5Pj6iQh0Rl3B6IiyNg/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32523",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32523",
@@ -7486,7 +7335,7 @@
           "url": "https://tv.apple.com/us/sporting-event/wales-vs-portugal/umc.cse.2usu87anpnxkqv1z2xn26it1j"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7513,9 +7362,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hGimlXUbl-BQHa9O3CSqaQ/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32520",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32520",
@@ -7531,7 +7380,7 @@
           "url": "https://tv.apple.com/us/sporting-event/poland-vs-sweden/umc.cse.575jx3eqqw5ziojdwestyw2tf"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7558,9 +7407,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GDwIE4tyQgKpOLUb-C5V0w/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32521",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32521",
@@ -7576,7 +7425,7 @@
           "url": "https://tv.apple.com/us/sporting-event/republic-of-ireland-vs-kosovo/umc.cse.58r688x4j9sueo1aqj4ovyfou"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7603,9 +7452,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BqsZmp-umPfZ45lL0c9qMw/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32517",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32517",
@@ -7621,7 +7470,7 @@
           "url": "https://tv.apple.com/us/sporting-event/denmark-vs-norway/umc.cse.61wa2mxdzm3jcll3dk9k0p69h"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7649,9 +7498,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9Sfijj0bNeNq_G18orZigQ/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32516",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32516",
@@ -7667,7 +7516,7 @@
           "url": "https://tv.apple.com/us/sporting-event/bosnia-and-herzegovina-vs-romania/umc.cse.6oc1hwr18o3gmgyluor0a2w96"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7694,9 +7543,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nfZsG9bS7QevuojVDwPSkA/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32522",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32522",
@@ -7712,7 +7561,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ukraine-vs-georgia/umc.cse.6sb9xer79v40njxv7dn03h58c"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "apple",
@@ -7739,9 +7588,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jDqBq_ysjluYTPRUZwbiOA/120x120.png",
       "match_start_time": "2026-11-17T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32518",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32518",
@@ -7757,7 +7606,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hungary-vs-northern-ireland/umc.cse.fcx9low7s2pjceq2qzir744h"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "livextv",
@@ -7780,7 +7629,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/ma.png",
       "match_start_time": "2026-11-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7794,7 +7643,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32541"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T20:41:49Z"
     },
     {
       "source": "livextv",
@@ -9690,43 +9539,6 @@
         }
       ],
       "crawled_at": "2026-11-16T09:45:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4f8mpqtpcjhztywjezik2kgvo",
-      "apple_event_id": "umc.cse.4f8mpqtpcjhztywjezik2kgvo",
-      "title": "Barnsley FC vs Sheffield Wednesday",
-      "sport": "football",
-      "competition": "English League One",
-      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Oakwell, Barnsley",
-      "home_team": "Barnsley FC",
-      "home_team_id": "umc.cst.78ovwrqhc90lewppkxp73uc18",
-      "home_team_aliases": [
-        "Barnsley",
-        "BAR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uRiO8eRxMfNAmyvcZZ0SLQ/120x120.png",
-      "away_team": "Sheffield Wednesday",
-      "away_team_id": "umc.cst.5wst39mz94mrz2213pnfq8wbv",
-      "away_team_aliases": [
-        "SHW"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PxZQBQKKreY9DDCEsGyAHg/120x120.png",
-      "match_start_time": "2026-11-20T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
     },
     {
       "source": "apple",
@@ -15994,44 +15806,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2jr2dbgv9xl8cwmx8e22sisr8",
-      "apple_event_id": "umc.cse.2jr2dbgv9xl8cwmx8e22sisr8",
-      "title": "Manchester City vs Tottenham Hotspur",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Joie Stadium, Manchester",
-      "home_team": "Manchester City",
-      "home_team_id": "umc.cst.3gefaik41ehw8k629nbvsfj8o",
-      "home_team_aliases": [
-        "Man City",
-        "MCI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GRBqThToVU4QDFQ1YORvjA/120x120.png",
-      "away_team": "Tottenham Hotspur",
-      "away_team_id": "umc.cst.1440rrjdq8ro6pof9hjsfyvb",
-      "away_team_aliases": [
-        "Spurs",
-        "TOT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
-      "match_start_time": "2026-11-22T12:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.634519kdwca4a1vxlearnhjkv",
       "apple_event_id": "umc.cse.634519kdwca4a1vxlearnhjkv",
       "title": "Burnley FC vs Blackburn Rovers",
@@ -16824,81 +16598,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2098v8ufqheotx6rcbfqnaax6",
-      "apple_event_id": "umc.cse.2098v8ufqheotx6rcbfqnaax6",
-      "title": "Charlton Athletic vs Aston Villa",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "The Valley, London",
-      "home_team": "Charlton Athletic",
-      "home_team_id": "umc.cst.4bjk7kugi1vfs60jvaw4vk0bu",
-      "home_team_aliases": [
-        "Charlton",
-        "CHA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eH-wLmeQJO_jP51jhggcBA/120x120.png",
-      "away_team": "Aston Villa",
-      "away_team_id": "umc.cst.4al1si3k7vaa8upiin45tnu1d",
-      "away_team_aliases": [
-        "AST"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
-      "match_start_time": "2026-11-22T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4ypc0r320getm9g16thqpva4u",
-      "apple_event_id": "umc.cse.4ypc0r320getm9g16thqpva4u",
-      "title": "Everton FC vs Brighton & Hove Albion",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Goodison Park, Liverpool",
-      "home_team": "Everton FC",
-      "home_team_id": "umc.cst.5yip8nytl0n8xyl8fbzinus13",
-      "home_team_aliases": [
-        "Everton",
-        "EVE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
-      "away_team": "Brighton & Hove Albion",
-      "away_team_id": "umc.cst.6y9gd8hsi617lr96v4oca6yfv",
-      "away_team_aliases": [
-        "Brighton",
-        "BHA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9EjrEI1RoylnBhBOvOyEXw/120x120.png",
-      "match_start_time": "2026-11-22T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.5nw0wf14kh39xbjg43ub2xxmo",
       "apple_event_id": "umc.cse.5nw0wf14kh39xbjg43ub2xxmo",
       "title": "US Sassuolo Calcio vs Genoa CFC",
@@ -17160,44 +16859,6 @@
         }
       ],
       "crawled_at": "2026-11-16T09:45:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2f628f7ibk9t6e922jkfxawnq",
-      "apple_event_id": "umc.cse.2f628f7ibk9t6e922jkfxawnq",
-      "title": "Arsenal FC vs West Ham United",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Emirates Stadium, London",
-      "home_team": "Arsenal FC",
-      "home_team_id": "umc.cst.1rrq6s6vizzfswyfa613r63h0",
-      "home_team_aliases": [
-        "Arsenal",
-        "ARS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/W3CHUflXhcDo3nCUgRtTRg/120x120.png",
-      "away_team": "West Ham United",
-      "away_team_id": "umc.cst.5cnrw0f2ixhfzp84xby8q89m4",
-      "away_team_aliases": [
-        "West Ham",
-        "WHU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dmL2pcmZ6Fn5yIAhKj2CkQ/120x120.png",
-      "match_start_time": "2026-11-22T14:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
     },
     {
       "source": "apple",
