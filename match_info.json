@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17T12:41:55Z",
+  "updated_at": "2026-11-17T13:41:53Z",
   "matches": [
     {
       "source": "apple",
@@ -7054,7 +7054,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/zm.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7068,7 +7068,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32524"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -7091,7 +7091,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/mz.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7105,7 +7105,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32525"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -7128,7 +7128,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/ga.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7142,7 +7142,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32526"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -7165,7 +7165,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/eg.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7179,7 +7179,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32527"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -7202,7 +7202,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/ao.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7216,7 +7216,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32528"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -7239,7 +7239,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/ng.png",
       "match_start_time": "2026-11-17T13:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -7253,7 +7253,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32529"
         }
       ],
-      "crawled_at": "2026-11-17T12:41:55Z"
+      "crawled_at": "2026-11-17T13:41:53Z"
     },
     {
       "source": "livextv",
@@ -15965,44 +15965,6 @@
           "url": "https://tv.apple.com/us/sporting-event/pumas-vs-cf-monterrey/umc.cse.4qz3madfqdttku5pn56gm87c1"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
-      "apple_event_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
-      "title": "Washington Spirit vs Kansas City Current",
-      "sport": "football",
-      "competition": "NWSL",
-      "competition_id": "umc.csl.1ro9cn3yn5gxx2imfvb9vpmna",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Audi Field, Washington",
-      "home_team": "Washington Spirit",
-      "home_team_id": "umc.cst.75ivhcf5j3k94rij4zmpycg9n",
-      "home_team_aliases": [
-        "Spirit",
-        "WAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bsCHuzEqxC31RcI8voRImQ/120x120.png",
-      "away_team": "Kansas City Current",
-      "away_team_id": "umc.cst.hu1lilruon990y50xxprqy6m",
-      "away_team_aliases": [
-        "Current",
-        "KC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PD9OlbHmAqyj368tgLGlhw/120x120.png",
-      "match_start_time": "2026-11-22T01:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
       "crawled_at": "2026-11-16T09:45:15Z"
     },
     {
