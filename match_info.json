@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T10:42:01Z",
+  "updated_at": "2026-11-18T11:42:01Z",
   "matches": [
     {
       "source": "apple",
@@ -15994,6 +15994,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.24mf9gcs1iey8bxqtxw2akki4",
+      "apple_event_id": "umc.cse.24mf9gcs1iey8bxqtxw2akki4",
+      "title": "AC Horsens vs Silkeborg IF",
+      "sport": "football",
+      "competition": "Danish Superliga",
+      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Hybel Arena Horsens, Horsens",
+      "home_team": "AC Horsens",
+      "home_team_id": "umc.cst.72ehiqilzcbyk70f51bursrer",
+      "home_team_aliases": [
+        "Horsens",
+        "ACH"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IvMQu3Ia218_NcDWYWBqEQ/120x120.png",
+      "away_team": "Silkeborg IF",
+      "away_team_id": "umc.cst.2ayif78wa4ej69k2pfyq9rjum",
+      "away_team_aliases": [
+        "Silkeborg",
+        "SIF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o5yLSrGiFUIPZFz-ryu8jA/120x120.png",
+      "match_start_time": "2026-11-22T13:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-18T11:42:01Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.2vv516kkklqji0vjpanoh667f",
       "apple_event_id": "umc.cse.2vv516kkklqji0vjpanoh667f",
       "title": "FC Barcelona vs Villarreal CF",
@@ -17800,44 +17838,6 @@
         "IRA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9wOu2AathM5ySskSUSSmGQ/120x120.png",
-      "match_start_time": "2026-11-22T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.24mf9gcs1iey8bxqtxw2akki4",
-      "apple_event_id": "umc.cse.24mf9gcs1iey8bxqtxw2akki4",
-      "title": "AC Horsens vs Silkeborg IF",
-      "sport": "football",
-      "competition": "Danish Superliga",
-      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Hybel Arena Horsens, Horsens",
-      "home_team": "AC Horsens",
-      "home_team_id": "umc.cst.72ehiqilzcbyk70f51bursrer",
-      "home_team_aliases": [
-        "Horsens",
-        "ACH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IvMQu3Ia218_NcDWYWBqEQ/120x120.png",
-      "away_team": "Silkeborg IF",
-      "away_team_id": "umc.cst.2ayif78wa4ej69k2pfyq9rjum",
-      "away_team_aliases": [
-        "Silkeborg",
-        "SIF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o5yLSrGiFUIPZFz-ryu8jA/120x120.png",
       "match_start_time": "2026-11-22T17:00:00Z",
       "status": "upcoming",
       "home_score": null,
