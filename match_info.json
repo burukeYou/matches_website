@@ -1,80 +1,6 @@
 {
-  "updated_at": "2026-11-18T19:42:03Z",
+  "updated_at": "2026-11-18T20:42:03Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4gvm79ekycejhgry2uw5st821",
-      "apple_event_id": "umc.cse.4gvm79ekycejhgry2uw5st821",
-      "title": "Benfica vs FK Austria Wien",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio do Sport Lisboa e Benfica, Lisbon",
-      "home_team": "Benfica",
-      "home_team_id": "umc.cst.on7n99n39os3op9xao7i4rp7",
-      "home_team_aliases": [
-        "BEN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/MAl2Fo6aRL1p9xbQwLCMiw/120x120.png",
-      "away_team": "FK Austria Wien",
-      "away_team_id": "umc.cst.5hnv6x2c55g584jmujaspt99g",
-      "away_team_aliases": [
-        "Austria Wien",
-        "FAK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LOY-RvN28u1o9PzVQA3AAg/120x120.png",
-      "match_start_time": "2026-11-11T20:00:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7e0slai1lnr05h1jvv8p3h3fq",
-      "apple_event_id": "umc.cse.7e0slai1lnr05h1jvv8p3h3fq",
-      "title": "Juventus FC vs OL Lyonnes",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Comunale Vittorio Pozzo Lamarmora, Biella",
-      "home_team": "Juventus FC",
-      "home_team_id": "umc.cst.5e3txf7rygwzmqwdhwitmp3f0",
-      "home_team_aliases": [
-        "Juventus",
-        "JUV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qUZLQO_KG5PCml2FcCSCKg/120x120.png",
-      "away_team": "OL Lyonnes",
-      "away_team_id": "umc.cst.6c51ixb8kv7ima60vnsfyltkq",
-      "away_team_aliases": [
-        "LYO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yDbjgsDWu5PF2gILVSK_VQ/120x120.png",
-      "match_start_time": "2026-11-11T20:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 6,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3xeoxit2d6276b9cp74os5zmf",
@@ -7671,7 +7597,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GRBqThToVU4QDFQ1YORvjA/120x120.png",
       "match_start_time": "2026-11-18T17:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
@@ -7680,7 +7606,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T19:42:03Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.60difgxbm7kj5qgr1s5mdoaeh",
+      "apple_event_id": "umc.cse.60difgxbm7kj5qgr1s5mdoaeh",
+      "title": "Real Madrid CF vs FC Internazionale Milano",
+      "sport": "football",
+      "competition": "UEFA Women's Champions League",
+      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Alfredo Di Stéfano, Madrid",
+      "home_team": "Real Madrid CF",
+      "home_team_id": "umc.cst.266yjzgwm0bogcws3f2ohu853",
+      "home_team_aliases": [
+        "Real Madrid",
+        "RMA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KedR6TDHCrxcK0jdLfIHXQ/120x120.png",
+      "away_team": "FC Internazionale Milano",
+      "away_team_id": "umc.cst.78m3ivhfwwr49jg84ln8f8jc3",
+      "away_team_aliases": [
+        "Inter",
+        "INT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/m7WwQmbS7iTgNBitF6L9cQ/120x120.png",
+      "match_start_time": "2026-11-18T17:45:00Z",
+      "status": "finished",
+      "home_score": 3,
+      "away_score": 1,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -7709,7 +7673,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T6dFlFYqitoPeBGvKeZ20Q/120x120.png",
       "match_start_time": "2026-11-18T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 3,
       "popular": 0,
@@ -7718,7 +7682,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T19:42:03Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -7786,7 +7750,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_K1DWzUIw-ovKw87cBtMOQ/120x120.png",
       "match_start_time": "2026-11-18T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -7794,7 +7758,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T19:42:03Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -7824,15 +7788,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xF6BRMjg_nFtFk1Oi67wmA/120x120.png",
       "match_start_time": "2026-11-18T19:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 2,
+      "home_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T19:42:03Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -7898,16 +7862,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1eVH2uPT4Pz9qqw6oVbOeQ/120x120.png",
       "match_start_time": "2026-11-18T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -7936,16 +7900,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3qWrwWtYaQWS9vgC65E09A/120x120.png",
       "match_start_time": "2026-11-18T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -13245,7 +13209,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Synerise Arena – Henryk Reyman Municipal Stadium, Kraków",
+      "venue": "KGHM Zaglębie Arena, Lubin",
       "home_team": "Zagłębie Lubin",
       "home_team_id": "umc.cst.5fvbigiwoghcyf20sgd772iig",
       "home_team_aliases": [
@@ -13269,7 +13233,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-18T20:42:03Z"
     },
     {
       "source": "apple",
@@ -19872,44 +19836,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2y8bqefn431rjmoz3j70syk6g",
-      "apple_event_id": "umc.cse.2y8bqefn431rjmoz3j70syk6g",
-      "title": "Portsmouth FC vs West Ham United",
-      "sport": "football",
-      "competition": "EFL Championship",
-      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Fratton Park, Portsmouth",
-      "home_team": "Portsmouth FC",
-      "home_team_id": "umc.cst.5lfb8q9zbquvf7q4x09nqgw4k",
-      "home_team_aliases": [
-        "Portsmouth",
-        "POR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_Y0NNTVyR5gY5-cm3AEQtQ/120x120.png",
-      "away_team": "West Ham United",
-      "away_team_id": "umc.cst.5s2eqnobcwwsp9ds9jwyuacig",
-      "away_team_aliases": [
-        "West Ham",
-        "WHU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/r6FLhmchrrONFvxZmJwvRg/120x120.png",
-      "match_start_time": "2026-11-24T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-16T09:45:15Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.30tfjj2yet3f5h41u4uk35tw3",
       "apple_event_id": "umc.cse.30tfjj2yet3f5h41u4uk35tw3",
       "title": "Hibernian FC vs Dundee FC",
@@ -20881,44 +20807,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ukr1URfK6UJbTvQnjXEoaA/120x120.png",
       "match_start_time": "2026-11-25T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3frw2r96tub7qgtqnm2d7ef0l",
-      "apple_event_id": "umc.cse.3frw2r96tub7qgtqnm2d7ef0l",
-      "title": "Stoke City vs Millwall FC",
-      "sport": "football",
-      "competition": "EFL Championship",
-      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "bet365 Stadium, Stoke-on-Trent",
-      "home_team": "Stoke City",
-      "home_team_id": "umc.cst.mvyqy7ulaiwfzv1yz09ybm9d",
-      "home_team_aliases": [
-        "Stoke",
-        "STO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oljGJsrNvdOXi7q8MNhq3w/120x120.png",
-      "away_team": "Millwall FC",
-      "away_team_id": "umc.cst.5jr8j92qeszxl6mds01w2eoc3",
-      "away_team_aliases": [
-        "Millwall",
-        "MIL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jP2cbKMsi3p1uN-zP7dKPw/120x120.png",
-      "match_start_time": "2026-11-25T20:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
