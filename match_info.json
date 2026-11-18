@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-18T08:42:02Z",
+  "updated_at": "2026-11-18T10:42:01Z",
   "matches": [
     {
       "source": "apple",
@@ -19399,6 +19399,44 @@
         }
       ],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.22not0lx8r5f4u3chz7pvar71",
+      "apple_event_id": "umc.cse.22not0lx8r5f4u3chz7pvar71",
+      "title": "FC Nantes vs Grenoble Foot 38",
+      "sport": "football",
+      "competition": "Ligue 2",
+      "competition_id": "umc.csl.4jl5m9pzf237p8qgxazw3fnna",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stade de la Beaujoire - Louis Fonteneau, Nantes",
+      "home_team": "FC Nantes",
+      "home_team_id": "umc.cst.3tqlv2gk3r66wsjw2egdftubi",
+      "home_team_aliases": [
+        "Nantes",
+        "NANT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/729NgdIsl1HhPLZPmJ_m2Q/120x120.png",
+      "away_team": "Grenoble Foot 38",
+      "away_team_id": "umc.cst.4bj5671n5ohywibtfrz8r7tkp",
+      "away_team_aliases": [
+        "Grenoble",
+        "GF38"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZOwah9NMvvXQEaFfKfQoFQ/120x120.png",
+      "match_start_time": "2026-11-23T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-18T10:42:01Z"
     },
     {
       "source": "apple",
