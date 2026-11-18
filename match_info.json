@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-18T21:42:03Z",
+  "updated_at": "2026-11-18T22:42:06Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3xeoxit2d6276b9cp74os5zmf",
-      "apple_event_id": "umc.cse.3xeoxit2d6276b9cp74os5zmf",
-      "title": "Londrina EC vs Náutico Capibarible",
-      "sport": "football",
-      "competition": "Brazilian Série B",
-      "competition_id": "umc.csl.4j40io8j2pb1hk5s63ax1joik",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio Vitorino Gonçalves Dias, Londrina",
-      "home_team": "Londrina EC",
-      "home_team_id": "umc.cst.459s6npx885ohfq19svljbm4t",
-      "home_team_aliases": [
-        "Londrina",
-        "LEC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NKikjfGNKbUYvBG-Ilk_Ig/120x120.png",
-      "away_team": "Náutico Capibarible",
-      "away_team_id": "umc.cst.4hk1zvnnaj9f5ot4i8ajcbe40",
-      "away_team_aliases": [
-        "Náutico",
-        "NAU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/isa8uy7-JDBv42F-ERkg1w/120x120.png",
-      "match_start_time": "2026-11-11T22:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32085",
@@ -7825,16 +7787,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2aV8Qy4oeHSwnWpk2Dty3w/120x120.png",
       "match_start_time": "2026-11-18T19:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T21:42:03Z"
+      "crawled_at": "2026-11-18T22:42:06Z"
     },
     {
       "source": "apple",
@@ -7862,7 +7824,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1eVH2uPT4Pz9qqw6oVbOeQ/120x120.png",
       "match_start_time": "2026-11-18T19:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -7871,7 +7833,81 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T21:42:03Z"
+      "crawled_at": "2026-11-18T22:42:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1dp7q0hb70sgfpzrfpp95jo6k",
+      "apple_event_id": "umc.cse.1dp7q0hb70sgfpzrfpp95jo6k",
+      "title": "Chelsea FC vs Paris Saint-Germain",
+      "sport": "football",
+      "competition": "UEFA Women's Champions League",
+      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "The Cherry Red Records Stadium, London",
+      "home_team": "Chelsea FC",
+      "home_team_id": "umc.cst.g50qbbxebaytvsleggag4vol",
+      "home_team_aliases": [
+        "Chelsea",
+        "CHE"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/898yMHtkY9F1Ef7qLXsZOQ/120x120.png",
+      "away_team": "Paris Saint-Germain",
+      "away_team_id": "umc.cst.10718vro2a4jdmdwqtmgcbvgb",
+      "away_team_aliases": [
+        "PSG"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fgVupzt2NteYHkSiAUF3TQ/120x120.png",
+      "match_start_time": "2026-11-18T20:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-18T22:42:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3r1xz9c4mzi8j3rnpf3gxerye",
+      "apple_event_id": "umc.cse.3r1xz9c4mzi8j3rnpf3gxerye",
+      "title": "Juventus FC vs OH Leuven",
+      "sport": "football",
+      "competition": "UEFA Women's Champions League",
+      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadio Comunale Vittorio Pozzo Lamarmora, Biella",
+      "home_team": "Juventus FC",
+      "home_team_id": "umc.cst.5e3txf7rygwzmqwdhwitmp3f0",
+      "home_team_aliases": [
+        "Juventus",
+        "JUV"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qUZLQO_KG5PCml2FcCSCKg/120x120.png",
+      "away_team": "OH Leuven",
+      "away_team_id": "umc.cst.18kn7hqm6ew8pwx3q5gf6r7c8",
+      "away_team_aliases": [
+        "OHL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JZTPs_q28LP3Hirb5_h2TA/120x120.png",
+      "match_start_time": "2026-11-18T20:00:00Z",
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-18T22:42:06Z"
     },
     {
       "source": "apple",
@@ -7900,8 +7936,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3qWrwWtYaQWS9vgC65E09A/120x120.png",
       "match_start_time": "2026-11-18T20:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -7909,7 +7945,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T20:42:03Z"
+      "crawled_at": "2026-11-18T22:42:06Z"
     },
     {
       "source": "apple",
@@ -7938,16 +7974,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rPhqsF7EDVSniDPG9PJM9w/120x120.png",
       "match_start_time": "2026-11-18T22:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-11T02:01:53Z"
+      "crawled_at": "2026-11-18T22:42:06Z"
     },
     {
       "source": "apple",
