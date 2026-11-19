@@ -1,81 +1,6 @@
 {
-  "updated_at": "2026-11-19T22:42:16Z",
+  "updated_at": "2026-11-19T23:42:16Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2qmvgadjkrupbk5pupubfdpf2",
-      "apple_event_id": "umc.cse.2qmvgadjkrupbk5pupubfdpf2",
-      "title": "São Bernardo FC vs Athletic Club",
-      "sport": "football",
-      "competition": "Brazilian Série B",
-      "competition_id": "umc.csl.4j40io8j2pb1hk5s63ax1joik",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio Primeiro de Maio, São Bernardo do Campo",
-      "home_team": "São Bernardo FC",
-      "home_team_id": "umc.cst.qehx4h8bl4ujjuth7169suix",
-      "home_team_aliases": [
-        "São Bernardo",
-        "SBE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9RNNlG69AuYsWTzXfHAz6Q/120x120.png",
-      "away_team": "Athletic Club",
-      "away_team_id": "umc.cst.3d7zosm5o5jlpld0hk8fc7x23",
-      "away_team_aliases": [
-        "ATH"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1TURrLA7DiiTYLXyWiGNLQ/120x120.png",
-      "match_start_time": "2026-11-12T23:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T07:59:11Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.76cbyqjiuqvdx77c1wq93s7lr",
-      "apple_event_id": "umc.cse.76cbyqjiuqvdx77c1wq93s7lr",
-      "title": "Deportivo Pasto vs Junior FC",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Departamental Libertad, Pasto",
-      "home_team": "Deportivo Pasto",
-      "home_team_id": "umc.cst.6wcqgh8p6ljn6x6afm1mt3o5s",
-      "home_team_aliases": [
-        "Pasto",
-        "PAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GtK_ZOKTjg1q0bdVtoyNBA/120x120.png",
-      "away_team": "Junior FC",
-      "away_team_id": "umc.cst.6zp11d7ba3rv54qd7282u7hu2",
-      "away_team_aliases": [
-        "Junior",
-        "JUN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IWXhWdTk4z0HO8U3cl9UzA/120x120.png",
-      "match_start_time": "2026-11-12T23:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-13T07:59:11Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6bs2a0chqfexsdv76iwlzivf1",
@@ -7396,7 +7321,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bxc3vRNOiXvbNJpjsW9Q9w/120x120.png",
       "match_start_time": "2026-11-19T22:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -7404,7 +7329,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-19T22:42:16Z"
+      "crawled_at": "2026-11-19T23:42:16Z"
     },
     {
       "source": "apple",
@@ -7434,7 +7359,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ruwbJqZXOBemoxIVwooESw/120x120.png",
       "match_start_time": "2026-11-19T22:30:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -7442,7 +7367,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-19T22:42:16Z"
+      "crawled_at": "2026-11-19T23:42:16Z"
     },
     {
       "source": "apple",
