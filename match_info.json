@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-11-19T02:42:12Z",
+  "updated_at": "2026-11-19T06:42:15Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "32085",
-      "apple_event_id": null,
-      "title": "New Zealand vs India",
-      "sport": "football",
-      "competition": null,
-      "competition_id": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "New Zealand",
-      "home_team_id": null,
-      "home_team_aliases": [],
-      "home_team_icon": "https://flagcdn.com/w80/nz.png",
-      "away_team": "India",
-      "away_team_id": null,
-      "away_team_aliases": [],
-      "away_team_icon": "https://flagcdn.com/w80/in.png",
-      "match_start_time": "2026-11-12T06:10:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32085",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32085",
-      "source_names": "HD | DAZN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/df9c4246c6141494454b479eb2a509b2-thumbnail.jpg",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32085"
-        }
-      ],
-      "crawled_at": "2026-11-12T06:47:45Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32076",
@@ -8988,6 +8951,79 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.2o02dcwyxkj7fh6kxrjyf2169",
+      "apple_event_id": "umc.cse.2o02dcwyxkj7fh6kxrjyf2169",
+      "title": "Den Bosch vs VVV",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadion De Vliert, 's-Hertogenbosch",
+      "home_team": "Den Bosch",
+      "home_team_id": "umc.cst.1szjytnfsavq11xn1gzhp4pi7",
+      "home_team_aliases": [
+        "DBO"
+      ],
+      "home_team_icon": "",
+      "away_team": "VVV",
+      "away_team_id": "umc.cst.7h183oc5je31yea2k4dhxv0e4",
+      "away_team_aliases": [
+        "VVV-Venlo"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FA79lT9QfhiH19d3B7Pkfg/120x120.png",
+      "match_start_time": "2026-11-20T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2tb8j3vj9dcj8712j4f0zyodn",
+      "apple_event_id": "umc.cse.2tb8j3vj9dcj8712j4f0zyodn",
+      "title": "FC Volendam vs Ajax II",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Kras Stadion, Volendam",
+      "home_team": "FC Volendam",
+      "home_team_id": "umc.cst.2gx0ccpumzjf1udfstnfwn117",
+      "home_team_aliases": [
+        "Volendam",
+        "VOL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9xyQNnY1imawAKgJ8FMBBQ/120x120.png",
+      "away_team": "Ajax II",
+      "away_team_id": "umc.cst.6j69ohv61xff0eb3kpkh90mt0",
+      "away_team_aliases": [
+        "JAJ"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9Xc21WTDikFhDvzS8V264w/120x120.png",
+      "match_start_time": "2026-11-20T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.49mo36xeimvthyq2zvojxhnz8",
       "apple_event_id": "umc.cse.49mo36xeimvthyq2zvojxhnz8",
       "title": "AS Nancy-Lorraine vs Dijon FCO",
@@ -9136,6 +9172,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.6hfx10jg0gh28204yjv5wq2pr",
+      "apple_event_id": "umc.cse.6hfx10jg0gh28204yjv5wq2pr",
+      "title": "Heracles Almelo vs PSV II",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Asito Stadion, Almelo",
+      "home_team": "Heracles Almelo",
+      "home_team_id": "umc.cst.pbtkuf8hlf8yedlobaz0qqnw",
+      "home_team_aliases": [
+        "Heracles",
+        "HER"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JmNixZnagUXDRZZf7AOtKQ/120x120.png",
+      "away_team": "PSV II",
+      "away_team_id": "umc.cst.74lp1wru6gm1hykew37ksgktu",
+      "away_team_aliases": [
+        "JPS"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
+      "match_start_time": "2026-11-20T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6say1nvae2yy6xcuhwu0l6uh0",
       "apple_event_id": "umc.cse.6say1nvae2yy6xcuhwu0l6uh0",
       "title": "TOP Oss vs Roda JC",
@@ -9169,6 +9242,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-12T06:47:45Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7fots3buqetevdo5dpu2iowm",
+      "apple_event_id": "umc.cse.7fots3buqetevdo5dpu2iowm",
+      "title": "Almere City vs NAC Breda",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Yanmar Hanasaka Stadion, Almere",
+      "home_team": "Almere City",
+      "home_team_id": "umc.cst.69qaiv9y4vzug56g05lo1ztqa",
+      "home_team_aliases": [
+        "ALM"
+      ],
+      "home_team_icon": "",
+      "away_team": "NAC Breda",
+      "away_team_id": "umc.cst.2r0368ducy256kar3s862eu4b",
+      "away_team_aliases": [
+        "NAC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iSMyQUoMslymVHvwf5YcPA/120x120.png",
+      "match_start_time": "2026-11-20T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
     },
     {
       "source": "apple",
@@ -9244,6 +9353,40 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-12T06:47:45Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.q2khz0nvgmmp85iw5clh5sp6",
+      "apple_event_id": "umc.cse.q2khz0nvgmmp85iw5clh5sp6",
+      "title": "De Graafschap vs MVV",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadion De Vijverberg, Doetinchem",
+      "home_team": "De Graafschap",
+      "home_team_id": "umc.cst.3avcwzjrid9272hw2hbgbms01",
+      "home_team_aliases": [
+        "DG"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lONrmWHkNd31FfpC_aDglQ/120x120.png",
+      "away_team": "MVV",
+      "away_team_id": "umc.cst.15lcym478d1ko06emtk0w120a",
+      "away_team_aliases": [],
+      "away_team_icon": "",
+      "match_start_time": "2026-11-20T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
     },
     {
       "source": "apple",
@@ -12998,6 +13141,42 @@
         }
       ],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3jxdhd6jfbvlixlt2hupuz10h",
+      "apple_event_id": "umc.cse.3jxdhd6jfbvlixlt2hupuz10h",
+      "title": "Eindhoven vs RKC Waalwijk",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Jan Louwers Stadion, Eindhoven",
+      "home_team": "Eindhoven",
+      "home_team_id": "umc.cst.4r2jjzikn53gkr98vrde7kavy",
+      "home_team_aliases": [
+        "EIN"
+      ],
+      "home_team_icon": "",
+      "away_team": "RKC Waalwijk",
+      "away_team_id": "umc.cst.ux071ucumo8g3c43ycqw1xpc",
+      "away_team_aliases": [
+        "RKC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GShD8vpvuNlCZusBTajX3Q/120x120.png",
+      "match_start_time": "2026-11-21T15:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
     },
     {
       "source": "apple",
@@ -18864,6 +19043,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-15T01:57:45Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.52ehzvze7b335qikk9bn0bl1v",
+      "apple_event_id": "umc.cse.52ehzvze7b335qikk9bn0bl1v",
+      "title": "PSV II vs Utrecht II",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "TenCate Stadion De Herdgang, Eindhoven",
+      "home_team": "PSV II",
+      "home_team_id": "umc.cst.74lp1wru6gm1hykew37ksgktu",
+      "home_team_aliases": [
+        "JPS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
+      "away_team": "Utrecht II",
+      "away_team_id": "umc.cst.60ec5q91y8vgcjohwl9yntm6y",
+      "away_team_aliases": [
+        "JUT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
+      "match_start_time": "2026-11-23T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-19T06:42:15Z"
     },
     {
       "source": "apple",
