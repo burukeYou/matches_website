@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17T00:42:02Z",
+  "updated_at": "2026-11-19T00:42:18Z",
   "teams": {
     "1. CfR Pforzheim": {
       "en": "1. CfR Pforzheim",
@@ -2670,7 +2670,9 @@
       "sa": "अल्मेयर सिटी",
       "ru": "Алмере Сити",
       "ar": "ألمير سيتي",
-      "th": "อัลเมเร่ ซิตี้"
+      "th": "อัลเมเร่ ซิตี้",
+      "ja": "アルメレ・シティ",
+      "ko": "알메러 시티"
     },
     "Altay S.K.": {
       "en": "Altay S.K.",
@@ -12549,7 +12551,9 @@
       "de": "FC Den Bosch",
       "ar": "دين بوش",
       "th": "เอฟซี เดน บอสช์",
-      "vi": "FC Den Bosch"
+      "vi": "FC Den Bosch",
+      "ja": "デンボッシュ",
+      "ko": "덴 보스"
     },
     "Denmark": {
       "en": "Denmark",
@@ -30108,7 +30112,8 @@
       "doi": "पीएसवी II",
       "kok": "पीएसव्ही II",
       "sd": "پي ايس وي II",
-      "sa": "पी.एस्.वी. II"
+      "sa": "पी.एस्.वी. II",
+      "ru": "ПСВ II"
     },
     "Puebla": {
       "en": "Puebla F.C.",
@@ -42708,6 +42713,22 @@
       "ru": "ФК «Петроджет»",
       "ja": "スエズPetrojetFC",
       "ko": "수에즈 페트로젯 FC"
+    },
+    "Stellenbosch FC": {
+      "en": "Stellenbosch FC",
+      "zh-Hans": "斯泰伦博斯足球俱乐部",
+      "zh-Hant": "斯泰倫博斯足球俱樂部",
+      "ru": "ФК «Стелленбос»",
+      "ja": "ステレンボッシュFC",
+      "ko": "스텔렌보쉬 FC"
+    },
+    "TS Galaxy": {
+      "en": "TS Galaxy",
+      "zh-Hans": "TS 银河",
+      "zh-Hant": "TS 銀河",
+      "ru": "ТС Гэлакси",
+      "ja": "TSギャラクシー",
+      "ko": "TS 갤럭시"
     }
   },
   "competitions": {
