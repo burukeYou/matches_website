@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T06:43:04Z",
+  "updated_at": "2026-11-20T07:43:02Z",
   "matches": [
     {
       "source": "livextv",
@@ -19846,43 +19846,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.qcu1mf9hew0volnj3urhfj7e",
-      "apple_event_id": "umc.cse.qcu1mf9hew0volnj3urhfj7e",
-      "title": "Barcelona SC vs Independiente del Valle",
-      "sport": "football",
-      "competition": "Ecuadorian Serie A",
-      "competition_id": "umc.csl.62r6hsdmio8pgsysvxhi2xf8i",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Monumental Banco Pichincha, Guayaquil",
-      "home_team": "Barcelona SC",
-      "home_team_id": "umc.cst.6q90mhomdqwretib71tt8wg79",
-      "home_team_aliases": [
-        "Barcelona",
-        "BSC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4iAlx5FSz0J8pvTzkPFffQ/120x120.png",
-      "away_team": "Independiente del Valle",
-      "away_team_id": "umc.cst.ogqmpdrys9lus3ym66noxw0j",
-      "away_team_aliases": [
-        "IDV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4BPfHv1PkK0chXkq9YDCPw/120x120.png",
-      "match_start_time": "2026-11-25T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.1bacx2yn4sq8p1gluw87mpy1d",
       "apple_event_id": "umc.cse.1bacx2yn4sq8p1gluw87mpy1d",
       "title": "Ghazl El Mahalla FC vs Suez Petrojet FC",
@@ -20222,6 +20185,43 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-17T00:41:56Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.qcu1mf9hew0volnj3urhfj7e",
+      "apple_event_id": "umc.cse.qcu1mf9hew0volnj3urhfj7e",
+      "title": "Barcelona SC vs Independiente del Valle",
+      "sport": "football",
+      "competition": "Ecuadorian Serie A",
+      "competition_id": "umc.csl.62r6hsdmio8pgsysvxhi2xf8i",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Monumental Banco Pichincha, Guayaquil",
+      "home_team": "Barcelona SC",
+      "home_team_id": "umc.cst.6q90mhomdqwretib71tt8wg79",
+      "home_team_aliases": [
+        "Barcelona",
+        "BSC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4iAlx5FSz0J8pvTzkPFffQ/120x120.png",
+      "away_team": "Independiente del Valle",
+      "away_team_id": "umc.cst.ogqmpdrys9lus3ym66noxw0j",
+      "away_team_aliases": [
+        "IDV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4BPfHv1PkK0chXkq9YDCPw/120x120.png",
+      "match_start_time": "2026-11-26T00:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-20T07:43:02Z"
     },
     {
       "source": "apple",
