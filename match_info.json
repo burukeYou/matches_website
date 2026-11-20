@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T05:43:02Z",
+  "updated_at": "2026-11-20T06:43:04Z",
   "matches": [
     {
       "source": "livextv",
@@ -7449,8 +7449,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32373",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32373",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5ed9d9543a174114575147c8c9d28b35-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7461,7 +7461,7 @@
           "url": "https://tv.apple.com/us/sporting-event/seattle-sounders-fc-vs-real-salt-lake/umc.cse.5s29mgzka67s7tp6gloe1k0i3"
         }
       ],
-      "crawled_at": "2026-11-20T05:43:02Z"
+      "crawled_at": "2026-11-20T06:43:04Z"
     },
     {
       "source": "apple",
@@ -12907,7 +12907,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Dimotiko Stadio Paralias, Kalamata",
+      "venue": "Neapoli Stadium, Athens",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -12932,7 +12932,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T01:43:02Z"
+      "crawled_at": "2026-11-20T06:43:04Z"
     },
     {
       "source": "apple",
@@ -21446,6 +21446,81 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-19T00:42:12Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5un63nxpb2vbbov0coot2llqz",
+      "apple_event_id": "umc.cse.5un63nxpb2vbbov0coot2llqz",
+      "title": "Deportivo Cali vs Atlético Bucaramanga",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Deportivo Cali, Palmira",
+      "home_team": "Deportivo Cali",
+      "home_team_id": "umc.cst.44dg365i5jmpvkjkcwbomplbp",
+      "home_team_aliases": [
+        "CAL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
+      "away_team": "Atlético Bucaramanga",
+      "away_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "away_team_aliases": [
+        "Bucaramanga",
+        "BUC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "match_start_time": "2026-11-27T23:35:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-20T06:43:04Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.72389sdjodyeziimc83tysrn1",
+      "apple_event_id": "umc.cse.72389sdjodyeziimc83tysrn1",
+      "title": "Millonarios FC vs América de Cali",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
+      "home_team": "Millonarios FC",
+      "home_team_id": "umc.cst.3w0ij9a50jz5djrs8cka0is54",
+      "home_team_aliases": [
+        "Millonarios",
+        "MIL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
+      "away_team": "América de Cali",
+      "away_team_id": "umc.cst.5w5ua6ev4hsyq819nawadjb30",
+      "away_team_aliases": [
+        "América",
+        "AME"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZKkiAVrqHyNnMDVQWBnemg/120x120.png",
+      "match_start_time": "2026-11-28T01:40:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-20T06:43:04Z"
     },
     {
       "source": "apple",
