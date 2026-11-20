@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T01:43:02Z",
+  "updated_at": "2026-11-20T02:43:02Z",
   "matches": [
     {
       "source": "livextv",
@@ -7359,9 +7359,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
       "match_start_time": "2026-11-20T00:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32372",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32372",
@@ -7377,7 +7377,7 @@
           "url": "https://tv.apple.com/us/sporting-event/orlando-city-vs-fc-cincinnati/umc.cse.2kwqgjqnw9qv8pw2i1nuyanj5"
         }
       ],
-      "crawled_at": "2026-11-20T01:43:02Z"
+      "crawled_at": "2026-11-20T02:43:02Z"
     },
     {
       "source": "apple",
@@ -7406,7 +7406,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/j1JIFVhcw-dvWjmD_eJUfg/120x120.png",
       "match_start_time": "2026-11-20T00:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -7415,7 +7415,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T01:43:02Z"
+      "crawled_at": "2026-11-20T02:43:02Z"
     },
     {
       "source": "apple",
