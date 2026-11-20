@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T17:43:03Z",
+  "updated_at": "2026-11-20T18:43:02Z",
   "matches": [
     {
       "source": "livextv",
@@ -7436,8 +7436,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ywFzC1czpCxNSf-fnvLTCA/120x120.png",
       "match_start_time": "2026-11-20T16:30:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -7445,7 +7445,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -7475,7 +7475,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uxSuxWpQYCC7R7d4_Z2iAA/120x120.png",
       "match_start_time": "2026-11-20T17:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -7483,7 +7483,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -7550,7 +7550,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Nqw6cey71nTBOs0vTeUq7g/120x120.png",
       "match_start_time": "2026-11-20T17:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -7558,7 +7558,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -7589,14 +7589,14 @@
       "match_start_time": "2026-11-20T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -7624,16 +7624,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0HNKe_Lcstwp-zeEUyoWNQ/120x120.png",
       "match_start_time": "2026-11-20T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -7662,16 +7662,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Hyc2a9V9DdazsqboWGzXIA/120x120.png",
       "match_start_time": "2026-11-20T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -9577,7 +9577,6 @@
       "away_team": "Wigan Athletic",
       "away_team_id": "umc.cst.3swct76ysduj16fzttuoppd5k",
       "away_team_aliases": [
-        "Wigan",
         "WIG"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lMJMBaqJn0SGExWzEuWJhw/120x120.png",
@@ -9591,7 +9590,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -10644,7 +10643,6 @@
       "away_team": "Wycombe Wanderers",
       "away_team_id": "umc.cst.51de6fys7zviy7khpgh0g1wki",
       "away_team_aliases": [
-        "Wycombe",
         "WYC"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IKwqbuxmz8BuTuuX_czbNQ/120x120.png",
@@ -10658,7 +10656,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T09:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -11478,7 +11476,7 @@
       "source": "apple",
       "source_match_id": "umc.cse.60fsyyr17xxgs2e3vw721rfcq",
       "apple_event_id": "umc.cse.60fsyyr17xxgs2e3vw721rfcq",
-      "title": "York City vs Walsall FC",
+      "title": "York City vs Walsall",
       "sport": "football",
       "competition": "English League Two",
       "competition_id": "umc.csl.ti4kiio4ir2xf51pbxcz69j7",
@@ -11489,14 +11487,12 @@
       "home_team": "York City",
       "home_team_id": "umc.cst.1tpt5zjbhd3qp727cnex7waod",
       "home_team_aliases": [
-        "York",
         "YOR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XiK4TRbHkssnJHUtCJUF2w/120x120.png",
-      "away_team": "Walsall FC",
+      "away_team": "Walsall",
       "away_team_id": "umc.cst.u5m919vhhxi6wmj8l1kqe030",
       "away_team_aliases": [
-        "Walsall",
         "WAL"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jqF2g172HIqFE-eHzwzKdQ/120x120.png",
@@ -11510,7 +11506,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-13T00:24:57Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -11792,7 +11788,6 @@
       "home_team": "Tranmere Rovers",
       "home_team_id": "umc.cst.52ibxzpjmh7pvppzh6krhl349",
       "home_team_aliases": [
-        "Tranmere",
         "TRA"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bAedrfD9a1HOtQ0-r4MpSA/120x120.png",
@@ -11812,7 +11807,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -12624,7 +12619,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Neapoli Stadium, Athens",
+      "venue": "Dimotiko Stadio Paralias, Kalamata",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -12649,7 +12644,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -15733,7 +15728,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Athens Olympic Stadium, Athens",
+      "venue": "Olympiako Stadio Spyros Louis, Athina (Athens)",
       "home_team": "Panathinaikos FC",
       "home_team_id": "umc.cst.22icy56wwv81jnw0ks5p5b8bg",
       "home_team_aliases": [
@@ -15757,7 +15752,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T14:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -17797,7 +17792,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo International Stadium, al-Qahirah (Cairo)",
+      "venue": "Cairo International Stadium, Cairo",
       "home_team": "Al Ahly",
       "home_team_id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
       "home_team_aliases": [
@@ -17820,7 +17815,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T16:43:00Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -18377,7 +18372,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo International Stadium, al-Qahirah (Cairo)",
+      "venue": "Cairo International Stadium, Cairo",
       "home_team": "ZED",
       "home_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
       "home_team_aliases": [],
@@ -18398,7 +18393,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T16:43:00Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -18449,7 +18444,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Orlando Amstel Arena, Johannesburg, GA",
+      "venue": "Orlando Amstel Arena, Soweto",
       "home_team": "Orlando Pirates",
       "home_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
       "home_team_aliases": [
@@ -18472,7 +18467,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -18829,7 +18824,6 @@
       "away_team": "Wycombe Wanderers",
       "away_team_id": "umc.cst.51de6fys7zviy7khpgh0g1wki",
       "away_team_aliases": [
-        "Wycombe",
         "WYC"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IKwqbuxmz8BuTuuX_czbNQ/120x120.png",
@@ -18843,7 +18837,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -19528,7 +19522,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "El Mahalla Stadium, El-Mahalla El-Kubra",
+      "venue": "Ghazi El Mahalla Stadium, El Mahalla El Kubra",
       "home_team": "Ghazl El Mahalla",
       "home_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
       "home_team_aliases": [
@@ -19551,7 +19545,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T17:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -21684,7 +21678,6 @@
       "away_team": "Tranmere Rovers",
       "away_team_id": "umc.cst.52ibxzpjmh7pvppzh6krhl349",
       "away_team_aliases": [
-        "Tranmere",
         "TRA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bAedrfD9a1HOtQ0-r4MpSA/120x120.png",
@@ -21698,7 +21691,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T08:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -22641,7 +22634,6 @@
       "home_team": "Wycombe Wanderers",
       "home_team_id": "umc.cst.51de6fys7zviy7khpgh0g1wki",
       "home_team_aliases": [
-        "Wycombe",
         "WYC"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IKwqbuxmz8BuTuuX_czbNQ/120x120.png",
@@ -22661,7 +22653,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -22760,7 +22752,6 @@
       "away_team": "York City",
       "away_team_id": "umc.cst.1tpt5zjbhd3qp727cnex7waod",
       "away_team_aliases": [
-        "York",
         "YOR"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XiK4TRbHkssnJHUtCJUF2w/120x120.png",
@@ -22774,7 +22765,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T13:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -23038,7 +23029,7 @@
       "source": "apple",
       "source_match_id": "umc.cse.6s71v3tgw8wkjha6egtetj03e",
       "apple_event_id": "umc.cse.6s71v3tgw8wkjha6egtetj03e",
-      "title": "Walsall FC vs Northampton Town",
+      "title": "Walsall vs Northampton Town",
       "sport": "football",
       "competition": "English League Two",
       "competition_id": "umc.csl.ti4kiio4ir2xf51pbxcz69j7",
@@ -23046,10 +23037,9 @@
       "season": null,
       "round_name": null,
       "venue": "Pallet-Track Bescot Stadium, Walsall, West Midlands",
-      "home_team": "Walsall FC",
+      "home_team": "Walsall",
       "home_team_id": "umc.cst.u5m919vhhxi6wmj8l1kqe030",
       "home_team_aliases": [
-        "Walsall",
         "WAL"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jqF2g172HIqFE-eHzwzKdQ/120x120.png",
@@ -23069,7 +23059,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T13:43:03Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -23233,7 +23223,6 @@
       "home_team": "Wigan Athletic",
       "home_team_id": "umc.cst.3swct76ysduj16fzttuoppd5k",
       "home_team_aliases": [
-        "Wigan",
         "WIG"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lMJMBaqJn0SGExWzEuWJhw/120x120.png",
@@ -23253,7 +23242,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
@@ -23489,7 +23478,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "AIG Stadium, Salford",
+      "venue": "AIG Stadium, Salford, Greater Manchester",
       "home_team": "Salford City",
       "home_team_id": "umc.cst.3ubtmuibvdnwxccvxihtxig5j",
       "home_team_aliases": [
@@ -23512,7 +23501,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T16:43:00Z"
+      "crawled_at": "2026-11-20T18:43:02Z"
     },
     {
       "source": "apple",
