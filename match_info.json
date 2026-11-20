@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T10:43:02Z",
+  "updated_at": "2026-11-20T11:43:03Z",
   "matches": [
     {
       "source": "livextv",
@@ -7454,6 +7454,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.3rxq1epzf6iq6o4dhuod23mny",
+      "apple_event_id": "umc.cse.3rxq1epzf6iq6o4dhuod23mny",
+      "title": "Western Sydney Wanderers FC vs Adelaide United",
+      "sport": "football",
+      "competition": "Australian A-League Men",
+      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "CommBank Stadium, Sydney",
+      "home_team": "Western Sydney Wanderers FC",
+      "home_team_id": "umc.cst.33h8535ixp2i8yn99vuioygiw",
+      "home_team_aliases": [
+        "Western Sydney",
+        "WSW"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_3cAuiPPt7WOuZFTOjfDSw/120x120.png",
+      "away_team": "Adelaide United",
+      "away_team_id": "umc.cst.2dxods9e28p9r9v4w4lq3lg3i",
+      "away_team_aliases": [
+        "ADL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FMb4ThEHWCMej_kJaKaNaQ/120x120.png",
+      "match_start_time": "2026-11-20T08:40:00Z",
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-20T11:43:03Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.3ho7x9dm82ndwksushxzajo0q",
       "apple_event_id": "umc.cse.3ho7x9dm82ndwksushxzajo0q",
       "title": "Kashima Antlers vs Shimizu S-Pulse",
@@ -7480,14 +7517,14 @@
       "match_start_time": "2026-11-20T10:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -7517,14 +7554,14 @@
       "match_start_time": "2026-11-20T10:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -7553,7 +7590,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JgiicTvqS-K4ELYAhk6fHA/120x120.png",
       "match_start_time": "2026-11-20T10:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -7561,7 +7598,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -7590,16 +7627,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NRzYt_RIa5yQijEG-tOGow/120x120.png",
       "match_start_time": "2026-11-20T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -11646,7 +11683,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "EV Charger Points Stadium, Cheltenham",
+      "venue": "EV Charger Points Stadium, Cheltenham, Gloucestershire",
       "home_team": "Cheltenham Town",
       "home_team_id": "umc.cst.6nhjyko68bsty8he8am3ceffm",
       "home_team_aliases": [
@@ -11669,7 +11706,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -12062,7 +12099,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Broadfield Stadium, Crawley",
+      "venue": "Broadfield Stadium, Crawley, West Sussex",
       "home_team": "Crawley Town",
       "home_team_id": "umc.cst.3009agvm5nfwehf4g7uegcpsq",
       "home_team_aliases": [
@@ -12085,7 +12122,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -12861,7 +12898,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Dimotiko Stadio Paralias, Kalamata",
+      "venue": "Neapoli Stadium, Athens",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -12886,7 +12923,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T08:43:03Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -15190,7 +15227,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Sparta-Stadion Het Kasteel, Rotterdam",
+      "venue": "Sparta Stadion, Rotterdam",
       "home_team": "Sparta Rotterdam",
       "home_team_id": "umc.cst.47iw4hw385l91rg6cedo94b98",
       "home_team_aliases": [
@@ -15218,7 +15255,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32393"
         }
       ],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -15970,7 +16007,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Olympiako Stadio Spyros Louis, Athina (Athens)",
+      "venue": "Athens Olympic Stadium, Athens",
       "home_team": "Panathinaikos FC",
       "home_team_id": "umc.cst.22icy56wwv81jnw0ks5p5b8bg",
       "home_team_aliases": [
@@ -15994,7 +16031,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -18686,7 +18723,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Orlando Amstel Arena, Soweto",
+      "venue": "Orlando Amstel Arena, Johannesburg, GA",
       "home_team": "Orlando Pirates",
       "home_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
       "home_team_aliases": [
@@ -18709,7 +18746,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -21876,7 +21913,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "St James Park, Exeter",
+      "venue": "St James Park, Exeter, Devon",
       "home_team": "Exeter City",
       "home_team_id": "umc.cst.79vx0bflbep90qolinehr4fj4",
       "home_team_aliases": [
@@ -21899,7 +21936,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -22211,7 +22248,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+      "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "home_team": "Chippa United",
       "home_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
       "home_team_aliases": [
@@ -22234,7 +22271,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -22696,7 +22733,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Crown Oil Arena, Rochdale",
+      "venue": "Crown Oil Arena, Rochdale, Greater Manchester",
       "home_team": "Rochdale AFC",
       "home_team_id": "umc.cst.6j9n3wf31szuq4kjk9zcxsdev",
       "home_team_aliases": [
@@ -22720,7 +22757,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -22993,7 +23030,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "JobServe Community Stadium, Colchester",
+      "venue": "JobServe Community Stadium, Colchester, Essex",
       "home_team": "Colchester United",
       "home_team_id": "umc.cst.6gww8cs5jo1c76vjhl4ywjgmp",
       "home_team_aliases": [
@@ -23017,7 +23054,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
@@ -23289,7 +23326,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Pallet-Track Bescot Stadium, Walsall",
+      "venue": "Pallet-Track Bescot Stadium, Walsall, West Midlands",
       "home_team": "Walsall FC",
       "home_team_id": "umc.cst.u5m919vhhxi6wmj8l1kqe030",
       "home_team_aliases": [
@@ -23313,7 +23350,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T11:43:03Z"
     },
     {
       "source": "apple",
