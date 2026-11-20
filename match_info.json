@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-11-20T16:43:00Z",
+  "updated_at": "2026-11-20T17:43:03Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5evibgz8usa69tyhzx58zny93",
-      "apple_event_id": "umc.cse.5evibgz8usa69tyhzx58zny93",
-      "title": "Moldova vs Kazakhstan",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadionul Zimbru, Chișinău",
-      "home_team": "Moldova",
-      "home_team_id": "umc.cst.3l4lrzkbeer65vfp2fsip1n5g",
-      "home_team_aliases": [
-        "MDA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3EQL_tSQnBbmAVNV950BvA/120x120.png",
-      "away_team": "Kazakhstan",
-      "away_team_id": "umc.cst.3pxp2pcey4o3ju85h0o3k72jt",
-      "away_team_aliases": [
-        "KAZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/THM01tdBV9fK2ygQyVV9Ag/120x120.png",
-      "match_start_time": "2026-11-13T17:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32132",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32132",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32132"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/moldova-vs-kazakhstan/umc.cse.5evibgz8usa69tyhzx58zny93"
-        }
-      ],
-      "crawled_at": "2026-11-13T22:39:42Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32166",
@@ -7482,7 +7437,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ywFzC1czpCxNSf-fnvLTCA/120x120.png",
       "match_start_time": "2026-11-20T16:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -7490,7 +7445,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T16:43:00Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -7519,16 +7474,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uxSuxWpQYCC7R7d4_Z2iAA/120x120.png",
       "match_start_time": "2026-11-20T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -7556,16 +7511,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7DxZfYToCFmRmNJQN_zVCA/120x120.png",
       "match_start_time": "2026-11-20T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -7594,16 +7549,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Nqw6cey71nTBOs0vTeUq7g/120x120.png",
       "match_start_time": "2026-11-20T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -7632,16 +7587,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rp-eUsbE6IJtCqCkuABzDg/120x120.png",
       "match_start_time": "2026-11-20T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-12T06:47:45Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -12669,7 +12624,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Dimotiko Stadio Paralias, Kalamata",
+      "venue": "Neapoli Stadium, Athens",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -12694,7 +12649,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -18494,7 +18449,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Orlando Amstel Arena, Soweto",
+      "venue": "Orlando Amstel Arena, Johannesburg, GA",
       "home_team": "Orlando Pirates",
       "home_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
       "home_team_aliases": [
@@ -18517,7 +18472,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T14:43:02Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
@@ -19573,7 +19528,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Ghazi El Mahalla Stadium, El Mahalla El Kubra",
+      "venue": "El Mahalla Stadium, El-Mahalla El-Kubra",
       "home_team": "Ghazl El Mahalla",
       "home_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
       "home_team_aliases": [
@@ -19596,7 +19551,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T17:43:03Z"
     },
     {
       "source": "apple",
