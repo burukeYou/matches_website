@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T21:43:01Z",
+  "updated_at": "2026-11-20T22:43:04Z",
   "matches": [
     {
       "source": "apple",
@@ -7713,7 +7713,6 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
-        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -7721,7 +7720,6 @@
       "away_team": "1. FC Köln",
       "away_team_id": "umc.cst.5vvzaqs6zj68v5fp1ud5d0y6",
       "away_team_aliases": [
-        "FC Cologne",
         "Köln",
         "KOE"
       ],
@@ -7733,8 +7731,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32334",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32334",
-      "source_names": "HD | USA",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c4362aeb3057819335319a3740367a0b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7745,7 +7743,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-1-fc-koln/umc.cse.11pfaswzxzwm5vf4ezm8xudkx"
         }
       ],
-      "crawled_at": "2026-11-20T21:43:01Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -7888,7 +7886,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OV6Mb8Z4l1rnk5DrzarEcA/120x120.png",
       "match_start_time": "2026-11-20T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -7897,7 +7895,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T21:43:01Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -7921,20 +7919,19 @@
       "away_team": "Le Havre FC",
       "away_team_id": "umc.cst.57rv897vsruwx415rb41bkyug",
       "away_team_aliases": [
-        "Le Havre AC",
         "Le Havre",
         "HAC"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/U4YsCBzyyCNRNIk5Eh71pw/120x120.png",
       "match_start_time": "2026-11-20T19:45:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32363",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32363",
-      "source_names": "HD | Ligue 1+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/00eee945e802263b7ba04da78974342c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7945,7 +7942,7 @@
           "url": "https://tv.apple.com/us/sporting-event/es-troyes-ac-vs-le-havre-fc/umc.cse.305pb4dirrzvefupplt17y0ms"
         }
       ],
-      "crawled_at": "2026-11-20T21:43:01Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -7973,14 +7970,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4abyXijQiB9_AGrIdnXkhA/120x120.png",
       "match_start_time": "2026-11-20T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32324",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32324",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/224589ac46e9bb3e52e26565909536b2-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7991,7 +7988,43 @@
           "url": "https://tv.apple.com/us/sporting-event/athletic-club-vs-rcd-espanyol/umc.cse.448aijvuinhy84wbjt326423t"
         }
       ],
-      "crawled_at": "2026-11-20T21:43:01Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4f8mpqtpcjhztywjezik2kgvo",
+      "apple_event_id": "umc.cse.4f8mpqtpcjhztywjezik2kgvo",
+      "title": "Barnsley vs Sheffield Wednesday",
+      "sport": "football",
+      "competition": "English League One",
+      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Oakwell, Barnsley, South Yorkshire",
+      "home_team": "Barnsley",
+      "home_team_id": "umc.cst.78ovwrqhc90lewppkxp73uc18",
+      "home_team_aliases": [
+        "BAR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uRiO8eRxMfNAmyvcZZ0SLQ/120x120.png",
+      "away_team": "Sheffield Wednesday",
+      "away_team_id": "umc.cst.5wst39mz94mrz2213pnfq8wbv",
+      "away_team_aliases": [
+        "SHW"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PxZQBQKKreY9DDCEsGyAHg/120x120.png",
+      "match_start_time": "2026-11-20T20:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -8020,7 +8053,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CurTkFfqM8wxwtIYuPWZHg/120x120.png",
       "match_start_time": "2026-11-20T21:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -8028,7 +8061,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T21:43:01Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -17236,7 +17269,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo International Stadium, Cairo",
+      "venue": "Cairo International Stadium, al-Qahirah (Cairo)",
       "home_team": "Al Ahly",
       "home_team_id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
       "home_team_aliases": [
@@ -17259,7 +17292,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T18:43:02Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -17816,7 +17849,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo International Stadium, Cairo",
+      "venue": "Cairo International Stadium, al-Qahirah (Cairo)",
       "home_team": "ZED",
       "home_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
       "home_team_aliases": [],
@@ -17837,7 +17870,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T18:43:02Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -17888,7 +17921,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Orlando Amstel Arena, Soweto",
+      "venue": "Orlando Amstel Arena, Johannesburg, GA",
       "home_team": "Orlando Pirates",
       "home_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
       "home_team_aliases": [
@@ -17911,7 +17944,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T20:43:04Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -18966,7 +18999,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Ghazi El Mahalla Stadium, El Mahalla El Kubra",
+      "venue": "El Mahalla Stadium, El-Mahalla El-Kubra",
       "home_team": "Ghazl El Mahalla",
       "home_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
       "home_team_aliases": [
@@ -18989,7 +19022,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T18:43:02Z"
+      "crawled_at": "2026-11-20T22:43:04Z"
     },
     {
       "source": "apple",
@@ -21251,44 +21284,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.3g0jnl8h1reaewqv9ta21il2",
-      "apple_event_id": "umc.cse.3g0jnl8h1reaewqv9ta21il2",
-      "title": "UD Las Palmas vs FC Andorra",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Gran Canaria, Las Palmas",
-      "home_team": "UD Las Palmas",
-      "home_team_id": "umc.cst.4haj7u87ny57fi85fzbdwspwv",
-      "home_team_aliases": [
-        "Las Palmas",
-        "LP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/etiz5Xs3TM6zo4dLSmPBiQ/120x120.png",
-      "away_team": "FC Andorra",
-      "away_team_id": "umc.cst.4l9cbki4zxpy0z9exfhci5mxb",
-      "away_team_aliases": [
-        "Andorra",
-        "AND"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D79MZj_BWFPs3gDRNXucqQ/120x120.png",
-      "match_start_time": "2026-11-28T13:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6j2xkcivj7sap53ktuv78nx2y",
       "apple_event_id": "umc.cse.6j2xkcivj7sap53ktuv78nx2y",
       "title": "Bnei Sakhnin FC vs Maccabi Haifa FC",
@@ -22949,44 +22944,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.3l3jikin7hyu14pbw22vtubuo",
-      "apple_event_id": "umc.cse.3l3jikin7hyu14pbw22vtubuo",
-      "title": "CD Eldense vs Girona FC",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal Nuevo Pepico Amat, Elda",
-      "home_team": "CD Eldense",
-      "home_team_id": "umc.cst.5x2vv455n7raiopw83kncytfe",
-      "home_team_aliases": [
-        "Eldense",
-        "ELD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1r8r7ZxrjPFLfWu0leXUjg/120x120.png",
-      "away_team": "Girona FC",
-      "away_team_id": "umc.cst.45d66q5xrkex90pakg0epelnt",
-      "away_team_aliases": [
-        "Girona",
-        "GIR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8tgPAEWaGK5rVTqFUwzBxw/120x120.png",
-      "match_start_time": "2026-11-28T15:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.4981amr4wl7ikiquy5l8o8jzw",
       "apple_event_id": "umc.cse.4981amr4wl7ikiquy5l8o8jzw",
       "title": "Albacete Balompié vs CD Tenerife",
@@ -23696,44 +23653,6 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-20T10:43:02Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.zbdwszicnr6th4r67gc9wvj8",
-      "apple_event_id": "umc.cse.zbdwszicnr6th4r67gc9wvj8",
-      "title": "SD Eibar vs Burgos CF",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal de Ipurua, Eibar",
-      "home_team": "SD Eibar",
-      "home_team_id": "umc.cst.5mver2y4sp9tbg6hqrkj1rbi2",
-      "home_team_aliases": [
-        "Eibar",
-        "EIB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NI2hWNeUx3FWa2rynl308A/120x120.png",
-      "away_team": "Burgos CF",
-      "away_team_id": "umc.cst.798vm7i9z2mwm2xhdj4tx5ipz",
-      "away_team_aliases": [
-        "Burgos",
-        "BUR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ggqW8fHOD38xrMsXs2mLLg/120x120.png",
-      "match_start_time": "2026-11-28T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
     },
     {
       "source": "apple",
