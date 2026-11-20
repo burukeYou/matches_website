@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T00:42:59Z",
+  "updated_at": "2026-11-20T01:43:02Z",
   "matches": [
     {
       "source": "livextv",
@@ -7359,9 +7359,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
       "match_start_time": "2026-11-20T00:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32372",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32372",
@@ -7377,7 +7377,7 @@
           "url": "https://tv.apple.com/us/sporting-event/orlando-city-vs-fc-cincinnati/umc.cse.2kwqgjqnw9qv8pw2i1nuyanj5"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-20T01:43:02Z"
     },
     {
       "source": "apple",
@@ -7408,14 +7408,14 @@
       "match_start_time": "2026-11-20T00:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
+      "crawled_at": "2026-11-20T01:43:02Z"
     },
     {
       "source": "apple",
@@ -12908,7 +12908,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Neapoli Stadium, Athens",
+      "venue": "Dimotiko Stadio Paralias, Kalamata",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -12933,7 +12933,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
+      "crawled_at": "2026-11-20T01:43:02Z"
     },
     {
       "source": "apple",
@@ -25070,82 +25070,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.1s0tof828mmcqosicm8uj94b0",
-      "apple_event_id": "umc.cse.1s0tof828mmcqosicm8uj94b0",
-      "title": "OGC Nice vs ES Troyes AC",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Allianz Riviera, Nice",
-      "home_team": "OGC Nice",
-      "home_team_id": "umc.cst.1p1r4853mvgkj7czm58mlcvly",
-      "home_team_aliases": [
-        "Nice",
-        "NICE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pdHLoZO2CRvbVbBPAHxR7A/120x120.png",
-      "away_team": "ES Troyes AC",
-      "away_team_id": "umc.cst.fp0itpn6z6xt21vl2kmmn3b",
-      "away_team_aliases": [
-        "Troyes",
-        "TROY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hxmY7cx2CXoPI4kLzfWsPQ/120x120.png",
-      "match_start_time": "2026-11-28T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2o78ondpn4y35xl15m9tzhbf9",
-      "apple_event_id": "umc.cse.2o78ondpn4y35xl15m9tzhbf9",
-      "title": "Le Mans FC vs Lille OSC",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Marie-Marvingt, Le Mans",
-      "home_team": "Le Mans FC",
-      "home_team_id": "umc.cst.1f0j3yxsna6lktgrrfmmw3vxp",
-      "home_team_aliases": [
-        "Le Mans",
-        "LMFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/MzKgwZjkGM_EGvk_ui1t9w/120x120.png",
-      "away_team": "Lille OSC",
-      "away_team_id": "umc.cst.rillxqpldaofibyytwq473xp",
-      "away_team_aliases": [
-        "Lille",
-        "LOSC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6H6xkjgVClR224GmYwdYsQ/120x120.png",
-      "match_start_time": "2026-11-28T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.2xh4m46biq5z1tkdvhq1ip1dw",
       "apple_event_id": "umc.cse.2xh4m46biq5z1tkdvhq1ip1dw",
       "title": "Lommel SK vs SV Zulte Waregem",
@@ -25170,44 +25094,6 @@
         "ZUL"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dOi_KGurPTGGpm_o05XWOQ/120x120.png",
-      "match_start_time": "2026-11-28T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T00:42:59Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.33etcybkxr66f7epcrhp0w43e",
-      "apple_event_id": "umc.cse.33etcybkxr66f7epcrhp0w43e",
-      "title": "Le Havre FC vs RC Strasbourg",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Océane, Le Havre",
-      "home_team": "Le Havre FC",
-      "home_team_id": "umc.cst.57rv897vsruwx415rb41bkyug",
-      "home_team_aliases": [
-        "Le Havre",
-        "HAC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/U4YsCBzyyCNRNIk5Eh71pw/120x120.png",
-      "away_team": "RC Strasbourg",
-      "away_team_id": "umc.cst.zz6efvc1xipyickxs3r992n7",
-      "away_team_aliases": [
-        "Strasbourg",
-        "RCS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1FVluRObS0orhPOvpQ6QBg/120x120.png",
       "match_start_time": "2026-11-28T19:45:00Z",
       "status": "upcoming",
       "home_score": null,
