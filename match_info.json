@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-20T12:43:05Z",
+  "updated_at": "2026-11-20T13:43:03Z",
   "matches": [
     {
       "source": "livextv",
@@ -7627,16 +7627,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NRzYt_RIa5yQijEG-tOGow/120x120.png",
       "match_start_time": "2026-11-20T11:30:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -8556,7 +8556,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32334",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32334",
-      "source_names": "HD | Bundesliga",
+      "source_names": "HD | USA",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c4362aeb3057819335319a3740367a0b-thumbnail.jpg",
       "watch_sources": [
         {
@@ -8568,7 +8568,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-1-fc-koln/umc.cse.11pfaswzxzwm5vf4ezm8xudkx"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -9678,7 +9678,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "MEMS Priestfield Stadium, Gillingham",
+      "venue": "Priestfield Stadium, Gillingham, Kent",
       "home_team": "Gillingham",
       "home_team_id": "umc.cst.560xh1cetb92dmaw2oc76tl66",
       "home_team_aliases": [
@@ -9701,7 +9701,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -11683,7 +11683,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "EV Charger Points Stadium, Cheltenham",
+      "venue": "EV Charger Points Stadium, Cheltenham, Gloucestershire",
       "home_team": "Cheltenham Town",
       "home_team_id": "umc.cst.6nhjyko68bsty8he8am3ceffm",
       "home_team_aliases": [
@@ -11706,7 +11706,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -12099,7 +12099,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Broadfield Stadium, Crawley",
+      "venue": "Broadfield Stadium, Crawley, West Sussex",
       "home_team": "Crawley Town",
       "home_team_id": "umc.cst.3009agvm5nfwehf4g7uegcpsq",
       "home_team_aliases": [
@@ -12122,7 +12122,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -12491,7 +12491,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Gamla Ullevi, Gothenburg",
+      "venue": "Gamla Ullevi, Goteborg",
       "home_team": "GAIS",
       "home_team_id": "umc.cst.gdbpwsca8hnfhcqvcge5942n",
       "home_team_aliases": [],
@@ -12518,7 +12518,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32397"
         }
       ],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -16007,7 +16007,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Athens Olympic Stadium, Athens",
+      "venue": "Olympiako Stadio Spyros Louis, Athina (Athens)",
       "home_team": "Panathinaikos FC",
       "home_team_id": "umc.cst.22icy56wwv81jnw0ks5p5b8bg",
       "home_team_aliases": [
@@ -16031,7 +16031,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T11:43:03Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -17991,7 +17991,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Gamla Ullevi, Gothenburg",
+      "venue": "Gamla Ullevi, Goteborg",
       "home_team": "Örgryte IS",
       "home_team_id": "umc.cst.75spzwatid2cbpgvwpoqwpxf1",
       "home_team_aliases": [
@@ -18021,7 +18021,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32402"
         }
       ],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -21913,7 +21913,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "St James Park, Exeter",
+      "venue": "St James Park, Exeter, Devon",
       "home_team": "Exeter City",
       "home_team_id": "umc.cst.79vx0bflbep90qolinehr4fj4",
       "home_team_aliases": [
@@ -21936,7 +21936,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -22248,7 +22248,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+      "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "home_team": "Chippa United",
       "home_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
       "home_team_aliases": [
@@ -22271,7 +22271,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -22733,7 +22733,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Crown Oil Arena, Rochdale",
+      "venue": "Crown Oil Arena, Rochdale, Greater Manchester",
       "home_team": "Rochdale AFC",
       "home_team_id": "umc.cst.6j9n3wf31szuq4kjk9zcxsdev",
       "home_team_aliases": [
@@ -22757,7 +22757,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -22807,7 +22807,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Mornflake Stadium, Crewe",
+      "venue": "Mornflake Stadium, Crewe, Cheshire",
       "home_team": "Crewe Alexandra",
       "home_team_id": "umc.cst.11ig4c9yqw127c08nahv3t421",
       "home_team_aliases": [
@@ -22830,7 +22830,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -23030,7 +23030,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "JobServe Community Stadium, Colchester",
+      "venue": "JobServe Community Stadium, Colchester, Essex",
       "home_team": "Colchester United",
       "home_team_id": "umc.cst.6gww8cs5jo1c76vjhl4ywjgmp",
       "home_team_aliases": [
@@ -23054,7 +23054,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
@@ -23326,7 +23326,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Pallet-Track Bescot Stadium, Walsall",
+      "venue": "Pallet-Track Bescot Stadium, Walsall, West Midlands",
       "home_team": "Walsall FC",
       "home_team_id": "umc.cst.u5m919vhhxi6wmj8l1kqe030",
       "home_team_aliases": [
@@ -23350,7 +23350,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
+      "crawled_at": "2026-11-20T13:43:03Z"
     },
     {
       "source": "apple",
