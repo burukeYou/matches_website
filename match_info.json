@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T07:43:38Z",
+  "updated_at": "2026-11-21T08:43:43Z",
   "matches": [
     {
       "source": "apple",
@@ -8565,7 +8565,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5FNaP-l1HvH8m-hRB2PkYw/120x120.png",
       "match_start_time": "2026-11-21T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -8574,7 +8574,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T07:43:38Z"
+      "crawled_at": "2026-11-21T08:43:43Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.67azjqc1lbsr0mvgithoh5q0x",
+      "apple_event_id": "umc.cse.67azjqc1lbsr0mvgithoh5q0x",
+      "title": "Central Coast Mariners FC vs Perth Glory FC",
+      "sport": "football",
+      "competition": "Australian A-League Men",
+      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "polytec Stadium, Gosford",
+      "home_team": "Central Coast Mariners FC",
+      "home_team_id": "umc.cst.77im9vrpmbto8076aisowxjg9",
+      "home_team_aliases": [
+        "Central Coast",
+        "CCM"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sh8aFk-4PHZfCG_7c7FlBw/120x120.png",
+      "away_team": "Perth Glory FC",
+      "away_team_id": "umc.cst.14tiaafsqpc54i2qcy90mdpkb",
+      "away_team_aliases": [
+        "Perth",
+        "PER"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DBKowQ8o23HWWhvrauookw/120x120.png",
+      "match_start_time": "2026-11-21T06:00:00Z",
+      "status": "finished",
+      "home_score": 0,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-21T08:43:43Z"
     },
     {
       "source": "apple",
@@ -8602,16 +8640,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3EEjSQ61sqKwfdNNDWlO4Q/120x120.png",
       "match_start_time": "2026-11-21T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T07:43:38Z"
+      "crawled_at": "2026-11-21T08:43:43Z"
     },
     {
       "source": "apple",
@@ -8641,14 +8679,14 @@
       "match_start_time": "2026-11-21T07:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T07:43:38Z"
+      "crawled_at": "2026-11-21T08:43:43Z"
     },
     {
       "source": "apple",
@@ -25975,6 +26013,82 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-21T00:43:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.79qknhbyp43ix0vejealpihqv",
+      "apple_event_id": "umc.cse.79qknhbyp43ix0vejealpihqv",
+      "title": "Fulham FC vs AFC Bournemouth",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Craven Cottage, London",
+      "home_team": "Fulham FC",
+      "home_team_id": "umc.cst.5enc8iy8cp7ixymi6nz3gz2kp",
+      "home_team_aliases": [
+        "Fulham",
+        "FUL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NGfzVLcXXVN3ITdkwRvQsA/120x120.png",
+      "away_team": "AFC Bournemouth",
+      "away_team_id": "umc.cst.4ypx1hxe5c9olw57rzorq0td",
+      "away_team_aliases": [
+        "Bournemouth",
+        "BOU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
+      "match_start_time": "2026-11-29T14:05:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-21T08:43:43Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.rmlj20dn2ybmosak0rju8n8r",
+      "apple_event_id": "umc.cse.rmlj20dn2ybmosak0rju8n8r",
+      "title": "Sunderland AFC vs Tottenham Hotspur",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadium of Light, Sunderland",
+      "home_team": "Sunderland AFC",
+      "home_team_id": "umc.cst.4qv409j6p2wwfw3vmz4nc8grs",
+      "home_team_aliases": [
+        "Sunderland",
+        "SUN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
+      "away_team": "Tottenham Hotspur",
+      "away_team_id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
+      "away_team_aliases": [
+        "Spurs",
+        "TOT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
+      "match_start_time": "2026-11-29T14:05:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-21T08:43:43Z"
     },
     {
       "source": "apple",
