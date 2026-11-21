@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T02:43:38Z",
+  "updated_at": "2026-11-21T03:43:41Z",
   "matches": [
     {
       "source": "apple",
@@ -8203,21 +8203,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PDxVBg0VOOqwVtNYMORINA/120x120.png",
       "match_start_time": "2026-11-21T01:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32377",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32377",
-      "source_names": "HD | TUDN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/23cbaf92134b5a9855ae02fb2287adb1-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/32377"
         }
       ],
-      "crawled_at": "2026-11-21T02:43:38Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
@@ -8245,7 +8245,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
       "match_start_time": "2026-11-21T01:40:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8254,7 +8254,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T02:43:38Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
@@ -8283,9 +8283,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
       "match_start_time": "2026-11-21T03:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32378",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32378",
@@ -8301,7 +8301,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-juarez-vs-atlas-fc/umc.cse.5hwhcxz0nxtgisn8fkyftfoz6"
         }
       ],
-      "crawled_at": "2026-11-20T14:43:02Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
@@ -8330,9 +8330,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zqhdzBJdHAzt04Y9nYzRag/120x120.png",
       "match_start_time": "2026-11-21T03:10:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32379",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32379",
@@ -8348,7 +8348,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-tijuana-vs-atlante-fc/umc.cse.3y2otanws5pkaba3zqrwewssw"
         }
       ],
-      "crawled_at": "2026-11-20T14:43:02Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
@@ -17996,7 +17996,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Orlando Amstel Arena, Johannesburg, GA",
+      "venue": "Orlando Amstel Arena, Soweto",
       "home_team": "Orlando Pirates",
       "home_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
       "home_team_aliases": [
@@ -18019,7 +18019,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T22:43:04Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
@@ -21480,7 +21480,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Nelson Mandela Bay Stadium, Port Elizabeth",
+      "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "home_team": "Chippa United",
       "home_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
       "home_team_aliases": [
@@ -21503,7 +21503,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T01:43:40Z"
+      "crawled_at": "2026-11-21T03:43:41Z"
     },
     {
       "source": "apple",
