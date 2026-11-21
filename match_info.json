@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T01:43:40Z",
+  "updated_at": "2026-11-21T02:43:38Z",
   "matches": [
     {
       "source": "apple",
@@ -8064,6 +8064,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.12nzx54a9wm34r7unoghd6vja",
+      "apple_event_id": "umc.cse.12nzx54a9wm34r7unoghd6vja",
+      "title": "CA Vélez Sarsfield vs CA Belgrano",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio José Amalfitani, Buenos Aires",
+      "home_team": "CA Vélez Sarsfield",
+      "home_team_id": "umc.cst.4k3ki5grf3yt4dlcyyg5jl4ih",
+      "home_team_aliases": [
+        "Vélez",
+        "VEL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/esPSPuOJqULFItJM5XQkag/120x120.png",
+      "away_team": "CA Belgrano",
+      "away_team_id": "umc.cst.1glaypsqrjps6jrqy3lh4caiq",
+      "away_team_aliases": [
+        "Belgrano",
+        "BEL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/k4bSzmIyzXwrVGTom7Mtaw/120x120.png",
+      "match_start_time": "2026-11-20T23:00:00Z",
+      "status": "finished",
+      "home_score": 5,
+      "away_score": 3,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-21T02:43:38Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.3kncy5v8mh2ofg0au44oowdr3",
       "apple_event_id": "umc.cse.3kncy5v8mh2ofg0au44oowdr3",
       "title": "CD Palestino vs Unión La Calera",
@@ -8167,7 +8205,7 @@
       "match_start_time": "2026-11-21T01:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32377",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32377",
@@ -8179,7 +8217,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32377"
         }
       ],
-      "crawled_at": "2026-11-21T01:43:40Z"
+      "crawled_at": "2026-11-21T02:43:38Z"
     },
     {
       "source": "apple",
@@ -8207,16 +8245,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
       "match_start_time": "2026-11-21T01:40:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T21:42:01Z"
+      "crawled_at": "2026-11-21T02:43:38Z"
     },
     {
       "source": "apple",
