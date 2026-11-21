@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T06:43:37Z",
+  "updated_at": "2026-11-21T07:43:38Z",
   "matches": [
     {
       "source": "apple",
@@ -8351,6 +8351,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.7cti608wq8zidzyegtgmuxd9e",
+      "apple_event_id": "umc.cse.7cti608wq8zidzyegtgmuxd9e",
+      "title": "Auckland FC vs Melbourne Victory FC",
+      "sport": "football",
+      "competition": "Australian A-League Men",
+      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Go Media Stadium, Auckland",
+      "home_team": "Auckland FC",
+      "home_team_id": "umc.cst.1028pfg6n2rroqg4evmxqhmy1",
+      "home_team_aliases": [
+        "Auckland",
+        "AKL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/P71dhpPBGeVYte3_NMDDkA/120x120.png",
+      "away_team": "Melbourne Victory FC",
+      "away_team_id": "umc.cst.5ywp8nwb6ncxwwf5tk6p7wyqa",
+      "away_team_aliases": [
+        "Melbourne Victory",
+        "MVC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jXemEH2xMy62cgp5WwFcHw/120x120.png",
+      "match_start_time": "2026-11-21T04:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 1,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-21T07:43:38Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.2shxa8kuvutdk7mj5l9xrmpu5",
       "apple_event_id": "umc.cse.2shxa8kuvutdk7mj5l9xrmpu5",
       "title": "Kyoto Sanga vs Urawa Red Diamonds",
@@ -8375,8 +8413,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CRNLD9Z43InxwPJ8UNxlhA/120x120.png",
       "match_start_time": "2026-11-21T05:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -8384,7 +8422,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T05:43:40Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8413,7 +8451,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gBnTXdDWrib-anZqq5m2Tg/120x120.png",
       "match_start_time": "2026-11-21T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8422,7 +8460,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T05:43:40Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8451,7 +8489,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YJwWBk120LNra-cGNdB6vQ/120x120.png",
       "match_start_time": "2026-11-21T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8460,7 +8498,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T05:43:40Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8489,16 +8527,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iwniEaoHoa00Zv92iCsZxg/120x120.png",
       "match_start_time": "2026-11-21T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T06:43:37Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8528,7 +8566,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5FNaP-l1HvH8m-hRB2PkYw/120x120.png",
       "match_start_time": "2026-11-21T06:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -8536,7 +8574,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T06:43:37Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8566,14 +8604,14 @@
       "match_start_time": "2026-11-21T06:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T06:43:37Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
@@ -8601,16 +8639,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SqJckvABbR80iGxFLvWX8A/120x120.png",
       "match_start_time": "2026-11-21T07:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-21T07:43:38Z"
     },
     {
       "source": "apple",
