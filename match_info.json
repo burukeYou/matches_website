@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T01:43:37Z",
+  "updated_at": "2026-11-22T02:43:38Z",
   "matches": [
     {
       "source": "apple",
@@ -11745,8 +11745,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32376",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32376",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5c76912b1fabd8e39539a6152440ce4f-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -11757,7 +11757,7 @@
           "url": "https://tv.apple.com/us/sporting-event/inter-miami-cf-vs-columbus-crew/umc.cse.7kgu5bwu9bwfbty5kftev59rb"
         }
       ],
-      "crawled_at": "2026-11-22T01:43:37Z"
+      "crawled_at": "2026-11-22T02:43:38Z"
     },
     {
       "source": "apple",
@@ -11824,16 +11824,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8a1ikZuxghtc5xrN6LrNeA/120x120.png",
       "match_start_time": "2026-11-22T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T01:43:37Z"
+      "crawled_at": "2026-11-22T02:43:38Z"
     },
     {
       "source": "apple",
@@ -11864,7 +11864,7 @@
       "match_start_time": "2026-11-22T01:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32382",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32382",
@@ -11880,7 +11880,7 @@
           "url": "https://tv.apple.com/us/sporting-event/pumas-vs-cf-monterrey/umc.cse.4qz3madfqdttku5pn56gm87c1"
         }
       ],
-      "crawled_at": "2026-11-22T01:43:37Z"
+      "crawled_at": "2026-11-22T02:43:38Z"
     },
     {
       "source": "apple",
