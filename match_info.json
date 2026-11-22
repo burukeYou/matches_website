@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T07:43:39Z",
+  "updated_at": "2026-11-22T08:43:37Z",
   "matches": [
     {
       "source": "apple",
@@ -16289,44 +16289,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2171u2vcm8vlgoztwxebpv18x",
-      "apple_event_id": "umc.cse.2171u2vcm8vlgoztwxebpv18x",
-      "title": "Palermo F.C. vs FC Südtirol",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Renzo Barbera, Palermo",
-      "home_team": "Palermo F.C.",
-      "home_team_id": "umc.cst.1ffyt2yoqz95jessbtft8lnis",
-      "home_team_aliases": [
-        "Palermo",
-        "PAL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iTN994UfSaYuj3i-ZhI7jA/120x120.png",
-      "away_team": "FC Südtirol",
-      "away_team_id": "umc.cst.149hzhzudmxlxy0avaesvltoh",
-      "away_team_aliases": [
-        "Südtirol",
-        "SUD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cPzGDQ526L09B-tdo6HxUg/120x120.png",
-      "match_start_time": "2026-11-24T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-16T09:45:15Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6ulhntlw4g1qirwy8bctpoh71",
       "apple_event_id": "umc.cse.6ulhntlw4g1qirwy8bctpoh71",
       "title": "Orlando Pirates vs Golden Arrows",
@@ -16543,6 +16505,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2171u2vcm8vlgoztwxebpv18x",
+      "apple_event_id": "umc.cse.2171u2vcm8vlgoztwxebpv18x",
+      "title": "Palermo F.C. vs FC Südtirol",
+      "sport": "football",
+      "competition": "Serie B",
+      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadio Renzo Barbera, Palermo",
+      "home_team": "Palermo F.C.",
+      "home_team_id": "umc.cst.1ffyt2yoqz95jessbtft8lnis",
+      "home_team_aliases": [
+        "Palermo",
+        "PAL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iTN994UfSaYuj3i-ZhI7jA/120x120.png",
+      "away_team": "FC Südtirol",
+      "away_team_id": "umc.cst.149hzhzudmxlxy0avaesvltoh",
+      "away_team_aliases": [
+        "Südtirol",
+        "SUD"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cPzGDQ526L09B-tdo6HxUg/120x120.png",
+      "match_start_time": "2026-11-24T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T08:43:37Z"
     },
     {
       "source": "apple",
