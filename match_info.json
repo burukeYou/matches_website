@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T23:43:35Z",
+  "updated_at": "2026-11-22T00:43:39Z",
   "matches": [
     {
       "source": "livextv",
@@ -11569,8 +11569,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32375",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32375",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5793d1aefa9075b1fafae3a5b31bdb24-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -11581,7 +11581,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-dallas-vs-portland-timbers/umc.cse.4yzaj0501by87g1fo7p62igtr"
         }
       ],
-      "crawled_at": "2026-11-21T23:43:35Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -11687,7 +11687,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
       "match_start_time": "2026-11-21T22:50:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32380",
@@ -11700,7 +11700,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32380"
         }
       ],
-      "crawled_at": "2026-11-21T23:43:35Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -11731,7 +11731,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLew4i4gqFZLV9nXjgFoSw/120x120.png",
       "match_start_time": "2026-11-21T23:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32381",
@@ -11748,7 +11748,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-santos-laguna-vs-club-leon/umc.cse.1hb3unrwgwmk8iiwo75xmznqp"
         }
       ],
-      "crawled_at": "2026-11-21T23:43:35Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -11779,7 +11779,7 @@
       "match_start_time": "2026-11-21T23:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32376",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32376",
@@ -11795,7 +11795,7 @@
           "url": "https://tv.apple.com/us/sporting-event/inter-miami-cf-vs-columbus-crew/umc.cse.7kgu5bwu9bwfbty5kftev59rb"
         }
       ],
-      "crawled_at": "2026-11-21T23:43:35Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -11825,15 +11825,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5GT31Xuc4vc1bsVx2rgHtQ/120x120.png",
       "match_start_time": "2026-11-21T23:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T23:43:35Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -11862,16 +11862,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8a1ikZuxghtc5xrN6LrNeA/120x120.png",
       "match_start_time": "2026-11-22T00:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
+      "crawled_at": "2026-11-22T00:43:39Z"
     },
     {
       "source": "apple",
@@ -25960,6 +25960,384 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-21T00:43:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4gaymlhxkvuyvw64fnxca9ej1",
+      "apple_event_id": "umc.cse.4gaymlhxkvuyvw64fnxca9ej1",
+      "title": "NorthEast United FC vs Punjab FC",
+      "sport": "football",
+      "competition": "Indian Super League",
+      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Indira Gandhi Athletic Stadium, Guwahati",
+      "home_team": "NorthEast United FC",
+      "home_team_id": "umc.cst.714aicvzqk4hl2ymizrff99c",
+      "home_team_aliases": [
+        "NorthEast United",
+        "NEUFC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uvfQZHaAqtEPnbT8Zymnyw/120x120.png",
+      "away_team": "Punjab FC",
+      "away_team_id": "umc.cst.42qn6sayne2iof531slewef7n",
+      "away_team_aliases": [
+        "Punjab",
+        "PFC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6gyvkVhetPgkSTnWvQ1O3g/120x120.png",
+      "match_start_time": "2026-11-30T14:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3ppvcebpui928ytt2dzg42ewj",
+      "apple_event_id": "umc.cse.3ppvcebpui928ytt2dzg42ewj",
+      "title": "FC Fakel Voronezh vs FC Spartak Moscow",
+      "sport": "football",
+      "competition": "Russian Premier League",
+      "competition_id": "umc.csl.1xwvbkxdw6lb2nrmsiok1krnk",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Fakel Stadium, Voronezh",
+      "home_team": "FC Fakel Voronezh",
+      "home_team_id": "umc.cst.1saaqtdxsrj9wgubtxwxh1o5",
+      "home_team_aliases": [
+        "Fakel",
+        "FKL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/74uNJ8Qvo_uWZUt6bZY8_w/120x120.png",
+      "away_team": "FC Spartak Moscow",
+      "away_team_id": "umc.cst.32xoy3c2yw6zq9uhk4fhwd2pk",
+      "away_team_aliases": [
+        "Spartak",
+        "SPA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jUrLZd33Fhr6KsTHmB4N-Q/120x120.png",
+      "match_start_time": "2026-11-30T16:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3qg7w77r3j05eelszflhzsenu",
+      "apple_event_id": "umc.cse.3qg7w77r3j05eelszflhzsenu",
+      "title": "Korona Kielce vs KS Cracovia",
+      "sport": "football",
+      "competition": "Polish Ekstraklasa",
+      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "EXBUD Arena, Kielce",
+      "home_team": "Korona Kielce",
+      "home_team_id": "umc.cst.7aepebmdl6vc3m39hswija5i8",
+      "home_team_aliases": [
+        "Korona",
+        "KOR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uxSuxWpQYCC7R7d4_Z2iAA/120x120.png",
+      "away_team": "KS Cracovia",
+      "away_team_id": "umc.cst.qdz45gwz30knnt922nnhd2mx",
+      "away_team_aliases": [
+        "Cracovia",
+        "CRA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jZOj-5ewSl51InXdkk9sCA/120x120.png",
+      "match_start_time": "2026-11-30T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4wgewdcjwaabqwcbvusjdneqo",
+      "apple_event_id": "umc.cse.4wgewdcjwaabqwcbvusjdneqo",
+      "title": "Maccabi Netanya FC vs Hapoel Beer-Sheeva FC",
+      "sport": "football",
+      "competition": "Israeli Premier League",
+      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Miriam Stadium, Netanya",
+      "home_team": "Maccabi Netanya FC",
+      "home_team_id": "umc.cst.1jm1521ktazsrndwf5zp9vxhs",
+      "home_team_aliases": [
+        "M. Netanya",
+        "MNT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d-OK32CVbo2JCkJBxS9sjA/120x120.png",
+      "away_team": "Hapoel Beer-Sheeva FC",
+      "away_team_id": "umc.cst.36tmh5k1thf76mh2712wksrf7",
+      "away_team_aliases": [
+        "H. Beer-Sheva",
+        "HBS"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
+      "match_start_time": "2026-11-30T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6tz2caxhafcl7ynges5eh521",
+      "apple_event_id": "umc.cse.6tz2caxhafcl7ynges5eh521",
+      "title": "Odense BK vs FC Nordsjælland",
+      "sport": "football",
+      "competition": "Danish Superliga",
+      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Nature Energy Park, Odense",
+      "home_team": "Odense BK",
+      "home_team_id": "umc.cst.3xwo81u2f5nza6o46mr0ku8zt",
+      "home_team_aliases": [
+        "OB"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D4wsYCXz4FiKfJ2dzEbcuQ/120x120.png",
+      "away_team": "FC Nordsjælland",
+      "away_team_id": "umc.cst.6zqw8ciifr27mtc38hxy67sco",
+      "away_team_aliases": [
+        "Nordsjælland",
+        "FCN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SfTjzqdpAg96hSGpZKfDjw/120x120.png",
+      "match_start_time": "2026-11-30T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.ycz0khee91r9q1ozpre8ptjm",
+      "apple_event_id": "umc.cse.ycz0khee91r9q1ozpre8ptjm",
+      "title": "Lillestrøm SK vs HamKam Fotball",
+      "sport": "football",
+      "competition": "Norwegian Eliteserien",
+      "competition_id": "umc.csl.4gqao98n0ir1uzu7om3osqs89",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Åråsen Stadion, Lillestrøm",
+      "home_team": "Lillestrøm SK",
+      "home_team_id": "umc.cst.5umpl1ttwoccl06rb4mo6fr",
+      "home_team_aliases": [
+        "Lillestrøm",
+        "LSK"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rDTIk0YNOvhFLT1zKEDu7Q/120x120.png",
+      "away_team": "HamKam Fotball",
+      "away_team_id": "umc.cst.3spc24w6251x7zcl7igb0xjaq",
+      "away_team_aliases": [
+        "HamKam",
+        "HAM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/riWeFPEdNr5xbJzVY5aR_Q/120x120.png",
+      "match_start_time": "2026-11-30T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2819hwmh87cro6ncpgnag4w7k",
+      "apple_event_id": "umc.cse.2819hwmh87cro6ncpgnag4w7k",
+      "title": "Real Oviedo vs Celta de Vigo II",
+      "sport": "football",
+      "competition": "Segunda División",
+      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Carlos Tartiere, Oviedo",
+      "home_team": "Real Oviedo",
+      "home_team_id": "umc.cst.6tci4w1sdq6t0osfidel7nxep",
+      "home_team_aliases": [
+        "Oviedo",
+        "OVI"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GNbXmRsvegCxNw3HwvGrgg/120x120.png",
+      "away_team": "Celta de Vigo II",
+      "away_team_id": "umc.cst.723uug9ie7jot6t9y53f2vprc",
+      "away_team_aliases": [
+        "CVF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ETKJAA-IY7Hppdue1J7whQ/120x120.png",
+      "match_start_time": "2026-11-30T19:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3up9x17nfa230k1hc5jr16e49",
+      "apple_event_id": "umc.cse.3up9x17nfa230k1hc5jr16e49",
+      "title": "US Catanzaro 1929 vs US Avellino 1912",
+      "sport": "football",
+      "competition": "Serie B",
+      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadio Nicola Ceravolo, Catanzaro",
+      "home_team": "US Catanzaro 1929",
+      "home_team_id": "umc.cst.64ijdc9zcj21a6uzmebkfk0f0",
+      "home_team_aliases": [
+        "Catanzaro",
+        "CTZ"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dvO2-jHIFGPCkVCzd7T1_Q/120x120.png",
+      "away_team": "US Avellino 1912",
+      "away_team_id": "umc.cst.2bgvenv028qtc85k3ototptyj",
+      "away_team_aliases": [
+        "Avellino",
+        "AVE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
+      "match_start_time": "2026-11-30T19:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1ga4xis33xdcgx2g9yhsu6ae5",
+      "apple_event_id": "umc.cse.1ga4xis33xdcgx2g9yhsu6ae5",
+      "title": "SL Benfica vs FC Famalicão",
+      "sport": "football",
+      "competition": "Primeira Liga",
+      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estádio do Sport Lisboa e Benfica, Lisbon",
+      "home_team": "SL Benfica",
+      "home_team_id": "umc.cst.3al4vuierk5q3qfnptcjt27ec",
+      "home_team_aliases": [
+        "Benfica",
+        "SLB"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/axtpCo_DA2ZHf5Rz6rFYYA/120x120.png",
+      "away_team": "FC Famalicão",
+      "away_team_id": "umc.cst.1ddz10ah3c117hs9pypgnk3fa",
+      "away_team_aliases": [
+        "Famalicão",
+        "FAM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RGlrv03YNQ23HmZ4kQvD9Q/120x120.png",
+      "match_start_time": "2026-11-30T20:15:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2fis24upizx2tla1dc70s7xf2",
+      "apple_event_id": "umc.cse.2fis24upizx2tla1dc70s7xf2",
+      "title": "Casa Pia AC vs SC Braga",
+      "sport": "football",
+      "competition": "Primeira Liga",
+      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estádio Municipal de Rio Maior, Rio Maior",
+      "home_team": "Casa Pia AC",
+      "home_team_id": "umc.cst.11zxgfvzh4nlx63t1p9ppaiz",
+      "home_team_aliases": [
+        "Casa Pia",
+        "CPI"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CUp2g0UXtBH4-lulq1nLfQ/120x120.png",
+      "away_team": "SC Braga",
+      "away_team_id": "umc.cst.535hyd4uc152wfvr5wpugup0o",
+      "away_team_aliases": [
+        "Braga",
+        "BRA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/E4odYIp8_7uQfM415BAWRA/120x120.png",
+      "match_start_time": "2026-11-30T20:15:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T00:43:39Z"
     }
   ]
 }
