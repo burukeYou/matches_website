@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-11-22T00:43:39Z",
+  "updated_at": "2026-11-22T01:43:37Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "32216",
-      "apple_event_id": null,
-      "title": "Jamaica vs Mexico",
-      "sport": "football",
-      "competition": null,
-      "competition_id": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Jamaica",
-      "home_team_id": null,
-      "home_team_aliases": [],
-      "home_team_icon": "https://flagcdn.com/w80/jm.png",
-      "away_team": "Mexico",
-      "away_team_id": null,
-      "away_team_aliases": [],
-      "away_team_icon": "https://flagcdn.com/w80/mx.png",
-      "match_start_time": "2026-11-15T01:00:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32216",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32216",
-      "source_names": "HD | TUDN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/4ee82a4bea518c56a0c883ed5ed59cef-thumbnail.jpg",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32216"
-        }
-      ],
-      "crawled_at": "2026-11-15T01:57:45Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4a4vdlwuwfcje11vh5iji0c4r",
@@ -11686,21 +11649,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
       "match_start_time": "2026-11-21T22:50:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32380",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32380",
-      "source_names": "HD | TUDN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/65e4e8a3a4de55f4ddb174a28b807dd3-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/32380"
         }
       ],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11717,7 +11680,6 @@
       "home_team": "Club Santos Laguna",
       "home_team_id": "umc.cst.63ygbpsxm8fhbjd6f7hazonzd",
       "home_team_aliases": [
-        "Santos",
         "Santos Laguna",
         "SAN"
       ],
@@ -11730,14 +11692,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLew4i4gqFZLV9nXjgFoSw/120x120.png",
       "match_start_time": "2026-11-21T23:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32381",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32381",
-      "source_names": "HD | ViX",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/6c33984bcfb9bee87ac4eb147b96a89b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -11748,7 +11710,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-santos-laguna-vs-club-leon/umc.cse.1hb3unrwgwmk8iiwo75xmznqp"
         }
       ],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11777,7 +11739,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1mIyvq3J0JX24ODvX2EYcA/120x120.png",
       "match_start_time": "2026-11-21T23:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 3,
       "popular": 0,
@@ -11795,7 +11757,7 @@
           "url": "https://tv.apple.com/us/sporting-event/inter-miami-cf-vs-columbus-crew/umc.cse.7kgu5bwu9bwfbty5kftev59rb"
         }
       ],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11824,16 +11786,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5GT31Xuc4vc1bsVx2rgHtQ/120x120.png",
       "match_start_time": "2026-11-21T23:30:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 2,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11863,15 +11825,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8a1ikZuxghtc5xrN6LrNeA/120x120.png",
       "match_start_time": "2026-11-22T00:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11900,9 +11862,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
       "match_start_time": "2026-11-22T01:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32382",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32382",
@@ -11918,7 +11880,7 @@
           "url": "https://tv.apple.com/us/sporting-event/pumas-vs-cf-monterrey/umc.cse.4qz3madfqdttku5pn56gm87c1"
         }
       ],
-      "crawled_at": "2026-11-21T12:43:34Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
@@ -11947,16 +11909,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
       "match_start_time": "2026-11-22T01:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T21:42:01Z"
+      "crawled_at": "2026-11-22T01:43:37Z"
     },
     {
       "source": "apple",
