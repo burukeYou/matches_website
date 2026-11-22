@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T20:43:39Z",
+  "updated_at": "2026-11-22T21:43:40Z",
   "matches": [
     {
       "source": "livextv",
@@ -14155,7 +14155,45 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Sq9fqqfqx6TjI5gSAMxRxw/120x120.png",
       "match_start_time": "2026-11-22T19:00:00Z",
-      "status": "live",
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T21:43:40Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3ubyzhr1txvcctu8prsurxdo4",
+      "apple_event_id": "umc.cse.3ubyzhr1txvcctu8prsurxdo4",
+      "title": "CA Rosario Central vs CA Gimnasia y Esgrima Mendoza",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Gigante de Arroyito, Rosario",
+      "home_team": "CA Rosario Central",
+      "home_team_id": "umc.cst.7dfq0v9jxnw78ko0yxxes927k",
+      "home_team_aliases": [
+        "Rosario Central",
+        "CEN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dCih9HNlyoBqkf4tjHT8_Q/120x120.png",
+      "away_team": "CA Gimnasia y Esgrima Mendoza",
+      "away_team_id": "umc.cst.6rb9lkxoiezhgdhj00naida5b",
+      "away_team_aliases": [
+        "Gimnasia Mendoza",
+        "GEM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/B17brvO1uL-qHotMwLwONA/120x120.png",
+      "match_start_time": "2026-11-22T19:00:00Z",
+      "status": "finished",
       "home_score": 3,
       "away_score": 1,
       "popular": 0,
@@ -14164,7 +14202,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14193,7 +14231,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3LPZ9dI8aJd2268g3jZISg/120x120.png",
       "match_start_time": "2026-11-22T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -14202,7 +14240,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T19:43:38Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14231,7 +14269,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/arWtZ_Qit_WkHcxEjd_CmA/120x120.png",
       "match_start_time": "2026-11-22T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 3,
       "popular": 0,
@@ -14240,7 +14278,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14271,8 +14309,8 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NCnrZAs3CFAkwAjEEK0LyA/120x120.png",
       "match_start_time": "2026-11-22T19:45:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 2,
+      "home_score": 4,
+      "away_score": 4,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32361",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32361",
@@ -14288,7 +14326,7 @@
           "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-fc-internazionale-milano/umc.cse.6p5w8xm8mocbd44fk7dd2sr6s"
         }
       ],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14319,7 +14357,7 @@
       "match_start_time": "2026-11-22T19:45:00Z",
       "status": "live",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32371",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32371",
@@ -14335,7 +14373,7 @@
           "url": "https://tv.apple.com/us/sporting-event/olympique-de-marseille-vs-le-mans-fc/umc.cse.6pe5ydzlef4v55snnp3w9y243"
         }
       ],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14365,15 +14403,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
       "match_start_time": "2026-11-22T20:00:00Z",
       "status": "live",
-      "home_score": 3,
-      "away_score": 0,
+      "home_score": 4,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14449,7 +14487,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pR3c4JGV5PdIUK4-IzYdAg/120x120.png",
       "match_start_time": "2026-11-22T20:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -14457,7 +14495,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14487,7 +14525,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LB8xfEzadmbGBZgC37RFMA/120x120.png",
       "match_start_time": "2026-11-22T20:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14495,7 +14533,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T20:43:39Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14524,16 +14562,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dkOvd99ArLiDDu_oAj-eqg/120x120.png",
       "match_start_time": "2026-11-22T21:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14560,16 +14598,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9wuIwHpxK4h8xRq-QXmcKA/120x120.png",
       "match_start_time": "2026-11-22T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T20:43:04Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14597,16 +14635,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gaH1z0191ywt5fpQad_z2Q/120x120.png",
       "match_start_time": "2026-11-22T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -14635,16 +14673,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EOofgFSahVmzYw3-uoiPcQ/120x120.png",
       "match_start_time": "2026-11-22T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T11:33:45Z"
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
@@ -16779,42 +16817,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.6zs2go51xv7kyo8qm0fv8bd1i",
-      "apple_event_id": "umc.cse.6zs2go51xv7kyo8qm0fv8bd1i",
-      "title": "El Sharqiya ENPPI vs Ceramica Cleopatra",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Petrosport Stadium, Cairo",
-      "home_team": "El Sharqiya ENPPI",
-      "home_team_id": "umc.cst.41qd87ybootzkii6aelfxyfa5",
-      "home_team_aliases": [
-        "SEF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nICd30NSGCYmRCaiD45IBA/120x120.png",
-      "away_team": "Ceramica Cleopatra",
-      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
-      "away_team_aliases": [
-        "CER"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
-      "match_start_time": "2026-11-25T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.istssvh5a2xk7hzm5wpafcmd",
       "apple_event_id": "umc.cse.istssvh5a2xk7hzm5wpafcmd",
       "title": "El Gaish vs Modern",
@@ -16921,6 +16923,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-21T00:43:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6zs2go51xv7kyo8qm0fv8bd1i",
+      "apple_event_id": "umc.cse.6zs2go51xv7kyo8qm0fv8bd1i",
+      "title": "El Sharqiya ENPPI vs Ceramica Cleopatra",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Petrosport Stadium, Cairo",
+      "home_team": "El Sharqiya ENPPI",
+      "home_team_id": "umc.cst.41qd87ybootzkii6aelfxyfa5",
+      "home_team_aliases": [
+        "SEF"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nICd30NSGCYmRCaiD45IBA/120x120.png",
+      "away_team": "Ceramica Cleopatra",
+      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "away_team_aliases": [
+        "CER"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
+      "match_start_time": "2026-11-25T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T21:43:40Z"
     },
     {
       "source": "apple",
