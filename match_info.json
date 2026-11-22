@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T04:43:35Z",
+  "updated_at": "2026-11-22T05:43:40Z",
   "matches": [
     {
       "source": "apple",
@@ -12010,7 +12010,6 @@
       "home_team": "Club Tigres",
       "home_team_id": "umc.cst.1cv7qxpuncxg9r64hq34s84wv",
       "home_team_aliases": [
-        "Tigres UANL",
         "Tigres",
         "TIG"
       ],
@@ -12023,14 +12022,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
       "match_start_time": "2026-11-22T03:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32383",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32383",
-      "source_names": "HD | FOX Deportes",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/9a8868031736bc34622c9af99acd0017-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -12041,7 +12040,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-tigres-vs-club-america/umc.cse.cq9orsgijlvhc5dyf4awsfvb"
         }
       ],
-      "crawled_at": "2026-11-22T03:43:40Z"
+      "crawled_at": "2026-11-22T05:43:40Z"
     },
     {
       "source": "apple",
