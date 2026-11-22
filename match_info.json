@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T09:43:38Z",
+  "updated_at": "2026-11-22T10:43:40Z",
   "matches": [
     {
       "source": "apple",
@@ -12069,16 +12069,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WzKONoIRPj3w1rVpvmkXuw/120x120.png",
       "match_start_time": "2026-11-22T10:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-14T03:17:09Z"
+      "crawled_at": "2026-11-22T10:43:40Z"
     },
     {
       "source": "apple",
@@ -17414,7 +17414,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Nemesio Diez, Toluca",
       "home_team": "Toluca FC",
       "home_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
       "home_team_aliases": [
@@ -17438,7 +17438,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T09:43:38Z"
+      "crawled_at": "2026-11-22T10:43:40Z"
     },
     {
       "source": "apple",
@@ -22118,7 +22118,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Jalisco, Guadalajara",
       "home_team": "Atlas FC",
       "home_team_id": "umc.cst.4evnkq1050qs9rhvubhninl2c",
       "home_team_aliases": [
@@ -22142,7 +22142,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T09:43:38Z"
+      "crawled_at": "2026-11-22T10:43:40Z"
     },
     {
       "source": "apple",
