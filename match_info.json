@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T02:43:38Z",
+  "updated_at": "2026-11-22T03:43:40Z",
   "matches": [
     {
       "source": "apple",
@@ -11850,7 +11850,6 @@
       "home_team": "Pumas",
       "home_team_id": "umc.cst.71hpiw3t00pqsccwjp1s9thv6",
       "home_team_aliases": [
-        "Pumas UNAM",
         "PUM"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kqXbduEWph6eDzsMSZ03lg/120x120.png",
@@ -11862,14 +11861,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
       "match_start_time": "2026-11-22T01:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32382",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32382",
-      "source_names": "HD | TUDN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/37d1e9f82dda933c7047cd5ec5f777b2-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -11880,7 +11879,45 @@
           "url": "https://tv.apple.com/us/sporting-event/pumas-vs-cf-monterrey/umc.cse.4qz3madfqdttku5pn56gm87c1"
         }
       ],
-      "crawled_at": "2026-11-22T02:43:38Z"
+      "crawled_at": "2026-11-22T03:43:40Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
+      "apple_event_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
+      "title": "Washington Spirit vs Kansas City Current",
+      "sport": "football",
+      "competition": "NWSL",
+      "competition_id": "umc.csl.1ro9cn3yn5gxx2imfvb9vpmna",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Audi Field, Washington",
+      "home_team": "Washington Spirit",
+      "home_team_id": "umc.cst.75ivhcf5j3k94rij4zmpycg9n",
+      "home_team_aliases": [
+        "Spirit",
+        "WAS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bsCHuzEqxC31RcI8voRImQ/120x120.png",
+      "away_team": "Kansas City Current",
+      "away_team_id": "umc.cst.hu1lilruon990y50xxprqy6m",
+      "away_team_aliases": [
+        "Current",
+        "KC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PD9OlbHmAqyj368tgLGlhw/120x120.png",
+      "match_start_time": "2026-11-22T01:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T03:43:40Z"
     },
     {
       "source": "apple",
@@ -11909,7 +11946,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
       "match_start_time": "2026-11-22T01:15:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -11918,7 +11955,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T01:43:37Z"
+      "crawled_at": "2026-11-22T03:43:40Z"
     },
     {
       "source": "apple",
@@ -11948,9 +11985,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
       "match_start_time": "2026-11-22T03:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32383",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32383",
@@ -11966,7 +12003,7 @@
           "url": "https://tv.apple.com/us/sporting-event/club-tigres-vs-club-america/umc.cse.cq9orsgijlvhc5dyf4awsfvb"
         }
       ],
-      "crawled_at": "2026-11-21T12:43:34Z"
+      "crawled_at": "2026-11-22T03:43:40Z"
     },
     {
       "source": "apple",
