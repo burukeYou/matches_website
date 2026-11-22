@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-22T03:43:40Z",
+  "updated_at": "2026-11-22T04:43:35Z",
   "matches": [
     {
       "source": "apple",
@@ -11956,6 +11956,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-22T03:43:40Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.522u8owxu1uqq9heb51m1qr9n",
+      "apple_event_id": "umc.cse.522u8owxu1uqq9heb51m1qr9n",
+      "title": "Wellington Phoenix FC vs Macarthur FC",
+      "sport": "football",
+      "competition": "Australian A-League Men",
+      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Hnry Stadium, Wellington",
+      "home_team": "Wellington Phoenix FC",
+      "home_team_id": "umc.cst.qovwqpuxnv306t1tlmumma4w",
+      "home_team_aliases": [
+        "Wellington",
+        "WEL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/siNl9uNqL0fz0_Tv4WG5LA/120x120.png",
+      "away_team": "Macarthur FC",
+      "away_team_id": "umc.cst.7ba10652mjv9hfdr1yrj1nwgf",
+      "away_team_aliases": [
+        "Macarthur",
+        "MAC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rs_PiK2s7fDFG9BgnXoRBw/120x120.png",
+      "match_start_time": "2026-11-22T02:00:00Z",
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-22T04:43:35Z"
     },
     {
       "source": "apple",
