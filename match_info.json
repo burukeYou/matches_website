@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T20:43:03Z",
+  "updated_at": "2026-11-23T21:43:03Z",
   "matches": [
     {
       "source": "apple",
@@ -14507,16 +14507,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GTVi9B4cwKlC1U4KsFePiA/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14543,7 +14543,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 2,
       "popular": 0,
@@ -14552,7 +14552,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14579,8 +14579,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sac8DWL658A-0KPHzCFPYA/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14588,7 +14588,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14617,8 +14617,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gfkh1Em4JroR3YTnssqm2g/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14626,7 +14626,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4z0zbo0v0memh41ix13gdg3jq",
+      "apple_event_id": "umc.cse.4z0zbo0v0memh41ix13gdg3jq",
+      "title": "AD Ceuta FC vs UD Almería",
+      "sport": "football",
+      "competition": "Segunda División",
+      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Municipal Alfonso Murube, Ceuta",
+      "home_team": "AD Ceuta FC",
+      "home_team_id": "umc.cst.6tdk38l949da3usqlmp2642l8",
+      "home_team_aliases": [
+        "Ceuta",
+        "ADC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/asz4Ha5i7O97T3Tjg1g9Yw/120x120.png",
+      "away_team": "UD Almería",
+      "away_team_id": "umc.cst.4zqrocttd2o7wumigw8iewuet",
+      "away_team_aliases": [
+        "Almería",
+        "ALM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yr0njJx0OOavBVUVb2PIrQ/120x120.png",
+      "match_start_time": "2026-11-23T19:30:00Z",
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 3,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14655,8 +14693,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KEnaiOmaxefAcVFigPXZ4w/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32362",
@@ -14673,7 +14711,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ac-monza-vs-acf-fiorentina/umc.cse.1mufmck8b5yksd6ntu8hrhpli"
         }
       ],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14703,7 +14741,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZOwah9NMvvXQEaFfKfQoFQ/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14711,7 +14749,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14741,15 +14779,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nQdP7RTXQ5zVu4Zsu3wixQ/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "home_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14780,7 +14818,7 @@
       "match_start_time": "2026-11-23T20:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32333",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32333",
@@ -14796,7 +14834,7 @@
           "url": "https://tv.apple.com/us/sporting-event/levante-ud-vs-elche-cf/umc.cse.3547lus7zzaa6mw9tp7ojeiwj"
         }
       ],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
@@ -14826,7 +14864,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
       "match_start_time": "2026-11-23T20:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32352",
@@ -14839,7 +14877,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32352"
         }
       ],
-      "crawled_at": "2026-11-23T20:43:03Z"
+      "crawled_at": "2026-11-23T21:43:03Z"
     },
     {
       "source": "apple",
