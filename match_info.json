@@ -1,178 +1,6 @@
 {
-  "updated_at": "2026-11-23T16:43:01Z",
+  "updated_at": "2026-11-23T17:43:08Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "32423",
-      "apple_event_id": null,
-      "title": "Eritrea vs Guinea",
-      "sport": "football",
-      "competition": null,
-      "competition_id": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Eritrea",
-      "home_team_id": null,
-      "home_team_aliases": [],
-      "home_team_icon": "https://flagcdn.com/w80/er.png",
-      "away_team": "Guinea",
-      "away_team_id": null,
-      "away_team_aliases": [],
-      "away_team_icon": "https://flagcdn.com/w80/gn.png",
-      "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32423",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32423",
-      "source_names": "HD | beIN SPORTS 4",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/8a28b8491fd8846096cfd98d1945c1fc-thumbnail.jpg",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32423"
-        }
-      ],
-      "crawled_at": "2026-11-16T17:41:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4c2a0phk9im7qgbsix9xd8pj5",
-      "apple_event_id": "umc.cse.4c2a0phk9im7qgbsix9xd8pj5",
-      "title": "Iceland vs Luxembourg",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Laugardalsvöllur, Reykjavik",
-      "home_team": "Iceland",
-      "home_team_id": "umc.cst.3vfkws3562n9a9s0eawh7bex0",
-      "home_team_aliases": [
-        "ISL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6VswX_NwBTjNwJDyxAu0aQ/120x120.png",
-      "away_team": "Luxembourg",
-      "away_team_id": "umc.cst.5xkq9o9kfq5xsgxa7wgmo8olz",
-      "away_team_aliases": [
-        "LUX"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nQc6NYpeElihmkeUlh-O7A/120x120.png",
-      "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32411",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32411",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32411"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/iceland-vs-luxembourg/umc.cse.4c2a0phk9im7qgbsix9xd8pj5"
-        }
-      ],
-      "crawled_at": "2026-11-16T19:41:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5cl8tsasgbumtlhbo39shs4f1",
-      "apple_event_id": "umc.cse.5cl8tsasgbumtlhbo39shs4f1",
-      "title": "Lithuania vs Liechtenstein",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Darius and Girėnas Stadium, Kaunas",
-      "home_team": "Lithuania",
-      "home_team_id": "umc.cst.5jkn3vmn4cuqlurv5te4t7dvc",
-      "home_team_aliases": [
-        "LTU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1IOCw4af545jTxuKkaVO0w/120x120.png",
-      "away_team": "Liechtenstein",
-      "away_team_id": "umc.cst.4edfrgfw1zykxcui99kqlvnl7",
-      "away_team_aliases": [
-        "LIE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzEM_O4F9sbEJpU-ceFIsg/120x120.png",
-      "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32412",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32412",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32412"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/lithuania-vs-liechtenstein/umc.cse.5cl8tsasgbumtlhbo39shs4f1"
-        }
-      ],
-      "crawled_at": "2026-11-16T19:41:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.os0ovhfwb069ryjvs61e3zec",
-      "apple_event_id": "umc.cse.os0ovhfwb069ryjvs61e3zec",
-      "title": "Estonia vs Bulgaria",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "A. Le Coq Arena, Tallinn",
-      "home_team": "Estonia",
-      "home_team_id": "umc.cst.i0xwo04oo9zdtswmajgcy2id",
-      "home_team_aliases": [
-        "EST"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7JbX5lZRuh9kDvWQoHhw5A/120x120.png",
-      "away_team": "Bulgaria",
-      "away_team_id": "umc.cst.4phvt3iazbca3qb2l9uo9dpnf",
-      "away_team_aliases": [
-        "BUL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KO3YqLglwXFzxWMTGO7m3w/120x120.png",
-      "match_start_time": "2026-11-16T17:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32410",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32410",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32410"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/estonia-vs-bulgaria/umc.cse.os0ovhfwb069ryjvs61e3zec"
-        }
-      ],
-      "crawled_at": "2026-11-16T19:41:57Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3ovaflgvujnqovmwofak1ujob",
@@ -14673,8 +14501,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uhH224kezEW6bi1BlVVViA/120x120.png",
       "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -14682,7 +14510,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T15:43:03Z"
+      "crawled_at": "2026-11-23T17:43:08Z"
     },
     {
       "source": "apple",
@@ -14711,16 +14539,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DFV1XGjvkSEfmnjuXHu6xw/120x120.png",
       "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T15:43:03Z"
+      "crawled_at": "2026-11-23T17:43:08Z"
     },
     {
       "source": "apple",
@@ -14747,7 +14575,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nO9mswnIaFzzWu8-UYFRGQ/120x120.png",
       "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -14756,7 +14584,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T16:43:01Z"
+      "crawled_at": "2026-11-23T17:43:08Z"
     },
     {
       "source": "apple",
@@ -14785,16 +14613,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/se7lplBNGKCQtCRqwqY51Q/120x120.png",
       "match_start_time": "2026-11-23T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-15T01:57:45Z"
+      "crawled_at": "2026-11-23T17:43:08Z"
     },
     {
       "source": "apple",
