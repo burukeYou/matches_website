@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-11-23T17:43:08Z",
+  "updated_at": "2026-11-23T18:43:02Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ovaflgvujnqovmwofak1ujob",
-      "apple_event_id": "umc.cse.3ovaflgvujnqovmwofak1ujob",
-      "title": "Universidad Tecnica de Cajamarca vs CD Los Chankas",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Héroes de San Ramón, Cajamarca",
-      "home_team": "Universidad Tecnica de Cajamarca",
-      "home_team_id": "umc.cst.22f3mg7w7m4duwlujcorpexbt",
-      "home_team_aliases": [
-        "UTC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UvvUKz3TmpP8R6gnqwwlww/120x120.png",
-      "away_team": "CD Los Chankas",
-      "away_team_id": "umc.cst.3hoj9vjwpsdbyse6sxsf8ns6h",
-      "away_team_aliases": [
-        "Los Chankas",
-        "CHA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gxF9O8AJaPKIR8KpT8U6lg/120x120.png",
-      "match_start_time": "2026-11-16T18:00:00Z",
-      "status": "finished",
-      "home_score": 5,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-16T20:31:30Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5c1pqoqst3h8eosz4u607iluh",
@@ -14614,15 +14577,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/se7lplBNGKCQtCRqwqY51Q/120x120.png",
       "match_start_time": "2026-11-23T17:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T17:43:08Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -14651,16 +14614,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7VxHF4uM_g-D-WGxCEwi3g/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-15T01:57:45Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -14688,13 +14651,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BgesyFizbcRxqiX9N5nhPQ/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32401",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32401",
-      "source_names": "HD | TV4 Play",
+      "source_names": "HD | TV4 Fotboll",
       "match_poster": "https://static.ppvservices.st/assets/thumb/88499840d324272157c0cd4c1ec040e6-thumbnail.jpg",
       "watch_sources": [
         {
@@ -14702,7 +14665,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32401"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -14731,13 +14694,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/67vApPuVTxd0WVO3bLGteg/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32402",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32402",
-      "source_names": "HD | TV4 Play",
+      "source_names": "HD | TV4 Sport Live 1",
       "match_poster": "https://static.ppvservices.st/assets/thumb/1f1823df606da329107938cecbe1650a-thumbnail.jpg",
       "watch_sources": [
         {
@@ -14745,7 +14708,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32402"
         }
       ],
-      "crawled_at": "2026-11-20T13:43:03Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -14773,16 +14736,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jCIhq_elQG8ZENx3y-8QJQ/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-15T01:57:45Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -14809,16 +14772,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
@@ -15169,7 +15132,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32352",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32352",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sport 8",
       "match_poster": "https://static.ppvservices.st/assets/thumb/5808eb439674e7ab4f6aea80319c64bf-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15177,7 +15140,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32352"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-23T18:43:02Z"
     },
     {
       "source": "apple",
