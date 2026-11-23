@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T05:43:37Z",
+  "updated_at": "2026-11-23T09:43:02Z",
   "matches": [
     {
       "source": "livextv",
@@ -17439,6 +17439,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.10o6x7syjpr3g58kqjsxmyqv6",
+      "apple_event_id": "umc.cse.10o6x7syjpr3g58kqjsxmyqv6",
+      "title": "Club Pachuca vs Chivas de Guadalajara",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Club Pachuca",
+      "home_team_id": "umc.cst.3cofdofggb2e30ductumb3yr4",
+      "home_team_aliases": [
+        "Pachuca",
+        "PAC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_MAve1FdTW42ZrZB6qpKfA/120x120.png",
+      "away_team": "Chivas de Guadalajara",
+      "away_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "away_team_aliases": [
+        "Chivas",
+        "GDL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "match_start_time": "2026-11-25T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T09:43:02Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.1gh5tx53pwkhk7axq7zaezq0k",
       "apple_event_id": "umc.cse.1gh5tx53pwkhk7axq7zaezq0k",
       "title": "Club León vs Cruz Azul",
@@ -17510,6 +17548,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-22T10:43:40Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7hwugz52kyoq0bwestide2x30",
+      "apple_event_id": "umc.cse.7hwugz52kyoq0bwestide2x30",
+      "title": "CF Monterrey vs Club América",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "CF Monterrey",
+      "home_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
+      "home_team_aliases": [
+        "Monterrey",
+        "MTY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
+      "away_team": "Club América",
+      "away_team_id": "umc.cst.5qmipt8b408hc247k31n2pjqf",
+      "away_team_aliases": [
+        "América",
+        "AME"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
+      "match_start_time": "2026-11-25T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T09:43:02Z"
     },
     {
       "source": "apple",
@@ -25167,6 +25243,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4ybfrfzeruhvlvp49q0cyik6v",
+      "apple_event_id": "umc.cse.4ybfrfzeruhvlvp49q0cyik6v",
+      "title": "Chivas de Guadalajara vs Club Pachuca",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Chivas de Guadalajara",
+      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "home_team_aliases": [
+        "Chivas",
+        "GDL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "away_team": "Club Pachuca",
+      "away_team_id": "umc.cst.3cofdofggb2e30ductumb3yr4",
+      "away_team_aliases": [
+        "Pachuca",
+        "PAC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_MAve1FdTW42ZrZB6qpKfA/120x120.png",
+      "match_start_time": "2026-11-28T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T09:43:02Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.5nqxku83s4nn8hddjk7puxcv9",
       "apple_event_id": "umc.cse.5nqxku83s4nn8hddjk7puxcv9",
       "title": "Maccabi Tel Aviv FC vs Hapoel Petah Tikva FC",
@@ -25277,6 +25391,43 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-20T00:42:59Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.m6gdjy8evscdcay1i9t1cldv",
+      "apple_event_id": "umc.cse.m6gdjy8evscdcay1i9t1cldv",
+      "title": "Cruz Azul vs Club León",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Cruz Azul",
+      "home_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "home_team_aliases": [
+        "CAZ"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "away_team": "Club León",
+      "away_team_id": "umc.cst.4er86yox55ptlnsgc2sbn7vz0",
+      "away_team_aliases": [
+        "León",
+        "LEO"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLew4i4gqFZLV9nXjgFoSw/120x120.png",
+      "match_start_time": "2026-11-28T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T09:43:02Z"
     },
     {
       "source": "apple",
@@ -29597,6 +29748,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-21T00:43:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
+      "apple_event_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
+      "title": "Instituto ACC vs CA River Plate",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Juan Domingo Perón, Córdoba",
+      "home_team": "Instituto ACC",
+      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
+      "home_team_aliases": [
+        "Instituto",
+        "INS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
+      "away_team": "CA River Plate",
+      "away_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
+      "away_team_aliases": [
+        "River Plate",
+        "RIV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
+      "match_start_time": "2026-11-29T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T09:43:02Z"
     },
     {
       "source": "apple",
