@@ -1,304 +1,41 @@
 {
-  "updated_at": "2026-11-23T19:43:04Z",
+  "updated_at": "2026-11-23T20:43:03Z",
   "matches": [
     {
       "source": "apple",
-      "source_match_id": "umc.cse.31wzeqox1nkvy9xai0fjns1so",
-      "apple_event_id": "umc.cse.31wzeqox1nkvy9xai0fjns1so",
-      "title": "Switzerland vs Scotland",
+      "source_match_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
+      "apple_event_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
+      "title": "Bradford City vs Barnsley",
       "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
+      "competition": "English League One",
+      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Berit Sitterstadion, St. Gallen",
-      "home_team": "Switzerland",
-      "home_team_id": "umc.cst.382lx6cx6kmj6baxcjt7zxpj5",
+      "venue": "Mbanq Valley Parade, Bradford, West Yorkshire",
+      "home_team": "Bradford City",
+      "home_team_id": "umc.cst.74eru0oh4lg2cxpx5ny348boz",
       "home_team_aliases": [
-        "SUI"
+        "BRA"
       ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LrcawABBnPSP3L1TjgjDnA/120x120.png",
-      "away_team": "Scotland",
-      "away_team_id": "umc.cst.347hfv2rvvrls1drhaq0lnrzp",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
+      "away_team": "Barnsley",
+      "away_team_id": "umc.cst.78ovwrqhc90lewppkxp73uc18",
       "away_team_aliases": [
-        "SCO"
+        "BAR"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/r5JXEIdeDTveZkk1nW2Sew/120x120.png",
-      "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32416",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32416",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32416"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/switzerland-vs-scotland/umc.cse.31wzeqox1nkvy9xai0fjns1so"
-        }
-      ],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3m2sz2b5yyl15xixg5xpy1u1u",
-      "apple_event_id": "umc.cse.3m2sz2b5yyl15xixg5xpy1u1u",
-      "title": "Greece vs Serbia",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Panthessaliko Stadio, Volos",
-      "home_team": "Greece",
-      "home_team_id": "umc.cst.mzapx0rjsan36jw3fwzfhvz",
-      "home_team_aliases": [
-        "GRE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bX28wqqONvNiuTkPkcqcTA/120x120.png",
-      "away_team": "Serbia",
-      "away_team_id": "umc.cst.89eu6b6ixi3dh8hy5g0ef1l8",
-      "away_team_aliases": [
-        "SRB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Kx1U865G7GEdlvY8qOQiTA/120x120.png",
-      "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32414",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32414",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32414"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/greece-vs-serbia/umc.cse.3m2sz2b5yyl15xixg5xpy1u1u"
-        }
-      ],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.57lv9w41sds9byd1zfgztvv1k",
-      "apple_event_id": "umc.cse.57lv9w41sds9byd1zfgztvv1k",
-      "title": "Germany vs Netherlands",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Olympiastadion, Berlin",
-      "home_team": "Germany",
-      "home_team_id": "umc.cst.6n9nuljrgpt4b7nbo8pw4ar0a",
-      "home_team_aliases": [
-        "GER"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/goTQgynF-W7asa4PYq0kOw/120x120.png",
-      "away_team": "Netherlands",
-      "away_team_id": "umc.cst.6qntmkvkj3tf89ktjkcbaycay",
-      "away_team_aliases": [
-        "NED"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Wjh5zAiTgAQwBUj47g6y1Q/120x120.png",
-      "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "finished",
-      "home_score": 5,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32417",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32417",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32417"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/germany-vs-netherlands/umc.cse.57lv9w41sds9byd1zfgztvv1k"
-        }
-      ],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.60uh8fb1u0uzisv3ggpzsk4ok",
-      "apple_event_id": "umc.cse.60uh8fb1u0uzisv3ggpzsk4ok",
-      "title": "Gibraltar vs Malta",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Europa Sports Park, Gibraltar",
-      "home_team": "Gibraltar",
-      "home_team_id": "umc.cst.597typjjwydphwum3awvopxt3",
-      "home_team_aliases": [
-        "GIB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RMM6rhRtbRDwqLo5BYbXxA/120x120.png",
-      "away_team": "Malta",
-      "away_team_id": "umc.cst.1btimklbx8yhwfhw85s9pk04t",
-      "away_team_aliases": [
-        "MLT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vQKur4h4uXTjlnJSUNhgoA/120x120.png",
-      "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32413",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32413",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32413"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/gibraltar-vs-malta/umc.cse.60uh8fb1u0uzisv3ggpzsk4ok"
-        }
-      ],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.64p21i354ri2zrrz9cy71f7f4",
-      "apple_event_id": "umc.cse.64p21i354ri2zrrz9cy71f7f4",
-      "title": "North Macedonia vs Slovenia",
-      "sport": "football",
-      "competition": "UEFA Nations League",
-      "competition_id": "umc.csl.5z5cn5avkh64ozv6amy5ty5fz",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "National Arena Todor Proeski, Skopje",
-      "home_team": "North Macedonia",
-      "home_team_id": "umc.cst.dus3n8xjnop75apbg69aqdsb",
-      "home_team_aliases": [
-        "MKD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7G784uov0POEdXjs8XZwkA/120x120.png",
-      "away_team": "Slovenia",
-      "away_team_id": "umc.cst.5dkdl21miwe1wdl1sf4wnzok7",
-      "away_team_aliases": [
-        "SVN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_EvQRZGuvVVCSOb4G1z7ag/120x120.png",
-      "match_start_time": "2026-11-16T19:45:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32415",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32415",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32415"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/north-macedonia-vs-slovenia/umc.cse.64p21i354ri2zrrz9cy71f7f4"
-        }
-      ],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1tou480fj07gl2a38kfhso59",
-      "apple_event_id": "umc.cse.1tou480fj07gl2a38kfhso59",
-      "title": "CD Moquegua vs Atlético Grau",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio 25 de Noviembre, Moquegua",
-      "home_team": "CD Moquegua",
-      "home_team_id": "umc.cst.2t6niz555rli9rntnoifupsuf",
-      "home_team_aliases": [
-        "Moquegua",
-        "MOQ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OT2m8rpFPAfX3M50g4QZmw/120x120.png",
-      "away_team": "Atlético Grau",
-      "away_team_id": "umc.cst.49ny2q6mg1vs4qbdhqalv8cz0",
-      "away_team_aliases": [
-        "CAG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Ain2iE1Kfvfi4rn3MVxNtg/120x120.png",
-      "match_start_time": "2026-11-16T20:15:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uRiO8eRxMfNAmyvcZZ0SLQ/120x120.png",
+      "match_start_time": "2026-09-26T14:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.eotzvi9q83chrno53tuvuxui",
-      "apple_event_id": "umc.cse.eotzvi9q83chrno53tuvuxui",
-      "title": "Cusco FC vs Asociación Deportiva Tarma",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Inca Garcilaso de la Vega, Cusco",
-      "home_team": "Cusco FC",
-      "home_team_id": "umc.cst.u011r74kb68fku30ngk2pwl6",
-      "home_team_aliases": [
-        "Cusco",
-        "CUS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zbwEnXKpv6gUEWqG2Ldt_w/120x120.png",
-      "away_team": "Asociación Deportiva Tarma",
-      "away_team_id": "umc.cst.4qxpqr64wrhjaq0nzrv59ramf",
-      "away_team_aliases": [
-        "ADT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1BD0_P33PZs3ZpQ7EsyZXw/120x120.png",
-      "match_start_time": "2026-11-16T20:15:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-16T22:42:03Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "livextv",
@@ -14576,7 +14313,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7VxHF4uM_g-D-WGxCEwi3g/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
@@ -14585,7 +14322,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14613,21 +14350,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BgesyFizbcRxqiX9N5nhPQ/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32401",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32401",
-      "source_names": "HD | TV4 Fotboll",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/88499840d324272157c0cd4c1ec040e6-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/32401"
         }
       ],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14656,21 +14393,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/67vApPuVTxd0WVO3bLGteg/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32402",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32402",
-      "source_names": "HD | TV4 Sport Live 1",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/1f1823df606da329107938cecbe1650a-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/32402"
         }
       ],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14698,7 +14435,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jCIhq_elQG8ZENx3y-8QJQ/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
@@ -14707,7 +14444,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14734,7 +14471,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
       "match_start_time": "2026-11-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
@@ -14743,7 +14480,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14770,16 +14507,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GTVi9B4cwKlC1U4KsFePiA/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T10:43:39Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14807,15 +14544,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "home_score": 3,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14843,7 +14580,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sac8DWL658A-0KPHzCFPYA/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14851,7 +14588,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14881,7 +14618,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gfkh1Em4JroR3YTnssqm2g/120x120.png",
       "match_start_time": "2026-11-23T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -14889,7 +14626,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14918,9 +14655,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KEnaiOmaxefAcVFigPXZ4w/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32362",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32362",
@@ -14936,7 +14673,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ac-monza-vs-acf-fiorentina/umc.cse.1mufmck8b5yksd6ntu8hrhpli"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -14965,16 +14702,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZOwah9NMvvXQEaFfKfQoFQ/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T10:42:01Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -15003,16 +14740,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nQdP7RTXQ5zVu4Zsu3wixQ/120x120.png",
       "match_start_time": "2026-11-23T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-15T01:57:45Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -15041,9 +14778,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qoLx_6HvYw1YFXz-WANMjg/120x120.png",
       "match_start_time": "2026-11-23T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32333",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32333",
@@ -15059,7 +14796,7 @@
           "url": "https://tv.apple.com/us/sporting-event/levante-ud-vs-elche-cf/umc.cse.3547lus7zzaa6mw9tp7ojeiwj"
         }
       ],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
@@ -15088,9 +14825,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
       "match_start_time": "2026-11-23T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32352",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32352",
@@ -15102,7 +14839,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32352"
         }
       ],
-      "crawled_at": "2026-11-23T18:43:02Z"
+      "crawled_at": "2026-11-23T20:43:03Z"
     },
     {
       "source": "apple",
