@@ -1,4 +1,48 @@
 {
-  "review": [],
-  "unmatched": []
+  "review": [
+    {
+      "live_id": "32837",
+      "title": "Union St.-Gilloise vs Lech Poznan",
+      "kickoff": "2026-11-26T17:45:00Z",
+      "apple_event_id": "umc.cse.27405u2uxeqejxt460e1qnorb",
+      "apple_title": "Union SG vs. Lech Poznań",
+      "apple_competition": "UEFA Europa League",
+      "score": 91.9,
+      "reason": "below_auto_threshold"
+    }
+  ],
+  "unmatched": [
+    {
+      "live_id": "32837",
+      "title": "Union St.-Gilloise vs Lech Poznan",
+      "home_team": "Union St.-Gilloise",
+      "away_team": "Lech Poznan",
+      "kickoff": "2026-11-26T17:45:00Z",
+      "source_names": "HD | Europa League"
+    },
+    {
+      "live_id": "32851",
+      "title": "Brighton & Hove Albion vs CSU Craiova",
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "CSU Craiova",
+      "kickoff": "2026-11-26T17:45:00Z",
+      "source_names": "HD | Conference League"
+    },
+    {
+      "live_id": "32864",
+      "title": "Inter D'Escaldes vs F.C. København",
+      "home_team": "Inter D'Escaldes",
+      "away_team": "F.C. København",
+      "kickoff": "2026-11-26T20:00:00Z",
+      "source_names": "HD | Conference League"
+    },
+    {
+      "live_id": "32865",
+      "title": "KAA Gent vs Red Star Belgrade",
+      "home_team": "KAA Gent",
+      "away_team": "Red Star Belgrade",
+      "kickoff": "2026-11-26T20:00:00Z",
+      "source_names": "HD | Conference League"
+    }
+  ]
 }
