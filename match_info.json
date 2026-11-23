@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T01:43:41Z",
+  "updated_at": "2026-11-23T03:43:38Z",
   "matches": [
     {
       "source": "livextv",
@@ -14844,6 +14844,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.243dism8s1bdtd0931hs7ay5w",
+      "apple_event_id": "umc.cse.243dism8s1bdtd0931hs7ay5w",
+      "title": "Instituto ACC vs CA Huracán",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Mario Alberto Kempes, Córdoba",
+      "home_team": "Instituto ACC",
+      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
+      "home_team_aliases": [
+        "Instituto",
+        "INS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
+      "away_team": "CA Huracán",
+      "away_team_id": "umc.cst.6sanso1evl5061fbi3vynbiel",
+      "away_team_aliases": [
+        "Huracán",
+        "HUR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lhcC9atC41RYQ7nfDMiPwg/120x120.png",
+      "match_start_time": "2026-11-23T01:00:00Z",
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T03:43:38Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.1pfp07ooxas1n8zkrwzbxmqv9",
       "apple_event_id": "umc.cse.1pfp07ooxas1n8zkrwzbxmqv9",
       "title": "Club Querétaro vs Club Necaxa",
@@ -14869,21 +14907,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D6v5gpiX4ntpWNSIuhHcUQ/120x120.png",
       "match_start_time": "2026-11-23T01:10:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32385",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32385",
-      "source_names": "HD | TUDN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/64187500a64cc2a234854d9b96e9bc7c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/32385"
         }
       ],
-      "crawled_at": "2026-11-23T01:43:41Z"
+      "crawled_at": "2026-11-23T03:43:38Z"
     },
     {
       "source": "apple",
@@ -16886,6 +16924,43 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-20T10:43:02Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1gh5tx53pwkhk7axq7zaezq0k",
+      "apple_event_id": "umc.cse.1gh5tx53pwkhk7axq7zaezq0k",
+      "title": "Club León vs Cruz Azul",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Club León",
+      "home_team_id": "umc.cst.4er86yox55ptlnsgc2sbn7vz0",
+      "home_team_aliases": [
+        "León",
+        "LEO"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLew4i4gqFZLV9nXjgFoSw/120x120.png",
+      "away_team": "Cruz Azul",
+      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "away_team_aliases": [
+        "CAZ"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "match_start_time": "2026-11-25T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T03:43:38Z"
     },
     {
       "source": "apple",
@@ -21588,6 +21663,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-20T00:42:59Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3oloqfgccsjtt0l7cwxmuaatg",
+      "apple_event_id": "umc.cse.3oloqfgccsjtt0l7cwxmuaatg",
+      "title": "Club América vs CF Monterrey",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Club América",
+      "home_team_id": "umc.cst.5qmipt8b408hc247k31n2pjqf",
+      "home_team_aliases": [
+        "América",
+        "AME"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
+      "away_team": "CF Monterrey",
+      "away_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
+      "away_team_aliases": [
+        "Monterrey",
+        "MTY"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
+      "match_start_time": "2026-11-28T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T03:43:38Z"
     },
     {
       "source": "apple",
