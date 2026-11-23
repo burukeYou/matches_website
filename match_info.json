@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T22:43:02Z",
+  "updated_at": "2026-11-23T23:43:01Z",
   "matches": [
     {
       "source": "apple",
@@ -14791,6 +14791,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.14tjy3jqmc7b90phfpu43n5ud",
+      "apple_event_id": "umc.cse.14tjy3jqmc7b90phfpu43n5ud",
+      "title": "Gimnasia y Esgrima La Plata vs CA Newell's Old Boys",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Juan Carmelo Zerillo, La Plata",
+      "home_team": "Gimnasia y Esgrima La Plata",
+      "home_team_id": "umc.cst.jd67gcenl0iwos4ctir3dn7",
+      "home_team_aliases": [
+        "Gimnasia LP",
+        "GIM"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rq_tfF1k-vLgkQc5ighmtg/120x120.png",
+      "away_team": "CA Newell's Old Boys",
+      "away_team_id": "umc.cst.3f0vb0g8y7wo59ohgm5uii6om",
+      "away_team_aliases": [
+        "Newell's",
+        "NOB"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D93jYdkfaH-Bd0u7XK0SoQ/120x120.png",
+      "match_start_time": "2026-11-23T20:00:00Z",
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-23T23:43:01Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.3547lus7zzaa6mw9tp7ojeiwj",
       "apple_event_id": "umc.cse.3547lus7zzaa6mw9tp7ojeiwj",
       "title": "Levante UD vs Elche CF",
@@ -14907,15 +14945,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PjyGMFX4Jc5AU2AZNMMhfQ/120x120.png",
       "match_start_time": "2026-11-23T22:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T22:43:02Z"
+      "crawled_at": "2026-11-23T23:43:01Z"
     },
     {
       "source": "apple",
@@ -14942,16 +14980,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/brxTrZg78ZaD69EKdtbcCA/120x120.png",
       "match_start_time": "2026-11-23T23:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T20:43:04Z"
+      "crawled_at": "2026-11-23T23:43:01Z"
     },
     {
       "source": "apple",
@@ -14964,7 +15002,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "MorumBIS, Sao Paulo, Sao Paulo",
+      "venue": "MorumBIS, Sao Paulo",
       "home_team": "Santos",
       "home_team_id": "umc.cst.73susj12v3me0zs72c9uyyjq0",
       "home_team_aliases": [
@@ -14988,7 +15026,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-23T23:43:01Z"
     },
     {
       "source": "apple",
@@ -19421,7 +19459,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "MorumBIS, Sao Paulo, Sao Paulo",
+      "venue": "MorumBIS, Sao Paulo",
       "home_team": "Sao Paulo",
       "home_team_id": "umc.cst.2ztudalrfedm4c4s6e3uth0fh",
       "home_team_aliases": [
@@ -19445,7 +19483,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-23T23:43:01Z"
     },
     {
       "source": "apple",
@@ -29051,7 +29089,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio José Amalfitani, Buenos Aires",
+      "venue": null,
       "home_team": "CA Vélez Sarsfield",
       "home_team_id": "umc.cst.4k3ki5grf3yt4dlcyyg5jl4ih",
       "home_team_aliases": [
@@ -29076,7 +29114,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T22:43:40Z"
+      "crawled_at": "2026-11-23T23:43:01Z"
     },
     {
       "source": "apple",
