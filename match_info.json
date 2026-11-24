@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T02:42:42Z",
+  "updated_at": "2026-11-24T03:42:38Z",
   "matches": [
     {
       "source": "apple",
@@ -15054,9 +15054,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
       "match_start_time": "2026-11-24T01:15:00Z",
-      "status": "live",
-      "home_score": 2,
-      "away_score": 0,
+      "status": "finished",
+      "home_score": 3,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32803",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32803",
@@ -15072,7 +15072,7 @@
           "url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.1356n5xqchqhxr8kxza2m06vo"
         }
       ],
-      "crawled_at": "2026-11-24T02:42:42Z"
+      "crawled_at": "2026-11-24T03:42:38Z"
     },
     {
       "source": "apple",
@@ -17640,44 +17640,6 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-18T00:42:01Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7hwugz52kyoq0bwestide2x30",
-      "apple_event_id": "umc.cse.7hwugz52kyoq0bwestide2x30",
-      "title": "CF Monterrey vs Club América",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "CF Monterrey",
-      "home_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "home_team_aliases": [
-        "Monterrey",
-        "MTY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
-      "away_team": "Club América",
-      "away_team_id": "umc.cst.5qmipt8b408hc247k31n2pjqf",
-      "away_team_aliases": [
-        "América",
-        "AME"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
-      "match_start_time": "2026-11-26T03:10:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
     },
     {
       "source": "apple",
@@ -26056,43 +26018,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.63i3wtwieo4zwpb5k29gmr9qy",
-      "apple_event_id": "umc.cse.63i3wtwieo4zwpb5k29gmr9qy",
-      "title": "Atlas FC vs Toluca FC",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Jalisco, Guadalajara",
-      "home_team": "Atlas FC",
-      "home_team_id": "umc.cst.4evnkq1050qs9rhvubhninl2c",
-      "home_team_aliases": [
-        "ATS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
-      "away_team": "Toluca FC",
-      "away_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
-      "away_team_aliases": [
-        "Toluca",
-        "TOL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
-      "match_start_time": "2026-11-29T01:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6xluz4tr0n97zutc5ff8l3bzx",
       "apple_event_id": "umc.cse.6xluz4tr0n97zutc5ff8l3bzx",
       "title": "Los Angeles Football Club vs St. Louis CITY SC",
@@ -26136,44 +26061,6 @@
         }
       ],
       "crawled_at": "2026-11-23T05:43:37Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3oloqfgccsjtt0l7cwxmuaatg",
-      "apple_event_id": "umc.cse.3oloqfgccsjtt0l7cwxmuaatg",
-      "title": "Club América vs CF Monterrey",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Banorte, Ciudad de México",
-      "home_team": "Club América",
-      "home_team_id": "umc.cst.5qmipt8b408hc247k31n2pjqf",
-      "home_team_aliases": [
-        "América",
-        "AME"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
-      "away_team": "CF Monterrey",
-      "away_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "away_team_aliases": [
-        "Monterrey",
-        "MTY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
-      "match_start_time": "2026-11-29T03:10:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
     },
     {
       "source": "apple",
