@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T05:42:42Z",
+  "updated_at": "2026-11-24T06:42:39Z",
   "matches": [
     {
       "source": "apple",
@@ -19496,7 +19496,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio León, León",
+      "venue": null,
       "home_team": "Club León",
       "home_team_id": "umc.cst.4er86yox55ptlnsgc2sbn7vz0",
       "home_team_aliases": [
@@ -19520,7 +19520,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T05:42:42Z"
+      "crawled_at": "2026-11-24T06:42:39Z"
     },
     {
       "source": "apple",
@@ -33256,44 +33256,6 @@
         "LEE"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sGuZCOx0o_pAHp-2rsQDLw/120x120.png",
-      "match_start_time": "2026-12-02T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-24T00:42:40Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.hruwjo4wosz1p8x1vkn7a3ci",
-      "apple_event_id": "umc.cse.hruwjo4wosz1p8x1vkn7a3ci",
-      "title": "Liverpool FC vs Sunderland AFC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Anfield, Liverpool",
-      "home_team": "Liverpool FC",
-      "home_team_id": "umc.cst.tn8stv1q1733klw2lhjlhd5u",
-      "home_team_aliases": [
-        "Liverpool",
-        "LIV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
-      "away_team": "Sunderland AFC",
-      "away_team_id": "umc.cst.4qv409j6p2wwfw3vmz4nc8grs",
-      "away_team_aliases": [
-        "Sunderland",
-        "SUN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
       "match_start_time": "2026-12-02T19:30:00Z",
       "status": "upcoming",
       "home_score": null,
