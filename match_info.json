@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T17:42:38Z",
+  "updated_at": "2026-11-24T18:42:38Z",
   "matches": [
     {
       "source": "livextv",
@@ -14764,15 +14764,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VXZH3Uw1ak9rCnjpn5taoQ/120x120.png",
       "match_start_time": "2026-11-24T17:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T17:42:38Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -14800,9 +14800,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
       "match_start_time": "2026-11-24T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32814",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32814",
@@ -14818,7 +14818,7 @@
           "url": "https://tv.apple.com/us/sporting-event/galatasaray-as-vs-aston-villa/umc.cse.6prg4cwogitc7laqeifsac6ah"
         }
       ],
-      "crawled_at": "2026-11-24T17:42:38Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -14847,9 +14847,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rULJx_fy9Svd3XxWJSkFyg/120x120.png",
       "match_start_time": "2026-11-24T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32813",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32813",
@@ -14865,7 +14865,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fk-bod%C3%B8glimt-vs-lask/umc.cse.79caon5gkucs3pq7h1ccc4ix2"
         }
       ],
-      "crawled_at": "2026-11-24T17:42:38Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -14892,16 +14892,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GfCmYhaWzZzVxe3ygrZkaQ/120x120.png",
       "match_start_time": "2026-11-24T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -14930,16 +14930,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dvO2-jHIFGPCkVCzd7T1_Q/120x120.png",
       "match_start_time": "2026-11-24T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-16T09:45:15Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -14966,16 +14966,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
       "match_start_time": "2026-11-24T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "apple",
@@ -18098,7 +18098,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Adjarabet Arena, Batumi",
+      "venue": "Tüpraş Stadium, Istanbul",
       "home_team": "Beşiktaş JK",
       "home_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "home_team_aliases": [
@@ -18134,7 +18134,7 @@
           "url": "https://tv.apple.com/us/sporting-event/besiktas-jk-vs-hapoel-beer-sheeva-fc/umc.cse.hc0iqbaotq9ht69d4ujswfbr"
         }
       ],
-      "crawled_at": "2026-11-24T17:42:38Z"
+      "crawled_at": "2026-11-24T18:42:38Z"
     },
     {
       "source": "livextv",
