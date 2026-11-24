@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-11-24T16:42:38Z",
+  "updated_at": "2026-11-24T17:42:38Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
-      "apple_event_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
-      "title": "Bradford City vs Barnsley",
-      "sport": "football",
-      "competition": "English League One",
-      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mbanq Valley Parade, Bradford, West Yorkshire",
-      "home_team": "Bradford City",
-      "home_team_id": "umc.cst.74eru0oh4lg2cxpx5ny348boz",
-      "home_team_aliases": [
-        "BRA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
-      "away_team": "Barnsley",
-      "away_team_id": "umc.cst.78ovwrqhc90lewppkxp73uc18",
-      "away_team_aliases": [
-        "BAR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uRiO8eRxMfNAmyvcZZ0SLQ/120x120.png",
-      "match_start_time": "2026-09-26T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T20:43:03Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32536",
@@ -14693,8 +14657,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UrLTFpFytV8JNF8-NFHl6Q/120x120.png",
       "match_start_time": "2026-11-24T15:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -14702,7 +14666,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T16:42:38Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -14727,7 +14691,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
       "match_start_time": "2026-11-24T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -14736,7 +14700,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T15:42:36Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -14763,16 +14727,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/k5Ekd7QcSXEBQ9R3breJpA/120x120.png",
       "match_start_time": "2026-11-24T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T04:43:38Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -14799,16 +14763,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VXZH3Uw1ak9rCnjpn5taoQ/120x120.png",
       "match_start_time": "2026-11-24T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -14842,7 +14806,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32814",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32814",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a34cc9763e84c539981dc313fed66e10-thumbnail.jpg",
       "watch_sources": [
         {
@@ -14854,7 +14818,7 @@
           "url": "https://tv.apple.com/us/sporting-event/galatasaray-as-vs-aston-villa/umc.cse.6prg4cwogitc7laqeifsac6ah"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -14889,7 +14853,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32813",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32813",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/d7a63855217c2696b4c221290d3e80f6-thumbnail.jpg",
       "watch_sources": [
         {
@@ -14901,7 +14865,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fk-bod%C3%B8glimt-vs-lask/umc.cse.79caon5gkucs3pq7h1ccc4ix2"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15201,6 +15165,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-16T09:45:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
+      "apple_event_id": "umc.cse.1rcja4rp7u0zmi4iha0lzqdso",
+      "title": "Bradford City vs Barnsley",
+      "sport": "football",
+      "competition": "English League One",
+      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Mbanq Valley Parade, Bradford, West Yorkshire",
+      "home_team": "Bradford City",
+      "home_team_id": "umc.cst.74eru0oh4lg2cxpx5ny348boz",
+      "home_team_aliases": [
+        "BRA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
+      "away_team": "Barnsley",
+      "away_team_id": "umc.cst.78ovwrqhc90lewppkxp73uc18",
+      "away_team_aliases": [
+        "BAR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uRiO8eRxMfNAmyvcZZ0SLQ/120x120.png",
+      "match_start_time": "2026-11-24T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15606,7 +15606,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32818",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32818",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/b3fbae6fdcc457523358c78b369a8f08-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15618,7 +15618,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-ssc-napoli/umc.cse.12a6g6646wl6tvxbkqy750exu"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15653,7 +15653,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32817",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32817",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f36c03e9162e142c159f15d390594589-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15665,7 +15665,7 @@
           "url": "https://tv.apple.com/us/sporting-event/feyenoord-vs-fc-porto/umc.cse.2dgbltqs0fx7gpahujymxap7v"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15699,7 +15699,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32819",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32819",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/8f51ce06b6937515243e349395b1ee51-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15711,7 +15711,7 @@
           "url": "https://tv.apple.com/us/sporting-event/rb-leipzig-vs-rc-lens/umc.cse.3tblr080y6q2gadaq6fhw2ipx"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15746,7 +15746,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32816",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32816",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/10335f7345fd88e51d45cbcf99af506d-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15758,7 +15758,7 @@
           "url": "https://tv.apple.com/us/sporting-event/como-1907-vs-aek-athens-fc/umc.cse.6uehpymaxgpa9maftjlxi0jew"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15792,7 +15792,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32820",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32820",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/ad9c41ea1e4917e5b466564b41c2b550-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15804,7 +15804,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-madrid-cf-vs-psv/umc.cse.77pmdagjfiuwvnvxo4a792s6c"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15839,7 +15839,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32815",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32815",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a7d217ae06d3122b9b6c9a6d95ae6dc3-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15851,7 +15851,7 @@
           "url": "https://tv.apple.com/us/sporting-event/arsenal-fc-vs-borussia-dortmund/umc.cse.7khnpvjt848c3nqn2ruo5xty9"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -15885,7 +15885,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32821",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32821",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/aba89bdf4e42b9dcc5834a481f24ae4c-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15897,7 +15897,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slovan-bratislava-vs-real-betis-balompie/umc.cse.9wg1dib3bwegsd8msxmoc660"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "apple",
@@ -18098,7 +18098,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Tüpraş Stadium, Istanbul",
+      "venue": "Adjarabet Arena, Batumi",
       "home_team": "Beşiktaş JK",
       "home_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "home_team_aliases": [
@@ -18134,7 +18134,7 @@
           "url": "https://tv.apple.com/us/sporting-event/besiktas-jk-vs-hapoel-beer-sheeva-fc/umc.cse.hc0iqbaotq9ht69d4ujswfbr"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-24T17:42:38Z"
     },
     {
       "source": "livextv",
