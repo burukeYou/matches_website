@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T22:42:38Z",
+  "updated_at": "2026-11-24T23:42:40Z",
   "matches": [
     {
       "source": "livextv",
@@ -15524,8 +15524,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/C-RNH3F1BZdnb3RL-criYw/120x120.png",
       "match_start_time": "2026-11-24T21:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -15533,7 +15533,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T23:42:40Z"
     },
     {
       "source": "apple",
@@ -17697,7 +17697,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Tüpraş Stadium, Istanbul",
+      "venue": "Adjarabet Arena, Batumi",
       "home_team": "Beşiktaş JK",
       "home_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "home_team_aliases": [
@@ -17733,7 +17733,7 @@
           "url": "https://tv.apple.com/us/sporting-event/besiktas-jk-vs-hapoel-beer-sheeva-fc/umc.cse.hc0iqbaotq9ht69d4ujswfbr"
         }
       ],
-      "crawled_at": "2026-11-24T22:42:38Z"
+      "crawled_at": "2026-11-24T23:42:40Z"
     },
     {
       "source": "livextv",
@@ -31070,44 +31070,6 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-24T13:42:38Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5zu06gfryamkyro8pqe9ewplr",
-      "apple_event_id": "umc.cse.5zu06gfryamkyro8pqe9ewplr",
-      "title": "FC Internazionale Milano vs Genoa CFC",
-      "sport": "football",
-      "competition": "Coppa Italia",
-      "competition_id": "umc.csl.28m35ezjtbj0zrvdbzykkb3pn",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Giuseppe Meazza, Milano",
-      "home_team": "FC Internazionale Milano",
-      "home_team_id": "umc.cst.41es4bokvoqbqip596xikf2pj",
-      "home_team_aliases": [
-        "Inter",
-        "INT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NCnrZAs3CFAkwAjEEK0LyA/120x120.png",
-      "away_team": "Genoa CFC",
-      "away_team_id": "umc.cst.31dtg782sq2r3rqulrpo7dj09",
-      "away_team_aliases": [
-        "Genoa",
-        "GEN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
-      "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T00:43:37Z"
     },
     {
       "source": "apple",
