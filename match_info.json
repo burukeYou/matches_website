@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T21:42:38Z",
+  "updated_at": "2026-11-24T22:42:38Z",
   "matches": [
     {
       "source": "livextv",
@@ -14753,7 +14753,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/r6FLhmchrrONFvxZmJwvRg/120x120.png",
       "match_start_time": "2026-11-24T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -14762,7 +14762,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -14828,7 +14828,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v43y7Rn0NTitxQbuf8Yw1Q/120x120.png",
       "match_start_time": "2026-11-24T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -14837,7 +14837,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15126,14 +15126,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XWAgrHjx4qVQRP7TMUdQMg/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32818",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32818",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/b3fbae6fdcc457523358c78b369a8f08-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15144,7 +15144,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-ssc-napoli/umc.cse.12a6g6646wl6tvxbkqy750exu"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15161,7 +15161,6 @@
       "home_team": "Feyenoord",
       "home_team_id": "umc.cst.4vp1jnbl0l6s308rj9j1gmanv",
       "home_team_aliases": [
-        "Feyenoord Rotterdam",
         "FEY"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FJTfAy380lqFDRFsLJxiXA/120x120.png",
@@ -15173,14 +15172,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rs0YMpJQL48NJdA6fhpF0w/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32817",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32817",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f36c03e9162e142c159f15d390594589-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15191,7 +15190,45 @@
           "url": "https://tv.apple.com/us/sporting-event/feyenoord-vs-fc-porto/umc.cse.2dgbltqs0fx7gpahujymxap7v"
         }
       ],
-      "crawled_at": "2026-11-24T20:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2m3b75dw3oa097scy10l8voxa",
+      "apple_event_id": "umc.cse.2m3b75dw3oa097scy10l8voxa",
+      "title": "Wolverhampton Wanderers vs Derby County",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Molineux Stadium, Wolverhampton",
+      "home_team": "Wolverhampton Wanderers",
+      "home_team_id": "umc.cst.24tqmsscj74b03zhjvb6g2z1c",
+      "home_team_aliases": [
+        "Wolves",
+        "WOL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q_eI0I0FXXLb8Xn_Mg_MaQ/120x120.png",
+      "away_team": "Derby County",
+      "away_team_id": "umc.cst.73o0np5i2zksh0g3w34bbe4st",
+      "away_team_aliases": [
+        "Derby",
+        "DER"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dv6VwCvYCVyaGJczl0_IRA/120x120.png",
+      "match_start_time": "2026-11-24T20:00:00Z",
+      "status": "finished",
+      "home_score": 3,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15219,14 +15256,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dBqAEZWagtiU52cwFv_5wQ/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32819",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32819",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/8f51ce06b6937515243e349395b1ee51-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15237,7 +15274,7 @@
           "url": "https://tv.apple.com/us/sporting-event/rb-leipzig-vs-rc-lens/umc.cse.3tblr080y6q2gadaq6fhw2ipx"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15266,14 +15303,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32816",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32816",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/10335f7345fd88e51d45cbcf99af506d-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15284,7 +15321,45 @@
           "url": "https://tv.apple.com/us/sporting-event/como-1907-vs-aek-athens-fc/umc.cse.6uehpymaxgpa9maftjlxi0jew"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.77gbugfu5zxwswweaon2stpqz",
+      "apple_event_id": "umc.cse.77gbugfu5zxwswweaon2stpqz",
+      "title": "Rangers FC vs Aberdeen FC",
+      "sport": "football",
+      "competition": "Scottish Premiership",
+      "competition_id": "umc.csl.33npcjbjq28vy9bf2y0w93vmb",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Ibrox Stadium, Glasgow",
+      "home_team": "Rangers FC",
+      "home_team_id": "umc.cst.6avoiyvdw7e41mxjwun787egz",
+      "home_team_aliases": [
+        "Rangers",
+        "RAN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RbbJBSWH5q7JLcc48A5CZQ/120x120.png",
+      "away_team": "Aberdeen FC",
+      "away_team_id": "umc.cst.6u6yseinjjdqpewcyekxie0vx",
+      "away_team_aliases": [
+        "Aberdeen",
+        "ABE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/H6M-ReMdgPdBT_PMc9VGaQ/120x120.png",
+      "match_start_time": "2026-11-24T20:00:00Z",
+      "status": "finished",
+      "home_score": 3,
+      "away_score": 2,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15307,19 +15382,17 @@
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JdKp_zWLNsKq1r73Wa2Rag/120x120.png",
       "away_team": "PSV",
       "away_team_id": "umc.cst.2qaz4c6xss6vo1gagbohmla64",
-      "away_team_aliases": [
-        "PSV Eindhoven"
-      ],
+      "away_team_aliases": [],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
-      "home_score": 3,
+      "status": "finished",
+      "home_score": 5,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32820",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32820",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/ad9c41ea1e4917e5b466564b41c2b550-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15330,7 +15403,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-madrid-cf-vs-psv/umc.cse.77pmdagjfiuwvnvxo4a792s6c"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15359,14 +15432,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iVnBC2t20X_Sal95Onc0Tg/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32815",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32815",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a7d217ae06d3122b9b6c9a6d95ae6dc3-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15377,7 +15450,7 @@
           "url": "https://tv.apple.com/us/sporting-event/arsenal-fc-vs-borussia-dortmund/umc.cse.7khnpvjt848c3nqn2ruo5xty9"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -15405,14 +15478,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
       "match_start_time": "2026-11-24T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32821",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32821",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/aba89bdf4e42b9dcc5834a481f24ae4c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15423,7 +15496,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slovan-bratislava-vs-real-betis-balompie/umc.cse.9wg1dib3bwegsd8msxmoc660"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "apple",
@@ -17624,7 +17697,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Adjarabet Arena, Batumi",
+      "venue": "Tüpraş Stadium, Istanbul",
       "home_team": "Beşiktaş JK",
       "home_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "home_team_aliases": [
@@ -17660,7 +17733,7 @@
           "url": "https://tv.apple.com/us/sporting-event/besiktas-jk-vs-hapoel-beer-sheeva-fc/umc.cse.hc0iqbaotq9ht69d4ujswfbr"
         }
       ],
-      "crawled_at": "2026-11-24T21:42:38Z"
+      "crawled_at": "2026-11-24T22:42:38Z"
     },
     {
       "source": "livextv",
