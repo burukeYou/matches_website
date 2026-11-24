@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T08:42:43Z",
+  "updated_at": "2026-11-24T10:42:41Z",
   "matches": [
     {
       "source": "apple",
@@ -29740,6 +29740,44 @@
         }
       ],
       "crawled_at": "2026-11-23T05:43:37Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4byfo8mn7j7erwfwcno9hn6c9",
+      "apple_event_id": "umc.cse.4byfo8mn7j7erwfwcno9hn6c9",
+      "title": "Sport Huancayo vs Universitario de Deportes",
+      "sport": "football",
+      "competition": "Peruvian Primera División",
+      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Huancayo, Huancayo",
+      "home_team": "Sport Huancayo",
+      "home_team_id": "umc.cst.1h4xj1u4brp9g69t2k9vwefjk",
+      "home_team_aliases": [
+        "Huancayo",
+        "HUA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YpEs-xRgLTO4BUumCSZrFA/120x120.png",
+      "away_team": "Universitario de Deportes",
+      "away_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
+      "away_team_aliases": [
+        "Universitario",
+        "UNI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
+      "match_start_time": "2026-11-29T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-24T10:42:41Z"
     },
     {
       "source": "apple",
