@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T00:42:20Z",
+  "updated_at": "2026-11-25T01:42:18Z",
   "matches": [
     {
       "source": "livextv",
@@ -15500,6 +15500,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.imu0gcuthvevd4w3uwkwm57s",
+      "apple_event_id": "umc.cse.imu0gcuthvevd4w3uwkwm57s",
+      "title": "Millonarios FC vs Atlético Bucaramanga",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
+      "home_team": "Millonarios FC",
+      "home_team_id": "umc.cst.3w0ij9a50jz5djrs8cka0is54",
+      "home_team_aliases": [
+        "Millonarios",
+        "MIL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
+      "away_team": "Atlético Bucaramanga",
+      "away_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "away_team_aliases": [
+        "Bucaramanga",
+        "BUC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "match_start_time": "2026-11-24T23:20:00Z",
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 1,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-25T01:42:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.4z8da010h45od6hvh137kc6wf",
       "apple_event_id": "umc.cse.4z8da010h45od6hvh137kc6wf",
       "title": "San Jose Earthquakes vs Houston Dynamo FC",
@@ -17660,7 +17698,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Adjarabet Arena, Batumi",
+      "venue": "Tüpraş Stadium, Istanbul",
       "home_team": "Beşiktaş JK",
       "home_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "home_team_aliases": [
@@ -17696,7 +17734,7 @@
           "url": "https://tv.apple.com/us/sporting-event/besiktas-jk-vs-hapoel-beer-sheeva-fc/umc.cse.hc0iqbaotq9ht69d4ujswfbr"
         }
       ],
-      "crawled_at": "2026-11-24T23:42:40Z"
+      "crawled_at": "2026-11-25T01:42:18Z"
     },
     {
       "source": "livextv",
