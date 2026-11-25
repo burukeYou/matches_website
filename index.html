@@ -1444,13 +1444,20 @@ async function init(){
   // ---------------------------------------------------------
 
   });
+  let searchTimer = 0;
   document.getElementById("search").addEventListener("input", e => {
-    query = e.target.value;
-    const typed = query;
-    if(query.trim()){
-      ensureSearchNames().then(() => { if(query === typed) render(); });
+    const typed = e.target.value;
+    clearTimeout(searchTimer);
+    if(!typed.trim()){
+      query = typed;
+      render();
+      return;
     }
-    render();
+    searchTimer = setTimeout(() => {
+      query = typed;
+      ensureSearchNames().then(() => { if(query === typed) render(); });
+      render();
+    }, 300);
   });
 
   applyStrings();
