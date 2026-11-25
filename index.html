@@ -1455,6 +1455,8 @@ async function init(){
     }
     searchTimer = setTimeout(() => {
       query = typed;
+      const term = typed.trim().slice(0, 100);
+      if(term && typeof gtag === "function") gtag("event", "search", { search_term: term });
       ensureSearchNames().then(() => { if(query === typed) render(); });
       render();
     }, 300);
