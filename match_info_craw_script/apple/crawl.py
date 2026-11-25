@@ -464,13 +464,57 @@ def attach_play_urls(records: list[dict], cached: dict[str, str], proxy: str | N
             future.result()
 
 
-def write_feed(records: list[dict], crawled_at: str) -> None:
+def match_key(match: dict) -> tuple[str, str]:
+    return (str(match.get("source") or ""), str(match.get("source_match_id") or ""))
+
+
+def match_body(match: dict) -> dict:
+    """比较比赛内容时不计抓取时间。"""
+    return {key: value for key, value in match.items() if key != "crawled_at"}
+
+
+def keep_unchanged_timestamps(existing: list, merged: list[dict]) -> tuple[list[dict], bool]:
+    """没变的比赛沿用原来的 crawled_at。返回是否有新增、删除或字段变化。"""
+    previous = {
+        match_key(match): match
+        for match in existing
+        if isinstance(match, dict)
+    }
+    changed = {match_key(match) for match in merged} != set(previous)
+    stamped = []
+    for record in merged:
+        old = previous.get(match_key(record))
+        if isinstance(old, dict) and match_body(old) == match_body(record):
+            record = dict(record)
+            if "crawled_at" in old:
+                record["crawled_at"] = old["crawled_at"]
+            else:
+                record.pop("crawled_at", None)
+        else:
+            changed = True
+        stamped.append(record)
+    return stamped, changed
+
+
+def write_feed(records: list[dict], crawled_at: str) -> bool:
+    if not records:
+        raise FeedError("没有解析到足球比赛，不覆盖现有 Apple 赛程")
     FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
-    payload = {"updated_at": crawled_at, "matches": records}
+    existing = []
+    if FEED_PATH.exists():
+        loaded = load_json(FEED_PATH)
+        if isinstance(loaded.get("matches"), list):
+            existing = loaded["matches"]
+    matches, changed = keep_unchanged_timestamps(existing, records)
+    if not changed and FEED_PATH.exists():
+        print("apple feed unchanged, keep crawled_at and updated_at")
+        return False
+    payload = {"updated_at": crawled_at, "matches": matches}
     text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     temporary = FEED_PATH.with_suffix(".json.tmp")
     temporary.write_text(text, encoding="utf-8")
     temporary.replace(FEED_PATH)
+    return True
 
 
 def main() -> None:
@@ -481,9 +525,6 @@ def main() -> None:
     try:
         manifest = fetch_json(MANIFEST_URL, proxy)
         records = collect_matches(manifest, proxy, crawled_at)
-        if not dry_run:
-            write_feed(records, crawled_at)
-            print(f"wrote schedule {FEED_PATH} ({len(records)} matches)")
         attach_play_urls(records, cached_play_urls(), proxy, enabled=not skip_smart_play)
     except RateLimit as exc:
         print(f"{exc}；保留上一份 Apple 赛程", file=sys.stderr)
@@ -493,8 +534,8 @@ def main() -> None:
     print(f"apple soccer matches {len(records)}")
     if dry_run:
         return
-    write_feed(records, crawled_at)
-    print(f"wrote {FEED_PATH} ({len(records)} matches)")
+    if write_feed(records, crawled_at):
+        print(f"wrote {FEED_PATH} ({len(records)} matches)")
 
 
 if __name__ == "__main__":
