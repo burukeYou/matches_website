@@ -29,8 +29,6 @@
 <meta name="twitter:image" content="https://fifa-2026-streaming-guide.vercel.app/og-fifa2026guide.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>">
 <link rel="preconnect" href="https://api.ipquery.io" crossorigin>
-<link rel="preload" href="match_info.json" as="fetch" crossorigin>
-<link rel="preload" href="sources.js?v=20260705" as="script">
 <style>
   :root{
     --bg:#0a0e1a; --bg2:#0f1626; --card:#141d33; --card2:#1a2541;
@@ -322,8 +320,6 @@
   <div class="modal-body" id="langList"></div>
 </div>
 
-<!-- Broadcast/streaming sources per country (delivered by country, not language). -->
-<script src="sources.js?v=20260705"></script>
 <script src="lib/apple-scores.js"></script>
 <script>
 /* ============================================================
@@ -604,11 +600,16 @@ function applyLive(payload){
   if(changed) render();
 }
 
+function hasLiveMatch(){
+  const now = Date.now();
+  return M.some(match => matchState(match, now).live);
+}
+
 async function refreshLive(){
-  if(document.hidden) return;
+  if(document.hidden || !hasLiveMatch()) return;
   try{
     let payload = null;
-    const local = await fetch("/api/live", {cache:"no-store"}).catch(() => null);
+    const local = await fetch("/api/live").catch(() => null);
     if(local && local.ok){
       const body = await local.json();
       if(body && body.matches) payload = body;
@@ -631,7 +632,7 @@ async function refreshLive(){
 function startLive(){
   refreshLive();
   fillPastScores();
-  setInterval(refreshLive, 30000);
+  setInterval(refreshLive, 45000);
   document.addEventListener("visibilitychange", ()=>{
     if(document.hidden) return;
     refreshLive();
@@ -1379,11 +1380,19 @@ async function loadTeamNames(code){
   COMP_I18N = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
 }
 
+let searchNamesLoaded = false;
+let searchNamesPromise = null;
 async function loadSearchNames(){
   const response = await fetch(`translations.json?v=${nameCacheKey()}`).catch(() => null);
   const payload = response && response.ok ? await response.json().catch(() => null) : null;
   SEARCH_TEAMS = payload && payload.teams && typeof payload.teams === "object" ? payload.teams : {};
   SEARCH_COMPS = payload && payload.competitions && typeof payload.competitions === "object" ? payload.competitions : {};
+  searchNamesLoaded = true;
+}
+function ensureSearchNames(){
+  if(searchNamesLoaded) return Promise.resolve();
+  if(!searchNamesPromise) searchNamesPromise = loadSearchNames();
+  return searchNamesPromise;
 }
 
 async function init(){
@@ -1403,10 +1412,9 @@ async function init(){
   const preset = localStorage.getItem("wc26lang");
   const presetOk = !!(preset && LANGS.some(item => item[0] === preset));
   const namesPromise = presetOk ? loadTeamNames(preset) : Promise.resolve();
-  const searchNamesPromise = loadSearchNames();
 
-  // 等待所有必需的数据加载完成 (或超时/失败)
-  const [ipResult, matchesResult] = await Promise.all([ipPromise, matchesPromise, namesPromise, searchNamesPromise]);
+  // 等待所有必需的数据加载完成 (或超时/失败)。全语言译名只在搜索时再拉。
+  const [ipResult, matchesResult] = await Promise.all([ipPromise, matchesPromise, namesPromise]);
 
   // 应用结果
   country = ipResult || provisionalCountry();
@@ -1436,7 +1444,14 @@ async function init(){
   // ---------------------------------------------------------
 
   });
-  document.getElementById("search").addEventListener("input",e=>{query=e.target.value;render();});
+  document.getElementById("search").addEventListener("input", e => {
+    query = e.target.value;
+    const typed = query;
+    if(query.trim()){
+      ensureSearchNames().then(() => { if(query === typed) render(); });
+    }
+    render();
+  });
 
   applyStrings();
     populateCountrySelect();
