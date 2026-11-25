@@ -1,155 +1,6 @@
 {
-  "updated_at": "2026-11-25T18:41:57Z",
+  "updated_at": "2026-11-25T19:41:58Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ljzvjnbpobv7jbt0w4xw522",
-      "apple_event_id": "umc.cse.3ljzvjnbpobv7jbt0w4xw522",
-      "title": "CD Alcoyano vs RCD Mallorca",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Campo Municipal El Collao, Alcoy",
-      "home_team": "CD Alcoyano",
-      "home_team_id": "umc.cst.n0t30afc8fuiuz8uu0zive9a",
-      "home_team_aliases": [
-        "Alcoyano",
-        "ALC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/tgaNrZk9nXBB9xk9h-3zjw/120x120.png",
-      "away_team": "RCD Mallorca",
-      "away_team_id": "umc.cst.1ffxktfzeb0flx4eo5nqs7ca3",
-      "away_team_aliases": [
-        "Mallorca",
-        "MLL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_K1DWzUIw-ovKw87cBtMOQ/120x120.png",
-      "match_start_time": "2026-11-18T19:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-18T21:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.783kinjcgfv9wgy6rjz6wj3ul",
-      "apple_event_id": "umc.cse.783kinjcgfv9wgy6rjz6wj3ul",
-      "title": "CD Badajoz vs CD Tenerife",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nuevo Vivero, Badajoz",
-      "home_team": "CD Badajoz",
-      "home_team_id": "umc.cst.pxytn9srieg67bl1dq8pyg7k",
-      "home_team_aliases": [
-        "Badajoz",
-        "CDB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Mprr_sUUycg7WO03tKWlSA/120x120.png",
-      "away_team": "CD Tenerife",
-      "away_team_id": "umc.cst.35un93y1jqi3pnun42fz7vaol",
-      "away_team_aliases": [
-        "Tenerife",
-        "TEN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xF6BRMjg_nFtFk1Oi67wmA/120x120.png",
-      "match_start_time": "2026-11-18T19:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-18T21:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2tbmxfjqnbjox5skg8hz3ju05",
-      "apple_event_id": "umc.cse.2tbmxfjqnbjox5skg8hz3ju05",
-      "title": "CD Minera vs Cartagena",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal Ángel Celdrán, Llano del Beal",
-      "home_team": "CD Minera",
-      "home_team_id": "umc.cst.16507edkxprubf8o3nsyqg4eh",
-      "home_team_aliases": [
-        "Minera",
-        "MIN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YYmorTe2q00mVbrXhNuYSA/120x120.png",
-      "away_team": "Cartagena",
-      "away_team_id": "umc.cst.5wsduxh1kbyay2d4c8o5wn4kf",
-      "away_team_aliases": [
-        "CAR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2aV8Qy4oeHSwnWpk2Dty3w/120x120.png",
-      "match_start_time": "2026-11-18T19:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.31j3mixsaq6gyrth5txrkfsh9",
-      "apple_event_id": "umc.cse.31j3mixsaq6gyrth5txrkfsh9",
-      "title": "Reus FC Reddis vs Barakaldo",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadi Municipal de Reus, Reus",
-      "home_team": "Reus FC Reddis",
-      "home_team_id": "umc.cst.1j5scybmuxpf24djqddo2o1q3",
-      "home_team_aliases": [
-        "REU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yDNkayaYrGRs4Nm4CiVKlg/120x120.png",
-      "away_team": "Barakaldo",
-      "away_team_id": "umc.cst.49ro7oamr6cjap8f43zm8kfzk",
-      "away_team_aliases": [
-        "BAR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1eVH2uPT4Pz9qqw6oVbOeQ/120x120.png",
-      "match_start_time": "2026-11-18T19:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1dp7q0hb70sgfpzrfpp95jo6k",
@@ -15760,9 +15611,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YT6D2ww4ARMvyZuqQRDc1A/120x120.png",
       "match_start_time": "2026-11-25T17:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32823",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32823",
@@ -15778,7 +15629,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slavia-praha-vs-villarreal-cf/umc.cse.2pqazowtshhfmshk876hfc4a2"
         }
       ],
-      "crawled_at": "2026-11-25T18:41:57Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
@@ -15808,9 +15659,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOMbcK2UT6E_SHzywKEBw/120x120.png",
       "match_start_time": "2026-11-25T17:45:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 4,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32822",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32822",
@@ -15826,7 +15677,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sabah-fc-vs-fc-barcelona/umc.cse.2uj1unf4o6xn7uxsfz3ezf8a6"
         }
       ],
-      "crawled_at": "2026-11-25T18:41:57Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
@@ -15929,14 +15780,14 @@
       "match_start_time": "2026-11-25T18:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-25T18:41:57Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
@@ -15965,16 +15816,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZI5IEvarL2LcKqNEpCmavg/120x120.png",
       "match_start_time": "2026-11-25T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
@@ -16003,16 +15854,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3k-2PF-ZWxopZiNQX5T_cQ/120x120.png",
       "match_start_time": "2026-11-25T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
@@ -16041,16 +15892,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/91FkrxbP-2UQjmtMduKI6w/120x120.png",
       "match_start_time": "2026-11-25T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
+      "crawled_at": "2026-11-25T19:41:58Z"
     },
     {
       "source": "apple",
