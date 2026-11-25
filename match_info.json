@@ -1,157 +1,6 @@
 {
-  "updated_at": "2026-11-25T17:41:59Z",
+  "updated_at": "2026-11-25T18:41:57Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1hhwlwim6nzq7fwbd7czxt28u",
-      "apple_event_id": "umc.cse.1hhwlwim6nzq7fwbd7czxt28u",
-      "title": "BK Häcken vs Manchester City",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Nordic Wellness Arena, Gothenburg",
-      "home_team": "BK Häcken",
-      "home_team_id": "umc.cst.5y18wr2llvbn8xm1m3hkl765z",
-      "home_team_aliases": [
-        "Häcken",
-        "BKH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/31i9b-koGuYLAHOv6T48mA/120x120.png",
-      "away_team": "Manchester City",
-      "away_team_id": "umc.cst.3gefaik41ehw8k629nbvsfj8o",
-      "away_team_aliases": [
-        "Man City",
-        "MCI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GRBqThToVU4QDFQ1YORvjA/120x120.png",
-      "match_start_time": "2026-11-18T17:45:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-18T20:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.60difgxbm7kj5qgr1s5mdoaeh",
-      "apple_event_id": "umc.cse.60difgxbm7kj5qgr1s5mdoaeh",
-      "title": "Real Madrid CF vs FC Internazionale Milano",
-      "sport": "football",
-      "competition": "UEFA Women's Champions League",
-      "competition_id": "umc.csl.1fved7t8i1upckle2tprgkg3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Alfredo Di Stefano, Madrid",
-      "home_team": "Real Madrid CF",
-      "home_team_id": "umc.cst.266yjzgwm0bogcws3f2ohu853",
-      "home_team_aliases": [
-        "Real Madrid",
-        "RMA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KedR6TDHCrxcK0jdLfIHXQ/120x120.png",
-      "away_team": "FC Internazionale Milano",
-      "away_team_id": "umc.cst.78m3ivhfwwr49jg84ln8f8jc3",
-      "away_team_aliases": [
-        "Inter",
-        "INT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/m7WwQmbS7iTgNBitF6L9cQ/120x120.png",
-      "match_start_time": "2026-11-18T17:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T09:43:02Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3vubo9325t4jsbgfivbvr1abc",
-      "apple_event_id": "umc.cse.3vubo9325t4jsbgfivbvr1abc",
-      "title": "Utebo FC vs CE Sabadell FC",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Santa Ana, Utebo",
-      "home_team": "Utebo FC",
-      "home_team_id": "umc.cst.4ujd3rzd2ugqm7ptwenhdeoi5",
-      "home_team_aliases": [
-        "Utebo",
-        "UTE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/02rUvXBSz9qeuJ3-9v7UBA/120x120.png",
-      "away_team": "CE Sabadell FC",
-      "away_team_id": "umc.cst.2segob44xo0mopg2d8pr5bnn7",
-      "away_team_aliases": [
-        "Sabadell",
-        "SAB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T6dFlFYqitoPeBGvKeZ20Q/120x120.png",
-      "match_start_time": "2026-11-18T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-18T20:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.54b6ehh94ixumpncb0u6i88hv",
-      "apple_event_id": "umc.cse.54b6ehh94ixumpncb0u6i88hv",
-      "title": "Club Portugalete vs Real Union",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio La Florida, Portugalete",
-      "home_team": "Club Portugalete",
-      "home_team_id": "umc.cst.1piffxfjpezgm7ud34zkqttem",
-      "home_team_aliases": [
-        "Portugalete",
-        "POR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-QzMwVwIuXPJIAAivgbhZg/120x120.png",
-      "away_team": "Real Union",
-      "away_team_id": "umc.cst.68u5qq46sn53leb3v0l6wig6j",
-      "away_team_aliases": [
-        "RUN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yyoHT37SqXYOgaSFk-OMDQ/120x120.png",
-      "match_start_time": "2026-11-18T18:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3ljzvjnbpobv7jbt0w4xw522",
@@ -15911,9 +15760,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YT6D2ww4ARMvyZuqQRDc1A/120x120.png",
       "match_start_time": "2026-11-25T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32823",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32823",
@@ -15929,7 +15778,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slavia-praha-vs-villarreal-cf/umc.cse.2pqazowtshhfmshk876hfc4a2"
         }
       ],
-      "crawled_at": "2026-11-25T10:41:58Z"
+      "crawled_at": "2026-11-25T18:41:57Z"
     },
     {
       "source": "apple",
@@ -15959,9 +15808,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOMbcK2UT6E_SHzywKEBw/120x120.png",
       "match_start_time": "2026-11-25T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32822",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32822",
@@ -15977,7 +15826,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sabah-fc-vs-fc-barcelona/umc.cse.2uj1unf4o6xn7uxsfz3ezf8a6"
         }
       ],
-      "crawled_at": "2026-11-25T10:41:58Z"
+      "crawled_at": "2026-11-25T18:41:57Z"
     },
     {
       "source": "apple",
@@ -16004,16 +15853,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
       "match_start_time": "2026-11-25T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-25T18:41:57Z"
     },
     {
       "source": "apple",
@@ -16040,16 +15889,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
       "match_start_time": "2026-11-25T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T21:43:40Z"
+      "crawled_at": "2026-11-25T18:41:57Z"
     },
     {
       "source": "apple",
@@ -16078,16 +15927,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
       "match_start_time": "2026-11-25T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-17T00:41:56Z"
+      "crawled_at": "2026-11-25T18:41:57Z"
     },
     {
       "source": "apple",
