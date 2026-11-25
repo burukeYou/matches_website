@@ -1445,18 +1445,38 @@ async function init(){
 
   });
   let searchTimer = 0;
-  document.getElementById("search").addEventListener("input", e => {
+  let searchTrackTimer = 0;
+  let searchComposing = false;
+  const searchInput = document.getElementById("search");
+  function scheduleSearchTrack(){
+    clearTimeout(searchTrackTimer);
+    const term = searchInput.value.trim().slice(0, 100);
+    if(!term || searchComposing) return;
+    searchTrackTimer = setTimeout(() => {
+      if(searchComposing || searchInput.value.trim().slice(0, 100) !== term) return;
+      if(typeof gtag === "function") gtag("event", "search", { search_term: term });
+    }, 2000);
+  }
+  searchInput.addEventListener("compositionstart", () => {
+    searchComposing = true;
+    clearTimeout(searchTrackTimer);
+  });
+  searchInput.addEventListener("compositionend", () => {
+    searchComposing = false;
+    scheduleSearchTrack();
+  });
+  searchInput.addEventListener("input", e => {
     const typed = e.target.value;
     clearTimeout(searchTimer);
+    if(!searchComposing) scheduleSearchTrack();
     if(!typed.trim()){
       query = typed;
+      clearTimeout(searchTrackTimer);
       render();
       return;
     }
     searchTimer = setTimeout(() => {
       query = typed;
-      const term = typed.trim().slice(0, 100);
-      if(term && typeof gtag === "function") gtag("event", "search", { search_term: term });
       ensureSearchNames().then(() => { if(query === typed) render(); });
       render();
     }, 300);
