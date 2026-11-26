@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T10:39:16Z",
+  "updated_at": "2026-11-26T12:39:19Z",
   "matches": [
     {
       "source": "apple",
@@ -1805,7 +1805,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Mito Shinkin Bank Stadium, Mito",
+      "venue": "K's Denki Stadium Mito, Mito",
       "home_team": "Mito HollyHock",
       "home_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
       "home_lookup_names": [
@@ -1831,7 +1831,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T10:39:16Z"
+      "crawled_at": "2026-11-26T12:39:19Z"
     },
     {
       "source": "apple",
@@ -11219,6 +11219,45 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.48h8tjbuomkr6e6rs8afn2mat",
+      "apple_event_id": "umc.cse.48h8tjbuomkr6e6rs8afn2mat",
+      "title": "Vélez vs. Independiente",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio José Amalfitani, Buenos Aires",
+      "home_team": "CA Vélez Sarsfield",
+      "home_team_id": "umc.cst.4k3ki5grf3yt4dlcyyg5jl4ih",
+      "home_lookup_names": [
+        "CA Vélez Sarsfield",
+        "Vélez",
+        "VEL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/esPSPuOJqULFItJM5XQkag/120x120.png",
+      "away_team": "C.A. Independiente",
+      "away_team_id": "umc.cst.15d8qe31xemkx7kdgt0hsdfdl",
+      "away_lookup_names": [
+        "C.A. Independiente",
+        "Independiente",
+        "IND"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OXRgMrG-x42N2yDw0p0aOQ/120x120.png",
+      "match_start_time": "2026-11-28T23:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/ca-velez-sarsfield-vs-ca-independiente/umc.cse.48h8tjbuomkr6e6rs8afn2mat",
+      "play_url": "https://tv.apple.com/us/sporting-event/ca-velez-sarsfield-vs-ca-independiente/umc.cse.48h8tjbuomkr6e6rs8afn2mat",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-26T12:39:19Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.zuowi9upvvr2km2y2tsd1s5s",
       "apple_event_id": "umc.cse.zuowi9upvvr2km2y2tsd1s5s",
       "title": "Fortaleza vs. Criciúma",
@@ -11451,6 +11490,45 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.ysuve57xn8oapm58dlw4l8dt",
+      "apple_event_id": "umc.cse.ysuve57xn8oapm58dlw4l8dt",
+      "title": "Instituto vs. River Plate",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Juan Domingo Perón, Córdoba",
+      "home_team": "Instituto ACC",
+      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
+      "home_lookup_names": [
+        "Instituto ACC",
+        "Instituto",
+        "INS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
+      "away_team": "CA River Plate",
+      "away_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
+      "away_lookup_names": [
+        "CA River Plate",
+        "River Plate",
+        "RIV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
+      "match_start_time": "2026-11-29T01:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/instituto-acc-vs-ca-river-plate/umc.cse.ysuve57xn8oapm58dlw4l8dt",
+      "play_url": "https://tv.apple.com/us/sporting-event/instituto-acc-vs-ca-river-plate/umc.cse.ysuve57xn8oapm58dlw4l8dt",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-26T12:39:19Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6xluz4tr0n97zutc5ff8l3bzx",
       "apple_event_id": "umc.cse.6xluz4tr0n97zutc5ff8l3bzx",
       "title": "LAFC vs. St. Louis",
@@ -11614,7 +11692,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Mito Shinkin Bank Stadium, Mito",
+      "venue": "K's Denki Stadium Mito, Mito",
       "home_team": "Mito HollyHock",
       "home_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
       "home_lookup_names": [
@@ -11640,7 +11718,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T10:39:16Z"
+      "crawled_at": "2026-11-26T12:39:19Z"
     },
     {
       "source": "apple",
@@ -14418,45 +14496,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
-      "apple_event_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
-      "title": "Instituto vs. River Plate",
-      "sport": "football",
-      "competition": "Argentine Liga Profesional",
-      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Juan Domingo Perón, Córdoba",
-      "home_team": "Instituto ACC",
-      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
-      "home_lookup_names": [
-        "Instituto ACC",
-        "Instituto",
-        "INS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
-      "away_team": "CA River Plate",
-      "away_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
-      "away_lookup_names": [
-        "CA River Plate",
-        "River Plate",
-        "RIV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
-      "match_start_time": "2026-11-29T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-25T07:39:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.3kroob15qk6qv4zaaclhdnxkw",
       "apple_event_id": "umc.cse.3kroob15qk6qv4zaaclhdnxkw",
       "title": "Aris vs. Olympiacos",
@@ -14609,83 +14648,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-25T07:39:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4vroose1a7jhas8zum76ld6n5",
-      "apple_event_id": "umc.cse.4vroose1a7jhas8zum76ld6n5",
-      "title": "Rosario Central vs. Barracas Central",
-      "sport": "football",
-      "competition": "Argentine Liga Profesional",
-      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Gigante de Arroyito, Rosario",
-      "home_team": "CA Rosario Central",
-      "home_team_id": "umc.cst.7dfq0v9jxnw78ko0yxxes927k",
-      "home_lookup_names": [
-        "CA Rosario Central",
-        "Rosario Central",
-        "CEN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dCih9HNlyoBqkf4tjHT8_Q/120x120.png",
-      "away_team": "Barracas Central",
-      "away_team_id": "umc.cst.34lfvwds1xa1r1ikbvuel973b",
-      "away_lookup_names": [
-        "Barracas Central",
-        "BAR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hjiJsTkVjWFH3r_HdE-hXQ/120x120.png",
-      "match_start_time": "2026-11-29T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-barracas-central/umc.cse.4vroose1a7jhas8zum76ld6n5",
-      "play_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-barracas-central/umc.cse.4vroose1a7jhas8zum76ld6n5",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-26T08:39:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.evgd8ydxhdrqwv56pnkk63ax",
-      "apple_event_id": "umc.cse.evgd8ydxhdrqwv56pnkk63ax",
-      "title": "Boca Juniors vs. Gimnasia LP",
-      "sport": "football",
-      "competition": "Argentine Liga Profesional",
-      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Alberto Jose Armando, Ciudad de Buenos Aires",
-      "home_team": "CA Boca Juniors",
-      "home_team_id": "umc.cst.403xqq0axbbhjql2fz6slmgih",
-      "home_lookup_names": [
-        "CA Boca Juniors",
-        "Boca Juniors",
-        "BOC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/i2h6z860YXJeVGAvqActWg/120x120.png",
-      "away_team": "Gimnasia y Esgrima La Plata",
-      "away_team_id": "umc.cst.jd67gcenl0iwos4ctir3dn7",
-      "away_lookup_names": [
-        "Gimnasia y Esgrima La Plata",
-        "Gimnasia LP",
-        "GIM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rq_tfF1k-vLgkQc5ighmtg/120x120.png",
-      "match_start_time": "2026-11-29T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-26T10:39:16Z"
     },
     {
       "source": "apple",
@@ -15383,6 +15345,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4vroose1a7jhas8zum76ld6n5",
+      "apple_event_id": "umc.cse.4vroose1a7jhas8zum76ld6n5",
+      "title": "Rosario Central vs. Barracas Central",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Gigante de Arroyito, Rosario",
+      "home_team": "CA Rosario Central",
+      "home_team_id": "umc.cst.7dfq0v9jxnw78ko0yxxes927k",
+      "home_lookup_names": [
+        "CA Rosario Central",
+        "Rosario Central",
+        "CEN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dCih9HNlyoBqkf4tjHT8_Q/120x120.png",
+      "away_team": "Barracas Central",
+      "away_team_id": "umc.cst.34lfvwds1xa1r1ikbvuel973b",
+      "away_lookup_names": [
+        "Barracas Central",
+        "BAR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hjiJsTkVjWFH3r_HdE-hXQ/120x120.png",
+      "match_start_time": "2026-11-29T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-barracas-central/umc.cse.4vroose1a7jhas8zum76ld6n5",
+      "play_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-barracas-central/umc.cse.4vroose1a7jhas8zum76ld6n5",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-26T12:39:19Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.c02yum5jniszl67p18xvwzs",
       "apple_event_id": "umc.cse.c02yum5jniszl67p18xvwzs",
       "title": "Almería vs. Gijón",
@@ -15653,6 +15653,45 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
+      "apple_event_id": "umc.cse.1p4ongh47jtrwam2g7teyny2n",
+      "title": "Instituto vs. River Plate",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Juan Domingo Perón, Córdoba",
+      "home_team": "Instituto ACC",
+      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
+      "home_lookup_names": [
+        "Instituto ACC",
+        "Instituto",
+        "INS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
+      "away_team": "CA River Plate",
+      "away_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
+      "away_lookup_names": [
+        "CA River Plate",
+        "River Plate",
+        "RIV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
+      "match_start_time": "2026-11-29T22:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-26T12:39:19Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.5lim3vbdm8fiz1msk39m571n2",
       "apple_event_id": "umc.cse.5lim3vbdm8fiz1msk39m571n2",
       "title": "Atlético MG vs. Vasco da Gama AC",
@@ -15766,6 +15805,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-25T07:39:14Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6141d7z7t7ydgbv6g5j8aa1n4",
+      "apple_event_id": "umc.cse.6141d7z7t7ydgbv6g5j8aa1n4",
+      "title": "Boca Juniors vs. Gimnasia LP",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Alberto Jose Armando, Ciudad de Buenos Aires",
+      "home_team": "CA Boca Juniors",
+      "home_team_id": "umc.cst.403xqq0axbbhjql2fz6slmgih",
+      "home_lookup_names": [
+        "CA Boca Juniors",
+        "Boca Juniors",
+        "BOC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/i2h6z860YXJeVGAvqActWg/120x120.png",
+      "away_team": "Gimnasia y Esgrima La Plata",
+      "away_team_id": "umc.cst.jd67gcenl0iwos4ctir3dn7",
+      "away_lookup_names": [
+        "Gimnasia y Esgrima La Plata",
+        "Gimnasia LP",
+        "GIM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rq_tfF1k-vLgkQc5ighmtg/120x120.png",
+      "match_start_time": "2026-11-29T23:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-26T12:39:19Z"
     },
     {
       "source": "apple",
