@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T00:41:59Z",
+  "updated_at": "2026-11-26T01:41:59Z",
   "matches": [
     {
       "source": "apple",
@@ -15996,8 +15996,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I6H5XXJhnFBV2dP232rM9Q/120x120.png",
       "match_start_time": "2026-11-25T23:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -16005,7 +16005,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-26T00:41:59Z"
+      "crawled_at": "2026-11-26T01:41:59Z"
     },
     {
       "source": "apple",
@@ -16034,8 +16034,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LIP1Sjm2xgZPtpyXTXKWcw/120x120.png",
       "match_start_time": "2026-11-25T23:20:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16043,7 +16043,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-26T00:41:59Z"
+      "crawled_at": "2026-11-26T01:41:59Z"
     },
     {
       "source": "apple",
@@ -16071,16 +16071,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4BPfHv1PkK0chXkq9YDCPw/120x120.png",
       "match_start_time": "2026-11-26T00:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T07:43:02Z"
+      "crawled_at": "2026-11-26T01:41:59Z"
     },
     {
       "source": "apple",
@@ -16108,16 +16108,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
       "match_start_time": "2026-11-26T01:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
+      "crawled_at": "2026-11-26T01:41:59Z"
     },
     {
       "source": "apple",
@@ -16145,16 +16145,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
       "match_start_time": "2026-11-26T01:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-18T00:42:01Z"
+      "crawled_at": "2026-11-26T01:41:59Z"
     },
     {
       "source": "apple",
@@ -18137,42 +18137,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N_6BlxoSW6Hyt3PzNIPWFQ/120x120.png",
       "match_start_time": "2026-11-27T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-19T00:42:12Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1fu1lurtafwh159tbjauefzk3",
-      "apple_event_id": "umc.cse.1fu1lurtafwh159tbjauefzk3",
-      "title": "Alanyaspor vs Konyaspor",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Alanya Oba Stadyumu, Alanya",
-      "home_team": "Alanyaspor",
-      "home_team_id": "umc.cst.5rtbd2gwhzlmi2cz2hyrcsed5",
-      "home_team_aliases": [
-        "ALY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2ImUh4RvPBb6ur5B3fmnrQ/120x120.png",
-      "away_team": "Konyaspor",
-      "away_team_id": "umc.cst.2b09tb8r1bs00eq1w3oel4qpn",
-      "away_team_aliases": [
-        "KNY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uPnm5AsyN63lkTOfgSNv7w/120x120.png",
-      "match_start_time": "2026-11-27T17:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
