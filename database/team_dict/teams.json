@@ -755,6 +755,58 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.171onqhkahwtzbficxco40rsi",
+      "apple_team_ids": [
+        "umc.cst.171onqhkahwtzbficxco40rsi"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "Clermont Foot 63",
+        "ar": "كليرمون فوت",
+        "as": "ক্লেৰমণ্ট ফুট ৬৩",
+        "bn": "ক্লেরমঁ ফুট ৬৩",
+        "brx": "क्लेरमन्ट फुट 63",
+        "doi": "क्लेरमोंट फुट 63",
+        "gu": "ક્લેરમોન્ટ ફૂટ 63",
+        "hi": "क्लेरमोंट फुट 63",
+        "id": "Clermont Foot",
+        "it": "Clermont",
+        "ja": "クレルモンフット63",
+        "kn": "ಕ್ಲೆರ್ಮಾಂಟ್ ಫೂಟ್ 63",
+        "ko": "클레르몽 푸트 63",
+        "kok": "क्लेरमाँ फूट ६३",
+        "ks": "کلیرمونٹ فُٹ 63",
+        "mai": "क्लेरमोन्ट फुट ६३",
+        "ml": "ക്ലെയർമോണ്ട് ഫുട്ട് 63",
+        "mni": "ꯀ꯭ꯂꯦꯔꯃꯣꯟ ꯐꯨꯠ ꯶꯳",
+        "mr": "क्लेरमॉन्ट फूट ६३",
+        "ne": "क्लेरमोन्ट फुट ६३",
+        "or": "କ୍ଲେରମୋଣ୍ଟ ଫୁଟ୍ ୬୩",
+        "pa": "ਕਲੇਰਮੋਂਟ ਫੁੱਟ 63",
+        "pt": "Clermont Foot",
+        "ru": "ФК «Клермон Фут 63»",
+        "sa": "क्लेरमॉन्ट फुट ६३",
+        "sat": "ᱠᱞᱮᱨᱢᱚᱱᱴ ᱯᱷᱩᱴ ᱖᱓",
+        "sd": "ڪلرمونٽ فٽ 63",
+        "ta": "கிளெர்மான்ட் ஃபுட் 63",
+        "te": "క్లెర్మాంట్ ఫుట్ 63",
+        "th": "แกลร์กมงต์ ฟุต",
+        "tr": "Clermont Foot",
+        "ur": "کلیرمونٹ فٹ 63",
+        "vi": "Clermont Foot",
+        "zh-Hans": "克莱蒙足球俱乐部",
+        "zh-Hant": "克莱蒙足球俱樂部"
+      },
+      "aliases": [
+        "CF63",
+        "Clermont"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.174bf7la6o4682dd4qe632dil",
       "apple_team_ids": [
         "umc.cst.174bf7la6o4682dd4qe632dil"
@@ -1758,6 +1810,45 @@
       "aliases": [
         "SOU",
         "Southampton"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.1dv5dwnjl3c7swn19vgzwyg46",
+      "apple_team_ids": [
+        "umc.cst.1dv5dwnjl3c7swn19vgzwyg46"
+      ],
+      "gender": "men",
+      "competitions": [
+        "FA Cup"
+      ],
+      "names": {
+        "en": "Wimborne Town",
+        "as": "উইম্বৰ্ণ টাউন",
+        "bn": "উইমবোর্ন টাউন",
+        "brx": "विमबोर्न टाउन",
+        "doi": "विम्बोर्न टाउन",
+        "gu": "વિમ્બોર્ન ટાઉન",
+        "hi": "विमबोर्न टाउन",
+        "kn": "ವಿಂಬೋರ್ನ್ ಟೌನ್",
+        "kok": "विम्बोर्न टाउन",
+        "ks": "وِمبورن ٹاؤن",
+        "mai": "विम्बोर्न टाउन",
+        "ml": "വിംബോൺ ടൗൺ",
+        "mr": "विमबोर्न टाउन",
+        "ne": "विम्बोर्न टाउन",
+        "or": "ୱିମ୍ବୋର୍ନ ଟାଉନ୍",
+        "pa": "ਵਿਮਬੋਰਨ ਟਾਊਨ",
+        "sa": "विम्बोर्न् टाउन्",
+        "sd": "ومبورن ٽائون",
+        "te": "వింబోర్న్ టౌన్",
+        "ur": "ومبورن ٹاؤن",
+        "zh-Hans": "温伯恩镇",
+        "zh-Hant": "溫伯恩鎮"
+      },
+      "aliases": [
+        "WIM",
+        "Wimborne"
       ],
       "wikidata": null
     },
@@ -6232,28 +6323,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.2nzalap6r50vvobe7blgi982a",
-      "apple_team_ids": [
-        "umc.cst.2nzalap6r50vvobe7blgi982a"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Pyramids",
-        "ja": "ピラミッドFC",
-        "ko": "피라미드 FC",
-        "ru": "ФК «Пирамидз»",
-        "zh-Hans": "金字塔足球俱乐部",
-        "zh-Hant": "金字塔足球俱樂部"
-      },
-      "aliases": [
-        "PYR"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.2o3eomz0zzn39i318w6d8czlw",
       "apple_team_ids": [
         "umc.cst.2o3eomz0zzn39i318w6d8czlw"
@@ -9541,51 +9610,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.3f0vb0g8y7wo59ohgm5uii6om",
-      "apple_team_ids": [
-        "umc.cst.3f0vb0g8y7wo59ohgm5uii6om"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Argentine Liga Profesional"
-      ],
-      "names": {
-        "en": "CA Newell's Old Boys",
-        "as": "চি এ নিউৱেলছ ওল্ড বয়েজ",
-        "bn": "নিউয়েলস ওল্ড বয়েজ",
-        "doi": "सीए नेवेल्स ओल्ड बॉयज",
-        "gu": "સીએ નેવેલ્સ ઓલ્ડ બોયઝ",
-        "hi": "सीए नेवेल्स ओल्ड बॉयज़",
-        "id": "Newell's Old Boys",
-        "ja": "CAニューウェルズ・オールドボーイズ",
-        "kn": "ಸಿಎ ನೆವೆಲ್ಸ್ ಓಲ್ಡ್ ಬಾಯ್ಸ್",
-        "ko": "CA 뉴얼스 올드 보이스",
-        "kok": "सीए नेवेल्स ओल्ड बॉयज़",
-        "ks": "سی اے نیویلز اولڈ بوائز",
-        "mai": "सीए नेवेल्स ओल्ड बॉयज",
-        "ml": "സി.എ. ന്യൂവെൽസ് ഓൾഡ് ബോയ്സ്",
-        "mni": "ꯁꯤ.ꯑꯦ. ꯅ꯭ꯌꯨꯋꯦꯜꯁ ꯑꯣꯜꯗ ꯕꯣꯏꯖ",
-        "mr": "सीए नेवेल्स ओल्ड बॉईज",
-        "ne": "सीए नेवेल्स ओल्ड बोइज",
-        "or": "ସି.ଏ. ନିୱେଲ୍ସ ଓଲ୍ଡ ବଏଜ୍",
-        "pa": "ਸੀਏ ਨਿਊਵੇਲਜ਼ ਓਲਡ ਬੁਆਏਜ਼",
-        "ru": "ФК «Ньюэллс Олд Бойз»",
-        "sa": "सी ए नेवेल्स ओल्ड बॉयज़",
-        "sd": "سي اي نيويلز اولڊ بوائز",
-        "ta": "நியூவெல்ஸ் ஓல்ட் பாய்ஸ்",
-        "te": "సి.ఎ. న్యూవెల్స్ ఓల్డ్ బాయ్స్",
-        "tr": "Newell's Old Boys",
-        "ur": "نیولز اولڈ بوائز",
-        "zh-Hans": "纽维尔老男孩竞技足球俱乐部",
-        "zh-Hant": "紐維爾舊生體育俱樂部"
-      },
-      "aliases": [
-        "Newell's",
-        "NOB"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.3fd220sabnd6zzsvtzese2wip",
       "apple_team_ids": [
         "umc.cst.3fd220sabnd6zzsvtzese2wip"
@@ -9807,6 +9831,58 @@
       },
       "aliases": [
         "KYO"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.3h6r3m0c14uuokegz0ziy0b8j",
+      "apple_team_ids": [
+        "umc.cst.3h6r3m0c14uuokegz0ziy0b8j"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "Dijon FCO",
+        "ar": "نادي ديجون",
+        "as": "ডিজ'ন এফ চি অ'",
+        "bn": "দিজঁ এফসিও",
+        "brx": "दिजं एफसीओ",
+        "de": "FCO Dijon",
+        "doi": "डिजॉन एफसीओ",
+        "es": "Dijon Football Côte d'Or",
+        "gu": "ડિજોન એફસીઓ",
+        "hi": "डिजॉन एफसीओ",
+        "it": "Dijon Football Côte-d'Or",
+        "ja": "ディジョンFCO",
+        "kn": "ಡಿಜಾನ್ ಎಫ್‌ಸಿಒ",
+        "ko": "디종 FCO",
+        "kok": "दिजोन एफसीओ",
+        "ks": "ڈیجون ایف سی او",
+        "mai": "डिजोन एफसीओ",
+        "ml": "ഡിജോൺ എഫ്.സി.ഒ.",
+        "mr": "दिजोन एफसीओ",
+        "ne": "डिजोन एफसीओ",
+        "or": "ଡିଜନ୍ ଏଫସିଓ",
+        "pa": "ਡੀਜੋਨ ਐਫਸੀਓ",
+        "pt": "Dijon Football Côte d'Or",
+        "ru": "Дижон",
+        "sa": "डिजोन् एफ् सी ओ",
+        "sat": "ᱰᱤᱡᱚᱱ ᱮᱯᱷ.ᱥᱤ.ᱳ.",
+        "sd": "ڊيجون ايف سي او",
+        "ta": "டிஜோன் எஃப்.சி.ஓ",
+        "te": "డిజోన్ FCO",
+        "th": "ดิฌง",
+        "tr": "Dijon",
+        "ur": "دیژون ایف سی او",
+        "vi": "Dijon",
+        "zh-Hans": "迪安FCO",
+        "zh-Hant": "迪安FCO"
+      },
+      "aliases": [
+        "DFCO",
+        "Dijon"
       ],
       "wikidata": null
     },
@@ -10047,28 +10123,6 @@
       "aliases": [
         "Vålerenga",
         "VIF"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.3lcro0a0zvu7dc6sjwsyc27dy",
-      "apple_team_ids": [
-        "umc.cst.3lcro0a0zvu7dc6sjwsyc27dy"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Zamalek",
-        "ja": "ザマレクSC",
-        "ko": "자말렉 SC",
-        "ru": "СК «Замалек»",
-        "zh-Hans": "扎马雷克足球俱乐部",
-        "zh-Hant": "薩馬雷克體育俱樂部"
-      },
-      "aliases": [
-        "ZAM"
       ],
       "wikidata": null
     },
@@ -11047,53 +11101,6 @@
       "aliases": [
         "CB",
         "Churchill Brothers"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.3tqlv2gk3r66wsjw2egdftubi",
-      "apple_team_ids": [
-        "umc.cst.3tqlv2gk3r66wsjw2egdftubi"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Ligue 2"
-      ],
-      "names": {
-        "en": "FC Nantes",
-        "ar": "نان特",
-        "as": "এফ চি নাণ্টেছ",
-        "bn": "এফসি নঁত",
-        "brx": "एफसी नान्तेस",
-        "doi": "एफसी नान्तेस",
-        "gu": "એફસી નેન્ટેસ",
-        "he": "נאנט",
-        "hi": "एफसी नองต์",
-        "ja": "FCナント",
-        "kn": "ಎಫ್‌ಸಿ ನಾಂಟೆಸ್",
-        "ko": "FC 낭트",
-        "kok": "एफसी नॅन्ट्स",
-        "ks": "ایف سی نانٹیس",
-        "mai": "एफसी नान्तेस",
-        "ml": "എഫ്.സി. നാന്റെസ്",
-        "mr": "एफसी नान्तेस",
-        "ne": "एफसी नान्टेस",
-        "or": "ଏଫ୍‌.ସି. ନାଣ୍ଟେସ୍‌",
-        "pa": "ਐਫਸੀ ਨਾਂਤੇਸ",
-        "ru": "Нант",
-        "sa": "एफ् सी नान्तेस्",
-        "sd": "ايف سي نانت",
-        "ta": "எஃப்சி நாந்த்",
-        "te": "ఎఫ్‌సి నాంటెస్",
-        "th": "นาแองต์",
-        "uk": "Нант",
-        "ur": "ایف سی نانت",
-        "zh-Hans": "南特",
-        "zh-Hant": "南特"
-      },
-      "aliases": [
-        "NANT",
-        "Nantes"
       ],
       "wikidata": null
     },
@@ -12577,28 +12584,6 @@
       "aliases": [
         "CAD",
         "Cádiz"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
-      "apple_team_ids": [
-        "umc.cst.443ov2fqk61ifr26s2t5phpq4"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "El Gouna",
-        "ja": "エル・グーナFC",
-        "ko": "엘 구나 FC",
-        "ru": "ФК «Эль-Гуна»",
-        "zh-Hans": "艾尔古纳足球俱乐部",
-        "zh-Hant": "艾高娜足球俱樂部"
-      },
-      "aliases": [
-        "GOU"
       ],
       "wikidata": null
     },
@@ -14692,53 +14677,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4gnzjm8mk2sveylex1j57w0qc",
-      "apple_team_ids": [
-        "umc.cst.4gnzjm8mk2sveylex1j57w0qc"
-      ],
-      "gender": "men",
-      "competitions": [
-        "LIGA MX"
-      ],
-      "names": {
-        "en": "Club Necaxa",
-        "ar": "نادي نيكاكسا",
-        "as": "নেকাক্সা",
-        "bn": "নেকাক্সা",
-        "brx": "नेकाक्सा",
-        "doi": "नेकाक्सा",
-        "gu": "નેકાક્સા",
-        "hi": "नेकाक्सा",
-        "ja": "クルブ・ネカクサ",
-        "kn": "ನೆಕಾಕ್ಸಾ",
-        "ko": "클루브 네칵사",
-        "kok": "नेकाक्सा",
-        "ks": "نیکاکسا",
-        "mai": "नेकाक्सा",
-        "ml": "നെകാക്സ",
-        "mni": "ꯅꯦꯀꯥꯛꯁꯥ",
-        "mr": "नेकाक्सा",
-        "ne": "नेकाक्सा",
-        "or": "ନେକାକ୍ସା",
-        "pa": "ਨੇਕਾਕਸਾ",
-        "ru": "Некакса",
-        "sa": "नेकाक्सा",
-        "sat": "ᱱᱮᱠᱟᱠᱥᱟ",
-        "sd": "نيڪاڪسا",
-        "ta": "நெகாக்ஸா",
-        "te": "నెకాక్సా",
-        "th": "เนกาซ่า",
-        "ur": "نیکاکسا",
-        "zh-Hans": "墨西哥内萨那",
-        "zh-Hant": "拿加沙"
-      },
-      "aliases": [
-        "NCX",
-        "Necaxa"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.4gvzu9hiwvwetqmcp31qmax55",
       "apple_team_ids": [
         "umc.cst.4gvzu9hiwvwetqmcp31qmax55"
@@ -15888,7 +15826,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "MK Dons",
@@ -15905,60 +15844,6 @@
       },
       "aliases": [
         "MKD"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.4sddxc6vw3r3pz89f4w01mmv6",
-      "apple_team_ids": [
-        "umc.cst.4sddxc6vw3r3pz89f4w01mmv6"
-      ],
-      "gender": "women",
-      "competitions": [
-        "Spanish Liga F"
-      ],
-      "names": {
-        "en": "Valencia CF",
-        "ar": "نادي فالنسيا",
-        "as": "ভেলেন্সিয়া",
-        "bn": "ভ্যালেন্সিয়া",
-        "brx": "भ्यालेन्सिया",
-        "doi": "वेलेंसिया",
-        "es": "Valencia Club de Fútbol",
-        "fr": "Valencia Club de Fútbol",
-        "gu": "વેલેન્સિયા",
-        "he": "ולנסיה CF",
-        "hi": "वैलेंसिया CF",
-        "it": "Valencia Club de Fútbol",
-        "ja": "バレンシアCF",
-        "kn": "ವ್ಯಾಲೆನ್ಸಿಯಾ",
-        "ko": "발렌시아 CF",
-        "kok": "व्हॅलेन्सिया",
-        "ks": "ویلینسیا",
-        "mai": "भ्यालेन्सिया",
-        "ml": "വലൻസിയ",
-        "mni": "ꯚꯦꯂꯦꯟꯁꯤꯌꯥ",
-        "mr": "व्हॅलेन्सिया",
-        "ne": "भ्यालेन्सिया",
-        "or": "ଭାଲେନ୍ସିଆ",
-        "pa": "ਵੈਲੇਂਸੀਆ",
-        "pt": "Valencia Club de Fútbol",
-        "ru": "Валенсия (футбольный клуб)",
-        "sa": "वैलेंसिया",
-        "sat": "ᱵᱷᱮᱞᱮᱱᱥᱤᱭᱟ",
-        "sd": "ويلنسيا",
-        "ta": "வலென்சியா",
-        "te": "వాలెన్సియా",
-        "th": "บาเลนเซีย",
-        "uk": "Валенсія FC",
-        "ur": "ویلنسیا",
-        "zh-Hans": "瓦伦西亚足球俱乐部",
-        "zh-Hant": "巴倫西亞足球俱樂部",
-        "zh-TW": "瓦倫西亞"
-      },
-      "aliases": [
-        "Valencia",
-        "VCF"
       ],
       "wikidata": null
     },
@@ -16474,7 +16359,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "Wycombe Wanderers",
@@ -17321,33 +17207,6 @@
       "aliases": [
         "CLB",
         "Columbus"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
-      "apple_team_ids": [
-        "umc.cst.58f4bbc78l86rkfy345coiwhl"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Al Ittihad",
-        "de": "Al Ittihad Alexandria SC",
-        "es": "Al Ittihad Alexandria SC",
-        "fr": "Al Ittihad Alexandria SC",
-        "it": "Al-Ittihad Alessandria SC",
-        "ja": "アル・イテハド・アレクサンドリアSC",
-        "ko": "알 이티하드 알렉산드리아 SC",
-        "pt": "Al Ittihad Alexandria SC",
-        "ru": "ФК «Аль-Иттихад» Александрия",
-        "zh-Hans": "亚历山大联足球俱乐部",
-        "zh-Hant": "亞歷山大伊蒂哈德體育俱樂部"
-      },
-      "aliases": [
-        "ITT"
       ],
       "wikidata": null
     },
@@ -20935,6 +20794,54 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.62tw86o8yz6kv6ny8vf82nal",
+      "apple_team_ids": [
+        "umc.cst.62tw86o8yz6kv6ny8vf82nal"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "FC Metz",
+        "ar": "متز",
+        "as": "এফ চি মেট্‌জ",
+        "bn": "এফসি মেস",
+        "brx": "एफसी मेट्ज",
+        "doi": "एफसी मेट्ज़",
+        "gu": "એફસી મેટ્ઝ",
+        "he": "מץ",
+        "hi": "एफसी मेट्ज़",
+        "ja": "FCメス",
+        "kn": "ಎಫ್‌ಸಿ ಮೆಟ್ಜ್",
+        "ko": "FC 메스",
+        "kok": "एफसी मेट्झ",
+        "ks": "ایف سی میٹز",
+        "mai": "एफसी मेट्ज",
+        "ml": "എഫ്.സി. മെറ്റ്സ്",
+        "mr": "एफसी मेट्झ",
+        "ne": "एफसी मेट्ज",
+        "or": "ଏଫସି ମେଜ୍",
+        "pa": "ਐਫਸੀ ਮੇਟਜ਼",
+        "ru": "Мец",
+        "sa": "एफ् सी मेट्स्",
+        "sat": "ᱮᱯᱷ.ᱥᱤ. ᱢᱮᱴᱡᱽ",
+        "sd": "ايف سي ميٽز",
+        "ta": "எஃப்.சி மெட்ஸ்",
+        "te": "FC మెట్జ్",
+        "th": "เมส",
+        "uk": "Мец",
+        "ur": "ایف سی میٹز",
+        "zh-Hans": "梅斯",
+        "zh-Hant": "梅斯"
+      },
+      "aliases": [
+        "METZ",
+        "Metz"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.62xxewgneypclue2elpddso7o",
       "apple_team_ids": [
         "umc.cst.62xxewgneypclue2elpddso7o"
@@ -21214,56 +21121,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.65krve4pgjx4j0jn5v7w2kb7i",
-      "apple_team_ids": [
-        "umc.cst.65krve4pgjx4j0jn5v7w2kb7i"
-      ],
-      "gender": "men",
-      "competitions": [
-        "LIGA MX"
-      ],
-      "names": {
-        "en": "Club Querétaro",
-        "ar": "نادي كيريتارو",
-        "as": "কেৰেটাৰো",
-        "bn": "কেরেতারো",
-        "brx": "केरेतारो",
-        "de": "Querétaro Fútbol Club",
-        "doi": "केरेतारो",
-        "es": "Querétaro Fútbol Club",
-        "gu": "ક્વેરેટારો",
-        "hi": "क्वेरेटारो",
-        "it": "Querétaro Fútbol Club",
-        "ja": "クルブ・ケレタロ",
-        "kn": "ಕ್ವೆರೆಟಾರೊ",
-        "ko": "클루브 케레타로",
-        "kok": "केरेतारो",
-        "ks": "کیریتارو",
-        "mai": "क्वेरेटारो",
-        "ml": "ക്വെറെറ്റാറോ",
-        "mni": "ꯀ꯭ꯋꯦꯔꯦꯇꯥꯔꯣ",
-        "mr": "केरेतारो एफ.सी.",
-        "ne": "क्वेरेटारो",
-        "or": "କେରେତାରୋ",
-        "pa": "ਕੁਏਰੇਤਾਰੋ",
-        "pt": "Querétaro Fútbol Club",
-        "ru": "Керетаро",
-        "sa": "क्वेरेटारो",
-        "sd": "ڪويريٽارو",
-        "ta": "குவெரெடாரோ",
-        "te": "క్వెరెటారో",
-        "th": "เกเรตาโร่",
-        "ur": "کوئریٹارو",
-        "zh-Hans": "克雷塔罗足球俱乐部",
-        "zh-Hant": "克雷塔羅足球會"
-      },
-      "aliases": [
-        "QRO",
-        "Querétaro"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.65m96s6acet18n1wev5gos8a0",
       "apple_team_ids": [
         "umc.cst.65m96s6acet18n1wev5gos8a0"
@@ -21304,60 +21161,6 @@
       "aliases": [
         "THU",
         "Thun"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.65s165exhbrhmj1m5csgivk9m",
-      "apple_team_ids": [
-        "umc.cst.65s165exhbrhmj1m5csgivk9m"
-      ],
-      "gender": "women",
-      "competitions": [
-        "Spanish Liga F"
-      ],
-      "names": {
-        "en": "RCD Espanyol",
-        "ar": "إسبانيول",
-        "as": "এস্পানিঅ'ল",
-        "bn": "এস্পানিওল",
-        "brx": "एस्पानियोल",
-        "de": "Espanyol Barcelona",
-        "doi": "एस्पेनयोल",
-        "fr": "Espanyol de Barcelone",
-        "gu": "એસ્પાન્યોલ",
-        "he": "אספניול",
-        "hi": "एस्पान्योल RCD",
-        "it": "Espanyol",
-        "ja": "レアル・オビエド",
-        "kn": "ಎಸ್ಪಾನ್ಯೋಲ್",
-        "ko": "레알 오비에도",
-        "kok": "एस्पान्योल",
-        "ks": "ایسپانیول",
-        "mai": "एस्पान्योल",
-        "ml": "എസ്പാന്യോൾ",
-        "mni": "ꯑꯦꯁ꯭ꯄꯥꯅ꯭ꯌꯣꯜ",
-        "mr": "एस्पान्योल",
-        "ne": "एस्पान्योल",
-        "or": "ଏସ୍ପାନିଓଲ୍",
-        "pa": "ਏਸਪਾਨਿਓਲ",
-        "pt": "Espanyol",
-        "ru": "Эспаньол",
-        "sa": "एस्पान्योल",
-        "sat": "Espanyol",
-        "sd": "ايسپانيول",
-        "ta": "எஸ்பான்யோல்",
-        "te": "ఎస్పాన్యోల్",
-        "th": "เอส파โญล",
-        "uk": "Еспаньйол",
-        "ur": "ایسپانیول",
-        "vi": "Espanyol",
-        "zh-Hans": "皇家西班牙人体育俱乐部",
-        "zh-Hant": "皇家西班牙人體育俱樂部"
-      },
-      "aliases": [
-        "ESP",
-        "Espanyol"
       ],
       "wikidata": null
     },
@@ -22164,6 +21967,51 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.6fu5mwaxu53556vt9f00bxhni",
+      "apple_team_ids": [
+        "umc.cst.6fu5mwaxu53556vt9f00bxhni"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "Pau",
+        "ar": "بو",
+        "as": "পো",
+        "bn": "পো",
+        "brx": "पौ",
+        "doi": "पो",
+        "gu": "પાઉ",
+        "hi": "पौ",
+        "ja": "ポー",
+        "kn": "ಪೌ ಎಫ್‌ಸಿ",
+        "ko": "파우",
+        "kok": "पो",
+        "ks": "پو",
+        "mai": "पौ एफसी",
+        "ml": "പോ എഫ്.സി.",
+        "mr": "पॉ",
+        "ne": "पाउ",
+        "or": "ପୌ",
+        "pa": "ਪਾਉ",
+        "ru": "По",
+        "sa": "पौ",
+        "sat": "ᱯᱟᱣ",
+        "sd": "پائو ايف سي",
+        "ta": "போ",
+        "te": "పౌ ఎఫ్‌సి",
+        "th": "โป แอฟเซ",
+        "ur": "پو",
+        "zh-Hans": "波城",
+        "zh-Hant": "波城"
+      },
+      "aliases": [
+        "PAU"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.6g7bezea57x4ulvmz59cigy8u",
       "apple_team_ids": [
         "umc.cst.6g7bezea57x4ulvmz59cigy8u"
@@ -22277,6 +22125,61 @@
       "aliases": [
         "DEG",
         "Degerfors"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.6gq48h9iesos6vu8xmye951q3",
+      "apple_team_ids": [
+        "umc.cst.6gq48h9iesos6vu8xmye951q3"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "US Boulogne CO",
+        "ar": "بولوني",
+        "as": "ইউ এছ বুল'ন চি অ'",
+        "bn": "ইউএস বুলোন সিও",
+        "brx": "इउएस बुलन सीओ",
+        "de": "US Boulogne",
+        "doi": "यूएस बोलोन सीओ",
+        "es": "US Boulogne",
+        "fr": "US Boulogne",
+        "gu": "યુએસ બુલોન સીઓ",
+        "hi": "यूएस बोलोग्ने सीओ",
+        "id": "US Boulogne",
+        "it": "Boulogne",
+        "ja": "USブローニュCO",
+        "kn": "ಯುಎಸ್ ಬೌಲೋಗ್ನೆ ಸಿಒ",
+        "ko": "US 불로뉴 CO",
+        "kok": "यूएस बुलोन सीओ",
+        "ks": "یو ایس بولون سی او",
+        "mai": "यूएस बोलोन सीओ",
+        "ml": "യു.എസ്. ബൊളോൺ",
+        "mr": "यूएस बोलोग्ने सीओ",
+        "ms": "US Boulogne",
+        "ne": "युएस बुलोन",
+        "or": "ୟୁଏସ୍ ବୋଲୋଗ୍ନେ ସିଓ",
+        "pa": "ਯੂਐਸ ਬੋਲੋਗਨ ਸੀਓ",
+        "pt": "US Boulogne",
+        "ru": "ФК «Булонь»",
+        "sa": "यू एस् बूलोन्य सी ओ",
+        "sat": "ᱭᱩ.ᱮᱥ. ᱵᱳᱞᱳᱱ ᱥᱤ.ᱳ.",
+        "sd": "يو ايس بولون",
+        "ta": "யு.எஸ் பூலோன் சி.ஓ",
+        "te": "US బౌలోన్ CO",
+        "th": "บูโลญจน์",
+        "tr": "US Boulogne",
+        "ur": "یو ایس بولون",
+        "vi": "Boulogne",
+        "zh-Hans": "布洛涅足球俱乐部",
+        "zh-Hant": "布洛涅體育俱樂部"
+      },
+      "aliases": [
+        "Boulogne",
+        "USB"
       ],
       "wikidata": null
     },
@@ -23093,6 +22996,51 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.6oisjmxtfv9svqxr1ex62k7cp",
+      "apple_team_ids": [
+        "umc.cst.6oisjmxtfv9svqxr1ex62k7cp"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Indian Super League"
+      ],
+      "names": {
+        "en": "Odisha FC",
+        "as": "ওড়িশা এফ চি",
+        "bn": "ওড়িশা এফসি",
+        "brx": "अड़िशा एफसी",
+        "doi": "ओडिशा एफसी",
+        "gu": "ઓડિશા એફસી",
+        "hi": "ओडिशा एफसी",
+        "ja": "オディシャFC",
+        "kn": "ಒಡಿಶಾ ಎಫ್‌ಸಿ",
+        "ko": "오디샤 FC",
+        "kok": "ओडिशा एफसी",
+        "ks": "اُڑیشہ ایف سی",
+        "mai": "ओडिशा एफसी",
+        "ml": "ഒഡീഷ എഫ്.സി.",
+        "mni": "ꯑꯣꯗꯤꯁꯥ ꯑꯦꯐ ꯁꯤ",
+        "mr": "ओडिशा एफसी",
+        "ne": "ओडिशा एफसी",
+        "or": "ଓଡ଼ିଶା ଏଫସି",
+        "pa": "ਓਡੀਸ਼ਾ ਐਫਸੀ",
+        "ru": "ФК «Одиша»",
+        "sa": "ओडिशा एफ़् सी",
+        "sat": "ᱳᱰᱤᱥᱟ ᱮᱯᱷ.ᱥᱤ.",
+        "sd": "اوڊيشا ايف سي",
+        "ta": "ஒடிசா எஃப்.சி",
+        "te": "ఒడిశా ఎఫ్‌సి",
+        "ur": "اوڈیشہ ایف سی",
+        "zh-Hans": "奥里萨邦足球俱乐部",
+        "zh-Hant": "奧裡薩邦足球俱樂部"
+      },
+      "aliases": [
+        "Odisha",
+        "OFC"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.6ojwozpsxpjplesfxjjvrcjm3",
       "apple_team_ids": [
         "umc.cst.6ojwozpsxpjplesfxjjvrcjm3"
@@ -23454,49 +23402,6 @@
       "aliases": [
         "CEL",
         "Celtic"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.6sanso1evl5061fbi3vynbiel",
-      "apple_team_ids": [
-        "umc.cst.6sanso1evl5061fbi3vynbiel"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Argentine Liga Profesional"
-      ],
-      "names": {
-        "en": "CA Huracán",
-        "as": "চি এ হুৰাকান",
-        "bn": "সিএ উরাকান",
-        "doi": "सीए हुराकान",
-        "gu": "સીએ હુરાકાન",
-        "hi": "सीए हुराकैन",
-        "ja": "CAウラカン",
-        "kn": "ಸಿಎ ಹುರಕಾನ್",
-        "ko": "CA 우라칸",
-        "kok": "सीए हुराकान",
-        "ks": "سی اے ہُراکان",
-        "mai": "सीए हुराकान",
-        "ml": "ഹുറാകാൻ",
-        "mr": "सीए हुराकान",
-        "ne": "सीए हुराकान",
-        "or": "ସିଏ ହୁରାକାନ୍",
-        "pa": "ਸੀਏ ਹੁਰਾਕਾਨ",
-        "ru": "ФК «Уракан»",
-        "sa": "सीए हुराकान्",
-        "sd": "هورائڪن",
-        "ta": "சிஏ ஹுராகன்",
-        "te": "హురాకాన్",
-        "tr": "Huracán",
-        "ur": "سی اے ہوریکن",
-        "zh-Hans": "飓风足球俱乐部",
-        "zh-Hant": "颶風體育俱樂部"
-      },
-      "aliases": [
-        "HUR",
-        "Huracán"
       ],
       "wikidata": null
     },
@@ -24118,28 +24023,6 @@
       },
       "aliases": [
         "UTR"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1",
-      "apple_team_ids": [
-        "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Wadi Degla",
-        "ja": "ワディ・デグラFC",
-        "ko": "와디 데글라 FC",
-        "ru": "ФК «Вади Дегла»",
-        "zh-Hans": "瓦迪德格拉足球俱乐部",
-        "zh-Hant": "瓦迪德格拉足球俱樂部"
-      },
-      "aliases": [
-        "WDFC"
       ],
       "wikidata": null
     },
@@ -24833,6 +24716,59 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.73zm5hy1dodoo6xa4hl4r5sl2",
+      "apple_team_ids": [
+        "umc.cst.73zm5hy1dodoo6xa4hl4r5sl2"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "En Avant Guingamp",
+        "ar": "غانغون",
+        "as": "এন এভান্ট গিংগাম্প",
+        "bn": "অঁ আভঁ গ্যাঁগঁ",
+        "brx": "एन आभान गेंगाम",
+        "de": "EA Guingamp",
+        "doi": "एन अवांट गिंगाम्प",
+        "es": "En Avant de Guingamp",
+        "gu": "એન અવાન્ટ ગિંગામ્પ",
+        "hi": "एन अवंत गुइंगम्प",
+        "id": "EA Guingamp",
+        "it": "Guingamp",
+        "ja": "アン・アヴァン・ギャンガン",
+        "kn": "ಎನ್ ಅವಾಂಟ್ ಗಿಂಗ್ಯಾಂಪ್",
+        "ko": "앙나방 갱강",
+        "kok": "एन अवान गिंगाम्प",
+        "ks": "گِنٛگیمپ",
+        "mai": "एन अवान्ट ग्यान्गाम्प",
+        "ml": "എൻ അവന്റ് ഗിൻഗാംപ്",
+        "mr": "एन अवंत गुईंगाम्प",
+        "ne": "गेंगाम्प",
+        "or": "ଏନ୍ ଆଭାଣ୍ଟ ଗୁଇଙ୍ଗାମ୍ପ",
+        "pa": "ਏਨ ਅਵਾਂਤ ਗੁਇੰਗੈਂਪ",
+        "pt": "EA Guingamp",
+        "ru": "ФК «Генгам»",
+        "sa": "आँ अवान् गॅङ्गाम्प्",
+        "sat": "ᱮᱱ ᱟᱵᱷᱟᱱᱛ ᱜᱤᱝᱜᱟᱢᱯ",
+        "sd": "گينگامپ",
+        "ta": "என் அவந்த் கின்காம்ப்",
+        "te": "ఎన్ అవంత్ గింగాంప్",
+        "th": "แก็งก็อง",
+        "tr": "Guingamp",
+        "ur": "گنگامپ",
+        "vi": "Guingamp",
+        "zh-Hans": "甘冈足球俱乐部",
+        "zh-Hant": "干貢前進"
+      },
+      "aliases": [
+        "EAG",
+        "Guingamp"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.746mvtpym6kjzp5y3zxty1l3c",
       "apple_team_ids": [
         "umc.cst.746mvtpym6kjzp5y3zxty1l3c"
@@ -24885,7 +24821,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "Bradford City",
@@ -26410,6 +26347,51 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.7hpa8p3vciy40lrcyh7cxwlav",
+      "apple_team_ids": [
+        "umc.cst.7hpa8p3vciy40lrcyh7cxwlav"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "FC Annecy",
+        "ar": "آنسي",
+        "as": "এফ চি এন্নেচি",
+        "bn": "এফসি আন্সি",
+        "brx": "एफसी आनेसी",
+        "doi": "एफसी एनेसी",
+        "gu": "એફસી એનેસી",
+        "hi": "एफसी एनेसी",
+        "ja": "FCアヌシー",
+        "kn": "ಎಫ್‌ಸಿ ಅನ್ನೆಸಿ",
+        "ko": "FC 안시",
+        "kok": "एफसी आनेसी",
+        "ks": "ایف سی اینیسی",
+        "mai": "एफसी एनेसी",
+        "ml": "എഫ്.സി. അനെസി",
+        "mr": "एफसी अनेसी",
+        "ne": "एफसी एनेसी",
+        "or": "ଏଫସି ଆନେସି",
+        "pa": "ਐਫਸੀ ਐਨੇਸੀ",
+        "ru": "ФК «Анси»",
+        "sa": "एफ् सी अन्नेसी",
+        "sd": "ايف سي اينسي",
+        "ta": "எஃப்.சி அனெசி",
+        "te": "FC అన్నెసీ",
+        "th": "อานซี",
+        "ur": "ایف سی اینسی",
+        "zh-Hans": "阿纳西足球俱乐部",
+        "zh-Hant": "安錫足球俱樂部"
+      },
+      "aliases": [
+        "Annecy",
+        "FCA"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.7hyfazlth28a79r0orc04qwik",
       "apple_team_ids": [
         "umc.cst.7hyfazlth28a79r0orc04qwik"
@@ -27224,6 +27206,52 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.eesxwzpcuh4n9mt48xpg8z2h",
+      "apple_team_ids": [
+        "umc.cst.eesxwzpcuh4n9mt48xpg8z2h"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Ligue 2"
+      ],
+      "names": {
+        "en": "Stade Lavallois Mayenne FC",
+        "as": "ষ্টেড লাভালোৱা মায়েইন এফ চি",
+        "bn": "স্তাদ লাভালোয়া মায়েন এফসি",
+        "brx": "स्ताद लावालोवा मायेन एफसी",
+        "doi": "स्टेड लावालोइस मायेन एफसी",
+        "gu": "સ્ટેડ લાવાલોઇસ માયેન એફસી",
+        "hi": "स्टेड लवालोइस मयेन एफसी",
+        "id": "Stade Lavallois",
+        "ja": "スタッド・ラヴァル・マイエンヌFC",
+        "kn": "ಸ್ಟೇಡ್ ಲವಲ್ಲೊಯಿಸ್ ಮಾಯೆನ್ ಎಫ್‌ಸಿ",
+        "ko": "스타드 라발루아 마옌 FC",
+        "kok": "स्टाड लावालोइस मायेन एफसी",
+        "ks": "سٹیڈ لاوالوئس مایین ایف سی",
+        "mai": "स्टेड लावालोइस मेयेन एफसी",
+        "ml": "സ്റ്റേഡ് ലാവല്ലോയിസ് മയേൻ എഫ്.സി.",
+        "mr": "स्ताद लावालॉइस मायेन एफसी",
+        "ms": "Stade Lavallois",
+        "ne": "स्टेड लाभालोइस मायने एफसी",
+        "or": "ଷ୍ଟେଡ୍ ଲାଭାଲୋଇସ୍ ମାୟେନ୍ ଏଫ୍‌.ସି.",
+        "pa": "ਸਟੇਡ ਲਾਵਾਲੋਇਸ ਮਾਯੇਨ ਐਫਸੀ",
+        "ru": "ФК «Стад Лаваль»",
+        "sa": "स्ताद् लावाल्वा मायेन् एफ् सी",
+        "sd": "اسٽيڊ لاوالوئس ماين ايف سي",
+        "ta": "ஸ்டேட் லவலுவா மயென் எஃப்சி",
+        "te": "స్టేడ్ లావల్లోయిస్ మయేన్నే ఎఫ్‌సి",
+        "tr": "Stade Lavallois",
+        "ur": "اسٹڈ لاوالوئس مائن ایف سی",
+        "zh-Hans": "拉瓦勒足球俱乐部",
+        "zh-Hant": "拉瓦勒足球俱樂部"
+      },
+      "aliases": [
+        "LAV",
+        "Laval"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.ejgab7oykus0xb9z8cp8tint",
       "apple_team_ids": [
         "umc.cst.ejgab7oykus0xb9z8cp8tint"
@@ -27931,50 +27959,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.jd67gcenl0iwos4ctir3dn7",
-      "apple_team_ids": [
-        "umc.cst.jd67gcenl0iwos4ctir3dn7"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Argentine Liga Profesional"
-      ],
-      "names": {
-        "en": "Gimnasia y Esgrima La Plata",
-        "as": "হিমনাচিয়া ই এছগ্ৰিমা লা প্লাটা",
-        "bn": "হিমনাসিয়া ই এসগ্রিমা লা প্লাতা",
-        "doi": "जिम्नासिया वाई इस्ग्रिमा ला प्लाटा",
-        "gu": "જિમ્નાસિયા વાય એસ્ગ્રિમા લા પ્લાટા",
-        "hi": "जिम्नासिया वाई एसग्रिमा ला प्लाटा",
-        "ja": "ヒムナシア・イ・エスグリマ・ラ・プラタ",
-        "kn": "ಜಿಮ್ನಾಸಿಯಾ ವೈ ಎಸ್ಗ್ರಿಮಾ ಲಾ ಪ್ಲಾಟಾ",
-        "ko": "힘나시아 이 에스그리마 라 플라타",
-        "kok": "जिम्नासिया इ एस्ग्रिमा ला प्लाटा",
-        "ks": "خیمناسیا وے ایسگریما لا پلاٹا",
-        "mai": "जिम्नासिया वाई एसग्रिमा ला प्लाटा",
-        "ml": "ജിംനാസിയ വൈ എസ്ഗ്രിമ ലാ പ്ലാറ്റ",
-        "mni": "ꯍꯤꯝꯅꯥꯁꯤꯌꯥ ꯏ ꯑꯦꯁꯒ꯭ꯔꯤꯃꯥ ꯂꯥ ꯄ꯭ꯂꯥꯇꯥ",
-        "mr": "हिम्नासिया ई एसग्रिमा ला प्लाटा",
-        "ne": "जिम्नासिया वाई इस्ग्रिमा ला प्लाटा",
-        "or": "ଜିମ୍ନାସିଆ ୱାଇ ଏସ୍‌ഗ്രିମା ଲା ପ୍ଲାଟା",
-        "pa": "ਜਿਮਨਾਸੀਆ ਵਾਈ ਐਸਗ੍ਰੀਮਾ ਲਾ ਪਲਾਟਾ",
-        "ru": "«Химнасия и Эсгрима» Ла-Плата",
-        "sa": "जिम्नासिया वाइ एस्ग्रिमा ला प्लाटा",
-        "sd": "جمناسيا ۽ اسگريما لا پلاٽا",
-        "ta": "கிம்னாசியா ஒய் எஸ்கிரிமா லா பிளாட்டா",
-        "te": "జిమ్నాసియా వై ఎస్గ్రిమా లా ప్లాటా",
-        "tr": "Gimnasia La Plata",
-        "ur": "خمناسیا لا پلاتا",
-        "zh-Hans": "拉普拉塔体操击剑足球俱乐部",
-        "zh-Hant": "拉普拉塔體操及劍擊會"
-      },
-      "aliases": [
-        "GIM",
-        "Gimnasia LP"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.jgiow5irw02yyipvh2nc6v85",
       "apple_team_ids": [
         "umc.cst.jgiow5irw02yyipvh2nc6v85"
@@ -28025,48 +28009,6 @@
       },
       "aliases": [
         "MOK"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.ji5tlvw24xzt9t5lxt24fp1n",
-      "apple_team_ids": [
-        "umc.cst.ji5tlvw24xzt9t5lxt24fp1n"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Ligue 2"
-      ],
-      "names": {
-        "en": "USL Dunkerque",
-        "as": "ইউ এছ এল ডানকাৰ্ক",
-        "bn": "ইউএসএল ডানকার্ক",
-        "brx": "इउएसएल डनकर्क",
-        "doi": "यूएसएल डंकर्क",
-        "gu": "યુએસએલ ડન્કર્ક",
-        "hi": "यूएसएल डंकर्क",
-        "ja": "USLダンケルク",
-        "kn": "ಯುಎಸ್ಎಲ್ ಡಂಕರ್ಕ್",
-        "ko": "USL 됭케르크",
-        "kok": "यूएसएल डंकर्क",
-        "ks": "یو ایس ایل ڈنکَرک",
-        "mai": "यूएसएल डन्कर्क",
-        "ml": "യു.എസ്.എൽ. ഡങ്കർക്ക്",
-        "mr": "यूएसएल डंकर्क",
-        "ne": "युएसएल डंकर्क",
-        "or": "ୟୁଏସଏଲ୍ ଡଙ୍କର୍କ",
-        "pa": "ਯੂਐਸਐਲ ਡੰਕਰਕ",
-        "ru": "ФК «Дюнкерк»",
-        "sa": "यू एस् एल् डङ्कर्क्",
-        "sd": "يو ايس ايل ڊنڪرڪ",
-        "ta": "யு.எஸ்.எல் டன்கிர்க்",
-        "te": "USL డంకర్క్",
-        "ur": "یو ایس ایل ڈنکرک",
-        "zh-Hans": "敦刻尔克足球俱乐部"
-      },
-      "aliases": [
-        "Dunkerque",
-        "USLD"
       ],
       "wikidata": null
     },
@@ -30305,6 +30247,53 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.wypafmk4tvwi7mg5lwuxlq4l",
+      "apple_team_ids": [
+        "umc.cst.wypafmk4tvwi7mg5lwuxlq4l"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Indian Super League"
+      ],
+      "names": {
+        "en": "Bengaluru FC",
+        "ar": "بنغالورو",
+        "as": "বেংগালুৰু এফ চি",
+        "bn": "বেঙ্গালুরু এফসি",
+        "brx": "बेंगलुरु एफसी",
+        "doi": "बेंगलुरु एफसी",
+        "gu": "બેંગલુરુ એફસી",
+        "hi": "बेंगलुरु एफसी",
+        "ja": "ベンガルールFC",
+        "kn": "ಬೆಂಗಳೂರು ಎಫ್‌ಸಿ",
+        "ko": "벵갈루루 FC",
+        "kok": "बेंगळुरू एफसी",
+        "ks": "بینگلورو ایف سی",
+        "mai": "बेंगलुरु एफसी",
+        "ml": "ബെംഗളൂരു എഫ്‌സി",
+        "mni": "ꯕꯦꯡꯒꯥꯂꯨꯔꯨ ꯑꯦꯐ ꯁꯤ",
+        "mr": "बेंगळुरू एफसी",
+        "ne": "बेङ्गलुरु एफसी",
+        "or": "ବେଙ୍ଗାଲୁରୁ ଏଫ୍.ସି.",
+        "pa": "ਬੰਗਲੌਰ ਐਫਸੀ",
+        "ru": "ФК «Бенгалуру»",
+        "sa": "बेङ्गलूरु एफ़् सी",
+        "sat": "ᱵᱮᱝᱜᱟᱞᱩᱨᱩ ᱮᱯᱷᱥᱤ",
+        "sd": "بنگلورو ايف سي",
+        "ta": "பெங்களூரு எஃப்சி",
+        "te": "బెంగళూరు FC",
+        "th": "เบงกาลูรู เอฟซี",
+        "ur": "بنگلورو ایف سی",
+        "zh-Hans": "班加罗尔足球俱乐部",
+        "zh-Hant": "邦加羅爾足球俱樂部"
+      },
+      "aliases": [
+        "Bengaluru",
+        "BFC"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.x4wqu9z0dlkxznm0c8ckzg17",
       "apple_team_ids": [
         "umc.cst.x4wqu9z0dlkxznm0c8ckzg17"
@@ -30366,28 +30355,6 @@
       "aliases": [
         "KAI",
         "Kairat"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
-      "apple_team_ids": [
-        "umc.cst.xnk4y64y6w7ovigyc5yosbo7"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Al Ahly",
-        "ja": "アル・アハリSC",
-        "ko": "알 아흘리 SC",
-        "ru": "ФК «Аль-Ахли»",
-        "zh-Hans": "开罗国民足球俱乐部",
-        "zh-Hant": "阿赫利體育俱樂部"
-      },
-      "aliases": [
-        "AHL"
       ],
       "wikidata": null
     },
