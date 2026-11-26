@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T01:39:16Z",
+  "updated_at": "2026-11-26T02:39:15Z",
   "matches": [
     {
       "source": "apple",
@@ -2827,7 +2827,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hk-KK8lQ1bHmJJN90y-K8Q/120x120.png",
       "match_start_time": "2026-11-26T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
@@ -2835,7 +2835,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/ca-boca-juniors-vs-cs-independiente-rivadavia/umc.cse.1i4z8fr0ammoveluycttfha7u",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T01:39:16Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
@@ -2867,13 +2867,13 @@
       "match_start_time": "2026-11-26T00:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T01:39:16Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
@@ -2904,14 +2904,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
       "match_start_time": "2026-11-26T01:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T01:39:16Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
@@ -2942,14 +2942,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
       "match_start_time": "2026-11-26T01:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T01:39:16Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
@@ -4956,9 +4956,10 @@
       "season": null,
       "round_name": null,
       "venue": "Prince Abdullah Al Faisal Sports City Stadium, Jeddah",
-      "home_team": "Al Ittihad",
+      "home_team": "Al-Ittihad",
       "home_team_id": "umc.cst.7olk1zi217j1q1q1msoehnyl",
       "home_lookup_names": [
+        "Al-Ittihad",
         "Al Ittihad",
         "ITT"
       ],
@@ -4979,7 +4980,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/al-ittihad-vs-neom/umc.cse.34e12fego38x5oe8ol5lx9td8",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-25T07:39:14Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
@@ -20960,9 +20961,10 @@
         "KLJ"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O3xuhcAEdatOMrW3Oycvtw/120x120.png",
-      "away_team": "Al Ittihad",
+      "away_team": "Al-Ittihad",
       "away_team_id": "umc.cst.7olk1zi217j1q1q1msoehnyl",
       "away_lookup_names": [
+        "Al-Ittihad",
         "Al Ittihad",
         "ITT"
       ],
@@ -20976,7 +20978,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T00:39:14Z"
+      "crawled_at": "2026-11-26T02:39:15Z"
     },
     {
       "source": "apple",
