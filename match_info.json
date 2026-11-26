@@ -1,81 +1,6 @@
 {
-  "updated_at": "2026-11-26T21:41:58Z",
+  "updated_at": "2026-11-26T22:41:56Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2dssc9d4atbi2vtj1x0pbnap5",
-      "apple_event_id": "umc.cse.2dssc9d4atbi2vtj1x0pbnap5",
-      "title": "Vasco da Gama vs SC Internacional",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sao Juanario, Rio de Janeiro, Rio de Janeiro",
-      "home_team": "Vasco da Gama",
-      "home_team_id": "umc.cst.746mvtpym6kjzp5y3zxty1l3c",
-      "home_team_aliases": [
-        "Vasco da Gama AC",
-        "VAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VensSEXYsTPmB3NNCnSK1A/120x120.png",
-      "away_team": "SC Internacional",
-      "away_team_id": "umc.cst.4r3e7eq3d0g2d4abou4e3b4if",
-      "away_team_aliases": [
-        "Internacional",
-        "INT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bxc3vRNOiXvbNJpjsW9Q9w/120x120.png",
-      "match_start_time": "2026-11-19T22:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6oyh4eslh85dvb2b0a1wofb0t",
-      "apple_event_id": "umc.cse.6oyh4eslh85dvb2b0a1wofb0t",
-      "title": "EC Vitória vs RB Bragantino",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio Manoel Barradas, Salvador",
-      "home_team": "EC Vitória",
-      "home_team_id": "umc.cst.61vvxhtudot90vgvdbbrakdxy",
-      "home_team_aliases": [
-        "Vitória",
-        "VIT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PjyGMFX4Jc5AU2AZNMMhfQ/120x120.png",
-      "away_team": "RB Bragantino",
-      "away_team_id": "umc.cst.74i3oghmgpt6rojoxllo2v6vf",
-      "away_team_aliases": [
-        "RBB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ruwbJqZXOBemoxIVwooESw/120x120.png",
-      "match_start_time": "2026-11-19T22:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2kwqgjqnw9qv8pw2i1nuyanj5",
@@ -16956,7 +16881,7 @@
       "away_team_aliases": [],
       "away_team_icon": "",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -16993,7 +16918,7 @@
       "away_team_aliases": [],
       "away_team_icon": "",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -17036,14 +16961,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uXvYANTIsPlBLwoPrmH8Dw/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32861",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32861",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/d607f38ed8071ec40ebf446872d93121-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17054,7 +16979,7 @@
           "url": "https://tv.apple.com/us/sporting-event/pfc-cska-sofia-vs-trabzonspor-as/umc.cse.1qaw78y6nq5iyhpre2yjb6o05"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17071,25 +16996,22 @@
       "home_team": "Sparta Praha",
       "home_team_id": "umc.cst.5rxn5ches4wdvfxrh0163keeh",
       "home_team_aliases": [
-        "Sparta Prague",
         "ACS"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pEx_b8ddq0NDiWKNCtS6jA/120x120.png",
       "away_team": "AZ",
       "away_team_id": "umc.cst.3wviu2afgatpindqsyincspca",
-      "away_team_aliases": [
-        "AZ Alkmaar"
-      ],
+      "away_team_aliases": [],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sac8DWL658A-0KPHzCFPYA/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 3,
+      "away_score": 4,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32845",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32845",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/23e8fe1612924c73b11350f1c8e0b79c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17100,7 +17022,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sparta-praha-vs-az/umc.cse.2cr335rd1q64a56jnq7rdhllg"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17129,14 +17051,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JgYWNY__hHW6O0n2VNGBCQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32862",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32862",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/90b6c982a031b5161d42bcc1d8801112-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17147,7 +17069,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-nordsj%C3%A6lland-vs-panathinaikos-fc/umc.cse.35muu6ye2m2ymyi5lj5zp5vbm"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17164,7 +17086,6 @@
       "home_team": "Ferencvárosi TC",
       "home_team_id": "umc.cst.5pb8ht6zcum44hamjv3848cbm",
       "home_team_aliases": [
-        "Ferencvaros",
         "Ferencváros",
         "FER"
       ],
@@ -17177,14 +17098,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rauFHxB61Hb0bnZgkd0kJg/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32840",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32840",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/782407dcd10055f0a8b2a0a19e7d409e-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17195,7 +17116,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ferencvarosi-tc-vs-nk-celje/umc.cse.3amvwd4qzt1b6p11k0xz8t6dd"
         }
       ],
-      "crawled_at": "2026-11-26T20:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17219,20 +17140,19 @@
       "away_team": "Lillestrøm SK",
       "away_team_id": "umc.cst.5umpl1ttwoccl06rb4mo6fr",
       "away_team_aliases": [
-        "Lillestrom",
         "Lillestrøm",
         "LSK"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rDTIk0YNOvhFLT1zKEDu7Q/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32842",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32842",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/cb211eb768dc9171d1188cf6f5526325-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17243,7 +17163,7 @@
           "url": "https://tv.apple.com/us/sporting-event/olympique-lyonnais-vs-lillestr%C3%B8m-sk/umc.cse.3ut6kk5nqzo8cudeu5nl3slix"
         }
       ],
-      "crawled_at": "2026-11-26T20:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17271,14 +17191,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uvN3oPuDgR8Ium4_VIbKyw/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32839",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32839",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a65190b7d0ea55b110d52c1aa154f853-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17289,7 +17209,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-real-sociedad-de-futbol/umc.cse.4drs08kd9a3w3sji062qlvoi4"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17313,19 +17233,18 @@
       "away_team": "KuPS",
       "away_team_id": "umc.cst.3mbu83z2ewit0neahxwmt4jae",
       "away_team_aliases": [
-        "KuPS Kuopio",
         "KUPS"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/z1M3quEdUAt-t2TFGv7nmg/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32860",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32860",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c0cfae1f221adf3945106af2cc232f16-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17336,7 +17255,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sc-braga-vs-kups/umc.cse.4z99i0k6x7dtcu4f6oranbjik"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17353,7 +17272,6 @@
       "home_team": "HNK Hajduk Split",
       "home_team_id": "umc.cst.vwblc2dx6cgm04hx709waw8o",
       "home_team_aliases": [
-        "Hajduk Split",
         "Hajduk",
         "HAJ"
       ],
@@ -17361,19 +17279,18 @@
       "away_team": "Sint-Truiden",
       "away_team_id": "umc.cst.68gu9k11i3v2nv9dk4jjpf5m7",
       "away_team_aliases": [
-        "Sint-Truidense",
         "STVV"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj50MLNFS70nuaxfc4orMQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32863",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32863",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/ea84f59f3ccdca514ec4ab39c95943ab-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17384,7 +17301,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hnk-hajduk-split-vs-sint-truiden/umc.cse.5gsjnezmql3q2xrzuvkc7knzk"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17408,20 +17325,19 @@
       "away_team": "Jagiellonia Białystok",
       "away_team_id": "umc.cst.5gpsppg9p5nzpcfcl3wn2goxk",
       "away_team_aliases": [
-        "Jagiellonia Bialystok",
         "Jagiellonia",
         "JAG"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IzFXqIDmdRDhVKsk9kmGSQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32846",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32846",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/913a4e1cc0f80dcd685da8c92b8c738f-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17432,7 +17348,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sunderland-afc-vs-jagiellonia-bia%C5%82ystok/umc.cse.5uf3kjavonuyrevr7gl1ac0bh"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17460,14 +17376,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LiFzSh1Sf4-xLLp1tec6cQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32847",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32847",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/994d5743cc9526aa0531997b0fcbaa22-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17478,7 +17394,7 @@
           "url": "https://tv.apple.com/us/sporting-event/torreense-vs-celtic-fc/umc.cse.62f2q1f52yes7lff225k1ti1u"
         }
       ],
-      "crawled_at": "2026-11-26T20:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17502,19 +17418,18 @@
       "away_team": "Twente",
       "away_team_id": "umc.cst.11ww9uh8zeuql979opie976xm",
       "away_team_aliases": [
-        "FC Twente",
         "TWE"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WywN2G4abt8esC4DRsgyIw/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32866",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32866",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3c63b07d41c77aa3b05ae155b435ddec-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17525,7 +17440,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sc-freiburg-vs-twente/umc.cse.6nor5i5wg66i0xgypm89tjaas"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17549,20 +17464,19 @@
       "away_team": "Omonia FC",
       "away_team_id": "umc.cst.79ptknio30vhizmxlqdoa1a3u",
       "away_team_aliases": [
-        "Omonia Nicosia",
         "Omonia",
         "OMO"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wi1muxmVyA4V-nu5KvjwCw/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32841",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32841",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/03f6043445f42a077dc561ede8159e11-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17573,7 +17487,7 @@
           "url": "https://tv.apple.com/us/sporting-event/juventus-fc-vs-omonia-fc/umc.cse.6va37lorcicqbsbnltn38qs7d"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17590,7 +17504,6 @@
       "home_team": "FK Borac",
       "home_team_id": "umc.cst.s8bc3rst4bim35i5jz8pxxqh",
       "home_team_aliases": [
-        "Borac Banja Luka",
         "Borac",
         "BOR"
       ],
@@ -17603,14 +17516,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32859",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32859",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c694213f4f7272831cae3dc18a99f8e8-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17621,7 +17534,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fk-borac-vs-atalanta-bc/umc.cse.6wul8wmp6n4pvzoblx4wohjv8"
         }
       ],
-      "crawled_at": "2026-11-26T20:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17638,7 +17551,6 @@
       "home_team": "TSG 1899 Hoffenheim",
       "home_team_id": "umc.cst.4e8pdvpzf5l3s2hbvme1ws9c4",
       "home_team_aliases": [
-        "TSG Hoffenheim",
         "Hoffenheim",
         "TSG"
       ],
@@ -17651,14 +17563,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gneUestm3mfAi-vjtGrokA/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32848",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32848",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/334323383e1edb6880f7d6939e12e63c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17669,7 +17581,7 @@
           "url": "https://tv.apple.com/us/sporting-event/tsg-1899-hoffenheim-vs-sk-sturm-graz/umc.cse.eg9xnrcao94qzfug043i3bx0"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17685,27 +17597,24 @@
       "venue": "Goffertstadion, Nijmegen",
       "home_team": "NEC",
       "home_team_id": "umc.cst.4pjra5t26fh60733r0zytlmgn",
-      "home_team_aliases": [
-        "NEC Nijmegen"
-      ],
+      "home_team_aliases": [],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ab9CkMjZj4nIBXFQrWB1UA/120x120.png",
       "away_team": "Stade Rennais FC",
       "away_team_id": "umc.cst.2hhj0ori5jzoqr9xf7utl81d0",
       "away_team_aliases": [
-        "Stade Rennais",
         "Rennes",
         "REN"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qAJTlnc857SLgINgLEbtPQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32843",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32843",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/14722cd59d2e12db07bf8433267f2102-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17716,7 +17625,7 @@
           "url": "https://tv.apple.com/us/sporting-event/nec-vs-stade-rennais-fc/umc.cse.i5jnhc9uxyqctobwmjm6bebl"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -17733,7 +17642,6 @@
       "home_team": "OFI Crete FC",
       "home_team_id": "umc.cst.1vq7dwv98oxyj5p6ie8uan48",
       "home_team_aliases": [
-        "OFI Crete",
         "OFI"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mz1bGsJEQJWruuL888wVfQ/120x120.png",
@@ -17745,14 +17653,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y5Z7junhDhKa5HWm4jKpMQ/120x120.png",
       "match_start_time": "2026-11-26T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32844",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32844",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/4e43c7091a72fce4bfd2e215c9f788f9-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17763,7 +17671,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ofi-crete-fc-vs-rsc-anderlecht/umc.cse.rroou5rhdh4c544v0n3bh0mh"
         }
       ],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -24149,7 +24057,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "K's Denki Stadium Mito, Mito",
+      "venue": "Mito Shinkin Bank Stadium, Mito",
       "home_team": "Mito HollyHock",
       "home_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
       "home_team_aliases": [
@@ -24174,7 +24082,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-26T21:41:58Z"
+      "crawled_at": "2026-11-26T22:41:56Z"
     },
     {
       "source": "apple",
@@ -30745,43 +30653,6 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-24T13:42:38Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1hamq0p7mh8gogxkf0x3ar528",
-      "apple_event_id": "umc.cse.1hamq0p7mh8gogxkf0x3ar528",
-      "title": "Chelsea FC vs Crystal Palace",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stamford Bridge, London",
-      "home_team": "Chelsea FC",
-      "home_team_id": "umc.cst.u9w6g9xe3dmz9xue38m8d16p",
-      "home_team_aliases": [
-        "Chelsea",
-        "CHE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JCgPvF3oBYZ_1Jska2zO6g/120x120.png",
-      "away_team": "Crystal Palace",
-      "away_team_id": "umc.cst.40hf9q5wpwc8gjff99vahk5fd",
-      "away_team_aliases": [
-        "CRY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
-      "match_start_time": "2026-12-02T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-24T00:42:40Z"
     },
     {
       "source": "apple",
