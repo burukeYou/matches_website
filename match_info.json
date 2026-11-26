@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T12:42:03Z",
+  "updated_at": "2026-11-26T14:41:59Z",
   "matches": [
     {
       "source": "apple",
@@ -15073,7 +15073,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "K's Denki Stadium Mito, Mito",
+      "venue": "Mito Shinkin Bank Stadium, Mito",
       "home_team": "Mito HollyHock",
       "home_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
       "home_team_aliases": [
@@ -15098,7 +15098,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-26T12:42:03Z"
+      "crawled_at": "2026-11-26T14:41:59Z"
     },
     {
       "source": "apple",
@@ -16181,16 +16181,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ufRG37YU0q_w76RtePqJqQ/120x120.png",
       "match_start_time": "2026-11-26T14:25:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-26T14:41:59Z"
     },
     {
       "source": "apple",
@@ -18646,6 +18646,7 @@
       "home_team": "Dordrecht",
       "home_team_id": "umc.cst.55p5qotev5hjlkp3s8cr6n97s",
       "home_team_aliases": [
+        "FC Dordrecht",
         "DOR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XRKy9H-DHQS9UpWxi8bKQg/120x120.png",
@@ -18660,12 +18661,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T10:43:39Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33009",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33009",
+      "source_names": "HD | Keuken Kampioen Divisie",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/366d387045664c189cb67ce562dfe634-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33009"
+        }
+      ],
+      "crawled_at": "2026-11-26T14:41:59Z"
     },
     {
       "source": "apple",
@@ -24303,7 +24309,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "K's Denki Stadium Mito, Mito",
+      "venue": "Mito Shinkin Bank Stadium, Mito",
       "home_team": "Mito HollyHock",
       "home_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
       "home_team_aliases": [
@@ -24328,7 +24334,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-26T12:42:03Z"
+      "crawled_at": "2026-11-26T14:41:59Z"
     },
     {
       "source": "apple",
