@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-27T15:42:21Z",
+  "updated_at": "2026-11-27T16:42:21Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.67url2tt3297lgmvyphbyieuv",
-      "apple_event_id": "umc.cse.67url2tt3297lgmvyphbyieuv",
-      "title": "FC Rostov vs PFC Krylya Sovetov Samara",
-      "sport": "football",
-      "competition": "Russian Premier League",
-      "competition_id": "umc.csl.1xwvbkxdw6lb2nrmsiok1krnk",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Rostov Arena, Rostov-na-Donu",
-      "home_team": "FC Rostov",
-      "home_team_id": "umc.cst.44iebapjr7nczcbt7itwpmqp",
-      "home_team_aliases": [
-        "Rostov",
-        "ROS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0k-97fhWx4JFvZPiM-lHQ/120x120.png",
-      "away_team": "PFC Krylya Sovetov Samara",
-      "away_team_id": "umc.cst.3otaah8ms98fpo7inv183wb0t",
-      "away_team_aliases": [
-        "Krylya Sovetov",
-        "KS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ywFzC1czpCxNSf-fnvLTCA/120x120.png",
-      "match_start_time": "2026-11-20T16:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T18:43:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4k529wzycikx8x5fy8vn42zl",
@@ -17531,7 +17493,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N_6BlxoSW6Hyt3PzNIPWFQ/120x120.png",
       "match_start_time": "2026-11-27T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -17540,7 +17502,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-27T15:42:21Z"
+      "crawled_at": "2026-11-27T16:42:21Z"
     },
     {
       "source": "apple",
