@@ -1,81 +1,6 @@
 {
-  "updated_at": "2026-11-27T17:42:19Z",
+  "updated_at": "2026-11-27T18:42:27Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1bbp12zrgv8at5tbjoii7vc8x",
-      "apple_event_id": "umc.cse.1bbp12zrgv8at5tbjoii7vc8x",
-      "title": "AGF Aarhus vs Lyngby BK",
-      "sport": "football",
-      "competition": "Danish Superliga",
-      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ceres Park Vejlby, Risskov",
-      "home_team": "AGF Aarhus",
-      "home_team_id": "umc.cst.kcbupaykhfvop0vx1gxstlwo",
-      "home_team_aliases": [
-        "AGF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8PMXrWxa-4hmRwJnIKO-Ew/120x120.png",
-      "away_team": "Lyngby BK",
-      "away_team_id": "umc.cst.tjgpfy282bm4kb6pn1bcjizc",
-      "away_team_aliases": [
-        "Lyngby",
-        "LBK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0HNKe_Lcstwp-zeEUyoWNQ/120x120.png",
-      "match_start_time": "2026-11-20T18:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T20:43:04Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7bb8tfhkv6l9pqfroq7biol10",
-      "apple_event_id": "umc.cse.7bb8tfhkv6l9pqfroq7biol10",
-      "title": "Molde FK vs FK Bodø/Glimt",
-      "sport": "football",
-      "competition": "Norwegian Eliteserien",
-      "competition_id": "umc.csl.4gqao98n0ir1uzu7om3osqs89",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Aker Stadion, Molde",
-      "home_team": "Molde FK",
-      "home_team_id": "umc.cst.4dzcyzu9p00ctamkvnucp7k91",
-      "home_team_aliases": [
-        "Molde",
-        "MOL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/57D5ctaJY8RzX9jtY5AHLg/120x120.png",
-      "away_team": "FK Bodø/Glimt",
-      "away_team_id": "umc.cst.cvmy1itto6q4dbmk9s42a5be",
-      "away_team_aliases": [
-        "Bodø/Glimt",
-        "BOD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Hyc2a9V9DdazsqboWGzXIA/120x120.png",
-      "match_start_time": "2026-11-20T18:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 4,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T20:43:04Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1o185mbro171p4xv03dyqz9n0",
@@ -17346,14 +17271,14 @@
       "match_start_time": "2026-11-27T17:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-27T17:42:19Z"
+      "crawled_at": "2026-11-27T18:42:27Z"
     },
     {
       "source": "apple",
@@ -17383,7 +17308,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nHrPZHeDHi31OXIRw9yiyw/120x120.png",
       "match_start_time": "2026-11-27T17:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -17391,7 +17316,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-27T17:42:19Z"
+      "crawled_at": "2026-11-27T18:42:27Z"
     },
     {
       "source": "apple",
@@ -17495,15 +17420,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/02aiMdgTVP1BuztxAtUVCg/120x120.png",
       "match_start_time": "2026-11-27T17:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-27T17:42:19Z"
+      "crawled_at": "2026-11-27T18:42:27Z"
     },
     {
       "source": "apple",
@@ -17532,16 +17457,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9wTaeU8JuNK89bQ6k9u0HA/120x120.png",
       "match_start_time": "2026-11-27T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-19T00:42:12Z"
+      "crawled_at": "2026-11-27T18:42:27Z"
     },
     {
       "source": "apple",
@@ -17569,16 +17494,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O_42-9Jau5RiK9CH_V7X4g/120x120.png",
       "match_start_time": "2026-11-27T18:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-19T00:42:12Z"
+      "crawled_at": "2026-11-27T18:42:27Z"
     },
     {
       "source": "livextv",
