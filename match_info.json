@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-27T10:42:21Z",
+  "updated_at": "2026-11-27T11:42:17Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5tcucb0ikzxxdpbl43cxbeiop",
-      "apple_event_id": "umc.cse.5tcucb0ikzxxdpbl43cxbeiop",
-      "title": "East Bengal FC vs Sporting Club Delhi",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "home_team": "East Bengal FC",
-      "home_team_id": "umc.cst.3054ntb3rtajheyo7zzor064o",
-      "home_team_aliases": [
-        "East Bengal",
-        "EBFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o4tFz9qkCK004O1gZdIm4A/120x120.png",
-      "away_team": "Sporting Club Delhi",
-      "away_team_id": "umc.cst.4dwalvs35ngfxcfxkv4lwpuvu",
-      "away_team_aliases": [
-        "SC Delhi",
-        "SCD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NRzYt_RIa5yQijEG-tOGow/120x120.png",
-      "match_start_time": "2026-11-20T11:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T13:43:03Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.28lb1wmm0zbxqldvhdjfvi735",
@@ -17880,6 +17842,43 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-19T00:42:12Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "33009",
+      "apple_event_id": null,
+      "title": "FC Dordrecht vs Vitesse",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "FC Dordrecht",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "",
+      "away_team": "Vitesse",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "",
+      "match_start_time": "2026-11-27T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33009",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33009",
+      "source_names": "HD | ESPN Watch",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/366d387045664c189cb67ce562dfe634-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33009"
+        }
+      ],
+      "crawled_at": "2026-11-27T11:42:17Z"
     },
     {
       "source": "apple",
