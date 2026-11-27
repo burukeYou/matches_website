@@ -1,117 +1,6 @@
 {
-  "updated_at": "2026-11-27T08:42:21Z",
+  "updated_at": "2026-11-27T10:42:21Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ho7x9dm82ndwksushxzajo0q",
-      "apple_event_id": "umc.cse.3ho7x9dm82ndwksushxzajo0q",
-      "title": "Kashima Antlers vs Shimizu S-Pulse",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mercari Stadium, Kashima",
-      "home_team": "Kashima Antlers",
-      "home_team_id": "umc.cst.hp2pqpwkjb4dlftgjd73xdfo",
-      "home_team_aliases": [
-        "KAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LQamJgT5_hIML8xEkJ0FAg/120x120.png",
-      "away_team": "Shimizu S-Pulse",
-      "away_team_id": "umc.cst.dz9r7cbu6okqmc7mxarezk7",
-      "away_team_aliases": [
-        "Shimizu",
-        "SHI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0Ave1PjU2P-2TA0h9aXNZQ/120x120.png",
-      "match_start_time": "2026-11-20T10:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4mmrqhq5iif0i21iwuxfqj7tu",
-      "apple_event_id": "umc.cse.4mmrqhq5iif0i21iwuxfqj7tu",
-      "title": "Kashiwa Reysol vs JEF United Ichihara Chiba",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "SANKYO FRONTIER Kashiwa Stadium, Kashiwa",
-      "home_team": "Kashiwa Reysol",
-      "home_team_id": "umc.cst.5s878ih0q6149qlee8w86cxnp",
-      "home_team_aliases": [
-        "KSW"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bzqcTD0NbltH7U2_S-LUWw/120x120.png",
-      "away_team": "JEF United Ichihara Chiba",
-      "away_team_id": "umc.cst.7hjo3guko4iwmr4h3jfgpvzbr",
-      "away_team_aliases": [
-        "Chiba",
-        "JEF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VctSM-x9eb5S6mOBuVDdVQ/120x120.png",
-      "match_start_time": "2026-11-20T10:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.535cfrmu5nwozgb1mureg9m5u",
-      "apple_event_id": "umc.cse.535cfrmu5nwozgb1mureg9m5u",
-      "title": "Vissel Kobe vs Mito HollyHock",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "NOEVIR Stadium Kobe, Kobe",
-      "home_team": "Vissel Kobe",
-      "home_team_id": "umc.cst.61cdjgsuh9fb1d4e35vgms8pl",
-      "home_team_aliases": [
-        "KOB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/h1Nvy3-08jVvHgjiFZGGGQ/120x120.png",
-      "away_team": "Mito HollyHock",
-      "away_team_id": "umc.cst.2y18hr6tbmbnwu34yrv4gzbfl",
-      "away_team_aliases": [
-        "Mito",
-        "MIT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JgiicTvqS-K4ELYAhk6fHA/120x120.png",
-      "match_start_time": "2026-11-20T10:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-20T12:43:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5tcucb0ikzxxdpbl43cxbeiop",
@@ -18096,7 +17985,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32867",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32867",
-      "source_names": "HD | ESPN",
+      "source_names": "HD | ESPN2",
       "match_poster": "https://static.ppvservices.st/assets/thumb/173f7b7327c58243669307ab03190d36-thumbnail.jpg",
       "watch_sources": [
         {
@@ -18104,7 +17993,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/32867"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-27T10:42:21Z"
     },
     {
       "source": "apple",
@@ -18432,7 +18321,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32765",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32765",
-      "source_names": "HD | Bundesliga",
+      "source_names": "HD | Fandango",
       "match_poster": "https://static.ppvservices.st/assets/thumb/5baae9270e3796c90e0f455f651357c0-thumbnail.jpg",
       "watch_sources": [
         {
@@ -18444,7 +18333,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sv-werder-bremen-vs-borussia-monchengladbach/umc.cse.257vikg3b2okoxv9byesbv39d"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-27T10:42:21Z"
     },
     {
       "source": "apple",
@@ -18589,8 +18478,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32794",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32794",
-      "source_names": "HD | Ligue 1+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/aad92589035b6e3d8e7726ea955c9f9b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -18601,7 +18490,7 @@
           "url": "https://tv.apple.com/us/sporting-event/stade-brestois-29-vs-paris-fc/umc.cse.2o6l2cxx5v4nqd2q1ym1zyqgt"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-27T10:42:21Z"
     },
     {
       "source": "apple",
@@ -18683,7 +18572,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32774",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32774",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/2caeecfaa71b74af230a7e81c7ec0623-thumbnail.jpg",
       "watch_sources": [
         {
@@ -18695,7 +18584,7 @@
           "url": "https://tv.apple.com/us/sporting-event/nottingham-forest-vs-chelsea-fc/umc.cse.3kriobha08wl8e4g5cgvq36gu"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-27T10:42:21Z"
     },
     {
       "source": "apple",
