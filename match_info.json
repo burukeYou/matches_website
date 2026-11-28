@@ -1,99 +1,6 @@
 {
-  "updated_at": "2026-11-28T02:42:37Z",
+  "updated_at": "2026-11-28T03:42:37Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5hwhcxz0nxtgisn8fkyftfoz6",
-      "apple_event_id": "umc.cse.5hwhcxz0nxtgisn8fkyftfoz6",
-      "title": "FC Juárez vs Atlas FC",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Olímpico Benito Juárez, Juárez",
-      "home_team": "FC Juárez",
-      "home_team_id": "umc.cst.2394adoedjrcr2tl3wuyig9j5",
-      "home_team_aliases": [
-        "Juárez",
-        "FCJ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/w2dalMIere1kXfGBicsdzw/120x120.png",
-      "away_team": "Atlas FC",
-      "away_team_id": "umc.cst.4evnkq1050qs9rhvubhninl2c",
-      "away_team_aliases": [
-        "ATS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
-      "match_start_time": "2026-11-21T03:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32378",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32378",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32378"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/fc-juarez-vs-atlas-fc/umc.cse.5hwhcxz0nxtgisn8fkyftfoz6"
-        }
-      ],
-      "crawled_at": "2026-11-21T05:43:40Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3y2otanws5pkaba3zqrwewssw",
-      "apple_event_id": "umc.cse.3y2otanws5pkaba3zqrwewssw",
-      "title": "Club Tijuana vs Atlante FC",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Caliente, Tijuana",
-      "home_team": "Club Tijuana",
-      "home_team_id": "umc.cst.8d5shb3qsm0exeotxkxqkxg8",
-      "home_team_aliases": [
-        "Tijuana",
-        "TIJ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/34LCqnhdGzrKFr_Fto70NQ/120x120.png",
-      "away_team": "Atlante FC",
-      "away_team_id": "umc.cst.2tr63eegy9orgeh780fgser83",
-      "away_team_aliases": [
-        "Atlante",
-        "AFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zqhdzBJdHAzt04Y9nYzRag/120x120.png",
-      "match_start_time": "2026-11-21T03:10:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32379",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32379",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32379"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/club-tijuana-vs-atlante-fc/umc.cse.3y2otanws5pkaba3zqrwewssw"
-        }
-      ],
-      "crawled_at": "2026-11-21T05:43:40Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.7cti608wq8zidzyegtgmuxd9e",
@@ -17330,8 +17237,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Hbh0AuGE78ocvMrTSMiJCg/120x120.png",
       "match_start_time": "2026-11-28T01:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32805",
@@ -17348,7 +17255,7 @@
           "url": "https://tv.apple.com/us/sporting-event/columbus-crew-vs-inter-miami-cf/umc.cse.26ha0u9p1sedtj2powoqdd1xz"
         }
       ],
-      "crawled_at": "2026-11-28T01:42:36Z"
+      "crawled_at": "2026-11-28T03:42:37Z"
     },
     {
       "source": "apple",
@@ -17416,9 +17323,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XKLkgeEYuv8zK3K5n5rGng/120x120.png",
       "match_start_time": "2026-11-28T03:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32806",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32806",
@@ -17434,7 +17341,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-salt-lake-vs-vancouver-whitecaps-fc/umc.cse.4ubou16w96d6c5v6tbecyrgey"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-28T03:42:37Z"
     },
     {
       "source": "apple",
