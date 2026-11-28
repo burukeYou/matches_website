@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-11-28T07:42:36Z",
+  "updated_at": "2026-11-28T08:42:38Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5e7xrd66ew3njhzctnuk1j7wa",
-      "apple_event_id": "umc.cse.5e7xrd66ew3njhzctnuk1j7wa",
-      "title": "Brisbane Roar FC vs Sydney FC",
-      "sport": "football",
-      "competition": "Australian A-League Men",
-      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Kayo Stadium, Brisbane",
-      "home_team": "Brisbane Roar FC",
-      "home_team_id": "umc.cst.4lh1oeqforeuu6mnnv2qlz9t5",
-      "home_team_aliases": [
-        "Brisbane",
-        "BRI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kE5sp8zv_iGforGBLFzHmg/120x120.png",
-      "away_team": "Sydney FC",
-      "away_team_id": "umc.cst.4prav3ab82szywzzsg91g7keg",
-      "away_team_aliases": [
-        "SYD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aW0BJRu-PEy_fbZz5rdL7w/120x120.png",
-      "match_start_time": "2026-11-21T08:40:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T11:43:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.47b5izez25cvw2reqb6nqnjo2",
@@ -17104,8 +17067,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VctSM-x9eb5S6mOBuVDdVQ/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -17113,7 +17076,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T07:42:36Z"
+      "crawled_at": "2026-11-28T08:42:38Z"
     },
     {
       "source": "apple",
@@ -17141,16 +17104,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SqJckvABbR80iGxFLvWX8A/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T07:42:36Z"
+      "crawled_at": "2026-11-28T08:42:38Z"
     },
     {
       "source": "apple",
@@ -17179,7 +17142,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/u1amwJwJaiOqmugm7nI6nw/120x120.png",
       "match_start_time": "2026-11-28T07:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -17187,7 +17150,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T07:42:36Z"
+      "crawled_at": "2026-11-28T08:42:38Z"
     },
     {
       "source": "apple",
