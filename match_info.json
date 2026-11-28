@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-28T03:42:37Z",
+  "updated_at": "2026-11-28T04:42:37Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7cti608wq8zidzyegtgmuxd9e",
-      "apple_event_id": "umc.cse.7cti608wq8zidzyegtgmuxd9e",
-      "title": "Auckland FC vs Melbourne Victory FC",
-      "sport": "football",
-      "competition": "Australian A-League Men",
-      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Go Media Stadium, Auckland",
-      "home_team": "Auckland FC",
-      "home_team_id": "umc.cst.1028pfg6n2rroqg4evmxqhmy1",
-      "home_team_aliases": [
-        "Auckland",
-        "AKL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/P71dhpPBGeVYte3_NMDDkA/120x120.png",
-      "away_team": "Melbourne Victory FC",
-      "away_team_id": "umc.cst.5ywp8nwb6ncxwwf5tk6p7wyqa",
-      "away_team_aliases": [
-        "Melbourne Victory",
-        "MVC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jXemEH2xMy62cgp5WwFcHw/120x120.png",
-      "match_start_time": "2026-11-21T04:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T07:43:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2shxa8kuvutdk7mj5l9xrmpu5",
@@ -17243,8 +17205,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32805",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32805",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/96dc5274feda674f51eacac2d955beac-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17255,7 +17217,7 @@
           "url": "https://tv.apple.com/us/sporting-event/columbus-crew-vs-inter-miami-cf/umc.cse.26ha0u9p1sedtj2powoqdd1xz"
         }
       ],
-      "crawled_at": "2026-11-28T03:42:37Z"
+      "crawled_at": "2026-11-28T04:42:37Z"
     },
     {
       "source": "apple",
@@ -17284,7 +17246,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZKkiAVrqHyNnMDVQWBnemg/120x120.png",
       "match_start_time": "2026-11-28T01:40:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -17293,7 +17255,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T02:42:37Z"
+      "crawled_at": "2026-11-28T04:42:37Z"
     },
     {
       "source": "apple",
