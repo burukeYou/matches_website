@@ -50,7 +50,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League Two"
+        "English League Two",
+        "FA Cup"
       ],
       "names": {
         "en": "Crewe Alexandra",
@@ -1088,8 +1089,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Belgian Pro League",
-        "UEFA Champions League"
+        "Belgian Pro League"
       ],
       "names": {
         "en": "Club Brugge KV",
@@ -2145,6 +2145,28 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
+      "apple_team_ids": [
+        "umc.cst.1g7hvwu6zuyl5vebyhl4sf36"
+      ],
+      "gender": "men",
+      "competitions": [
+        "South African Premiership"
+      ],
+      "names": {
+        "en": "Durban City",
+        "ja": "ダーバンシティFC",
+        "ko": "더반 시티 FC",
+        "ru": "ФК «Дурбан Сити»",
+        "zh-Hans": "德班城足球俱乐部",
+        "zh-Hant": "德班城足球俱樂部"
+      },
+      "aliases": [
+        "DBN"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.1gvnpgb0t5vr72zit12svvlb",
       "apple_team_ids": [
         "umc.cst.1gvnpgb0t5vr72zit12svvlb"
@@ -2278,6 +2300,54 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.1hfydpl040xqh78dmnd2cuvc",
+      "apple_team_ids": [
+        "umc.cst.1hfydpl040xqh78dmnd2cuvc"
+      ],
+      "gender": "men",
+      "competitions": [
+        "FA Cup"
+      ],
+      "names": {
+        "en": "Salisbury",
+        "as": "চেলিচবেৰী",
+        "bn": "সলসবারি",
+        "brx": "सालिसबुरि",
+        "de": "St Albans City",
+        "doi": "सैलिसबरी",
+        "es": "St Albans City",
+        "fr": "St Albans City",
+        "gu": "સેલિસબરી",
+        "hi": "सेलिसबरी",
+        "it": "St Albans City",
+        "ja": "セント・オールバンズ・シティ",
+        "kn": "ಸಾಲಿಸ್‌ಬರಿ",
+        "ko": "세인트 올번스 시티",
+        "kok": "सॅलिसबरी",
+        "ks": "سیلزبری",
+        "mai": "सेलिसबरी",
+        "ml": "സാലിസ്ബറി",
+        "mr": "सालिसबरी",
+        "ne": "सालिसबरी",
+        "or": "ସାଲିସବରୀ",
+        "pa": "ਸੈਲਿਸਬਰੀ",
+        "pt": "St Albans City",
+        "ru": "Сент-Олбанс Сити",
+        "sa": "सैलिसबरी",
+        "sd": "سيلسبري",
+        "ta": "சாலிஸ்பரி",
+        "te": "సాలిస్‌బరీ",
+        "ur": "سیلسبری",
+        "zh-Hans": "圣奥尔本斯足球俱乐部",
+        "zh-Hant": "St Albans City"
+      },
+      "aliases": [
+        "SAL",
+        "Salisbury FC"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.1hjilzmahi0rdnfhx1ugz6tp",
       "apple_team_ids": [
         "umc.cst.1hjilzmahi0rdnfhx1ugz6tp"
@@ -2307,8 +2377,7 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal",
-        "UEFA Champions League"
+        "DFB Pokal"
       ],
       "names": {
         "en": "VfB Stuttgart",
@@ -2392,45 +2461,6 @@
       "aliases": [
         "BIF",
         "Brøndby"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.1ij6my9l6os9u4jijcnipn6ep",
-      "apple_team_ids": [
-        "umc.cst.1ij6my9l6os9u4jijcnipn6ep"
-      ],
-      "gender": "men",
-      "competitions": [
-        "UEFA Champions League"
-      ],
-      "names": {
-        "en": "Sabah FC",
-        "as": "চাবাহ এফ চি",
-        "bn": "সাবাহ এফসি",
-        "brx": "साबाह एफ.सि.",
-        "doi": "सबाह एफसी",
-        "gu": "સબાહ એફસી",
-        "hi": "सबा एफसी",
-        "kn": "ಸಬಾಹ್ ಎಫ್.ಸಿ.",
-        "kok": "साबाह एफसी",
-        "ks": "صباح ایف سی",
-        "mai": "सबह एफसी",
-        "ml": "സബാഹ് എഫ്.സി.",
-        "mr": "साबाह एफ.सी.",
-        "ne": "सबा एफसी",
-        "pa": "ਸਬਾਹ ਐਫਸੀ",
-        "sa": "सबा एफ.सी.",
-        "sat": "ᱥᱟᱵᱟᱦ ᱮᱯᱷ.ᱥᱤ.",
-        "sd": "صباح ايف سي",
-        "ta": "சபா FC",
-        "te": "సబా ఎఫ్.సి.",
-        "ur": "صباح ایف سی",
-        "zh-Hans": "沙巴足球协会"
-      },
-      "aliases": [
-        "SAB",
-        "Sabah"
       ],
       "wikidata": null
     },
@@ -4309,6 +4339,28 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.22xvmn889zre1m4yek98upxn6",
+      "apple_team_ids": [
+        "umc.cst.22xvmn889zre1m4yek98upxn6"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Dutch Eerste Divisie"
+      ],
+      "names": {
+        "en": "Emmen",
+        "ja": "FCエメン",
+        "ko": "FC 에먼",
+        "ru": "ФК «Эммен»",
+        "zh-Hans": "埃门足球俱乐部",
+        "zh-Hant": "FC 埃門"
+      },
+      "aliases": [
+        "EMM"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.244gcjzz9m863zqiq153x83i1",
       "apple_team_ids": [
         "umc.cst.244gcjzz9m863zqiq153x83i1"
@@ -4815,6 +4867,50 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2bndn6d2dn037tg9l8snbkhi7",
+      "apple_team_ids": [
+        "umc.cst.2bndn6d2dn037tg9l8snbkhi7"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Challenger Pro League"
+      ],
+      "names": {
+        "en": "Seraing",
+        "as": "চেৰেইং",
+        "bn": "সেরেং",
+        "brx": "सेरेइं",
+        "doi": "सेरैंग",
+        "gu": "સેરાઇંગ",
+        "hi": "सेरैंग",
+        "id": "RFC Seraing",
+        "ja": "セラン",
+        "kn": "ಸೆರೈಂಗ್",
+        "ko": "세랭",
+        "kok": "सेरेंग",
+        "ks": "سیرینٛگ",
+        "mai": "सेरेङ",
+        "ml": "സെറൈങ്",
+        "mr": "सेरेंग",
+        "ne": "सेरेङ",
+        "or": "ସେରେଙ୍ଗ",
+        "pa": "ਸੇਰੇਂਗ",
+        "ru": "Серен",
+        "sa": "सेरैंग",
+        "sd": "سيرينگ",
+        "ta": "செரைங்",
+        "te": "సెరాయింగ్",
+        "tr": "RFC Seraing",
+        "ur": "سیرینگ",
+        "zh-Hans": "瑟兰",
+        "zh-Hant": "瑟蘭"
+      },
+      "aliases": [
+        "SER"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2c4yshvi7q2jeozivrtcrauxm",
       "apple_team_ids": [
         "umc.cst.2c4yshvi7q2jeozivrtcrauxm"
@@ -5276,6 +5372,28 @@
       "aliases": [
         "MAR",
         "Marítimo"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.2dxods9e28p9r9v4w4lq3lg3i",
+      "apple_team_ids": [
+        "umc.cst.2dxods9e28p9r9v4w4lq3lg3i"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Adelaide United",
+        "ja": "アデレード・ユナイテッドFC",
+        "ko": "애들레이드 유나이티드 FC",
+        "ru": "ФК «Аделаида Юнайтед»",
+        "zh-Hans": "阿德莱德联足球俱乐部",
+        "zh-Hant": "阿得雷德聯足球俱樂部"
+      },
+      "aliases": [
+        "ADL"
       ],
       "wikidata": null
     },
@@ -6076,8 +6194,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Primeira Liga",
-        "UEFA Champions League"
+        "Primeira Liga"
       ],
       "names": {
         "en": "Sporting CP",
@@ -7276,7 +7393,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "Luton Town",
@@ -9040,29 +9158,6 @@
       },
       "aliases": [
         "EXT"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
-      "apple_team_ids": [
-        "umc.cst.38rnog5an3a9j9dxeggooj3o6"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Ghazl El Mahalla",
-        "es": "Ghazl El Mehalla FC",
-        "ja": "ガズル・エル・マハッラFC",
-        "ko": "가즐 엘 마할라 FC",
-        "ru": "ФК «Газль Эль-Махалла»",
-        "zh-Hans": "马哈拉纺织足球俱乐部",
-        "zh-Hant": "加斯馬哈拉足球俱樂部"
-      },
-      "aliases": [
-        "GMH"
       ],
       "wikidata": null
     },
@@ -12293,8 +12388,7 @@
       "gender": "men",
       "competitions": [
         "Coppa Italia",
-        "Serie A",
-        "UEFA Champions League"
+        "Serie A"
       ],
       "names": {
         "en": "FC Internazionale Milano",
@@ -12338,33 +12432,6 @@
       "aliases": [
         "INT",
         "Inter"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.41qd87ybootzkii6aelfxyfa5",
-      "apple_team_ids": [
-        "umc.cst.41qd87ybootzkii6aelfxyfa5"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "El Sharqiya ENPPI",
-        "de": "El Sharkia Enppi SC",
-        "es": "El Sharkia Enppi SC",
-        "fr": "El Sharkia Enppi SC",
-        "it": "El Sharkia Enppi SC",
-        "ja": "エル・シャルキーヤEnppiSC",
-        "ko": "엘 샤르키아 엔피 SC",
-        "pt": "El Sharkia Enppi SC",
-        "ru": "ФК «Эль-Шаркия ЕНППИ»",
-        "zh-Hans": "El Sharkia Enppi SC",
-        "zh-Hant": "艾爾夏奇亞 ENPPI 體育俱樂部"
-      },
-      "aliases": [
-        "SEF"
       ],
       "wikidata": null
     },
@@ -13376,28 +13443,6 @@
       },
       "aliases": [
         "SPA"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.47tbgycemmrj599brvbypqezt",
-      "apple_team_ids": [
-        "umc.cst.47tbgycemmrj599brvbypqezt"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Ceramica Cleopatra",
-        "ja": "セラミカ・クレオパトラFC",
-        "ko": "세라미카 클레오파트라 FC",
-        "ru": "ФК «Керамика Клеопатра»",
-        "zh-Hans": "塞拉米卡克里奥帕特拉足球俱乐部",
-        "zh-Hant": "切拉米卡克里奧帕特拉足球俱樂部"
-      },
-      "aliases": [
-        "CER"
       ],
       "wikidata": null
     },
@@ -14733,33 +14778,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4g6xm526eeignt687ce1k71ar",
-      "apple_team_ids": [
-        "umc.cst.4g6xm526eeignt687ce1k71ar"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "Modern",
-        "de": "Modern Sport FC",
-        "es": "Modern Sport FC",
-        "fr": "Modern Sport FC",
-        "it": "Modern Sport FC",
-        "ja": "モダンスポーツFC",
-        "ko": "모던 스포츠 FC",
-        "pt": "Modern Sport FC",
-        "ru": "ФК «Модерн Спорт»",
-        "zh-Hans": "现代体育足球俱乐部",
-        "zh-Hant": "現代體育足球俱樂部"
-      },
-      "aliases": [
-        "MOD"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.4g87uwappdvnbk7kxt4pgiavd",
       "apple_team_ids": [
         "umc.cst.4g87uwappdvnbk7kxt4pgiavd"
@@ -14863,8 +14881,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Norwegian Eliteserien",
-        "UEFA Champions League"
+        "Norwegian Eliteserien"
       ],
       "names": {
         "en": "Viking FK",
@@ -15096,8 +15113,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League",
-        "UEFA Champions League"
+        "Premier League"
       ],
       "names": {
         "en": "Manchester United",
@@ -15625,6 +15641,49 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.4prav3ab82szywzzsg91g7keg",
+      "apple_team_ids": [
+        "umc.cst.4prav3ab82szywzzsg91g7keg"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Sydney FC",
+        "as": "ছিডনী এফ চি",
+        "bn": "সিডনি এফসি",
+        "brx": "सिडनी एफसी",
+        "doi": "सिडनी एफसी",
+        "gu": "સિડની એફસી",
+        "hi": "सिडनी एफसी",
+        "ja": "シドニーFC",
+        "kn": "ಸಿಡ್ನಿ ಎಫ್‌ಸಿ",
+        "ko": "시드니 FC",
+        "kok": "सिडनी एफसी",
+        "ks": "سِڈنی ایف سی",
+        "mai": "सिडनी एफसी",
+        "ml": "സിഡ്‌നി എഫ്‌സി",
+        "mr": "सिडनी एफ.सी.",
+        "ne": "सिड्नी एफसी",
+        "or": "ସିଡନୀ ଏଫ୍.ସି.",
+        "pa": "ਸਿਡਨੀ ਐਫਸੀ",
+        "ru": "ФК «Сидней»",
+        "sa": "सिडनी एफ़् सी",
+        "sat": "ᱥᱤᱰᱱᱤ ᱮᱯᱷᱥᱤ",
+        "sd": "سڊني ايف سي",
+        "ta": "சிட்னி எஃப்சி",
+        "te": "సిడ్నీ FC",
+        "ur": "سڈنی ایف سی",
+        "zh-Hans": "悉尼足球俱乐部",
+        "zh-Hant": "雪梨足球俱樂部"
+      },
+      "aliases": [
+        "SYD"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.4qjfdvzcgayzdpzbyq931o95w",
       "apple_team_ids": [
         "umc.cst.4qjfdvzcgayzdpzbyq931o95w"
@@ -16067,29 +16126,44 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
+      "id": "umc.cst.4u6gw9xqxjqmg1qpkn5yjfzy6",
       "apple_team_ids": [
-        "umc.cst.4uhupq1diwqij2tlp0csy8wug"
+        "umc.cst.4u6gw9xqxjqmg1qpkn5yjfzy6"
       ],
       "gender": "men",
       "competitions": [
-        "Egyptian Premier League"
+        "FA Cup"
       ],
       "names": {
-        "en": "Petrojet Suez",
-        "de": "Suez Petrojet FC",
-        "es": "Suez Petrojet FC",
-        "fr": "Suez Petrojet FC",
-        "it": "Suez Petrojet FC",
-        "ja": "スエズPetrojetFC",
-        "ko": "수에즈 페트로젯 FC",
-        "pt": "Suez Petrojet FC",
-        "ru": "ФК «Петроджет»",
-        "zh-Hans": "苏伊士彼特捷德足球俱乐部",
-        "zh-Hant": "蘇伊士彼特捷德足球俱樂部"
+        "en": "Plymouth Parkway",
+        "ar": "بليموث باركواي",
+        "as": "প্লাইমাউথ পাৰ্কৱে",
+        "bn": "প্লিমাউথ পার্কওয়ে",
+        "brx": "प्लिमाउथ पार्कवे",
+        "doi": "प्लिमाउथ पार्कवे",
+        "gu": "પ્લાયમાઉથ પાર્કવે",
+        "hi": "प्लायमाउथ पार्कवे",
+        "kn": "ಪ್ಲೈಮೌತ್ ಪಾರ್ಕ್‌ವೇ",
+        "kok": "प्लिमाउथ पार्कवे",
+        "ks": "پلایموتھ پارک وے",
+        "mai": "प्लिमाउथ पार्कवे",
+        "ml": "പ്ലിമൗത്ത് പാർക്ക്‌വേ",
+        "mr": "प्लिमाउथ पार्कवे",
+        "ne": "प्लिमोथ पार्कवे",
+        "or": "ପ୍ଲାଏমাଉଥ୍ ପାର୍କୱେ",
+        "pa": "ਪਲਾਈਮਾਊਥ ਪਾਰਕਵੇਅ",
+        "ru": "Плимут Паркуэй",
+        "sa": "प्लिमाउथ पार्कवे",
+        "sd": "پلائيموٿ پارڪ وي",
+        "ta": "பிளைமவுத் பார்க்வே",
+        "te": "ప్లైమౌత్ పార్క్‌వే",
+        "th": "พลีมัธ พาร์คเวย์",
+        "ur": "پلائی ماؤتھ پارک وے",
+        "zh-Hans": "普利茅斯帕克韦",
+        "zh-Hant": "普利茅斯帕克韋"
       },
       "aliases": [
-        "MSP"
+        "PLP"
       ],
       "wikidata": null
     },
@@ -16488,8 +16562,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Turkish Süper Lig",
-        "UEFA Champions League"
+        "Turkish Süper Lig"
       ],
       "names": {
         "en": "Fenerbahçe SK",
@@ -16800,33 +16873,6 @@
       "aliases": [
         "PAR",
         "Parma"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.52fjbndhp79ywmwut2a0rzwm5",
-      "apple_team_ids": [
-        "umc.cst.52fjbndhp79ywmwut2a0rzwm5"
-      ],
-      "gender": "men",
-      "competitions": [
-        "UEFA Champions League"
-      ],
-      "names": {
-        "en": "Slavia Praha",
-        "de": "SK Slavia Prague",
-        "es": "SK Slavia de Praga",
-        "fr": "SK Slavia Prague",
-        "it": "SK Slavia Prague",
-        "ja": "SKスラヴィア・プラハ",
-        "ko": "SK 슬라비아 프라하",
-        "pt": "SK Slavia Praga",
-        "ru": "ФК «Славия» Прага",
-        "zh-Hans": "布拉格斯拉维亚",
-        "zh-Hant": "SK Slavia Prague"
-      },
-      "aliases": [
-        "SKS"
       ],
       "wikidata": null
     },
@@ -19170,8 +19216,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Serie A",
-        "UEFA Champions League"
+        "Serie A"
       ],
       "names": {
         "en": "AS Roma",
@@ -20436,7 +20481,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "Plymouth Argyle",
@@ -20517,6 +20563,50 @@
       "aliases": [
         "RAY",
         "Rayo Vallecano"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.5ywp8nwb6ncxwwf5tk6p7wyqa",
+      "apple_team_ids": [
+        "umc.cst.5ywp8nwb6ncxwwf5tk6p7wyqa"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Melbourne Victory FC",
+        "as": "মেলবৰ্ণ ভিক্টৰী এফ চি",
+        "bn": "মেলবোর্ন ভিক্টোরি এফসি",
+        "brx": "मेलबर्न भिक्टरी एफ.सी.",
+        "doi": "मेलबर्न विक्ट्री एफसी",
+        "gu": "મેલબોર્ન વિક્ટરી એફસી",
+        "hi": "मेलबर्न विक्ट्री एफसी",
+        "ja": "メルボルン・ビクトリーFC",
+        "kn": "ಮೆಲ್ಬೋರ್ನ್ ವಿಕ್ಟರಿ ಎಫ್‌ಸಿ",
+        "ko": "멜버른 빅토리 FC",
+        "kok": "मेलबर्न व्हिक्टरी एफसी",
+        "ks": "میلبورن وکٹری ایف سی",
+        "mai": "मेलबर्न भिक्ट्री एफसी",
+        "ml": "മെൽബൺ വിക്ടറി എഫ്.സി.",
+        "mr": "मेलबर्न व्हिक्टरी एफसी",
+        "ne": "मेलबर्न भिक्टोरी एफसी",
+        "or": "ମେଲବୋର୍ଣ୍ଣ ଭିକ୍ଟୋରୀ ଏଫସି",
+        "pa": "ਮੈਲਬੌਰਨ ਵਿਕਟਰੀ ਐਫ.ਸੀ.",
+        "ru": "ФК «Мельбурн Виктори»",
+        "sa": "मेलबोर्न विक्टरी एफ् सी",
+        "sat": "ᱢᱮᱞᱵᱚᱨᱱ ᱵᱷᱤᱠᱴᱚᱨᱤ ᱮᱯᱷ ᱥᱤ",
+        "sd": "ميلبورن وڪٽري ايف سي",
+        "ta": "மெல்போர்ன் விக்டரி எஃப்சி",
+        "te": "మెల్బోర్న్ విక్టరీ ఎఫ్.సి.",
+        "ur": "ملبورن وکٹری ایف سی",
+        "zh-Hans": "墨尔本胜利足球俱乐部",
+        "zh-Hant": "墨爾本勝利足球俱樂部"
+      },
+      "aliases": [
+        "Melbourne Victory",
+        "MVC"
       ],
       "wikidata": null
     },
@@ -21450,7 +21540,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One"
+        "English League One",
+        "FA Cup"
       ],
       "names": {
         "en": "Blackpool",
@@ -22959,6 +23050,47 @@
         "zh-Hans": "林茨足球俱乐部"
       },
       "aliases": [],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.6kt6yuevqxwvdey4vnruapxm",
+      "apple_team_ids": [
+        "umc.cst.6kt6yuevqxwvdey4vnruapxm"
+      ],
+      "gender": "men",
+      "competitions": [
+        "FA Cup"
+      ],
+      "names": {
+        "en": "AFC Fylde",
+        "as": "এ এফ চি ফাইল্ড",
+        "bn": "এএফসি ফাইল্ড",
+        "brx": "ए एफ सि फाइल्ड",
+        "doi": "एएफसी फाइल्ड",
+        "gu": "એએફસી ફાઈલ્ડ",
+        "hi": "एएफसी फाइल्ड",
+        "kn": "ಎಎಫ್‌ಸಿ ಫೈಲ್ಡ್",
+        "ko": "AFC 파일드",
+        "kok": "एएफसी फिल्डे",
+        "ks": "اے ایف سی فیلڈ",
+        "mai": "एएफसी फाइल्ड",
+        "ml": "എ.എഫ്.സി. ഫൈൽഡ്",
+        "mr": "एएफसी फिल्ड",
+        "ne": "एएफसी फाइल्ड",
+        "or": "ଏ.ଏଫ୍.ସି. ଫାଇଲ୍ଡ",
+        "pa": "ਏ.ਐਫ.ਸੀ. ਫਾਈਲਡ",
+        "ru": "Файлд",
+        "sa": "ए.एफ्.सी. फाइल्ड्",
+        "sd": "اي ايف سي فائيلڊ",
+        "ta": "ஏஎஃப்சி ஃபைல்ட்",
+        "te": "ఎ.ఎఫ్.సి. ఫైల్డ్",
+        "ur": "اے ایف سی فائلڈ",
+        "zh-Hans": "弗尔德"
+      },
+      "aliases": [
+        "FYL",
+        "Fylde"
+      ],
       "wikidata": null
     },
     {
@@ -25755,8 +25887,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "LaLiga",
-        "UEFA Champions League"
+        "LaLiga"
       ],
       "names": {
         "en": "FC Barcelona",
@@ -26035,8 +26166,7 @@
       "gender": "men",
       "competitions": [
         "Copa del Rey",
-        "LaLiga",
-        "UEFA Champions League"
+        "LaLiga"
       ],
       "names": {
         "en": "Villarreal CF",
@@ -26169,33 +26299,6 @@
       "aliases": [
         "CEN",
         "Rosario Central"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
-      "apple_team_ids": [
-        "umc.cst.7digjtnf0cvlw366rj2koiqi7"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Egyptian Premier League"
-      ],
-      "names": {
-        "en": "El Gaish",
-        "de": "Tala‘ea El Gaish SC",
-        "es": "Tala'ea El-Gaish SC",
-        "fr": "Tala’ea El Gaish SC",
-        "it": "Tala’ea El Gaish SC",
-        "ja": "タラーイア・エル・ゲイシュSC",
-        "ko": "탈라에아 엘 가이시 SC",
-        "pt": "Tala’ea El Gaish SC",
-        "ru": "СК «Тала Аль-Гаиш»",
-        "zh-Hans": "塔拉贾伊什体育俱乐部",
-        "zh-Hant": "塔拉埃亞艾爾蓋什體育俱樂部"
-      },
-      "aliases": [
-        "TLG"
       ],
       "wikidata": null
     },
@@ -26946,7 +27049,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League Two"
+        "English League Two",
+        "FA Cup"
       ],
       "names": {
         "en": "Barnet",
@@ -28642,8 +28746,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "LaLiga",
-        "UEFA Champions League"
+        "LaLiga"
       ],
       "names": {
         "en": "Atlético de Madrid",
@@ -29398,6 +29501,49 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.qovwqpuxnv306t1tlmumma4w",
+      "apple_team_ids": [
+        "umc.cst.qovwqpuxnv306t1tlmumma4w"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Wellington Phoenix FC",
+        "as": "ৱেলিংটন ফিনিক্স এফ চি",
+        "bn": "ওয়েলিংটন ফিনিক্স এফসি",
+        "brx": "वेलिंटन फिनिक्स एफ.सि.",
+        "doi": "वेलिंगटन फीनिक्स एफसी",
+        "gu": "વેલિંગ્ટન ફિનિક્સ એફસી",
+        "hi": "वेलिंगटन फीनिक्स एफ़सी",
+        "ja": "ウェリントン・フェニックスFC",
+        "kn": "ವೆಲ್ಲಿಂಗ್ಟನ್ ಫೀನಿಕ್ಸ್ ಎಫ್‌ಸಿ",
+        "ko": "웰링턴 피닉스 FC",
+        "kok": "वेलिंग्टन फिनिक्स एफसी",
+        "ks": "ویلِنگٹن فینِکس ایف سی",
+        "mai": "वेलिङ्टन फिनिक्स एफसी",
+        "ml": "വെല്ലിംഗ്ടൺ ഫീനിക്സ് എഫ്.സി.",
+        "mr": "वेलिंग्टन फिनिक्स एफसी",
+        "ne": "वेलिङ्टन फिनिक्स एफसी",
+        "or": "ୱେଲିଂଟନ୍ ଫିନିକ୍ସ ଏଫସି",
+        "pa": "ਵੈਲਿੰਗਟਨ ਫੀਨਿਕਸ FC",
+        "ru": "ФК «Веллингтон Феникс»",
+        "sa": "वेलिंगटन फीनिक्स एफसी",
+        "sd": "ويلنگٽن فينڪس ايف سي",
+        "ta": "வெல்லிங்டன் பீனிக்ஸ் எஃப்சி",
+        "te": "వెల్లింగ్టన్ ఫీనిక్స్ FC",
+        "ur": "ویلنگٹن فینکس ایف سی",
+        "zh-Hans": "惠灵顿凤凰足球俱乐部",
+        "zh-Hant": "威靈頓鳳凰足球俱樂部"
+      },
+      "aliases": [
+        "WEL",
+        "Wellington"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.qx26eujhewy2n6gslqh1ctsz",
       "apple_team_ids": [
         "umc.cst.qx26eujhewy2n6gslqh1ctsz"
@@ -29538,8 +29684,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Ligue 1",
-        "UEFA Champions League"
+        "Ligue 1"
       ],
       "names": {
         "en": "Lille OSC",
@@ -29731,50 +29876,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.t13twabky38b2j2sk6ac825x",
-      "apple_team_ids": [
-        "umc.cst.t13twabky38b2j2sk6ac825x"
-      ],
-      "gender": "men",
-      "competitions": [
-        "UEFA Champions League"
-      ],
-      "names": {
-        "en": "FC Shakhtar Donetsk",
-        "as": "এফ চি শাখতাৰ ডোনেৎস্ক",
-        "bn": "শাখতার দোনেৎস্ক",
-        "brx": "एफ.सि. शाखतार दोनेत्स्क",
-        "doi": "एफसी शख्तार डोनेट्स्क",
-        "gu": "એફસી શાખ્તાર ડોનેત્સ્ક",
-        "hi": "शाख्तर डोनेट्स्क",
-        "ja": "FCシャフタール・ドネツク",
-        "kn": "ಎಫ್‌ಸಿ ಶಖ್ತಾರ್ ಡೊನೆಟ್ಸ್ಕ್",
-        "ko": "FC 샤흐타르 도네츠크",
-        "kok": "एफसी शाख्तार डोनेट्स्क",
-        "ks": "ایف سی شاختار دونیتسک",
-        "mai": "एफसी शाख्तर डोनेट्स्क",
-        "ml": "ഷാക്തർ ഡൊണെറ്റ്സ്ക്",
-        "mni": "ꯁꯈꯇꯥꯔ ꯗꯣꯅꯦꯠꯁ꯭ꯛ",
-        "mr": "एफसी शख्तार दोनेत्स्क",
-        "ne": "एफसी शाख्तार डोनेट्स्क",
-        "or": "ଏଫ୍‌ସି ଶାଖତାର ଡୋନେট୍ସ୍କ",
-        "pa": "ਐੱਫਸੀ ਸ਼ਖਤਾਰ ਡੋਨੇਟਸਕ",
-        "ru": "ФК «Шахтер» Донецк",
-        "sa": "एफसी शाख्तार डोनेट्स्क",
-        "sd": "ايف سي شاختار دونيتسڪ",
-        "ta": "ஷக்தார் டொனெட்ஸ்க்",
-        "te": "ఎఫ్‌సి షాఖ్తర్ డొనెట్స్క్",
-        "ur": "شاختار دونیتسک",
-        "zh-Hans": "顿涅茨克矿工足球俱乐部",
-        "zh-Hant": "頓內次克礦工足球俱樂部"
-      },
-      "aliases": [
-        "Shakhtar",
-        "SHK"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.tjgpfy282bm4kb6pn1bcjizc",
       "apple_team_ids": [
         "umc.cst.tjgpfy282bm4kb6pn1bcjizc"
@@ -29830,8 +29931,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League",
-        "UEFA Champions League"
+        "Premier League"
       ],
       "names": {
         "en": "Liverpool FC",
@@ -29880,8 +29980,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Ligue 1",
-        "UEFA Champions League"
+        "Ligue 1"
       ],
       "names": {
         "en": "Paris Saint-Germain",
@@ -30299,8 +30398,7 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal",
-        "UEFA Champions League"
+        "DFB Pokal"
       ],
       "names": {
         "en": "FC Bayern München",
