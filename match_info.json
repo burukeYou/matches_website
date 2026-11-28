@@ -1,119 +1,6 @@
 {
-  "updated_at": "2026-11-28T05:42:37Z",
+  "updated_at": "2026-11-28T06:42:40Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.186ie8i508exi4oiew1gqoh2z",
-      "apple_event_id": "umc.cse.186ie8i508exi4oiew1gqoh2z",
-      "title": "Kawasaki Frontale vs Avispa Fukuoka",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Uvance Todoroki Stadium by Fujitsu, Kawasaki",
-      "home_team": "Kawasaki Frontale",
-      "home_team_id": "umc.cst.6t6h77vdlastmn5pkuotclix",
-      "home_team_aliases": [
-        "Kawasaki F",
-        "KWS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/62CR-MYe4GwCxhUGRncJLQ/120x120.png",
-      "away_team": "Avispa Fukuoka",
-      "away_team_id": "umc.cst.1d6hhfn4z20r8jas0welwa1ok",
-      "away_team_aliases": [
-        "Fukuoka",
-        "FUK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5FNaP-l1HvH8m-hRB2PkYw/120x120.png",
-      "match_start_time": "2026-11-21T06:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T08:43:43Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.67azjqc1lbsr0mvgithoh5q0x",
-      "apple_event_id": "umc.cse.67azjqc1lbsr0mvgithoh5q0x",
-      "title": "Central Coast Mariners FC vs Perth Glory FC",
-      "sport": "football",
-      "competition": "Australian A-League Men",
-      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "polytec Stadium, Gosford",
-      "home_team": "Central Coast Mariners FC",
-      "home_team_id": "umc.cst.77im9vrpmbto8076aisowxjg9",
-      "home_team_aliases": [
-        "Central Coast",
-        "CCM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sh8aFk-4PHZfCG_7c7FlBw/120x120.png",
-      "away_team": "Perth Glory FC",
-      "away_team_id": "umc.cst.14tiaafsqpc54i2qcy90mdpkb",
-      "away_team_aliases": [
-        "Perth",
-        "PER"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DBKowQ8o23HWWhvrauookw/120x120.png",
-      "match_start_time": "2026-11-21T06:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T08:43:43Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.jtdf5f68zpu5yd49b4t9qvtr",
-      "apple_event_id": "umc.cse.jtdf5f68zpu5yd49b4t9qvtr",
-      "title": "Cerezo Osaka vs FC Tokyo",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "YANMAR HANASAKA STADIUM, Osaka",
-      "home_team": "Cerezo Osaka",
-      "home_team_id": "umc.cst.1n9m5jdhb3vydv9u9zi6x1882",
-      "home_team_aliases": [
-        "C Osaka",
-        "CER"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WvwjHMK1jiiPiAOSJjjiOg/120x120.png",
-      "away_team": "FC Tokyo",
-      "away_team_id": "umc.cst.6ukcg5en6l1dvbr7negwsnxvw",
-      "away_team_aliases": [
-        "FCT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3EEjSQ61sqKwfdNNDWlO4Q/120x120.png",
-      "match_start_time": "2026-11-21T06:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T08:43:43Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2bl3p535pz8znhgqs4efsv6is",
@@ -17128,7 +17015,6 @@
       "away_team": "Vancouver Whitecaps FC",
       "away_team_id": "umc.cst.15c11taipmwzsqxnkokxnxhdr",
       "away_team_aliases": [
-        "Vancouver Whitecaps",
         "Vancouver",
         "VAN"
       ],
@@ -17140,8 +17026,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32806",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32806",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a69bd9c6b636e2e1ab1fde35c4a8c810-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -17152,7 +17038,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-salt-lake-vs-vancouver-whitecaps-fc/umc.cse.4ubou16w96d6c5v6tbecyrgey"
         }
       ],
-      "crawled_at": "2026-11-28T05:42:37Z"
+      "crawled_at": "2026-11-28T06:42:40Z"
     },
     {
       "source": "apple",
@@ -17181,15 +17067,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WvwjHMK1jiiPiAOSJjjiOg/120x120.png",
       "match_start_time": "2026-11-28T05:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 0,
+      "home_score": 3,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T05:42:37Z"
+      "crawled_at": "2026-11-28T06:42:40Z"
     },
     {
       "source": "apple",
@@ -17219,7 +17105,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CRNLD9Z43InxwPJ8UNxlhA/120x120.png",
       "match_start_time": "2026-11-28T05:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -17227,7 +17113,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T05:42:37Z"
+      "crawled_at": "2026-11-28T06:42:40Z"
     },
     {
       "source": "apple",
@@ -17255,16 +17141,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VctSM-x9eb5S6mOBuVDdVQ/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-28T06:42:40Z"
     },
     {
       "source": "apple",
@@ -17292,16 +17178,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SqJckvABbR80iGxFLvWX8A/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-28T06:42:40Z"
     },
     {
       "source": "apple",
