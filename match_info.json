@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-11-28T06:42:40Z",
+  "updated_at": "2026-11-28T07:42:36Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2bl3p535pz8znhgqs4efsv6is",
-      "apple_event_id": "umc.cse.2bl3p535pz8znhgqs4efsv6is",
-      "title": "Gamba Osaka vs Fagiano Okayama",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Panasonic Stadium Suita, Suita",
-      "home_team": "Gamba Osaka",
-      "home_team_id": "umc.cst.7beswc7vbbaywcsh5r8pmsdef",
-      "home_team_aliases": [
-        "GAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3lnlWQkMLWlFbazGNO7j7w/120x120.png",
-      "away_team": "Fagiano Okayama",
-      "away_team_id": "umc.cst.4b9sfz5a7niptfcp6trnqf4k8",
-      "away_team_aliases": [
-        "Okayama",
-        "OKA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SqJckvABbR80iGxFLvWX8A/120x120.png",
-      "match_start_time": "2026-11-21T07:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-21T09:43:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5e7xrd66ew3njhzctnuk1j7wa",
@@ -17066,8 +17029,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WvwjHMK1jiiPiAOSJjjiOg/120x120.png",
       "match_start_time": "2026-11-28T05:00:00Z",
-      "status": "live",
-      "home_score": 3,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -17075,7 +17038,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T06:42:40Z"
+      "crawled_at": "2026-11-28T07:42:36Z"
     },
     {
       "source": "apple",
@@ -17104,7 +17067,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CRNLD9Z43InxwPJ8UNxlhA/120x120.png",
       "match_start_time": "2026-11-28T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -17113,7 +17076,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T06:42:40Z"
+      "crawled_at": "2026-11-28T07:42:36Z"
     },
     {
       "source": "apple",
@@ -17142,15 +17105,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VctSM-x9eb5S6mOBuVDdVQ/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T06:42:40Z"
+      "crawled_at": "2026-11-28T07:42:36Z"
     },
     {
       "source": "apple",
@@ -17179,7 +17142,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SqJckvABbR80iGxFLvWX8A/120x120.png",
       "match_start_time": "2026-11-28T06:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -17187,7 +17150,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T06:42:40Z"
+      "crawled_at": "2026-11-28T07:42:36Z"
     },
     {
       "source": "apple",
@@ -17215,16 +17178,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/u1amwJwJaiOqmugm7nI6nw/120x120.png",
       "match_start_time": "2026-11-28T07:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-20T10:43:02Z"
+      "crawled_at": "2026-11-28T07:42:36Z"
     },
     {
       "source": "apple",
