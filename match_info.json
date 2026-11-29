@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-29T09:42:41Z",
+  "updated_at": "2026-11-29T10:42:39Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5l05ld3ppgcnf4ae4l54dgz7p",
-      "apple_event_id": "umc.cse.5l05ld3ppgcnf4ae4l54dgz7p",
-      "title": "Erzurumspor FK vs Göztepe SK",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Kazım Karabekir Stadium, Erzurum",
-      "home_team": "Erzurumspor FK",
-      "home_team_id": "umc.cst.2is9rt2ia9b5amy79uvtqcjmg",
-      "home_team_aliases": [
-        "Erzurumspor",
-        "ERZ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NEdx_ZrzLjkws4aPYPmkOg/120x120.png",
-      "away_team": "Göztepe SK",
-      "away_team_id": "umc.cst.2cehvmqpt4ykgio5fz88ilupe",
-      "away_team_aliases": [
-        "Göztepe",
-        "GOZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WzKONoIRPj3w1rVpvmkXuw/120x120.png",
-      "match_start_time": "2026-11-22T10:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-22T12:43:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6obeekgyguzl8gps5z3wgbd4r",
@@ -16171,16 +16133,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rB4-DJgO_YflHXFa5g0QbQ/120x120.png",
       "match_start_time": "2026-11-29T10:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T10:42:39Z"
     },
     {
       "source": "apple",
@@ -16208,16 +16170,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_EtLXJIjvHn1f_QJ9ugpcA/120x120.png",
       "match_start_time": "2026-11-29T10:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T10:42:39Z"
     },
     {
       "source": "apple",
