@@ -1,53 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:42:39Z",
+  "updated_at": "2026-11-29T03:42:39Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.cq9orsgijlvhc5dyf4awsfvb",
-      "apple_event_id": "umc.cse.cq9orsgijlvhc5dyf4awsfvb",
-      "title": "Club Tigres vs Club América",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Universitario, San Nicolás de los Garza",
-      "home_team": "Club Tigres",
-      "home_team_id": "umc.cst.1cv7qxpuncxg9r64hq34s84wv",
-      "home_team_aliases": [
-        "Tigres",
-        "TIG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VyXGp545ktuDGMxVOSSQ_Q/120x120.png",
-      "away_team": "Club América",
-      "away_team_id": "umc.cst.5qmipt8b408hc247k31n2pjqf",
-      "away_team_aliases": [
-        "América",
-        "AME"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nRMiHnmXoRUfXXGzB0HZw/120x120.png",
-      "match_start_time": "2026-11-22T03:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32383",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32383",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32383"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/club-tigres-vs-club-america/umc.cse.cq9orsgijlvhc5dyf4awsfvb"
-        }
-      ],
-      "crawled_at": "2026-11-22T05:43:40Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5l05ld3ppgcnf4ae4l54dgz7p",
@@ -15936,9 +15889,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
       "match_start_time": "2026-11-29T01:30:00Z",
-      "status": "live",
-      "home_score": 3,
-      "away_score": 0,
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32811",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32811",
@@ -15954,7 +15907,7 @@
           "url": "https://tv.apple.com/us/sporting-event/los-angeles-football-club-vs-st-louis-city-sc/umc.cse.6xluz4tr0n97zutc5ff8l3bzx"
         }
       ],
-      "crawled_at": "2026-11-29T02:42:39Z"
+      "crawled_at": "2026-11-29T03:42:39Z"
     },
     {
       "source": "apple",
