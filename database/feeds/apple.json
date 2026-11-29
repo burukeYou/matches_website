@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:39:14Z",
+  "updated_at": "2026-11-29T09:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -7044,15 +7044,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Apv_8UHt4L1ytiqcHOplEQ/120x120.png",
       "match_start_time": "2026-11-29T07:00:00Z",
-      "status": "live",
-      "home_score": 3,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T08:39:14Z"
+      "crawled_at": "2026-11-29T09:39:16Z"
     },
     {
       "source": "apple",
@@ -25063,6 +25063,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-28T00:39:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6gcs6wxpxbvzgc0ula4t20z85",
+      "apple_event_id": "umc.cse.6gcs6wxpxbvzgc0ula4t20z85",
+      "title": "Charlotte vs. Cincinnati",
+      "sport": "football",
+      "competition": "MLS",
+      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Charlotte FC",
+      "home_team_id": "umc.cst.2j10c80n0os1d2h7sr598s6w1",
+      "home_lookup_names": [
+        "Charlotte FC",
+        "Charlotte",
+        "CLT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7tDpuD6yM7ath8QcXLNfGA/120x120.png",
+      "away_team": "FC Cincinnati",
+      "away_team_id": "umc.cst.2pg5pl1t93b37j0bv8hu6qmua",
+      "away_lookup_names": [
+        "FC Cincinnati",
+        "Cincinnati",
+        "CIN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
+      "match_start_time": "2026-12-06T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-29T09:39:16Z"
     },
     {
       "source": "apple",
