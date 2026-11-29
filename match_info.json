@@ -1,128 +1,6 @@
 {
-  "updated_at": "2026-11-29T00:42:40Z",
+  "updated_at": "2026-11-29T01:42:41Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4qz3madfqdttku5pn56gm87c1",
-      "apple_event_id": "umc.cse.4qz3madfqdttku5pn56gm87c1",
-      "title": "Pumas vs CF Monterrey",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Olímpico Universitario, Ciudad de México",
-      "home_team": "Pumas",
-      "home_team_id": "umc.cst.71hpiw3t00pqsccwjp1s9thv6",
-      "home_team_aliases": [
-        "PUM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kqXbduEWph6eDzsMSZ03lg/120x120.png",
-      "away_team": "CF Monterrey",
-      "away_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "away_team_aliases": [
-        "Monterrey",
-        "MTY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
-      "match_start_time": "2026-11-22T01:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32382",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32382",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32382"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/pumas-vs-cf-monterrey/umc.cse.4qz3madfqdttku5pn56gm87c1"
-        }
-      ],
-      "crawled_at": "2026-11-22T03:43:40Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
-      "apple_event_id": "umc.cse.p85j1lnjxngwnsthyidyxhr3",
-      "title": "Washington Spirit vs Kansas City Current",
-      "sport": "football",
-      "competition": "NWSL",
-      "competition_id": "umc.csl.1ro9cn3yn5gxx2imfvb9vpmna",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Audi Field, Washington",
-      "home_team": "Washington Spirit",
-      "home_team_id": "umc.cst.75ivhcf5j3k94rij4zmpycg9n",
-      "home_team_aliases": [
-        "Spirit",
-        "WAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bsCHuzEqxC31RcI8voRImQ/120x120.png",
-      "away_team": "Kansas City Current",
-      "away_team_id": "umc.cst.hu1lilruon990y50xxprqy6m",
-      "away_team_aliases": [
-        "Current",
-        "KC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PD9OlbHmAqyj368tgLGlhw/120x120.png",
-      "match_start_time": "2026-11-22T01:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-22T03:43:40Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2g7qel74zvoi02l5dwggolgcs",
-      "apple_event_id": "umc.cse.2g7qel74zvoi02l5dwggolgcs",
-      "title": "Once Caldas DAF vs Atlético Nacional",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Palogrande, Manizales",
-      "home_team": "Once Caldas DAF",
-      "home_team_id": "umc.cst.2t1bc8kxe4clw4897duy7remy",
-      "home_team_aliases": [
-        "Once Caldas",
-        "ONC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LIP1Sjm2xgZPtpyXTXKWcw/120x120.png",
-      "away_team": "Atlético Nacional",
-      "away_team_id": "umc.cst.4g87uwappdvnbk7kxt4pgiavd",
-      "away_team_aliases": [
-        "Atl. Nacional",
-        "NAC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
-      "match_start_time": "2026-11-22T01:15:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-22T03:43:40Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.522u8owxu1uqq9heb51m1qr9n",
@@ -15937,7 +15815,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8tUgA05YdYjCdz3mUsmxGA/120x120.png",
       "match_start_time": "2026-11-28T23:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
@@ -15946,7 +15824,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T00:42:40Z"
+      "crawled_at": "2026-11-29T01:42:41Z"
     },
     {
       "source": "apple",
@@ -15975,16 +15853,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PsVE8l2Ktsy8fD4atmDqsg/120x120.png",
       "match_start_time": "2026-11-28T23:30:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T00:42:40Z"
+      "crawled_at": "2026-11-29T01:42:41Z"
     },
     {
       "source": "apple",
@@ -16014,7 +15892,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/k9yqy2a2gzYRLj4MTghSSA/120x120.png",
       "match_start_time": "2026-11-28T23:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32810",
@@ -16031,7 +15909,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-cincinnati-vs-nashville-sc/umc.cse.4zxj4hzd34c9n85ya6ptljy5a"
         }
       ],
-      "crawled_at": "2026-11-29T00:42:40Z"
+      "crawled_at": "2026-11-29T01:42:41Z"
     },
     {
       "source": "apple",
@@ -16060,7 +15938,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UnZQgw1guk2sqd1uE8JYng/120x120.png",
       "match_start_time": "2026-11-29T00:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -16068,7 +15946,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T00:42:40Z"
+      "crawled_at": "2026-11-29T01:42:41Z"
     },
     {
       "source": "apple",
