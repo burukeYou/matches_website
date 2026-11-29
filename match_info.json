@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:42:39Z",
+  "updated_at": "2026-11-29T06:42:39Z",
   "matches": [
     {
       "source": "apple",
@@ -15936,14 +15936,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/20b75rxMUNwFCR123pmjog/120x120.png",
       "match_start_time": "2026-11-29T03:30:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 2,
+      "status": "finished",
+      "home_score": 5,
+      "away_score": 7,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32812",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32812",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/83ed8c86f4ca7208b957d250cb948369-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15954,7 +15954,7 @@
           "url": "https://tv.apple.com/us/sporting-event/portland-timbers-vs-fc-dallas/umc.cse.6qyejgytxhdde59blz9tu4mij"
         }
       ],
-      "crawled_at": "2026-11-29T05:42:39Z"
+      "crawled_at": "2026-11-29T06:42:39Z"
     },
     {
       "source": "apple",
@@ -15984,14 +15984,14 @@
       "match_start_time": "2026-11-29T05:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T05:42:39Z"
+      "crawled_at": "2026-11-29T06:42:39Z"
     },
     {
       "source": "apple",
@@ -16057,16 +16057,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3lnlWQkMLWlFbazGNO7j7w/120x120.png",
       "match_start_time": "2026-11-29T06:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T06:42:39Z"
     },
     {
       "source": "apple",
@@ -16095,16 +16095,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5FNaP-l1HvH8m-hRB2PkYw/120x120.png",
       "match_start_time": "2026-11-29T06:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T06:42:39Z"
     },
     {
       "source": "apple",
