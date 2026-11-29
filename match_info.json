@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:42:39Z",
+  "updated_at": "2026-11-29T04:42:41Z",
   "matches": [
     {
       "source": "apple",
@@ -15895,8 +15895,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32811",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32811",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/18dbadd6d24f234aa7669956eab5b8cf-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15907,7 +15907,7 @@
           "url": "https://tv.apple.com/us/sporting-event/los-angeles-football-club-vs-st-louis-city-sc/umc.cse.6xluz4tr0n97zutc5ff8l3bzx"
         }
       ],
-      "crawled_at": "2026-11-29T03:42:39Z"
+      "crawled_at": "2026-11-29T04:42:41Z"
     },
     {
       "source": "apple",
@@ -15936,9 +15936,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/20b75rxMUNwFCR123pmjog/120x120.png",
       "match_start_time": "2026-11-29T03:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32812",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32812",
@@ -15954,7 +15954,7 @@
           "url": "https://tv.apple.com/us/sporting-event/portland-timbers-vs-fc-dallas/umc.cse.6qyejgytxhdde59blz9tu4mij"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-29T04:42:41Z"
     },
     {
       "source": "apple",
