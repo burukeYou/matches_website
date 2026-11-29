@@ -1,31 +1,6 @@
 {
-  "updated_at": "2026-11-29T14:39:14Z",
+  "updated_at": "2026-11-29T15:39:15Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "32760",
-      "title": "Valencia vs Osasuna",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Valencia",
-      "home_team_icon": "https://flagcdn.com/w80/es.png",
-      "away_team": "Osasuna",
-      "away_team_icon": "https://flagcdn.com/w80/es.png",
-      "match_start_time": "2026-11-29T13:00:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32760",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32760",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/79ccf043cdda96dce3088f4db9aaca01-thumbnail.jpg",
-      "crawled_at": "2026-11-29T13:39:15Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32872",
@@ -266,7 +241,7 @@
       "away_team": "Barcelona",
       "away_team_icon": "https://flagcdn.com/w80/es.png",
       "match_start_time": "2026-11-29T15:15:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -274,7 +249,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/32761",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c6feda10e574eec750f56041f2924759-thumbnail.jpg",
-      "crawled_at": "2026-11-23T05:39:13Z"
+      "crawled_at": "2026-11-29T15:39:15Z"
     },
     {
       "source": "livextv",
