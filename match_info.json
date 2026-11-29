@@ -1,90 +1,6 @@
 {
-  "updated_at": "2026-11-29T22:42:38Z",
+  "updated_at": "2026-11-29T23:42:36Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.16njgejv0azsq1emn6zmriiig",
-      "apple_event_id": "umc.cse.16njgejv0azsq1emn6zmriiig",
-      "title": "Chivas de Guadalajara vs Cruz Azul",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Akron, Zapopan",
-      "home_team": "Chivas de Guadalajara",
-      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
-      "home_team_aliases": [
-        "Chivas",
-        "GDL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
-      "away_team": "Cruz Azul",
-      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
-      "away_team_aliases": [
-        "CAZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
-      "match_start_time": "2026-11-22T23:07:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32384",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32384",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32384"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/chivas-de-guadalajara-vs-cruz-azul/umc.cse.16njgejv0azsq1emn6zmriiig"
-        }
-      ],
-      "crawled_at": "2026-11-23T01:43:41Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4slrgv634anisdu4n5k78msa3",
-      "apple_event_id": "umc.cse.4slrgv634anisdu4n5k78msa3",
-      "title": "Deportes Limache vs Deportes La Serena",
-      "sport": "football",
-      "competition": "Chilean Primera División",
-      "competition_id": "umc.csl.573yv9fa4aj5j9msycmb6k5c",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Lucio Fariña Fernández, Quillota",
-      "home_team": "Deportes Limache",
-      "home_team_id": "umc.cst.45ypwkh71iffewk94w9c0x8wp",
-      "home_team_aliases": [
-        "Limache",
-        "LIM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TwOI-k7QJzTft3FagvUNeQ/120x120.png",
-      "away_team": "Deportes La Serena",
-      "away_team_id": "umc.cst.6b3ucr3pp2x2yygyt06qdmk2h",
-      "away_team_aliases": [
-        "La Serena",
-        "SER"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PsVE8l2Ktsy8fD4atmDqsg/120x120.png",
-      "match_start_time": "2026-11-22T23:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T01:43:41Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.243dism8s1bdtd0931hs7ay5w",
@@ -15987,16 +15903,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gN00uCyOVgHX8q7dHDxkBg/120x120.png",
       "match_start_time": "2026-11-29T21:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16025,16 +15941,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pn7uvuiCJCmErasyzwkDVw/120x120.png",
       "match_start_time": "2026-11-29T21:00:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 4,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 5,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16062,8 +15978,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TMBCV2hcZtoZlRLg_EwpMw/120x120.png",
       "match_start_time": "2026-11-29T21:30:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16071,7 +15987,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16099,7 +16015,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ruwbJqZXOBemoxIVwooESw/120x120.png",
       "match_start_time": "2026-11-29T21:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -16108,7 +16024,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16136,7 +16052,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Y4wnRogOL4qmumWD4aJ75w/120x120.png",
       "match_start_time": "2026-11-29T21:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 1,
       "popular": 0,
@@ -16145,7 +16061,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16214,14 +16130,14 @@
       "match_start_time": "2026-11-29T22:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T22:42:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16250,16 +16166,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iEI5asJwYT773Kb8YoKplQ/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16288,16 +16204,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sU2njC0vbN7huCm9eskyOg/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16325,16 +16241,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bbKo62YX0vfzuzG_EnG3ag/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -16363,16 +16279,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dENcBgMe6mM7lXnGUdM8Ng/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-21T00:43:38Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
@@ -23479,7 +23395,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Dens Park, Dundee",
+      "venue": "CalForth Construction Arena at Tannadice Park, Dundee",
       "home_team": "Dundee FC",
       "home_team_id": "umc.cst.r0uxisdzd3zz850oekdvp0b6",
       "home_team_aliases": [
@@ -23504,7 +23420,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T21:42:39Z"
+      "crawled_at": "2026-11-29T23:42:36Z"
     },
     {
       "source": "apple",
