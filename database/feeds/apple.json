@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:39:15Z",
+  "updated_at": "2026-11-29T08:39:14Z",
   "matches": [
     {
       "source": "apple",
@@ -6966,7 +6966,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3lnlWQkMLWlFbazGNO7j7w/120x120.png",
       "match_start_time": "2026-11-29T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 2,
       "popular": 0,
@@ -6974,7 +6974,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T07:39:15Z"
+      "crawled_at": "2026-11-29T08:39:14Z"
     },
     {
       "source": "apple",
@@ -7005,7 +7005,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5FNaP-l1HvH8m-hRB2PkYw/120x120.png",
       "match_start_time": "2026-11-29T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -7013,7 +7013,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T07:39:15Z"
+      "crawled_at": "2026-11-29T08:39:14Z"
     },
     {
       "source": "apple",
@@ -7045,14 +7045,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Apv_8UHt4L1ytiqcHOplEQ/120x120.png",
       "match_start_time": "2026-11-29T07:00:00Z",
       "status": "live",
-      "home_score": 2,
-      "away_score": 0,
+      "home_score": 3,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T07:39:15Z"
+      "crawled_at": "2026-11-29T08:39:14Z"
     },
     {
       "source": "apple",
@@ -24985,6 +24985,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-28T00:39:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.573xak8irxhtvdhv6hrl53dau",
+      "apple_event_id": "umc.cse.573xak8irxhtvdhv6hrl53dau",
+      "title": "River Plate vs. Independiente",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Monumental, Ciudad de Buenos Aires",
+      "home_team": "CA River Plate",
+      "home_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
+      "home_lookup_names": [
+        "CA River Plate",
+        "River Plate",
+        "RIV"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
+      "away_team": "C.A. Independiente",
+      "away_team_id": "umc.cst.15d8qe31xemkx7kdgt0hsdfdl",
+      "away_lookup_names": [
+        "C.A. Independiente",
+        "Independiente",
+        "IND"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OXRgMrG-x42N2yDw0p0aOQ/120x120.png",
+      "match_start_time": "2026-12-06T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-29T08:39:14Z"
     },
     {
       "source": "apple",
