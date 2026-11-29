@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-29T01:42:41Z",
+  "updated_at": "2026-11-29T02:42:39Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.522u8owxu1uqq9heb51m1qr9n",
-      "apple_event_id": "umc.cse.522u8owxu1uqq9heb51m1qr9n",
-      "title": "Wellington Phoenix FC vs Macarthur FC",
-      "sport": "football",
-      "competition": "Australian A-League Men",
-      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Hnry Stadium, Wellington",
-      "home_team": "Wellington Phoenix FC",
-      "home_team_id": "umc.cst.qovwqpuxnv306t1tlmumma4w",
-      "home_team_aliases": [
-        "Wellington",
-        "WEL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/siNl9uNqL0fz0_Tv4WG5LA/120x120.png",
-      "away_team": "Macarthur FC",
-      "away_team_id": "umc.cst.7ba10652mjv9hfdr1yrj1nwgf",
-      "away_team_aliases": [
-        "Macarthur",
-        "MAC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rs_PiK2s7fDFG9BgnXoRBw/120x120.png",
-      "match_start_time": "2026-11-22T02:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-22T04:43:35Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.cq9orsgijlvhc5dyf4awsfvb",
@@ -15891,14 +15853,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/k9yqy2a2gzYRLj4MTghSSA/120x120.png",
       "match_start_time": "2026-11-28T23:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32810",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32810",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/470d28bd0205de1acca93c762ee0d4a8-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15909,7 +15871,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-cincinnati-vs-nashville-sc/umc.cse.4zxj4hzd34c9n85ya6ptljy5a"
         }
       ],
-      "crawled_at": "2026-11-29T01:42:41Z"
+      "crawled_at": "2026-11-29T02:42:39Z"
     },
     {
       "source": "apple",
@@ -15937,16 +15899,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UnZQgw1guk2sqd1uE8JYng/120x120.png",
       "match_start_time": "2026-11-29T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T01:42:41Z"
+      "crawled_at": "2026-11-29T02:42:39Z"
     },
     {
       "source": "apple",
@@ -15974,9 +15936,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
       "match_start_time": "2026-11-29T01:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 3,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32811",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32811",
@@ -15992,7 +15954,7 @@
           "url": "https://tv.apple.com/us/sporting-event/los-angeles-football-club-vs-st-louis-city-sc/umc.cse.6xluz4tr0n97zutc5ff8l3bzx"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-29T02:42:39Z"
     },
     {
       "source": "apple",
