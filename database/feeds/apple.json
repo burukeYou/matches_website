@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:39:17Z",
+  "updated_at": "2026-11-30T22:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -10224,7 +10224,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wuWWCTMb8fNNn9_Tss-w0Q/120x120.png",
       "match_start_time": "2026-11-30T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -10232,7 +10232,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/rcd-espanyol-vs-getafe-cf/umc.cse.34q0hshllnmyx1fq5gmphu07w",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T20:39:17Z"
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -10263,15 +10263,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RGlrv03YNQ23HmZ4kQvD9Q/120x120.png",
       "match_start_time": "2026-11-30T20:15:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T20:39:17Z"
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -10302,15 +10302,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/E4odYIp8_7uQfM415BAWRA/120x120.png",
       "match_start_time": "2026-11-30T20:15:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T21:39:17Z"
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -10341,15 +10341,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mmkeZw3gCqXCP8O3wZV_zg/120x120.png",
       "match_start_time": "2026-11-30T20:30:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 2,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T21:39:17Z"
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -12088,83 +12088,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-25T07:39:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3bursa90wg8cypjwnfhpoxq5u",
-      "apple_event_id": "umc.cse.3bursa90wg8cypjwnfhpoxq5u",
-      "title": "Monterrey vs. Chivas",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio BBVA, Guadalupe",
-      "home_team": "CF Monterrey",
-      "home_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "home_lookup_names": [
-        "CF Monterrey",
-        "Monterrey",
-        "MTY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
-      "away_team": "Chivas de Guadalajara",
-      "away_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
-      "away_lookup_names": [
-        "Chivas de Guadalajara",
-        "Chivas",
-        "GDL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
-      "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-30T06:39:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.jxkr4d4g3z3p9tsn0qptwglc",
-      "apple_event_id": "umc.cse.jxkr4d4g3z3p9tsn0qptwglc",
-      "title": "Toluca vs. Cruz Azul",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nemesio Diez, Toluca",
-      "home_team": "Toluca FC",
-      "home_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
-      "home_lookup_names": [
-        "Toluca FC",
-        "Toluca",
-        "TOL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
-      "away_team": "Cruz Azul",
-      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
-      "away_lookup_names": [
-        "Cruz Azul",
-        "CAZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
-      "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-30T06:39:14Z"
     },
     {
       "source": "apple",
@@ -13983,6 +13906,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5xszxs5t97yuzm84j10y5tuzx",
+      "apple_event_id": "umc.cse.5xszxs5t97yuzm84j10y5tuzx",
+      "title": "Toluca vs. Cruz Azul",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Nemesio Diez, Toluca",
+      "home_team": "Toluca FC",
+      "home_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
+      "home_lookup_names": [
+        "Toluca FC",
+        "Toluca",
+        "TOL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
+      "away_team": "Cruz Azul",
+      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "away_lookup_names": [
+        "Cruz Azul",
+        "CAZ"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "match_start_time": "2026-12-03T02:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-30T22:39:16Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.4gp46rhd6bj1xhaeldp8jbkts",
       "apple_event_id": "umc.cse.4gp46rhd6bj1xhaeldp8jbkts",
       "title": "San Jose vs. Houston",
@@ -14517,6 +14478,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-26T20:39:16Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.xsfigj5tz5zzwpxr545yjki9",
+      "apple_event_id": "umc.cse.xsfigj5tz5zzwpxr545yjki9",
+      "title": "Monterrey vs. Chivas",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio BBVA, Guadalupe",
+      "home_team": "CF Monterrey",
+      "home_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
+      "home_lookup_names": [
+        "CF Monterrey",
+        "Monterrey",
+        "MTY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
+      "away_team": "Chivas de Guadalajara",
+      "away_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "away_lookup_names": [
+        "Chivas de Guadalajara",
+        "Chivas",
+        "GDL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "match_start_time": "2026-12-04T03:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -19377,44 +19377,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.25v42ehrihhb8u3h3vnq4i6n1",
-      "apple_event_id": "umc.cse.25v42ehrihhb8u3h3vnq4i6n1",
-      "title": "Cruz Azul vs. Toluca",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Banorte, Ciudad de México",
-      "home_team": "Cruz Azul",
-      "home_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
-      "home_lookup_names": [
-        "Cruz Azul",
-        "CAZ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
-      "away_team": "Toluca FC",
-      "away_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
-      "away_lookup_names": [
-        "Toluca FC",
-        "Toluca",
-        "TOL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
-      "match_start_time": "2026-12-05T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-30T06:39:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.54ycitz9zadwblc9s8ortaw71",
       "apple_event_id": "umc.cse.54ycitz9zadwblc9s8ortaw71",
       "title": "Vålerenga vs. Rosenborg",
@@ -19451,45 +19413,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-27T00:39:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.627zbfwbwu8gzzepbbn30v07d",
-      "apple_event_id": "umc.cse.627zbfwbwu8gzzepbbn30v07d",
-      "title": "Chivas vs. Monterrey",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Akron, Zapopan",
-      "home_team": "Chivas de Guadalajara",
-      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
-      "home_lookup_names": [
-        "Chivas de Guadalajara",
-        "Chivas",
-        "GDL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
-      "away_team": "CF Monterrey",
-      "away_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "away_lookup_names": [
-        "CF Monterrey",
-        "Monterrey",
-        "MTY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
-      "match_start_time": "2026-12-05T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-30T06:39:14Z"
     },
     {
       "source": "apple",
@@ -20837,6 +20760,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-28T00:39:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.25v42ehrihhb8u3h3vnq4i6n1",
+      "apple_event_id": "umc.cse.25v42ehrihhb8u3h3vnq4i6n1",
+      "title": "Cruz Azul vs. Toluca",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Banorte, Ciudad de México",
+      "home_team": "Cruz Azul",
+      "home_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "home_lookup_names": [
+        "Cruz Azul",
+        "CAZ"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "away_team": "Toluca FC",
+      "away_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
+      "away_lookup_names": [
+        "Toluca FC",
+        "Toluca",
+        "TOL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
+      "match_start_time": "2026-12-06T03:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
@@ -24615,6 +24576,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-30T13:39:18Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.627zbfwbwu8gzzepbbn30v07d",
+      "apple_event_id": "umc.cse.627zbfwbwu8gzzepbbn30v07d",
+      "title": "Chivas vs. Monterrey",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Akron, Zapopan",
+      "home_team": "Chivas de Guadalajara",
+      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "home_lookup_names": [
+        "Chivas de Guadalajara",
+        "Chivas",
+        "GDL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "away_team": "CF Monterrey",
+      "away_team_id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
+      "away_lookup_names": [
+        "CF Monterrey",
+        "Monterrey",
+        "MTY"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
+      "match_start_time": "2026-12-07T02:07:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-30T22:39:16Z"
     },
     {
       "source": "apple",
