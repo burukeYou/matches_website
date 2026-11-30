@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-11-30T16:42:37Z",
+  "updated_at": "2026-11-30T17:42:32Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5ukz9qqrb3elz3i2k4xe6x9w0",
-      "apple_event_id": "umc.cse.5ukz9qqrb3elz3i2k4xe6x9w0",
-      "title": "Istanbul Başakşehir FK vs Çorum FK",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Başakşehir Fatih Terim Stadium, Istanbul",
-      "home_team": "Istanbul Başakşehir FK",
-      "home_team_id": "umc.cst.z02y70l2u0b7p6cvucyet4i2",
-      "home_team_aliases": [
-        "Başakşehir",
-        "BFK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l3VgmpUzfryoX52SEqdjfA/120x120.png",
-      "away_team": "Çorum FK",
-      "away_team_id": "umc.cst.1ooimn9d7ndns40yam96umuy6",
-      "away_team_aliases": [
-        "Çorum",
-        "CRM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/se7lplBNGKCQtCRqwqY51Q/120x120.png",
-      "match_start_time": "2026-11-23T17:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T19:43:04Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.173crp231lv0wbqfcsi45ah7g",
@@ -16239,9 +16201,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
       "match_start_time": "2026-11-30T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/32792",
       "play_url": "https://livextv.hybrows.workers.dev/watch/32792",
@@ -16257,7 +16219,7 @@
           "url": "https://tv.apple.com/us/sporting-event/us-lecce-vs-atalanta-bc/umc.cse.2khpb3syg7pc0c0fgcgggmwta"
         }
       ],
-      "crawled_at": "2026-11-23T05:43:37Z"
+      "crawled_at": "2026-11-30T17:42:32Z"
     },
     {
       "source": "apple",
@@ -30240,6 +30202,78 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.121ox1s6cg292k72rxavfueaf",
+      "apple_event_id": "umc.cse.121ox1s6cg292k72rxavfueaf",
+      "title": "AZ II vs TOP Oss",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "AFAS Trainingscomplex, Wijdewormer",
+      "home_team": "AZ II",
+      "home_team_id": "umc.cst.2rpv5i2apeft4di79wlc8tjoa",
+      "home_team_aliases": [
+        "JAZ"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sac8DWL658A-0KPHzCFPYA/120x120.png",
+      "away_team": "TOP Oss",
+      "away_team_id": "umc.cst.3ste58xab2obe7nd2j2jxckjq",
+      "away_team_aliases": [
+        "TOP"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GaDTIUmU5AO6R7DWPe0_xw/120x120.png",
+      "match_start_time": "2026-12-07T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-30T17:42:32Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.40qikp30rc95b4tncnwypyvdv",
+      "apple_event_id": "umc.cse.40qikp30rc95b4tncnwypyvdv",
+      "title": "Dordrecht vs Vitesse",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "M-Scores Stadion, Dordrecht",
+      "home_team": "Dordrecht",
+      "home_team_id": "umc.cst.55p5qotev5hjlkp3s8cr6n97s",
+      "home_team_aliases": [
+        "DOR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XRKy9H-DHQS9UpWxi8bKQg/120x120.png",
+      "away_team": "Vitesse",
+      "away_team_id": "umc.cst.ad77h8sdjuv3p34uys4b13th",
+      "away_team_aliases": [
+        "VIT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WTERFeGGWGr0k4Un1U8UcQ/120x120.png",
+      "match_start_time": "2026-12-07T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-30T17:42:32Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.4tug1eubtsx3tdjk5kue5c8k4",
       "apple_event_id": "umc.cse.4tug1eubtsx3tdjk5kue5c8k4",
       "title": "PSV II vs De Graafschap",
@@ -30273,6 +30307,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-29T00:42:40Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6cnnatsvvrwcv591bg0jh3bga",
+      "apple_event_id": "umc.cse.6cnnatsvvrwcv591bg0jh3bga",
+      "title": "Utrecht II vs Almere City",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Sportcomplex Zoudenbalch, Utrecht",
+      "home_team": "Utrecht II",
+      "home_team_id": "umc.cst.60ec5q91y8vgcjohwl9yntm6y",
+      "home_team_aliases": [
+        "JUT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
+      "away_team": "Almere City",
+      "away_team_id": "umc.cst.69qaiv9y4vzug56g05lo1ztqa",
+      "away_team_aliases": [
+        "ALM"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ifm8HBuSJjuyM_ENENTaQQ/120x120.png",
+      "match_start_time": "2026-12-07T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-30T17:42:32Z"
     },
     {
       "source": "apple",
@@ -30856,6 +30926,40 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-30T00:42:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2qnzxgv3i1kvvunacbtq8exue",
+      "apple_event_id": "umc.cse.2qnzxgv3i1kvvunacbtq8exue",
+      "title": "VVV vs RKC Waalwijk",
+      "sport": "football",
+      "competition": "Dutch Eerste Divisie",
+      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Seacon Stadion ? De Koel ?, Venlo",
+      "home_team": "VVV",
+      "home_team_id": "umc.cst.7h183oc5je31yea2k4dhxv0e4",
+      "home_team_aliases": [],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/66EOM73Ze1Xk1ak-TDNo4A/120x120.png",
+      "away_team": "RKC Waalwijk",
+      "away_team_id": "umc.cst.ux071ucumo8g3c43ycqw1xpc",
+      "away_team_aliases": [
+        "RKC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GShD8vpvuNlCZusBTajX3Q/120x120.png",
+      "match_start_time": "2026-12-08T17:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-30T17:42:32Z"
     },
     {
       "source": "apple",
