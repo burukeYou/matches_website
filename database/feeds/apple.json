@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:39:20Z",
+  "updated_at": "2026-11-30T19:39:17Z",
   "matches": [
     {
       "source": "apple",
@@ -9875,7 +9875,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
       "match_start_time": "2026-11-30T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 2,
       "popular": 0,
@@ -9883,7 +9883,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/us-lecce-vs-atalanta-bc/umc.cse.2khpb3syg7pc0c0fgcgggmwta",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T18:39:20Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -9993,14 +9993,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T18:39:20Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -10031,14 +10031,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SfTjzqdpAg96hSGpZKfDjw/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T18:39:20Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -10070,14 +10070,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/riWeFPEdNr5xbJzVY5aR_Q/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-30T18:39:20Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -10107,15 +10107,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ETKJAA-IY7Hppdue1J7whQ/120x120.png",
       "match_start_time": "2026-11-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-25T07:39:14Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -10146,15 +10146,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
       "match_start_time": "2026-11-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-25T07:39:14Z"
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",
@@ -13906,44 +13906,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
-      "apple_event_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
-      "title": "St. Louis vs. LAFC",
-      "sport": "football",
-      "competition": "MLS",
-      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Energizer Park, St. Louis",
-      "home_team": "St. Louis CITY SC",
-      "home_team_id": "umc.cst.7d17qr6f7cdtd2pok0m84gyoz",
-      "home_lookup_names": [
-        "St. Louis CITY SC",
-        "St. Louis",
-        "STL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
-      "away_team": "Los Angeles Football Club",
-      "away_team_id": "umc.cst.2dawsmn6z7a77otpog04jowi8",
-      "away_lookup_names": [
-        "Los Angeles Football Club",
-        "LAFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
-      "match_start_time": "2026-12-03T01:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio",
-      "play_url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-25T07:39:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.7j6kqcgyxq1k1yo5htezzqyl3",
       "apple_event_id": "umc.cse.7j6kqcgyxq1k1yo5htezzqyl3",
       "title": "Atl. Nacional vs. Santa Fe",
@@ -13980,6 +13942,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-25T07:39:14Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
+      "apple_event_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
+      "title": "St. Louis vs. LAFC",
+      "sport": "football",
+      "competition": "MLS",
+      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Energizer Park, St. Louis",
+      "home_team": "St. Louis CITY SC",
+      "home_team_id": "umc.cst.7d17qr6f7cdtd2pok0m84gyoz",
+      "home_lookup_names": [
+        "St. Louis CITY SC",
+        "St. Louis",
+        "STL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
+      "away_team": "Los Angeles Football Club",
+      "away_team_id": "umc.cst.2dawsmn6z7a77otpog04jowi8",
+      "away_lookup_names": [
+        "Los Angeles Football Club",
+        "LAFC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
+      "match_start_time": "2026-12-03T01:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio",
+      "play_url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-11-30T19:39:17Z"
     },
     {
       "source": "apple",

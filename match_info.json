@@ -1,190 +1,6 @@
 {
-  "updated_at": "2026-11-30T18:42:38Z",
+  "updated_at": "2026-11-30T19:42:33Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1hfjy62rzbh6v6s09rmc3uu1p",
-      "apple_event_id": "umc.cse.1hfjy62rzbh6v6s09rmc3uu1p",
-      "title": "Vitesse vs De Graafschap",
-      "sport": "football",
-      "competition": "Dutch Eerste Divisie",
-      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "GelreDome, Arnhem",
-      "home_team": "Vitesse",
-      "home_team_id": "umc.cst.ad77h8sdjuv3p34uys4b13th",
-      "home_team_aliases": [
-        "VIT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WTERFeGGWGr0k4Un1U8UcQ/120x120.png",
-      "away_team": "De Graafschap",
-      "away_team_id": "umc.cst.3avcwzjrid9272hw2hbgbms01",
-      "away_team_aliases": [
-        "DG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GTVi9B4cwKlC1U4KsFePiA/120x120.png",
-      "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T21:43:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.52ehzvze7b335qikk9bn0bl1v",
-      "apple_event_id": "umc.cse.52ehzvze7b335qikk9bn0bl1v",
-      "title": "PSV II vs Utrecht II",
-      "sport": "football",
-      "competition": "Dutch Eerste Divisie",
-      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "TenCate Stadion De Herdgang, Eindhoven",
-      "home_team": "PSV II",
-      "home_team_id": "umc.cst.74lp1wru6gm1hykew37ksgktu",
-      "home_team_aliases": [
-        "JPS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
-      "away_team": "Utrecht II",
-      "away_team_id": "umc.cst.60ec5q91y8vgcjohwl9yntm6y",
-      "away_team_aliases": [
-        "JUT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
-      "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T21:43:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6wvllahhnd2y6yp9kmi9h2p4",
-      "apple_event_id": "umc.cse.6wvllahhnd2y6yp9kmi9h2p4",
-      "title": "Ajax II vs AZ II",
-      "sport": "football",
-      "competition": "Dutch Eerste Divisie",
-      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sportpark De Toekomst, Amsterdam",
-      "home_team": "Ajax II",
-      "home_team_id": "umc.cst.6j69ohv61xff0eb3kpkh90mt0",
-      "home_team_aliases": [
-        "JAJ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9Xc21WTDikFhDvzS8V264w/120x120.png",
-      "away_team": "AZ II",
-      "away_team_id": "umc.cst.2rpv5i2apeft4di79wlc8tjoa",
-      "away_team_aliases": [
-        "JAZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sac8DWL658A-0KPHzCFPYA/120x120.png",
-      "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T21:43:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.ylier285s90yb1abjl8lzqxt",
-      "apple_event_id": "umc.cse.ylier285s90yb1abjl8lzqxt",
-      "title": "RCD Espanyol vs Valencia CF",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ciudad Esportiva Dani Jarque, Sant Adrià de Besòs",
-      "home_team": "RCD Espanyol",
-      "home_team_id": "umc.cst.65s165exhbrhmj1m5csgivk9m",
-      "home_team_aliases": [
-        "Espanyol",
-        "ESP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bdhW3-VVbDlFRltSeU-Fuw/120x120.png",
-      "away_team": "Valencia CF",
-      "away_team_id": "umc.cst.4sddxc6vw3r3pz89f4w01mmv6",
-      "away_team_aliases": [
-        "Valencia",
-        "VCF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gfkh1Em4JroR3YTnssqm2g/120x120.png",
-      "match_start_time": "2026-11-23T19:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T21:43:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4z0zbo0v0memh41ix13gdg3jq",
-      "apple_event_id": "umc.cse.4z0zbo0v0memh41ix13gdg3jq",
-      "title": "AD Ceuta FC vs UD Almería",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal Alfonso Murube, Ceuta",
-      "home_team": "AD Ceuta FC",
-      "home_team_id": "umc.cst.6tdk38l949da3usqlmp2642l8",
-      "home_team_aliases": [
-        "Ceuta",
-        "ADC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/asz4Ha5i7O97T3Tjg1g9Yw/120x120.png",
-      "away_team": "UD Almería",
-      "away_team_id": "umc.cst.4zqrocttd2o7wumigw8iewuet",
-      "away_team_aliases": [
-        "Almería",
-        "ALM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yr0njJx0OOavBVUVb2PIrQ/120x120.png",
-      "match_start_time": "2026-11-23T19:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T21:43:03Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1mufmck8b5yksd6ntu8hrhpli",
@@ -16005,7 +15821,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
       "match_start_time": "2026-11-30T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 2,
       "popular": 0,
@@ -16023,7 +15839,7 @@
           "url": "https://tv.apple.com/us/sporting-event/us-lecce-vs-atalanta-bc/umc.cse.2khpb3syg7pc0c0fgcgggmwta"
         }
       ],
-      "crawled_at": "2026-11-30T18:42:38Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -16091,7 +15907,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16099,7 +15915,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T18:42:38Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -16128,7 +15944,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SfTjzqdpAg96hSGpZKfDjw/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -16136,7 +15952,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T18:42:38Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -16166,7 +15982,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/riWeFPEdNr5xbJzVY5aR_Q/120x120.png",
       "match_start_time": "2026-11-30T18:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16174,7 +15990,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T18:42:38Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -16202,16 +16018,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ETKJAA-IY7Hppdue1J7whQ/120x120.png",
       "match_start_time": "2026-11-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -16240,16 +16056,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
       "match_start_time": "2026-11-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-22T00:43:39Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
@@ -19577,6 +19393,43 @@
       "crawled_at": "2026-11-30T05:42:34Z"
     },
     {
+      "source": "livextv",
+      "source_match_id": "33218",
+      "apple_event_id": null,
+      "title": "St. Louis CITY SC vs LAFC",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "St. Louis CITY SC",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "",
+      "away_team": "LAFC",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/us.png",
+      "match_start_time": "2026-12-03T01:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33218",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33218",
+      "source_names": "HD | Apple TV",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/dd3e757b37471d7e0a4738249ea695c8-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33218"
+        }
+      ],
+      "crawled_at": "2026-11-30T19:42:33Z"
+    },
+    {
       "source": "apple",
       "source_match_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
       "apple_event_id": "umc.cse.xgfb128q6wmgnivgiigifsio",
@@ -19601,15 +19454,15 @@
         "LAFC"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
-      "match_start_time": "2026-12-03T01:00:00Z",
+      "match_start_time": "2026-12-03T01:30:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33218",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33218",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/dd3e757b37471d7e0a4738249ea695c8-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -19620,7 +19473,7 @@
           "url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-11-30T19:42:33Z"
     },
     {
       "source": "apple",
