@@ -1,116 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:42:37Z",
+  "updated_at": "2026-11-30T15:42:40Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3pj6cjblhikfbivct1ili2uub",
-      "apple_event_id": "umc.cse.3pj6cjblhikfbivct1ili2uub",
-      "title": "El Gouna vs Zamalek",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Khaled Bichara Stadium, El-Gouna",
-      "home_team": "El Gouna",
-      "home_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
-      "home_team_aliases": [
-        "GOU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
-      "away_team": "Zamalek",
-      "away_team_id": "umc.cst.3lcro0a0zvu7dc6sjwsyc27dy",
-      "away_team_aliases": [
-        "ZAM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uhH224kezEW6bi1BlVVViA/120x120.png",
-      "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T17:43:08Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6xbhkgrq4gc4z0k290j80u5la",
-      "apple_event_id": "umc.cse.6xbhkgrq4gc4z0k290j80u5la",
-      "title": "Asteras Tripolis FC vs Aris Thessaloniki FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Theodoros Kolokotronis Stadium, Tripoli",
-      "home_team": "Asteras Tripolis FC",
-      "home_team_id": "umc.cst.5htwgbx03bmv8vfrjoki0uqhq",
-      "home_team_aliases": [
-        "Asteras",
-        "AST"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Ov_3TcQDCmmiZiKOGvzrTA/120x120.png",
-      "away_team": "Aris Thessaloniki FC",
-      "away_team_id": "umc.cst.4mfx0utstxbuk5qmcrpqedg3h",
-      "away_team_aliases": [
-        "Aris",
-        "ARIS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DFV1XGjvkSEfmnjuXHu6xw/120x120.png",
-      "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T17:43:08Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7jftdfvt087c99n77pno7xkr9",
-      "apple_event_id": "umc.cse.7jftdfvt087c99n77pno7xkr9",
-      "title": "Wadi Degla vs Al Ittihad",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Suez Stadium, as-Suways (Suez)",
-      "home_team": "Wadi Degla",
-      "home_team_id": "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1",
-      "home_team_aliases": [
-        "WDFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wyycko35rGw8yF356wqn4Q/120x120.png",
-      "away_team": "Al Ittihad",
-      "away_team_id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
-      "away_team_aliases": [
-        "ITT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nO9mswnIaFzzWu8-UYFRGQ/120x120.png",
-      "match_start_time": "2026-11-23T15:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T17:43:08Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5ukz9qqrb3elz3i2k4xe6x9w0",
@@ -16274,7 +16164,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6gyvkVhetPgkSTnWvQ1O3g/120x120.png",
       "match_start_time": "2026-11-30T14:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16282,7 +16172,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T14:42:37Z"
+      "crawled_at": "2026-11-30T15:42:40Z"
     },
     {
       "source": "apple",
