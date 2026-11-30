@@ -1,87 +1,6 @@
 {
-  "updated_at": "2026-11-30T00:42:39Z",
+  "updated_at": "2026-11-30T01:42:38Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.243dism8s1bdtd0931hs7ay5w",
-      "apple_event_id": "umc.cse.243dism8s1bdtd0931hs7ay5w",
-      "title": "Instituto ACC vs CA Huracán",
-      "sport": "football",
-      "competition": "Argentine Liga Profesional",
-      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Mario Alberto Kempes, Córdoba",
-      "home_team": "Instituto ACC",
-      "home_team_id": "umc.cst.6jxzaq2f66thjbnf90jlqk1td",
-      "home_team_aliases": [
-        "Instituto",
-        "INS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YF7S8LEn9hmkZwFDjxa_nw/120x120.png",
-      "away_team": "CA Huracán",
-      "away_team_id": "umc.cst.6sanso1evl5061fbi3vynbiel",
-      "away_team_aliases": [
-        "Huracán",
-        "HUR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lhcC9atC41RYQ7nfDMiPwg/120x120.png",
-      "match_start_time": "2026-11-23T01:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T03:43:38Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1pfp07ooxas1n8zkrwzbxmqv9",
-      "apple_event_id": "umc.cse.1pfp07ooxas1n8zkrwzbxmqv9",
-      "title": "Club Querétaro vs Club Necaxa",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Corregidora, Santiago de Querétaro",
-      "home_team": "Club Querétaro",
-      "home_team_id": "umc.cst.65krve4pgjx4j0jn5v7w2kb7i",
-      "home_team_aliases": [
-        "Querétaro",
-        "QRO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l3o269g3zQG6U-8Ve9c5Sg/120x120.png",
-      "away_team": "Club Necaxa",
-      "away_team_id": "umc.cst.4gnzjm8mk2sveylex1j57w0qc",
-      "away_team_aliases": [
-        "Necaxa",
-        "NCX"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D6v5gpiX4ntpWNSIuhHcUQ/120x120.png",
-      "match_start_time": "2026-11-23T01:10:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32385",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32385",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32385"
-        }
-      ],
-      "crawled_at": "2026-11-23T03:43:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3pj6cjblhikfbivct1ili2uub",
@@ -16166,16 +16085,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iEI5asJwYT773Kb8YoKplQ/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-11-30T01:42:38Z"
     },
     {
       "source": "apple",
@@ -16204,8 +16123,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sU2njC0vbN7huCm9eskyOg/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -16213,7 +16132,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-11-30T01:42:38Z"
     },
     {
       "source": "apple",
@@ -16241,16 +16160,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bbKo62YX0vfzuzG_EnG3ag/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-11-30T01:42:38Z"
     },
     {
       "source": "apple",
@@ -16279,8 +16198,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dENcBgMe6mM7lXnGUdM8Ng/120x120.png",
       "match_start_time": "2026-11-29T23:30:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16288,7 +16207,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-11-30T01:42:38Z"
     },
     {
       "source": "apple",
