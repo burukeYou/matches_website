@@ -1088,7 +1088,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Belgian Pro League"
+        "Belgian Pro League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Club Brugge KV",
@@ -1133,7 +1134,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Manchester City",
@@ -1605,6 +1607,57 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.1btekg63oh5po8usyd6qlxfop",
+      "apple_team_ids": [
+        "umc.cst.1btekg63oh5po8usyd6qlxfop"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Deportivo Alavés",
+        "ar": "ديبورتيفو ألافيس",
+        "as": "আলাভেছ",
+        "bn": "দেপোর্তিভো আলাভেস",
+        "brx": "अलावेस",
+        "doi": "अलावेस",
+        "gu": "અલાવેસ",
+        "he": "אלאבס",
+        "hi": "देपोर्टीβο अलव्स",
+        "ja": "デポルティボ・アラベス",
+        "kn": "ಅಲಾವೆಸ್",
+        "ko": "데포르티보 알라베스",
+        "kok": "अलावेस",
+        "ks": "الاویس",
+        "mai": "अलावेस",
+        "ml": "അലാവെസ്",
+        "mni": "ꯑꯂꯥꯚꯦꯁ",
+        "mr": "अलावेस",
+        "ne": "अलाभेस",
+        "or": "ଆଲାଭେସ୍",
+        "pa": "ਅਲਾਵੇਸ",
+        "ru": "Алавес",
+        "sa": "अलावेस्",
+        "sat": "ᱟᱞᱟᱵᱷᱮᱥ",
+        "sd": "الاويس",
+        "ta": "அலாவேஸ்",
+        "te": "అలావెస్",
+        "th": "เดปอร์ตีโบอาลาเบส",
+        "uk": "Алавес",
+        "ur": "الاویز",
+        "zh-CN": "阿尔梅里亚",
+        "zh-Hans": "阿拉维斯竞技俱乐部",
+        "zh-Hant": "艾拉維斯體育會",
+        "zh-TW": "阿拉維斯"
+      },
+      "aliases": [
+        "ALA",
+        "Alavés"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.1d6hhfn4z20r8jas0welwa1ok",
       "apple_team_ids": [
         "umc.cst.1d6hhfn4z20r8jas0welwa1ok"
@@ -1848,6 +1901,59 @@
       "aliases": [
         "WIM",
         "Wimborne"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.1dz7ixzh6alx7jsndi8jj1zlw",
+      "apple_team_ids": [
+        "umc.cst.1dz7ixzh6alx7jsndi8jj1zlw"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Athletic Club",
+        "ar": "أثلتيك بلباو",
+        "as": "এথলেটিক ক্লাব",
+        "bn": "অ্যাথলেটিক বিলবাও",
+        "brx": "एथलेटिक क्लाब",
+        "de": "Athletic Bilbao",
+        "doi": "एथलेटिक क्लब",
+        "fr": "Athletic Bilbao",
+        "gu": "એથ્લેટિક ક્લબ",
+        "hi": "एथलेटिक बिलबाओ",
+        "id": "Athletic Bilbao",
+        "it": "Athletic Bilbao",
+        "ja": "アスレティック・クラブ",
+        "kn": "ಅಥ್ಲೆಟಿಕ್ ಕ್ಲಬ್",
+        "ko": "애슬레틱 클럽",
+        "kok": "अ‍ॅथलेटिक क्लब",
+        "ks": "ایتھلیٹک کلب",
+        "mai": "एथलेटिक क्लब",
+        "ml": "അത്‌ലറ്റിക് ബിൽബാവോ",
+        "mni": "ꯑꯦꯊꯂꯦꯇꯤꯛ ꯀ꯭ꯂꯕ",
+        "mr": "अ ॅथलेटिक बिल्बाओ",
+        "ms": "Athletic Bilbao",
+        "ne": "एथलेटिक क्लब",
+        "or": "ଆଥଲେଟିକ୍ କ୍ଲବ୍",
+        "pa": "ਅਥਲੇਟਿਕ ਕਲੱਬ ਬਿਲਬੂ",
+        "ru": "Атлетик Бильбао",
+        "sa": "एथ्लेटिक् क्लब्",
+        "sat": "ᱮᱛᱷᱞᱮᱴᱤᱠ ᱠᱞᱟᱵᱽ",
+        "sd": "ايٿليٽڪ ڪلب",
+        "ta": "அத்லெடிக் பில்பாஓ",
+        "te": "అథ్లెటిక్ క్లబ్",
+        "th": "อัตเลติกเดบิลบาโอ",
+        "tr": "Athletic Bilbao",
+        "ur": "ایتھلیٹک بلباؤ ایف سی",
+        "vi": "Athletic Bilbao",
+        "zh-Hans": "毕尔巴鄂竞技俱乐部",
+        "zh-Hant": "畢爾包競技"
+      },
+      "aliases": [
+        "ATH"
       ],
       "wikidata": null
     },
@@ -2412,6 +2518,45 @@
       "aliases": [
         "BIF",
         "Brøndby"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.1ij6my9l6os9u4jijcnipn6ep",
+      "apple_team_ids": [
+        "umc.cst.1ij6my9l6os9u4jijcnipn6ep"
+      ],
+      "gender": "men",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "names": {
+        "en": "Sabah FC",
+        "as": "চাবাহ এফ চি",
+        "bn": "সাবাহ এফসি",
+        "brx": "साबाह एफ.सि.",
+        "doi": "सबाह एफसी",
+        "gu": "સબાહ એફસી",
+        "hi": "सबा एफसी",
+        "kn": "ಸಬಾಹ್ ಎಫ್.ಸಿ.",
+        "kok": "साबाह एफसी",
+        "ks": "صباح ایف سی",
+        "mai": "सबह एफसी",
+        "ml": "സബാഹ് എഫ്.സി.",
+        "mr": "साबाह एफ.सी.",
+        "ne": "सबा एफसी",
+        "pa": "ਸਬਾਹ ਐਫਸੀ",
+        "sa": "सबा एफ.सी.",
+        "sat": "ᱥᱟᱵᱟᱦ ᱮᱯᱷ.ᱥᱤ.",
+        "sd": "صباح ايف سي",
+        "ta": "சபா FC",
+        "te": "సబా ఎఫ్.సి.",
+        "ur": "صباح ایف سی",
+        "zh-Hans": "沙巴足球协会"
+      },
+      "aliases": [
+        "SAB",
+        "Sabah"
       ],
       "wikidata": null
     },
@@ -3106,6 +3251,56 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.1qwbqh459v3y4g3spp6ai4fw8",
+      "apple_team_ids": [
+        "umc.cst.1qwbqh459v3y4g3spp6ai4fw8"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Atlético de Madrid",
+        "ar": "أتلتيكو مدريد",
+        "as": "এটলেটিকো মাদ্ৰিদ",
+        "bn": "আতলেতিকো মাদ্রিদ",
+        "brx": "आतलेतिको माद्रिद",
+        "doi": "एटलेटिको मैड्रिड",
+        "gu": "એટલેટિકો મેડ્રિડ",
+        "he": "אטלטיקו מדריד",
+        "hi": "एटलेटिको मैड्रिड",
+        "ja": "アトレティコ・マドリード",
+        "kn": "ಅಟ್ಲೆಟಿಕೊ ಮ್ಯಾಡ್ರಿಡ್",
+        "ko": "아틀레티코 마드리드",
+        "kok": "ऍटलेटिको मॅड्रिड",
+        "ks": "ایٹلیٹیکو میڈرڈ",
+        "mai": "एटलेटिको म्याड्रिड",
+        "ml": "അത്‌ലറ്റിക്കോ മാഡ്രിഡ്",
+        "mni": "ꯑꯦꯠꯂꯦꯇꯤꯀꯣ ꯃꯥꯗ꯭ꯔꯤꯗ",
+        "mr": "अॅटलेटिको माद्रिद",
+        "ne": "एटलेटिको म्याड्रिड",
+        "or": "ଆଟଲେଟିକୋ ମାଦ୍ରିଦ",
+        "pa": "ਅਥਲੇਟਿਕੋ ਮਾਦਰੀਦ",
+        "pl": "Atlético Madryt",
+        "ru": "Атлетико Мадрид",
+        "sa": "अत्लेतिको मद्रिद्",
+        "sat": "ᱟᱛᱞᱮᱛᱤᱠᱳ ᱢᱟᱫᱨᱤᱫᱽ",
+        "sd": "ايٽليٽيڪو ميڊرڊ",
+        "ta": "அத்லெடிகோ மாட்ரிட்",
+        "te": "అట్లెటికో మాడ్రిడ్",
+        "th": "อัตเลติโกเดมาดริด",
+        "uk": "Атлетіко Мадрид",
+        "ur": "ایٹلیٹیکو میدرد ایف سی",
+        "zh-Hans": "马德里竞技俱乐部",
+        "zh-Hant": "馬德里競技俱樂部"
+      },
+      "aliases": [
+        "Atlético Madrid",
+        "ATM"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.1qxial91pfg181bytjy0jxo2",
       "apple_team_ids": [
         "umc.cst.1qxial91pfg181bytjy0jxo2"
@@ -3747,6 +3942,60 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.1us6ria0xq5bj10clmmws0lfe",
+      "apple_team_ids": [
+        "umc.cst.1us6ria0xq5bj10clmmws0lfe"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "FC Badalona Women",
+        "ar": "بادالونا للسيدات",
+        "as": "এফ চি বাডালোনা মহিলা",
+        "bn": "এফসি বাদালোনা উইমেন",
+        "brx": "एफसी बादालना हिन्जाव",
+        "de": "FC Badalona Frauen",
+        "doi": "एफसी बडालोना वुमेन",
+        "es": "FC Badalona Femenino",
+        "fr": "FC Badalona Féminin",
+        "gu": "એફસી બડાલોના વિમેન",
+        "hi": "एफसी बडालोना वूमेन",
+        "id": "FC Badalona Putri",
+        "it": "FC Badalona Femminile",
+        "ja": "FCバダロナ・ウィメン",
+        "kn": "ಎಫ್‌ಸಿ ಬಡಲೋನಾ ವುಮೆನ್",
+        "ko": "FC 바달로나 페메니",
+        "kok": "FC बाडालोना विमेन",
+        "ks": "ایف سی بادالونا ویمن",
+        "mai": "एफसी बादालोना महिला",
+        "ml": "എഫ്.സി. ബദലോണ വിമൻ",
+        "mr": "एफसी बडालोना महिला",
+        "ms": "FC Badalona Wanita",
+        "ne": "एफसी बाडालोना महिला",
+        "or": "FC ବାଡାଲୋନା ମହିଳା",
+        "pa": "ਐਫ.ਸੀ. ਬਾਦਾਲੋਨਾ ਮਹਿਲਾ",
+        "pt": "FC Badalona Feminino",
+        "ru": "ФК «Бадалона» (Ж)",
+        "sa": "एफ़ सी बादालोना महिला",
+        "sd": "ايف سي بادالونا وومين",
+        "ta": "எஃப்சி படலோனா மகளிர்",
+        "te": "FC బడలోనా ఉమెన్",
+        "th": "เอฟซี บาดาโลน่า (ญ)",
+        "tr": "FC Badalona Kadın",
+        "ur": "ایف سی باڈالونا ویمن",
+        "vi": "Nữ FC Badalona",
+        "zh-Hans": "巴达洛纳女子足球俱乐部",
+        "zh-Hant": "萊萬特巴達洛納女子足球俱樂部"
+      },
+      "aliases": [
+        "BAD",
+        "Badalona"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.1v6uj8xbyqukz4ucj438zqbay",
       "apple_team_ids": [
         "umc.cst.1v6uj8xbyqukz4ucj438zqbay"
@@ -4346,6 +4595,56 @@
       "aliases": [
         "WOL",
         "Wolves"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.266yjzgwm0bogcws3f2ohu853",
+      "apple_team_ids": [
+        "umc.cst.266yjzgwm0bogcws3f2ohu853"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Real Madrid CF",
+        "ar": "ريال مدريد",
+        "as": "ৰিয়েল মাদ্ৰিদ চি এফ",
+        "bn": "রিয়াল মাদ্রিদ ফুটবল ক্লাব",
+        "brx": "रियाल माद्रिद",
+        "doi": "रियल मैड्रिड",
+        "gu": "રિયલ મેડ્રિડ",
+        "he": "ריאל מדריד",
+        "hi": "रियल मैड्रिड सी. एफ़",
+        "ja": "レアル・マドリード",
+        "kn": "ರಿಯಲ್ ಮಡ್ರಿಡ್",
+        "ko": "레알 마드리드",
+        "kok": "रेआल माद्रिद",
+        "ks": "ریال میڈرڈ",
+        "mai": "रियल म्याड्रिड",
+        "ml": "റയൽ മാഡ്രിഡ്",
+        "mni": "ꯔꯤꯑꯦꯜ ꯃꯥꯗ꯭ꯔꯤꯗ",
+        "mr": "रेआल माद्रिद",
+        "ne": "रियल म्याड्रिड",
+        "or": "ରିଅଲ ମାଦ୍ରିଦ",
+        "pa": "ਰੀਅਲ ਮੈਡਰਿਡ ਫੁੱਟਬਾਲ ਕਲੱਬ",
+        "ru": "Реал Мадрид",
+        "sa": "रियाल मैड्रिड",
+        "sat": "ᱨᱤᱭᱮᱞ ᱢᱟᱫᱨᱤᱫᱽ",
+        "sd": "ريال ميڊرڊ",
+        "ta": "ரியல் மாட்ரிட் கால்பந்து கழகம்",
+        "te": "రియల్ మాడ్రిడ్",
+        "th": "สโมสรฟุตบอลเรอัลมาดริด",
+        "uk": "Реал Мадрид",
+        "ur": "ریال میدرد",
+        "zh-Hans": "皇家马德里足球俱乐部",
+        "zh-Hant": "皇家馬德里足球俱樂部"
+      },
+      "aliases": [
+        "Real Madrid",
+        "Real Madrid Club de Fútbol",
+        "RMA"
       ],
       "wikidata": null
     },
@@ -6035,7 +6334,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Primeira Liga"
+        "Primeira Liga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Sporting CP",
@@ -10019,7 +10319,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Turkish Süper Lig"
+        "Turkish Süper Lig",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Galatasaray A.Ş",
@@ -11163,51 +11464,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.3u52vjbbdt8olsn2tmthajf6q",
-      "apple_team_ids": [
-        "umc.cst.3u52vjbbdt8olsn2tmthajf6q"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Australian A-League Men"
-      ],
-      "names": {
-        "en": "Melbourne City FC",
-        "as": "মেলবৰ্ণ চিটি এফ চি",
-        "bn": "মেলবোর্ন সিটি এফসি",
-        "brx": "मेलबर्न सिटि एफ सि",
-        "doi": "मेलबर्न सिटी एफसी",
-        "gu": "મેલબોર્ન સિટી એફસી",
-        "hi": "मेलबर्न सिटी एफसी",
-        "ja": "メルボルン・シティFC",
-        "kn": "ಮೆಲ್ಬೋರ್ನ್ ಸಿಟಿ ಎಫ್‌ಸಿ",
-        "ko": "멜버른 시티 FC",
-        "kok": "मेलबर्न सिटी एफसी",
-        "ks": "میلبورن سِٹی ایف سی",
-        "mai": "मेलबोर्न सिटी एफसी",
-        "ml": "മെൽബൺ സിറ്റി എഫ്.സി.",
-        "mni": "ꯃꯦꯜꯕꯣꯔꯟ ꯁꯤꯇꯤ ꯑꯦꯐ.ꯁꯤ.",
-        "mr": "मेलबर्न सिटी एफसी",
-        "ne": "मेलबर्न सिटी एफसी",
-        "or": "ମେଲବୋର୍ଣ୍ଣ ସିଟି ଏଫ୍.ସି.",
-        "pa": "ਮੈਲਬੌਰਨ ਸਿਟੀ FC",
-        "ru": "ФК «Мельбурн Сити»",
-        "sa": "मेलबोर्न सिटी एफसी",
-        "sat": "ᱢᱮᱞᱵᱚᱨᱱ ᱥᱤᱴᱤ ᱮᱯᱷᱥᱤ",
-        "sd": "ميلبورن سٽي ايف سي",
-        "ta": "மெல்போர்ன் சிட்டி எஃப்.சி.",
-        "te": "మెల్‌బోర్న్ సిటీ FC",
-        "ur": "میلبورن سٹی ایف سی",
-        "zh-Hans": "墨尔本城足球俱乐部",
-        "zh-Hant": "墨爾本城足球俱樂部"
-      },
-      "aliases": [
-        "MCY",
-        "Melbourne City"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.3ubtmuibvdnwxccvxihtxig5j",
       "apple_team_ids": [
         "umc.cst.3ubtmuibvdnwxccvxihtxig5j"
@@ -12027,6 +12283,33 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.41qd87ybootzkii6aelfxyfa5",
+      "apple_team_ids": [
+        "umc.cst.41qd87ybootzkii6aelfxyfa5"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "El Sharqiya ENPPI",
+        "de": "El Sharkia Enppi SC",
+        "es": "El Sharkia Enppi SC",
+        "fr": "El Sharkia Enppi SC",
+        "it": "El Sharkia Enppi SC",
+        "ja": "エル・シャルキーヤEnppiSC",
+        "ko": "엘 샤르키아 엔피 SC",
+        "pt": "El Sharkia Enppi SC",
+        "ru": "ФК «Эль-Шаркия ЕНППИ»",
+        "zh-Hans": "El Sharkia Enppi SC",
+        "zh-Hant": "艾爾夏奇亞 ENPPI 體育俱樂部"
+      },
+      "aliases": [
+        "SEF"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.41qwa4wyn2rf03h2htwj1au6l",
       "apple_team_ids": [
         "umc.cst.41qwa4wyn2rf03h2htwj1au6l"
@@ -12333,7 +12616,8 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal"
+        "DFB Pokal",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "RB Leipzig",
@@ -12416,6 +12700,28 @@
       "aliases": [
         "CAD",
         "Cádiz"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
+      "apple_team_ids": [
+        "umc.cst.443ov2fqk61ifr26s2t5phpq4"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "El Gouna",
+        "ja": "エル・グーナFC",
+        "ko": "엘 구나 FC",
+        "ru": "ФК «Эль-Гуна»",
+        "zh-Hans": "艾尔古纳足球俱乐部",
+        "zh-Hant": "艾高娜足球俱樂部"
+      },
+      "aliases": [
+        "GOU"
       ],
       "wikidata": null
     },
@@ -13038,6 +13344,28 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "apple_team_ids": [
+        "umc.cst.47tbgycemmrj599brvbypqezt"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Ceramica Cleopatra",
+        "ja": "セラミカ・クレオパトラFC",
+        "ko": "세라미카 클레오파트라 FC",
+        "ru": "ФК «Керамика Клеопатра»",
+        "zh-Hans": "塞拉米卡克里奥帕特拉足球俱乐部",
+        "zh-Hant": "切拉米卡克里奧帕特拉足球俱樂部"
+      },
+      "aliases": [
+        "CER"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.47tlistr9igwjwl2m58u50i7i",
       "apple_team_ids": [
         "umc.cst.47tlistr9igwjwl2m58u50i7i"
@@ -13316,50 +13644,6 @@
       },
       "aliases": [
         "EUP"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.49w6alcdkf209bmm74b4dw4yd",
-      "apple_team_ids": [
-        "umc.cst.49w6alcdkf209bmm74b4dw4yd"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Brazilian Série B"
-      ],
-      "names": {
-        "en": "Vila Nova FC",
-        "ar": "فيلا نوفا",
-        "as": "ভিলা নভা এফ চি",
-        "bn": "ভিলা নোভা এফসি",
-        "brx": "भिला नभा एफ सि",
-        "doi": "विला नोवा एफसी",
-        "gu": "વિલા નોવા એફસી",
-        "hi": "विला नोवा एफसी",
-        "ja": "ヴィラ・ノヴァFC",
-        "kn": "ವಿಲಾ ನೋವಾ ಎಫ್‌ಸಿ",
-        "ko": "빌라 노바 FC",
-        "kok": "व्हिला नोव्हा एफ.सी.",
-        "mai": "विला नोवा एफसी",
-        "ml": "വില നോവ എഫ്.സി.",
-        "mr": "व्हिला नोव्हा एफसी",
-        "ne": "भिला नोभा एफसी",
-        "or": "ଭିଲା ନୋভা ଏଫସି",
-        "pa": "ਵਿਲਾ ਨੋਵਾ ਐਫਸੀ",
-        "ru": "ФК «Вила-Нова»",
-        "sa": "विला नोवा एफ॰सी॰",
-        "sd": "ولا نووا ايف سي",
-        "ta": "விலா நோவா எஃப்.சி.",
-        "te": "విలా నోవా ఎఫ్.సి.",
-        "th": "วิลา โนวา",
-        "ur": "ولا نووا ایف سی",
-        "zh-Hans": "维拉诺瓦足球俱乐部",
-        "zh-Hant": "維拉諾瓦足球俱樂部"
-      },
-      "aliases": [
-        "VIL",
-        "Vila Nova"
       ],
       "wikidata": null
     },
@@ -14502,7 +14786,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Norwegian Eliteserien"
+        "Norwegian Eliteserien",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Viking FK",
@@ -14684,57 +14969,14 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4ij5b601g40zzr4zn8he83h8q",
-      "apple_team_ids": [
-        "umc.cst.4ij5b601g40zzr4zn8he83h8q"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Belgian Pro League"
-      ],
-      "names": {
-        "en": "KV Kortrijk",
-        "as": "কে ভি কৰ্টৰাইক",
-        "bn": "কেভি কোর্তরাইক",
-        "brx": "के.भि. करट्राइक",
-        "doi": "केवी कोर्ट्रिज्क",
-        "fr": "KV Courtrai",
-        "gu": "કેવી કોર્ટ્રાઈક",
-        "hi": "केवी कॉर्ट्राइक",
-        "ja": "KVコルトレイク",
-        "kn": "ಕೆವಿ ಕೋರ್ಟ್ರಿಜ್ಕ್",
-        "ko": "KV 코르트레이크",
-        "kok": "केव्ही कोर्ट्राइक",
-        "ks": "کے وی کورٹریک",
-        "mai": "केभी कोर्ट्राइक",
-        "ml": "കെ.വി. കോർട്രൈക്ക്",
-        "mr": "केव्ही कोर्ट्राइक",
-        "ne": "केभी कोर्ट्राइक",
-        "or": "କେଭି କୋର୍ଟ୍ରାଇକ୍",
-        "pa": "ਕੇਵੀ ਕੋਰਟ੍ਰਿਜਕ",
-        "ru": "ФК «Кортрейк»",
-        "sa": "के.वी. कोर्ट्रिज्क",
-        "sd": "ڪي وي ڪورٽريڪ",
-        "ta": "கேவி கோர்ட்ரிஜ்க்",
-        "te": "కె.వి. కోర్ట్రిజ్క్",
-        "ur": "کے وی کورٹرجک",
-        "zh-Hans": "科特赖克足球俱乐部",
-        "zh-Hant": "皇家科特賴克足球俱樂部"
-      },
-      "aliases": [
-        "Kortrijk",
-        "KVK"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.4ijswm8js8lhy53ornprs9hwl",
       "apple_team_ids": [
         "umc.cst.4ijswm8js8lhy53ornprs9hwl"
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Manchester United",
@@ -15652,6 +15894,60 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.4sddxc6vw3r3pz89f4w01mmv6",
+      "apple_team_ids": [
+        "umc.cst.4sddxc6vw3r3pz89f4w01mmv6"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Valencia CF",
+        "ar": "نادي فالنسيا",
+        "as": "ভেলেন্সিয়া",
+        "bn": "ভ্যালেন্সিয়া",
+        "brx": "भ्यालेन्सिया",
+        "doi": "वेलेंसिया",
+        "es": "Valencia Club de Fútbol",
+        "fr": "Valencia Club de Fútbol",
+        "gu": "વેલેન્સિયા",
+        "he": "ולנסיה CF",
+        "hi": "वैलेंसिया CF",
+        "it": "Valencia Club de Fútbol",
+        "ja": "バレンシアCF",
+        "kn": "ವ್ಯಾಲೆನ್ಸಿಯಾ",
+        "ko": "발렌시아 CF",
+        "kok": "व्हॅलेन्सिया",
+        "ks": "ویلینسیا",
+        "mai": "भ्यालेन्सिया",
+        "ml": "വലൻസിയ",
+        "mni": "ꯚꯦꯂꯦꯟꯁꯤꯌꯥ",
+        "mr": "व्हॅलेन्सिया",
+        "ne": "भ्यालेन्सिया",
+        "or": "ଭାଲେନ୍ସିଆ",
+        "pa": "ਵੈਲੇਂਸੀਆ",
+        "pt": "Valencia Club de Fútbol",
+        "ru": "Валенсия (футбольный клуб)",
+        "sa": "वैलेंसिया",
+        "sat": "ᱵᱷᱮᱞᱮᱱᱥᱤᱭᱟ",
+        "sd": "ويلنسيا",
+        "ta": "வலென்சியா",
+        "te": "వాలెన్సియా",
+        "th": "บาเลนเซีย",
+        "uk": "Валенсія FC",
+        "ur": "ویلنسیا",
+        "zh-Hans": "瓦伦西亚足球俱乐部",
+        "zh-Hant": "巴倫西亞足球俱樂部",
+        "zh-TW": "瓦倫西亞"
+      },
+      "aliases": [
+        "Valencia",
+        "VCF"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.4tclxan90djp77kl5h8kh8nzb",
       "apple_team_ids": [
         "umc.cst.4tclxan90djp77kl5h8kh8nzb"
@@ -15809,7 +16105,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Dutch Eredivisie"
+        "Dutch Eredivisie",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Feyenoord",
@@ -16388,6 +16685,33 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.52fjbndhp79ywmwut2a0rzwm5",
+      "apple_team_ids": [
+        "umc.cst.52fjbndhp79ywmwut2a0rzwm5"
+      ],
+      "gender": "men",
+      "competitions": [
+        "UEFA Champions League"
+      ],
+      "names": {
+        "en": "Slavia Praha",
+        "de": "SK Slavia Prague",
+        "es": "SK Slavia de Praga",
+        "fr": "SK Slavia Prague",
+        "it": "SK Slavia Prague",
+        "ja": "SKスラヴィア・プラハ",
+        "ko": "SK 슬라비아 프라하",
+        "pt": "SK Slavia Praga",
+        "ru": "ФК «Славия» Прага",
+        "zh-Hans": "布拉格斯拉维亚",
+        "zh-Hant": "SK Slavia Prague"
+      },
+      "aliases": [
+        "SKS"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.52ibxzpjmh7pvppzh6krhl349",
       "apple_team_ids": [
         "umc.cst.52ibxzpjmh7pvppzh6krhl349"
@@ -16894,6 +17218,60 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.57sucwin6csam3phebdsxr6jl",
+      "apple_team_ids": [
+        "umc.cst.57sucwin6csam3phebdsxr6jl"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "FC Barcelona",
+        "ar": "نادي برشلونة",
+        "as": "এফ. চি. বাৰ্চিলোনা",
+        "bn": "ফুটবল ক্লাব বার্সেলোনা",
+        "brx": "बार्सेलोना",
+        "doi": "बार्सिलोना",
+        "es": "Fútbol Club Barcelona",
+        "fr": "FC Barcelone",
+        "gu": "બાર્સેલોના",
+        "he": "ברצלונה",
+        "hi": "एफ सी बार्सिलोना",
+        "ja": "FCバルセロナ",
+        "kn": "ಎಫ್ ಸಿ ಬಾರ್ಸಲೋನ",
+        "ko": "FC 바르셀로나",
+        "kok": "बार्सिलोना",
+        "ks": "بارسلونا",
+        "mai": "एफसी बार्सिलोना",
+        "ml": "എഫ്.സി. ബാഴ്സലോണ",
+        "mni": "ꯕꯥꯔꯁꯦꯂꯣꯅꯥ",
+        "mr": "एफ.सी. बार्सेलोना",
+        "ne": "एफसी बार्सिलोना",
+        "or": "ବାର୍ସେଲୋନା ଫୁଟବଲ କ୍ଲବ",
+        "pa": "ਫੁੱਟਬਾਲ ਕਲੱਬ ਬਾਰਸੀਲੋਨਾ",
+        "pt": "Futbol Club Barcelona",
+        "ru": "Барселона",
+        "sa": "बार्सिलोना",
+        "sat": "ᱵᱟᱨᱥᱮᱞᱚᱱᱟ",
+        "sd": "بارسلونا",
+        "ta": "பார்சிலோனா கால்பந்துக் கழகம்",
+        "te": "బార్సిలోనా",
+        "th": "สโมสรฟุตบอลบาร์เซโลนา",
+        "uk": "Барселона",
+        "ur": "ایف سی بارسلونا",
+        "zh-CN": "塞维利亚竞技",
+        "zh-Hans": "巴塞罗那足球俱乐部",
+        "zh-Hant": "巴塞隆納足球俱樂部",
+        "zh-TW": "塞維利亞競技"
+      },
+      "aliases": [
+        "Barcelona",
+        "FCB"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.57w6fmfuyvy8n886sn5xcqvij",
       "apple_team_ids": [
         "umc.cst.57w6fmfuyvy8n886sn5xcqvij"
@@ -16980,6 +17358,33 @@
       "aliases": [
         "CLB",
         "Columbus"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
+      "apple_team_ids": [
+        "umc.cst.58f4bbc78l86rkfy345coiwhl"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Al Ittihad",
+        "de": "Al Ittihad Alexandria SC",
+        "es": "Al Ittihad Alexandria SC",
+        "fr": "Al Ittihad Alexandria SC",
+        "it": "Al-Ittihad Alessandria SC",
+        "ja": "アル・イテハド・アレクサンドリアSC",
+        "ko": "알 이티하드 알렉산드리아 SC",
+        "pt": "Al Ittihad Alexandria SC",
+        "ru": "ФК «Аль-Иттихад» Александрия",
+        "zh-Hans": "亚历山大联足球俱乐部",
+        "zh-Hant": "亞歷山大伊蒂哈德體育俱樂部"
+      },
+      "aliases": [
+        "ITT"
       ],
       "wikidata": null
     },
@@ -18724,7 +19129,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Serie A"
+        "Serie A",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "AS Roma",
@@ -19478,28 +19884,6 @@
       "aliases": [
         "Lillestrøm",
         "LSK"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.5vgqiv5ykzk1be1124tx45ob3",
-      "apple_team_ids": [
-        "umc.cst.5vgqiv5ykzk1be1124tx45ob3"
-      ],
-      "gender": "men",
-      "competitions": [
-        "South African Premiership"
-      ],
-      "names": {
-        "en": "Stellenbosch",
-        "ja": "ステレンボッシュFC",
-        "ko": "스텔렌보쉬 FC",
-        "ru": "ФК «Стелленбос»",
-        "zh-Hans": "斯泰伦博斯足球俱乐部",
-        "zh-Hant": "斯泰倫博斯足球俱樂部"
-      },
-      "aliases": [
-        "STB"
       ],
       "wikidata": null
     },
@@ -20465,52 +20849,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.62k3wr91saygg6gts8buw76ti",
-      "apple_team_ids": [
-        "umc.cst.62k3wr91saygg6gts8buw76ti"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Belgian Pro League"
-      ],
-      "names": {
-        "en": "OH Leuven",
-        "ar": "آود هيفرلي لوفين",
-        "as": "অ' এইচ লিউভেন",
-        "bn": "ওএইচ লুভেন",
-        "brx": "ओएच ल्युभेन",
-        "de": "Oud-Heverlee Löwen",
-        "doi": "ओएच ल्यूवेन",
-        "fr": "OH Louvain",
-        "gu": "ઓએચ લ્યુવેન",
-        "hi": "ओएच ल्यूवेन",
-        "it": "OH Lovanio",
-        "ja": "OHルーヴェン",
-        "kn": "ಒಎಚ್ ಲೆವೆನ್",
-        "ko": "OH 뢰번",
-        "kok": "ओएच ल्यूवेन",
-        "mai": "ओएच ल्युवेन",
-        "ml": "ഒ.എച്ച്. ലൂവൻ",
-        "mr": "ओएच ल्युव्हेन",
-        "ne": "ओएच लुभेन",
-        "or": "ଓଏଚ Leuven",
-        "pa": "ਓਐਚ ਲੂਵੇਨ",
-        "ru": "Ауд-Хеверле Лёвен",
-        "sa": "ओ एच् ल्यूवेन्",
-        "sd": "او ايڇ ليوين",
-        "ta": "ஓ.ஹெச். லியூவன்",
-        "te": "ఓహెచ్ లెవెన్",
-        "th": "โอเอช ลูเวิน",
-        "ur": "او ایچ لیوون",
-        "zh-Hans": "旧海弗莱鲁汶",
-        "zh-Hant": "OH 魯汶"
-      },
-      "aliases": [
-        "OHL"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.62qfr5jvev86ub4scwiqrc12o",
       "apple_team_ids": [
         "umc.cst.62qfr5jvev86ub4scwiqrc12o"
@@ -20923,6 +21261,60 @@
       "aliases": [
         "THU",
         "Thun"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.65s165exhbrhmj1m5csgivk9m",
+      "apple_team_ids": [
+        "umc.cst.65s165exhbrhmj1m5csgivk9m"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "RCD Espanyol",
+        "ar": "إسبانيول",
+        "as": "এস্পানিঅ'ল",
+        "bn": "এস্পানিওল",
+        "brx": "एस्पानियोल",
+        "de": "Espanyol Barcelona",
+        "doi": "एस्पेनयोल",
+        "fr": "Espanyol de Barcelone",
+        "gu": "એસ્પાન્યોલ",
+        "he": "אספניול",
+        "hi": "एस्पान्योल RCD",
+        "it": "Espanyol",
+        "ja": "レアル・オビエド",
+        "kn": "ಎಸ್ಪಾನ್ಯೋಲ್",
+        "ko": "레알 오비에도",
+        "kok": "एस्पान्योल",
+        "ks": "ایسپانیول",
+        "mai": "एस्पान्योल",
+        "ml": "എസ്പാന്യോൾ",
+        "mni": "ꯑꯦꯁ꯭ꯄꯥꯅ꯭ꯌꯣꯜ",
+        "mr": "एस्पान्योल",
+        "ne": "एस्पान्योल",
+        "or": "ଏସ୍ପାନିଓଲ୍",
+        "pa": "ਏਸਪਾਨਿਓਲ",
+        "pt": "Espanyol",
+        "ru": "Эспаньол",
+        "sa": "एस्पान्योल",
+        "sat": "Espanyol",
+        "sd": "ايسپانيول",
+        "ta": "எஸ்பான்யோல்",
+        "te": "ఎస్పాన్యోల్",
+        "th": "เอส파โญล",
+        "uk": "Еспаньйол",
+        "ur": "ایسپانیول",
+        "vi": "Espanyol",
+        "zh-Hans": "皇家西班牙人体育俱乐部",
+        "zh-Hant": "皇家西班牙人體育俱樂部"
+      },
+      "aliases": [
+        "ESP",
+        "Espanyol"
       ],
       "wikidata": null
     },
@@ -23766,7 +24158,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Greek Super League"
+        "Greek Super League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "AEK Athens FC",
@@ -23825,6 +24218,28 @@
       },
       "aliases": [
         "UTR"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1",
+      "apple_team_ids": [
+        "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Wadi Degla",
+        "ja": "ワディ・デグラFC",
+        "ko": "와디 데글라 FC",
+        "ru": "ФК «Вади Дегла»",
+        "zh-Hans": "瓦迪德格拉足球俱乐部",
+        "zh-Hant": "瓦迪德格拉足球俱樂部"
+      },
+      "aliases": [
+        "WDFC"
       ],
       "wikidata": null
     },
@@ -23889,6 +24304,28 @@
       },
       "aliases": [
         "ABH"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.6yk2a74168909lx87vabz9qpq",
+      "apple_team_ids": [
+        "umc.cst.6yk2a74168909lx87vabz9qpq"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "National Bank of Egypt",
+        "ja": "ナショナルバンク・オブ・エジプト",
+        "ko": "내셔널 뱅크 오브 이집트",
+        "ru": "Национальный банк Египта",
+        "zh-Hans": "埃及国民银行",
+        "zh-Hant": "埃及國家銀行"
+      },
+      "aliases": [
+        "NBE"
       ],
       "wikidata": null
     },
@@ -24104,7 +24541,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Premier League"
+        "Premier League",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Aston Villa",
@@ -25276,7 +25714,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "LaLiga"
+        "LaLiga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "FC Barcelona",
@@ -25366,48 +25805,6 @@
       },
       "aliases": [
         "KOC"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.7ba10652mjv9hfdr1yrj1nwgf",
-      "apple_team_ids": [
-        "umc.cst.7ba10652mjv9hfdr1yrj1nwgf"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Australian A-League Men"
-      ],
-      "names": {
-        "en": "Macarthur FC",
-        "as": "মেকাৰ্থাৰ এফ চি",
-        "bn": "ম্যাকআর্থার এফসি",
-        "brx": "मेकार्थार एफ सि",
-        "doi": "मैकआर्थर एफसी",
-        "gu": "મેકઆર્થર એફસી",
-        "hi": "मैकआर्थर एफसी",
-        "ja": "マッカーサーFC",
-        "kn": "ಮ್ಯಾಕಾರ್ಥರ್ ಎಫ್‌ಸಿ",
-        "ko": "맥아서 FC",
-        "kok": "मॅकआर्थर एफ.सी.",
-        "mai": "मैकआर्थर एफसी",
-        "ml": "മക്കാർതർ എഫ്.സി.",
-        "mr": "मॅकआर्थर एफसी",
-        "ne": "म्याकआर्थर एफसी",
-        "or": "ମାକାରଥର ଏଫସି",
-        "pa": "ਮੈਕਆਰਥਰ ਐਫਸੀ",
-        "ru": "ФК «Макартур»",
-        "sa": "मकार्थर एफ॰सी॰",
-        "sd": "ميڪ آرٿر ايف سي",
-        "ta": "மகார்தர் எஃப்.சி.",
-        "te": "మాకార్తర్ ఎఫ్.సి.",
-        "ur": "میک آرتھر ایف سی",
-        "zh-Hans": "麦克阿瑟足球俱乐部",
-        "zh-Hant": "麥克阿瑟足球俱樂部"
-      },
-      "aliases": [
-        "MAC",
-        "Macarthur"
       ],
       "wikidata": null
     },
@@ -25555,7 +25952,8 @@
       "gender": "men",
       "competitions": [
         "Copa del Rey",
-        "LaLiga"
+        "LaLiga",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Villarreal CF",
@@ -25688,6 +26086,33 @@
       "aliases": [
         "CEN",
         "Rosario Central"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
+      "apple_team_ids": [
+        "umc.cst.7digjtnf0cvlw366rj2koiqi7"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "El Gaish",
+        "de": "Tala‘ea El Gaish SC",
+        "es": "Tala'ea El-Gaish SC",
+        "fr": "Tala’ea El Gaish SC",
+        "it": "Tala’ea El Gaish SC",
+        "ja": "タラーイア・エル・ゲイシュSC",
+        "ko": "탈라에아 엘 가이시 SC",
+        "pt": "Tala’ea El Gaish SC",
+        "ru": "СК «Тала Аль-Гаиш»",
+        "zh-Hans": "塔拉贾伊什体育俱乐部",
+        "zh-Hant": "塔拉埃亞艾爾蓋什體育俱樂部"
+      },
+      "aliases": [
+        "TLG"
       ],
       "wikidata": null
     },
@@ -27055,52 +27480,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.f413btfjhe3qliq5xei5oksb",
-      "apple_team_ids": [
-        "umc.cst.f413btfjhe3qliq5xei5oksb"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Brazilian Série B"
-      ],
-      "names": {
-        "en": "Atlético Goianiense",
-        "ar": "أتلتيكو غويانيينسي",
-        "as": "এটলেটিকো গয়ানিয়েন্সে",
-        "bn": "আতলেতিকো গোইয়ানিয়েন্সে",
-        "brx": "आतलेतिक' गइआनियेन्से",
-        "doi": "एटलेटिको गोइयानिएंसे",
-        "gu": "એટલેટિકો ગોઇઆનિએન્સે",
-        "hi": "एटलेटिको गोइयानिएंसे",
-        "ja": "アトレチコ・ゴイアニエンセ",
-        "kn": "ಅಟ್ಲೆಟಿಕೊ ಗೊಯಾನಿಯೆನ್ಸ್",
-        "ko": "아틀레치쿠 고이아니엔시",
-        "kok": "ॲटलेटिको गोयानिएन्से",
-        "ks": "اٹلیٹیکو گویانیینسے",
-        "mai": "एटलेटिको गोइयानिएंसे",
-        "ml": "അത്‌ലറ്റിക്കോ ഗോയാനിയൻസെ",
-        "mr": "ॲटलेटिको गोयानिन्से",
-        "ne": "एट्लेटिको गोइयानिएन्से",
-        "or": "ଆଟଲେଟିକୋ ଗୋଇଆନିଏନ୍ସେ",
-        "pa": "ਐਟਲੇਟਿਕੋ ਗੋਈਆਨੀਐਂਸੇ",
-        "ru": "Атлетико Гояниенсе",
-        "sa": "एटलेटिको गोइयानिएन्से",
-        "sat": "ᱟᱛᱞᱮᱛᱤᱠᱳ ᱜᱳᱭᱟᱱᱤᱭᱮᱱᱥᱮ",
-        "sd": "اٽليٽيڪو گويانيئنس",
-        "ta": "அட்லெடிகோ கொயானியென்ஸ்",
-        "te": "అట్లెటికో గోయానియెన్స్",
-        "th": "แอตเลติโก โกยาเนียนเซ่",
-        "ur": "ایٹلیٹیکو گویانیئنس",
-        "zh-Hans": "戈亚尼恩斯竞技",
-        "zh-Hant": "戈亞尼恩斯競技"
-      },
-      "aliases": [
-        "ACG",
-        "Atlético GO"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.faj3t811iv5gtahss99frqxa",
       "apple_team_ids": [
         "umc.cst.faj3t811iv5gtahss99frqxa"
@@ -27142,6 +27521,50 @@
       "aliases": [
         "BUC",
         "Bucaramanga"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.fe53fo0026iat6n8afaz4bt8",
+      "apple_team_ids": [
+        "umc.cst.fe53fo0026iat6n8afaz4bt8"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "Madrid CFF",
+        "ar": "مدريد سي إف إف",
+        "as": "মাদ্ৰিদ চি এফ এফ",
+        "bn": "মাদ্রিদ সিএফএফ",
+        "brx": "म्याड्रिड सीएफएफ",
+        "doi": "मैड्रिड सीएफएफ",
+        "gu": "મેડ્રિડ સીએફએફ",
+        "hi": "मैड्रिड सीएफ़एफ़",
+        "ja": "マドリードCFF",
+        "kn": "ಮ್ಯಾಡ್ರಿಡ್ ಸಿಎಫ್‌ಎಫ್",
+        "ko": "마드리드 CFF",
+        "kok": "माद्रिद सीएफएफ",
+        "ks": "میڈرڈ سی ایف ایف",
+        "mai": "म्याड्रिड सीएफएफ",
+        "ml": "മാഡ്രിഡ് സിഎഫ്എഫ്",
+        "mr": "माद्रिद सीएफएफ",
+        "ne": "म्याड्रिड सिएफएफ",
+        "or": "ମାଦ୍ରିଦ୍ ସି.ଏଫ୍.ଏଫ୍.",
+        "pa": "ਮੈਡ੍ਰਿਡ ਸੀਐਫਐਫ",
+        "ru": "ЖФК «Мадрид»",
+        "sa": "मद्रिद् सीएफएफ",
+        "sd": "ميڊرڊ سي ايف ايف",
+        "ta": "மேட்ரிட் சிஎஃப்எஃப்",
+        "te": "మాడ్రిడ్ సిఎఫ్‌ఎఫ్",
+        "th": "มาดริด ซีเอฟเอฟ",
+        "ur": "میڈرڈ سی ایف ایف",
+        "zh-Hans": "马德里女子足球俱乐部",
+        "zh-Hant": "馬德里女子足球俱樂部"
+      },
+      "aliases": [
+        "MAD"
       ],
       "wikidata": null
     },
@@ -27623,6 +28046,33 @@
       },
       "aliases": [
         "BOT"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
+      "apple_team_ids": [
+        "umc.cst.jgna4zb93nx52ks37x0e66xt"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Egyptian Premier League"
+      ],
+      "names": {
+        "en": "Al Mokawloon",
+        "de": "Al Mokawloon Al Arab",
+        "es": "Al Mokawloon Al Arab",
+        "fr": "Al Mokawloon Al Arab",
+        "it": "Al-Mokawloon Al-Arab",
+        "ja": "アル・モカウルーン・アル・アラブ",
+        "ko": "알 모카울룬 알 아랍",
+        "pt": "Al Mokawloon Al Arab",
+        "ru": "Аль-Мокавлун Аль-Араб",
+        "zh-Hans": "阿拉伯建筑足球俱乐部",
+        "zh-Hant": "阿拉伯承包商體育俱樂部"
+      },
+      "aliases": [
+        "MOK"
       ],
       "wikidata": null
     },
@@ -28709,7 +29159,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Serie A"
+        "Serie A",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "SSC Napoli",
@@ -29227,7 +29678,8 @@
       ],
       "gender": "men",
       "competitions": [
-        "Ligue 1"
+        "Ligue 1",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "Paris Saint-Germain",
@@ -29645,7 +30097,8 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal"
+        "DFB Pokal",
+        "UEFA Champions League"
       ],
       "names": {
         "en": "FC Bayern München",
@@ -29955,6 +30408,56 @@
       },
       "aliases": [
         "OXF"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.yq5kk1ixnlsrzai76r8u2x7b",
+      "apple_team_ids": [
+        "umc.cst.yq5kk1ixnlsrzai76r8u2x7b"
+      ],
+      "gender": "women",
+      "competitions": [
+        "Spanish Liga F"
+      ],
+      "names": {
+        "en": "CD Tenerife",
+        "ar": "نادي تينيريفي",
+        "as": "চিডি টেনেৰিফ",
+        "bn": "সিডি তেনেরিফে",
+        "brx": "सिडि तेनेरिफे",
+        "de": "CD Teneriffa",
+        "doi": "सीडी टेनेरिफ़",
+        "gu": "સીડી ટેનેરીફ",
+        "hi": "सीडी टेनेरिफ़",
+        "it": "Tenerife",
+        "ja": "CDテネリフェ",
+        "kn": "ಸಿಡಿ ಟೆನೆರಿಫ್",
+        "ko": "CD 테네리페",
+        "kok": "सीडी टेनेरिफ",
+        "ks": "سی ڈی ٹینریف",
+        "mai": "सीडी टेनेरिफ़",
+        "ml": "സിഡി ടെനെറിഫെ",
+        "mr": "सीडी टेनेरिफ",
+        "ne": "सीडी टेनेरिफे",
+        "or": "ସିଡି ଟେନେରିଫେ",
+        "pa": "ਸੀਡੀ ਟੇਨੇਰੀਫ",
+        "pt": "Tenerife",
+        "ru": "ФК «Тенерифе»",
+        "sa": "सीडी टेनेरिफ़",
+        "sat": "ᱥᱤ.ᱰᱤ. ᱴᱮᱱᱮᱨᱤᱯᱷ",
+        "sd": "سي ڊي ٽينيريف",
+        "ta": "சிடி டெனெரிஃப்",
+        "te": "సిడి టెనెరిఫె",
+        "th": "เตเนริเฟ่",
+        "tr": "Tenerife",
+        "ur": "سی ڈی ٹینیریف",
+        "zh-Hans": "特内里费足球俱乐部",
+        "zh-Hant": "特內里費體育俱樂部"
+      },
+      "aliases": [
+        "CAT",
+        "Tenerife"
       ],
       "wikidata": null
     },
