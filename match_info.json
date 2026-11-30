@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-11-30T22:42:33Z",
+  "updated_at": "2026-11-30T23:42:32Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.61b52zi26y05c8fiax98kmv3p",
-      "apple_event_id": "umc.cse.61b52zi26y05c8fiax98kmv3p",
-      "title": "Botafogo vs Sao Paulo",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Olimpico Nilton Santos, Rio de Janeiro",
-      "home_team": "Botafogo",
-      "home_team_id": "umc.cst.jgiow5irw02yyipvh2nc6v85",
-      "home_team_aliases": [
-        "BOT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fb86IHFpNgeAQvlFdh0g6A/120x120.png",
-      "away_team": "Sao Paulo",
-      "away_team_id": "umc.cst.2ztudalrfedm4c4s6e3uth0fh",
-      "away_team_aliases": [
-        "SAO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/brxTrZg78ZaD69EKdtbcCA/120x120.png",
-      "match_start_time": "2026-11-23T23:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-24T01:42:39Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2dnulabgt3xsp20p8t7hpecec",
@@ -28079,6 +28043,44 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-28T00:42:44Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4fo7oo61hgkwsszcba8vtte9h",
+      "apple_event_id": "umc.cse.4fo7oo61hgkwsszcba8vtte9h",
+      "title": "Charlotte FC vs FC Cincinnati",
+      "sport": "football",
+      "competition": "MLS",
+      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Bank of America Stadium, Charlotte",
+      "home_team": "Charlotte FC",
+      "home_team_id": "umc.cst.2j10c80n0os1d2h7sr598s6w1",
+      "home_team_aliases": [
+        "Charlotte",
+        "CLT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7tDpuD6yM7ath8QcXLNfGA/120x120.png",
+      "away_team": "FC Cincinnati",
+      "away_team_id": "umc.cst.2pg5pl1t93b37j0bv8hu6qmua",
+      "away_team_aliases": [
+        "Cincinnati",
+        "CIN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
+      "match_start_time": "2026-12-06T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-11-30T23:42:32Z"
     },
     {
       "source": "apple",
