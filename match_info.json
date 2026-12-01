@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:42:08Z",
+  "updated_at": "2026-12-01T06:42:09Z",
   "matches": [
     {
       "source": "apple",
@@ -21867,9 +21867,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33198"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/ac-monza-vs-como-1907/umc.cse.16w27kju7jw515datjmrtgzw5"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-01T06:42:09Z"
     },
     {
       "source": "apple",
