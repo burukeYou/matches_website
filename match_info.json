@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-01T11:42:05Z",
+  "updated_at": "2026-12-01T14:42:07Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ixri2lqaw8413l1yvq146avz",
-      "apple_event_id": "umc.cse.3ixri2lqaw8413l1yvq146avz",
-      "title": "NorthEast United FC vs Sporting Club Delhi",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Khuman Lampak Main Stadium, Imphal",
-      "home_team": "NorthEast United FC",
-      "home_team_id": "umc.cst.714aicvzqk4hl2ymizrff99c",
-      "home_team_aliases": [
-        "NorthEast United",
-        "NEUFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uvfQZHaAqtEPnbT8Zymnyw/120x120.png",
-      "away_team": "Sporting Club Delhi",
-      "away_team_id": "umc.cst.4dwalvs35ngfxcfxkv4lwpuvu",
-      "away_team_aliases": [
-        "SC Delhi",
-        "SCD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NRzYt_RIa5yQijEG-tOGow/120x120.png",
-      "match_start_time": "2026-11-24T14:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-24T16:42:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5qs4nxbfyh0akcoyoogpqbghy",
@@ -31036,6 +30998,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-01T00:42:13Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.uijpa1swnsxtf7uafgswvh56",
+      "apple_event_id": "umc.cse.uijpa1swnsxtf7uafgswvh56",
+      "title": "AmaZulu vs Milford",
+      "sport": "football",
+      "competition": "South African Premiership",
+      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Chatsworth Stadium, Durban, KN",
+      "home_team": "AmaZulu",
+      "home_team_id": "umc.cst.1hjilzmahi0rdnfhx1ugz6tp",
+      "home_team_aliases": [
+        "AMA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CoB5jOdyqmQDZkg1kGTHVg/120x120.png",
+      "away_team": "Milford",
+      "away_team_id": "umc.cst.5dcr602xo8bi1bvfvcgctkwh5",
+      "away_team_aliases": [
+        "MIL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OyT8u3ZIcKHvjhJvkpIVyg/120x120.png",
+      "match_start_time": "2026-12-09T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-01T14:42:07Z"
     },
     {
       "source": "apple",

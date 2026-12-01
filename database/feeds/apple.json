@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:39:13Z",
+  "updated_at": "2026-12-01T14:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -21779,6 +21779,43 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-01T00:39:18Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.uijpa1swnsxtf7uafgswvh56",
+      "apple_event_id": "umc.cse.uijpa1swnsxtf7uafgswvh56",
+      "title": "AmaZulu vs. Milford",
+      "sport": "football",
+      "competition": "South African Premiership",
+      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Chatsworth Stadium, Durban, KN",
+      "home_team": "AmaZulu",
+      "home_team_id": "umc.cst.1hjilzmahi0rdnfhx1ugz6tp",
+      "home_lookup_names": [
+        "AmaZulu",
+        "AMA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CoB5jOdyqmQDZkg1kGTHVg/120x120.png",
+      "away_team": "Milford",
+      "away_team_id": "umc.cst.5dcr602xo8bi1bvfvcgctkwh5",
+      "away_lookup_names": [
+        "Milford",
+        "MIL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OyT8u3ZIcKHvjhJvkpIVyg/120x120.png",
+      "match_start_time": "2026-12-09T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-01T14:39:16Z"
     },
     {
       "source": "apple",
