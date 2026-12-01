@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:42:02Z",
+  "updated_at": "2026-12-01T22:42:04Z",
   "matches": [
     {
       "source": "apple",
@@ -14744,7 +14744,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mntdifRP5zZSiCJGzX--hg/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 3,
       "popular": 0,
@@ -14753,7 +14753,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -14780,8 +14780,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BQiqanJOSlFUDQNlnlktoA/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -14789,7 +14789,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -14842,7 +14842,6 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
-        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -14850,27 +14849,26 @@
       "away_team": "Hertha BSC",
       "away_team_id": "umc.cst.3c56i4cjicp77svdazc63pzpp",
       "away_team_aliases": [
-        "Hertha Berlin",
         "Hertha",
         "BSC"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q8hbSX1ykCJEfWNO84z0NA/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 6,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33273",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33273",
-      "source_names": "HD | Sky Sport 2",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/fc6d29c5c721cabedf260a7491169b73-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33273"
         }
       ],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -14933,7 +14931,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rXIxvRLp-g4bO3LYQ0I4uw/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -14942,7 +14940,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T20:42:07Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15331,7 +15329,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/j3q2riQcav5eKzihZIraZg/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 2,
       "popular": 0,
@@ -15340,7 +15338,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15367,7 +15365,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jVgbJvydvkPXjOYNY0mL3A/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
@@ -15376,7 +15374,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15425,7 +15423,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Accu Stadium, Huddersfield",
+      "venue": "Accu Stadium, Huddersfield, West Yorkshire",
       "home_team": "Huddersfield Town",
       "home_team_id": "umc.cst.1v6uj8xbyqukz4ucj438zqbay",
       "home_team_aliases": [
@@ -15449,7 +15447,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15512,7 +15510,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IKwqbuxmz8BuTuuX_czbNQ/120x120.png",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
@@ -15521,7 +15519,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15586,14 +15584,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OwA2Jjloi_vIRzuHjEgmXw/120x120.png",
       "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33177",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33177",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15604,7 +15602,7 @@
           "url": "https://tv.apple.com/us/sporting-event/coventry-city-vs-ipswich-town/umc.cse.20rcqkgsuap9g9coa3f6no452"
         }
       ],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15631,16 +15629,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TarYcURT1SgukSPwYCjKvQ/120x120.png",
       "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T21:42:02Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15657,7 +15655,6 @@
       "home_team": "FC Internazionale Milano",
       "home_team_id": "umc.cst.41es4bokvoqbqip596xikf2pj",
       "home_team_aliases": [
-        "Inter Milan",
         "Inter",
         "INT"
       ],
@@ -15670,14 +15667,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
       "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33274",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33274",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/99e9c6e7e1d58f13ac5e1a06fd310005-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15688,7 +15685,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-internazionale-milano-vs-genoa-cfc/umc.cse.5zu06gfryamkyro8pqe9ewplr"
         }
       ],
-      "crawled_at": "2026-12-01T20:42:07Z"
+      "crawled_at": "2026-12-01T22:42:04Z"
     },
     {
       "source": "apple",
@@ -15977,44 +15974,6 @@
         "EIB"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NI2hWNeUx3FWa2rynl308A/120x120.png",
-      "match_start_time": "2026-12-02T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-24T13:42:38Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6j9lglehdgdszoukaanjkbnyc",
-      "apple_event_id": "umc.cse.6j9lglehdgdszoukaanjkbnyc",
-      "title": "Club Portugalete vs Deportivo de A Coruña",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio La Florida, Portugalete",
-      "home_team": "Club Portugalete",
-      "home_team_id": "umc.cst.1piffxfjpezgm7ud34zkqttem",
-      "home_team_aliases": [
-        "Portugalete",
-        "POR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-QzMwVwIuXPJIAAivgbhZg/120x120.png",
-      "away_team": "Deportivo de A Coruña",
-      "away_team_id": "umc.cst.2guvt9fmmhcvsjeuctrvxvb5q",
-      "away_team_aliases": [
-        "Deportivo",
-        "DEP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1hfzj-pQNR2Hy-8B_cQ8Fg/120x120.png",
       "match_start_time": "2026-12-02T18:00:00Z",
       "status": "upcoming",
       "home_score": null,
