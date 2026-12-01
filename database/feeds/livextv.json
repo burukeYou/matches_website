@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:39:16Z",
+  "updated_at": "2026-12-01T20:39:17Z",
   "matches": [
     {
       "source": "livextv",
@@ -16,15 +16,15 @@
       "away_team": "Hertha Berlin",
       "away_team_icon": "",
       "match_start_time": "2026-12-01T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33273",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33273",
-      "source_names": "HD | Sky Sport 1",
+      "source_names": "HD | Sky Sport 2",
       "match_poster": "https://static.ppvservices.st/assets/thumb/fc6d29c5c721cabedf260a7491169b73-thumbnail.jpg",
-      "crawled_at": "2026-12-01T16:39:16Z"
+      "crawled_at": "2026-12-01T20:39:17Z"
     },
     {
       "source": "livextv",
@@ -41,7 +41,7 @@
       "away_team": "Ipswich Town",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -49,7 +49,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33177",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
-      "crawled_at": "2026-12-01T16:39:16Z"
+      "crawled_at": "2026-12-01T20:39:17Z"
     },
     {
       "source": "livextv",
@@ -66,7 +66,7 @@
       "away_team": "Genoa",
       "away_team_icon": "https://flagcdn.com/w80/it.png",
       "match_start_time": "2026-12-01T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -74,7 +74,32 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33274",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/99e9c6e7e1d58f13ac5e1a06fd310005-thumbnail.jpg",
-      "crawled_at": "2026-12-01T16:39:16Z"
+      "crawled_at": "2026-12-01T20:39:17Z"
+    },
+    {
+      "source": "livextv",
+      "source_match_id": "33277",
+      "title": "United States vs Jamaica",
+      "sport": "football",
+      "competition": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "United States",
+      "home_team_icon": "https://flagcdn.com/w80/us.png",
+      "away_team": "Jamaica",
+      "away_team_icon": "https://flagcdn.com/w80/jm.png",
+      "match_start_time": "2026-12-02T01:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33277",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33277",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/5fa1368f956e843d6352c537c65c9e15-thumbnail.jpg",
+      "crawled_at": "2026-12-01T20:39:17Z"
     },
     {
       "source": "livextv",
