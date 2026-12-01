@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-01T00:42:13Z",
+  "updated_at": "2026-12-01T01:42:16Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1356n5xqchqhxr8kxza2m06vo",
-      "apple_event_id": "umc.cse.1356n5xqchqhxr8kxza2m06vo",
-      "title": "St. Louis CITY SC vs Los Angeles Football Club",
-      "sport": "football",
-      "competition": "MLS",
-      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Energizer Park, St. Louis",
-      "home_team": "St. Louis CITY SC",
-      "home_team_id": "umc.cst.7d17qr6f7cdtd2pok0m84gyoz",
-      "home_team_aliases": [
-        "St. Louis",
-        "STL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
-      "away_team": "Los Angeles Football Club",
-      "away_team_id": "umc.cst.2dawsmn6z7a77otpog04jowi8",
-      "away_team_aliases": [
-        "LAFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
-      "match_start_time": "2026-11-24T01:15:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/32803",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/32803",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/32803"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.1356n5xqchqhxr8kxza2m06vo"
-        }
-      ],
-      "crawled_at": "2026-11-24T04:42:38Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3ixri2lqaw8413l1yvq146avz",
