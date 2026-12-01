@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:42:08Z",
+  "updated_at": "2026-12-01T16:42:09Z",
   "matches": [
     {
       "source": "apple",
@@ -16257,6 +16257,7 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
+        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -16264,6 +16265,7 @@
       "away_team": "Hertha BSC",
       "away_team_id": "umc.cst.3c56i4cjicp77svdazc63pzpp",
       "away_team_aliases": [
+        "Hertha Berlin",
         "Hertha",
         "BSC"
       ],
@@ -16273,12 +16275,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-23T00:43:37Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33273",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33273",
+      "source_names": "HD | Sky Sport 1",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/fc6d29c5c721cabedf260a7491169b73-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33273"
+        }
+      ],
+      "crawled_at": "2026-12-01T16:42:09Z"
     },
     {
       "source": "apple",
@@ -17000,7 +17007,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33177",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33177",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/0aeacbf2c72e7bdbef40699d2baffac1-thumbnail.jpg",
       "watch_sources": [
         {
@@ -17012,7 +17019,7 @@
           "url": "https://tv.apple.com/us/sporting-event/coventry-city-vs-ipswich-town/umc.cse.20rcqkgsuap9g9coa3f6no452"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-01T16:42:09Z"
     },
     {
       "source": "apple",
@@ -17049,6 +17056,54 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-11-23T00:43:37Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5zu06gfryamkyro8pqe9ewplr",
+      "apple_event_id": "umc.cse.5zu06gfryamkyro8pqe9ewplr",
+      "title": "FC Internazionale Milano vs Genoa CFC",
+      "sport": "football",
+      "competition": "Coppa Italia",
+      "competition_id": "umc.csl.28m35ezjtbj0zrvdbzykkb3pn",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadio Giuseppe Meazza, Milano",
+      "home_team": "FC Internazionale Milano",
+      "home_team_id": "umc.cst.41es4bokvoqbqip596xikf2pj",
+      "home_team_aliases": [
+        "Inter Milan",
+        "Inter",
+        "INT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NCnrZAs3CFAkwAjEEK0LyA/120x120.png",
+      "away_team": "Genoa CFC",
+      "away_team_id": "umc.cst.31dtg782sq2r3rqulrpo7dj09",
+      "away_team_aliases": [
+        "Genoa",
+        "GEN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
+      "match_start_time": "2026-12-01T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33274",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33274",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/99e9c6e7e1d58f13ac5e1a06fd310005-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33274"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/fc-internazionale-milano-vs-genoa-cfc/umc.cse.5zu06gfryamkyro8pqe9ewplr"
+        }
+      ],
+      "crawled_at": "2026-12-01T16:42:09Z"
     },
     {
       "source": "apple",
@@ -19928,19 +19983,26 @@
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WTERFeGGWGr0k4Un1U8UcQ/120x120.png",
       "away_team": "VVV",
       "away_team_id": "umc.cst.7h183oc5je31yea2k4dhxv0e4",
-      "away_team_aliases": [],
+      "away_team_aliases": [
+        "VVV-Venlo"
+      ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/66EOM73Ze1Xk1ak-TDNo4A/120x120.png",
       "match_start_time": "2026-12-04T19:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T00:41:59Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33272",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33272",
+      "source_names": "HD | ESPN Extra",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/9f124c562a57940ddbdaf8e0196b6cde-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33272"
+        }
+      ],
+      "crawled_at": "2026-12-01T16:42:09Z"
     },
     {
       "source": "apple",
