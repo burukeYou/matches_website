@@ -32,7 +32,6 @@
   }
   a{color:inherit}
   :focus{outline:3px solid var(--accent);outline-offset:3px}
-  :focus:not(:focus-visible){outline:none}
   .wrap{max-width:1080px;margin:0 auto;padding:22px 16px 80px}
   .top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
   .back{
@@ -146,7 +145,7 @@
 <body>
   <main class="wrap">
     <div class="top">
-      <a class="back" id="back" href="./" data-autofocus>←</a>
+      <a class="back" id="back" href="./">←</a>
       <div>
         <div class="crumbs" id="crumbs"></div>
         <h1 id="title">Match</h1>
@@ -425,7 +424,44 @@ function whenLine(){
   if(!Number.isFinite(date.getTime())) return "";
   return new Intl.DateTimeFormat(lang, { dateStyle:"long", timeStyle:"short" }).format(date);
 }
+function focusTv(el){
+  if(!el || typeof el.focus !== "function") return;
+  try{ el.focus({ focusVisible: true }); }
+  catch(error){ el.focus(); }
+}
+
+let catalogReady = false;
+let watchFocusSettled = false;
+
+function settleWatchFocus(previousHref, focusWasInWatch){
+  const links = [...document.querySelectorAll("#watch a")];
+  if(focusWasInWatch){
+    const same = links.find(link => link.getAttribute("href") === previousHref);
+    focusTv(same || links[0]);
+    watchFocusSettled = true;
+    return;
+  }
+  if(watchFocusSettled || !catalogReady) return;
+  const active = document.activeElement;
+  const idle = !active || active === document.body || active === document.documentElement || active.id === "back";
+  if(!idle){
+    watchFocusSettled = true;
+    return;
+  }
+  if(links.length){
+    focusTv(links[0]);
+    watchFocusSettled = true;
+    return;
+  }
+  focusTv(document.getElementById("back"));
+  watchFocusSettled = true;
+}
+
 function paint(){
+  const watch = document.getElementById("watch");
+  const activeBefore = document.activeElement;
+  const focusWasInWatch = !!(activeBefore && watch.contains(activeBefore) && activeBefore.tagName === "A");
+  const previousHref = focusWasInWatch ? activeBefore.getAttribute("href") : "";
   const home = sideView("Home");
   const away = sideView("Away");
   const title = catalog
@@ -463,6 +499,7 @@ function paint(){
     button.setAttribute("aria-selected", button.dataset.tab === tab ? "true" : "false");
   });
   document.getElementById("panel").innerHTML = panelHTML();
+  settleWatchFocus(previousHref, focusWasInWatch);
 }
 function namesFor(row){
   const side = sideView(row && row.qualifier === "Away" ? "Away" : "Home");
@@ -683,8 +720,14 @@ document.getElementById("back").addEventListener("click", event => {
 });
 lang = detectLang();
 paint();
-document.getElementById("back").focus();
-Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => { paint(); return loadDetail(); }).catch(() => paint());
+Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => {
+  catalogReady = true;
+  paint();
+  return loadDetail();
+}).catch(() => {
+  catalogReady = true;
+  paint();
+});
 detailTimer = setInterval(() => {
   if(detail && detail.status === "final"){ stopDetailRefresh(); return; }
   if(!document.hidden) loadDetail();

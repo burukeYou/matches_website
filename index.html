@@ -232,15 +232,8 @@
     outline-offset: -2px;
   }
   .modal-btn:focus { background: var(--card2); }
-  
-  /* Modern browsers focus fallback */
-  :focus:not(:focus-visible) {
-    outline: none;
-    box-shadow: none;
-  }
-  .watch a:focus:not(:focus-visible) {
-    background: rgba(59,130,246,.16);
-    color: #cfe0ff;
+  .match:focus {
+    border-color: var(--accent);
   }
 </style>
 <!-- SEO Hreflang & Canonical -->
@@ -1067,11 +1060,41 @@ function watchHTML(m){
   return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span>${anchors}</div>`;
 }
 
+function focusTv(el){
+  if(!el || typeof el.focus !== "function") return;
+  try{ el.focus({ focusVisible: true }); }
+  catch(error){ el.focus(); }
+}
+
+let pendingHomeFocus = null;
+
+function placeHomeFocus(){
+  if(!pendingHomeFocus || document.body.classList.contains("booting")) return;
+  const list = document.getElementById("list");
+  const intent = pendingHomeFocus;
+  const same = intent.mode === "restore" && intent.id
+    ? list.querySelector(`.match[data-match-id="${CSS.escape(intent.id)}"]`)
+    : null;
+  const target = same || list.querySelector(".match");
+  if(!target) return;
+  if(intent.mode === "initial"){
+    const active = document.activeElement;
+    const idle = !active || active === document.body || active === document.documentElement;
+    if(!idle){ pendingHomeFocus = null; return; }
+  }
+  pendingHomeFocus = null;
+  focusTv(target);
+}
+
 function render(){
   const now = Date.now();
   const q = query.trim().toLowerCase();
   const list = document.getElementById("list");
   const empty = document.getElementById("empty");
+  const active = document.activeElement;
+  const focusedCard = active && active.closest ? active.closest(".match") : null;
+  const focusedInList = !!(focusedCard && list.contains(focusedCard));
+  const idleFocus = !active || active === document.body || active === document.documentElement;
   list.innerHTML = "";
 
   const rows = M.filter(m=>{
@@ -1094,7 +1117,10 @@ function render(){
   }).sort((a,b)=> new Date(a.match_start_time)-new Date(b.match_start_time));
 
   if(!rows.length){
-    empty.hidden=false; empty.textContent=tt("empty"); return;
+    empty.hidden=false; empty.textContent=tt("empty");
+    pendingHomeFocus = focusedInList ? { mode: "restore", id: focusedCard.dataset.matchId || "" } : idleFocus ? { mode: "initial" } : null;
+    placeHomeFocus();
+    return;
   }
   empty.hidden=true;
 
@@ -1186,6 +1212,10 @@ function render(){
     frag.appendChild(card);
   });
   list.appendChild(frag);
+  pendingHomeFocus = focusedInList
+    ? { mode: "restore", id: focusedCard.dataset.matchId || "" }
+    : idleFocus ? { mode: "initial" } : null;
+  placeHomeFocus();
 }
 
 /* ---------- UI strings ---------- */
@@ -1359,7 +1389,10 @@ document.getElementById("countryBtn").addEventListener("click", () => openModal(
 document.getElementById("langBtn").addEventListener("click", () => openModal("langModal"));
 
 /* ---------- Init ---------- */
-function reveal(){ document.body.classList.remove("booting"); }
+function reveal(){
+  document.body.classList.remove("booting");
+  placeHomeFocus();
+}
 
 
 // SEO Match Routing Logic
