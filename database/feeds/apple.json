@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:39:20Z",
+  "updated_at": "2026-12-02T12:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -1879,7 +1879,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Accu Stadium, Huddersfield, West Yorkshire",
+      "venue": "Accu Stadium, Huddersfield",
       "home_team": "Huddersfield Town",
       "home_team_id": "umc.cst.1v6uj8xbyqukz4ucj438zqbay",
       "home_lookup_names": [
@@ -1904,7 +1904,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
+      "crawled_at": "2026-12-02T12:39:16Z"
     },
     {
       "source": "apple",
@@ -3717,274 +3717,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-25T07:39:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1dm6hv7p6tybbh7ywuxo1uiny",
-      "apple_event_id": "umc.cse.1dm6hv7p6tybbh7ywuxo1uiny",
-      "title": "Flamengo vs. Chapecoense",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Jornalista Mario Filho (Maracana), Rio de Janeiro",
-      "home_team": "Flamengo",
-      "home_team_id": "umc.cst.epvkuzzbgic0v6e1rrj652py",
-      "home_lookup_names": [
-        "Flamengo",
-        "FLA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/H4p3gdmhWMOzARIRmI7Eaw/120x120.png",
-      "away_team": "Associação Chapecoense",
-      "away_team_id": "umc.cst.1j08rja58mk654yexh315ptv7",
-      "away_lookup_names": [
-        "Associação Chapecoense",
-        "Chapecoense",
-        "CHA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SVxAwf7VKNHv23brp8v0fA/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2vwgkmzsgiz5vrwm5u04qg9zh",
-      "apple_event_id": "umc.cse.2vwgkmzsgiz5vrwm5u04qg9zh",
-      "title": "Remo vs. Corinthians",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mangueirão, Belem",
-      "home_team": "Clube do Remo",
-      "home_team_id": "umc.cst.7fiyp5zjg3vhba1lmo2vyqr3e",
-      "home_lookup_names": [
-        "Clube do Remo",
-        "Remo",
-        "REM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Sq9fqqfqx6TjI5gSAMxRxw/120x120.png",
-      "away_team": "Corinthians",
-      "away_team_id": "umc.cst.2pfbiyh6ta2vub7jtdvtk7hgv",
-      "away_lookup_names": [
-        "Corinthians",
-        "COR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I6H5XXJhnFBV2dP232rM9Q/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3677xzqnh98nlh8k2xais8jc4",
-      "apple_event_id": "umc.cse.3677xzqnh98nlh8k2xais8jc4",
-      "title": "Cruzeiro vs. Internacional",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mineirão, Belo Horizonte",
-      "home_team": "Cruzeiro EC",
-      "home_team_id": "umc.cst.196zp2s8l06an4m545asv5tmw",
-      "home_lookup_names": [
-        "Cruzeiro EC",
-        "Cruzeiro",
-        "CRU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8a1ikZuxghtc5xrN6LrNeA/120x120.png",
-      "away_team": "SC Internacional",
-      "away_team_id": "umc.cst.4r3e7eq3d0g2d4abou4e3b4if",
-      "away_lookup_names": [
-        "SC Internacional",
-        "Internacional",
-        "INT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bxc3vRNOiXvbNJpjsW9Q9w/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4wsaxbs77g1cv4s3wvd83r6bf",
-      "apple_event_id": "umc.cse.4wsaxbs77g1cv4s3wvd83r6bf",
-      "title": "Santos vs. Botafogo",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Urbano Caldeira, Santos, Sao Paulo",
-      "home_team": "Santos",
-      "home_team_id": "umc.cst.73susj12v3me0zs72c9uyyjq0",
-      "home_lookup_names": [
-        "Santos",
-        "SAN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rPhqsF7EDVSniDPG9PJM9w/120x120.png",
-      "away_team": "Botafogo",
-      "away_team_id": "umc.cst.jgiow5irw02yyipvh2nc6v85",
-      "away_lookup_names": [
-        "Botafogo",
-        "BOT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fb86IHFpNgeAQvlFdh0g6A/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5eg3u0bywnzbq9fa7o5obly91",
-      "apple_event_id": "umc.cse.5eg3u0bywnzbq9fa7o5obly91",
-      "title": "Grêmio vs. Mirassol",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arena do Grêmio, Porto Alegre",
-      "home_team": "Grêmio FBPA",
-      "home_team_id": "umc.cst.62jrg4i7utxh6hgfq8shndcar",
-      "home_lookup_names": [
-        "Grêmio FBPA",
-        "Grêmio",
-        "GRE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Y4wnRogOL4qmumWD4aJ75w/120x120.png",
-      "away_team": "Mirassol",
-      "away_team_id": "umc.cst.5a8vgn07cvwx29fw6ofqmxs9q",
-      "away_lookup_names": [
-        "Mirassol",
-        "MIR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9wuIwHpxK4h8xRq-QXmcKA/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6j9gnnu3f2rbblyycxacwyy8l",
-      "apple_event_id": "umc.cse.6j9gnnu3f2rbblyycxacwyy8l",
-      "title": "Bahia vs. Atlético MG",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arena Fonte Nova, Salvador",
-      "home_team": "EC Bahia",
-      "home_team_id": "umc.cst.59g5s0dsdaj8xhn70x09ubpfp",
-      "home_lookup_names": [
-        "EC Bahia",
-        "Bahia",
-        "BAH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UnZQgw1guk2sqd1uE8JYng/120x120.png",
-      "away_team": "Atlético Mineiro",
-      "away_team_id": "umc.cst.4hfuqdawhqm8k1jzeoflc7wv1",
-      "away_lookup_names": [
-        "Atlético Mineiro",
-        "Atlético MG",
-        "CAM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SEMTpinkAe5o069S2XY65A/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.gvvt5vwe4fd5i6leyp29gst3",
-      "apple_event_id": "umc.cse.gvvt5vwe4fd5i6leyp29gst3",
-      "title": "Vasco da Gama AC vs. Vitória",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sao Juanario, Rio de Janeiro, Rio de Janeiro",
-      "home_team": "Vasco da Gama",
-      "home_team_id": "umc.cst.746mvtpym6kjzp5y3zxty1l3c",
-      "home_lookup_names": [
-        "Vasco da Gama",
-        "Vasco da Gama AC",
-        "VAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VensSEXYsTPmB3NNCnSK1A/120x120.png",
-      "away_team": "EC Vitória",
-      "away_team_id": "umc.cst.61vvxhtudot90vgvdbbrakdxy",
-      "away_lookup_names": [
-        "EC Vitória",
-        "Vitória",
-        "VIT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PjyGMFX4Jc5AU2AZNMMhfQ/120x120.png",
-      "match_start_time": "2026-12-02T21:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-02T11:39:20Z"
     },
     {
       "source": "apple",
@@ -12235,7 +11967,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade de Genève, Lancy",
+      "venue": "St. Jakob-Park, Basel",
       "home_team": "FC Basel 1893",
       "home_team_id": "umc.cst.4bdhdi0mf0dnwe8onxq9oecro",
       "home_lookup_names": [
@@ -12261,7 +11993,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T10:39:17Z"
+      "crawled_at": "2026-12-02T12:39:16Z"
     },
     {
       "source": "apple",
@@ -18700,7 +18432,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Borg El Arab Stadium, Borg El Arab",
+      "venue": "Cairo Military Academy Stadium, al-Qahirah (Cairo)",
       "home_team": "Asyut Petrol",
       "home_team_id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
       "home_lookup_names": [
@@ -18723,7 +18455,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T00:39:14Z"
+      "crawled_at": "2026-12-02T12:39:16Z"
     },
     {
       "source": "apple",
