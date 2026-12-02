@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:41:49Z",
+  "updated_at": "2026-12-02T01:41:49Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.495aaen2iqi1glmbx1qr6gx16",
-      "apple_event_id": "umc.cse.495aaen2iqi1glmbx1qr6gx16",
-      "title": "América de Cali vs Deportivo Cali",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Olímpico Pascual Guerrero, Cali",
-      "home_team": "América de Cali",
-      "home_team_id": "umc.cst.5w5ua6ev4hsyq819nawadjb30",
-      "home_team_aliases": [
-        "América",
-        "AME"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZKkiAVrqHyNnMDVQWBnemg/120x120.png",
-      "away_team": "Deportivo Cali",
-      "away_team_id": "umc.cst.44dg365i5jmpvkjkcwbomplbp",
-      "away_team_aliases": [
-        "CAL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
-      "match_start_time": "2026-11-25T01:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-25T03:42:20Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4z8da010h45od6hvh137kc6wf",
@@ -15385,7 +15348,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Accu Stadium, Huddersfield, West Yorkshire",
+      "venue": "Accu Stadium, Huddersfield",
       "home_team": "Huddersfield Town",
       "home_team_id": "umc.cst.1v6uj8xbyqukz4ucj438zqbay",
       "home_team_aliases": [
@@ -15409,7 +15372,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T22:42:04Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "apple",
@@ -15675,16 +15638,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
       "match_start_time": "2026-12-01T23:20:00Z",
-      "status": "live",
-      "home_score": 3,
-      "away_score": 0,
+      "status": "finished",
+      "home_score": 4,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-02T00:41:49Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "livextv",
@@ -15707,7 +15670,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/jm.png",
       "match_start_time": "2026-12-02T01:30:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -15721,7 +15684,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33277"
         }
       ],
-      "crawled_at": "2026-12-01T20:42:07Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "apple",
@@ -18908,7 +18871,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Adams Park, High Wycombe, Buckinghamshire",
+      "venue": "Adams Park, High Wycombe",
       "home_team": "Wycombe Wanderers",
       "home_team_id": "umc.cst.51de6fys7zviy7khpgh0g1wki",
       "home_team_aliases": [
@@ -18931,7 +18894,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T20:42:07Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "apple",
@@ -24706,7 +24669,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade de Genève, Lancy",
+      "venue": "St. Jakob-Park, Basel",
       "home_team": "FC Basel 1893",
       "home_team_id": "umc.cst.4bdhdi0mf0dnwe8onxq9oecro",
       "home_team_aliases": [
@@ -24731,7 +24694,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-02T00:41:49Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "apple",
@@ -28654,7 +28617,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Al Salam Stadium, al-Qahirah (Cairo)",
+      "venue": "New Suez Stadium, as-Suways (Suez)",
       "home_team": "National Bank of Egypt",
       "home_team_id": "umc.cst.6yk2a74168909lx87vabz9qpq",
       "home_team_aliases": [
@@ -28677,7 +28640,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-12-02T01:41:49Z"
     },
     {
       "source": "apple",
