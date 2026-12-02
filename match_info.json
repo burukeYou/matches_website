@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:41:42Z",
+  "updated_at": "2026-12-02T17:41:39Z",
   "matches": [
     {
       "source": "apple",
@@ -15364,16 +15364,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zFjiBRzrZIIWbgMmz0kE4w/120x120.png",
       "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T00:42:40Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -15402,7 +15402,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
       "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -15439,7 +15439,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
       "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -15477,16 +15477,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Dys_zXM9msiQ5oNsVrXl2A/120x120.png",
       "match_start_time": "2026-12-02T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T00:42:40Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -15515,16 +15515,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O8N51rPL7KDa8ZFl75VIVA/120x120.png",
       "match_start_time": "2026-12-02T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T13:42:38Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -15905,7 +15905,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33178",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33178",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/5711b5072387209ac8f9897aa982c1e8-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15917,7 +15917,7 @@
           "url": "https://tv.apple.com/us/sporting-event/chelsea-fc-vs-crystal-palace/umc.cse.1hamq0p7mh8gogxkf0x3ar528"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -15952,7 +15952,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33179",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33179",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/53f79c769e6935f893ec572ec72df1a8-thumbnail.jpg",
       "watch_sources": [
         {
@@ -15964,7 +15964,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-nottingham-forest/umc.cse.2e0j4qbv9ngr33qdyv0p662d9"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -15999,7 +15999,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33181",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33181",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/3fb0d36d657b0a5e979c6bf6112dfebc-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16011,7 +16011,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-leeds-united/umc.cse.67af6houp015j762fso41uk2n"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -16046,7 +16046,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33180",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33180",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/b8b8019daf56975b24830d01aaaa69d8-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16058,7 +16058,7 @@
           "url": "https://tv.apple.com/us/sporting-event/liverpool-fc-vs-sunderland-afc/umc.cse.hruwjo4wosz1p8x1vkn7a3ci"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -16396,7 +16396,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33184",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33184",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/84607faafa1dee1783eda98160360aab-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16408,7 +16408,7 @@
           "url": "https://tv.apple.com/us/sporting-event/brentford-fc-vs-arsenal-fc/umc.cse.1vvudbxvprn8n9rvhwtr1i5nx"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -16443,7 +16443,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33182",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33182",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/2142c3b580bb09936d8e33e9dac6bb71-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16455,7 +16455,7 @@
           "url": "https://tv.apple.com/us/sporting-event/afc-bournemouth-vs-brighton--hove-albion/umc.cse.44sdifsdsx73wmb20ag8hzhx3"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -16489,7 +16489,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33183",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33183",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c6b79026c0477d6fd1e77cc87bc6d2dd-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16501,7 +16501,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-everton-fc/umc.cse.56cax7q0auawj2diubobe6zax"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
@@ -24582,7 +24582,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade de Genève, Lancy",
+      "venue": "St. Jakob-Park, Basel",
       "home_team": "FC Basel 1893",
       "home_team_id": "umc.cst.4bdhdi0mf0dnwe8onxq9oecro",
       "home_team_aliases": [
@@ -24607,7 +24607,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-02T16:41:42Z"
+      "crawled_at": "2026-12-02T17:41:39Z"
     },
     {
       "source": "apple",
