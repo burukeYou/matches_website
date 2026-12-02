@@ -1,81 +1,6 @@
 {
-  "updated_at": "2026-12-02T22:41:33Z",
+  "updated_at": "2026-12-02T23:41:41Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5auk28ui5nwdei9aatfmn95ry",
-      "apple_event_id": "umc.cse.5auk28ui5nwdei9aatfmn95ry",
-      "title": "Atlético Mineiro vs Corinthians",
-      "sport": "football",
-      "competition": "Brazilian Série A",
-      "competition_id": "umc.csl.3kalur7k9u2yg2hrper9zct28",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arena MRV, Belo Horizonte, Minas Gerais",
-      "home_team": "Atlético Mineiro",
-      "home_team_id": "umc.cst.4hfuqdawhqm8k1jzeoflc7wv1",
-      "home_team_aliases": [
-        "Atlético MG",
-        "CAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SEMTpinkAe5o069S2XY65A/120x120.png",
-      "away_team": "Corinthians",
-      "away_team_id": "umc.cst.2pfbiyh6ta2vub7jtdvtk7hgv",
-      "away_team_aliases": [
-        "COR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I6H5XXJhnFBV2dP232rM9Q/120x120.png",
-      "match_start_time": "2026-11-25T23:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T01:41:59Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.tlud01tk6e2s13s15l355q63",
-      "apple_event_id": "umc.cse.tlud01tk6e2s13s15l355q63",
-      "title": "Independiente Santa Fe vs Once Caldas DAF",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
-      "home_team": "Independiente Santa Fe",
-      "home_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
-      "home_team_aliases": [
-        "Santa Fe",
-        "SFE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
-      "away_team": "Once Caldas DAF",
-      "away_team_id": "umc.cst.2t1bc8kxe4clw4897duy7remy",
-      "away_team_aliases": [
-        "Once Caldas",
-        "ONC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LIP1Sjm2xgZPtpyXTXKWcw/120x120.png",
-      "match_start_time": "2026-11-25T23:20:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T01:41:59Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.qcu1mf9hew0volnj3urhfj7e",
@@ -15631,16 +15556,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_K1DWzUIw-ovKw87cBtMOQ/120x120.png",
       "match_start_time": "2026-12-02T20:00:00Z",
-      "status": "live",
-      "home_score": 3,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 5,
+      "away_score": 4,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -15675,8 +15600,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33184",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33184",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/84607faafa1dee1783eda98160360aab-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15687,7 +15612,7 @@
           "url": "https://tv.apple.com/us/sporting-event/brentford-fc-vs-arsenal-fc/umc.cse.1vvudbxvprn8n9rvhwtr1i5nx"
         }
       ],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -15722,8 +15647,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33182",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33182",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/2142c3b580bb09936d8e33e9dac6bb71-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15734,7 +15659,7 @@
           "url": "https://tv.apple.com/us/sporting-event/afc-bournemouth-vs-brighton--hove-albion/umc.cse.44sdifsdsx73wmb20ag8hzhx3"
         }
       ],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -15768,8 +15693,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33183",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33183",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c6b79026c0477d6fd1e77cc87bc6d2dd-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15780,7 +15705,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-everton-fc/umc.cse.56cax7q0auawj2diubobe6zax"
         }
       ],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -15815,8 +15740,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33185",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33185",
-      "source_names": "HD | Premier League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3591770fe188d6b2fffd032cda97ab48-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15827,7 +15752,7 @@
           "url": "https://tv.apple.com/us/sporting-event/newcastle-united-vs-manchester-united/umc.cse.7fu12vd443208ltzjd6k38zgs"
         }
       ],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -15862,8 +15787,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33155",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33155",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/eb66c50fa7390e7accdafe75a72f24ba-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -15874,7 +15799,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-barcelona-vs-atletico-de-madrid/umc.cse.9wod1142cuh1vzhwc3tfvazo"
         }
       ],
-      "crawled_at": "2026-12-02T22:41:33Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
@@ -16163,16 +16088,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
       "match_start_time": "2026-12-02T23:20:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-24T00:42:40Z"
+      "crawled_at": "2026-12-02T23:41:41Z"
     },
     {
       "source": "apple",
