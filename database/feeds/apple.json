@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:39:17Z",
+  "updated_at": "2026-12-02T16:39:20Z",
   "matches": [
     {
       "source": "apple",
@@ -1879,7 +1879,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Accu Stadium, Huddersfield, West Yorkshire",
+      "venue": "Accu Stadium, Huddersfield",
       "home_team": "Huddersfield Town",
       "home_team_id": "umc.cst.1v6uj8xbyqukz4ucj438zqbay",
       "home_lookup_names": [
@@ -1904,7 +1904,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T15:39:17Z"
+      "crawled_at": "2026-12-02T16:39:20Z"
     },
     {
       "source": "apple",
@@ -11967,7 +11967,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "St. Jakob-Park, Basel",
+      "venue": "Stade de Genève, Lancy",
       "home_team": "FC Basel 1893",
       "home_team_id": "umc.cst.4bdhdi0mf0dnwe8onxq9oecro",
       "home_lookup_names": [
@@ -11993,7 +11993,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T12:39:16Z"
+      "crawled_at": "2026-12-02T16:39:20Z"
     },
     {
       "source": "apple",
@@ -12479,43 +12479,6 @@
         "BRA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WDal236WCA4iiSmI0gxeug/120x120.png",
-      "match_start_time": "2026-12-06T13:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-11-28T00:39:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7fcm5l1jzf9ezg6nnmtn4sp4a",
-      "apple_event_id": "umc.cse.7fcm5l1jzf9ezg6nnmtn4sp4a",
-      "title": "Siwelele vs. Durban City",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Dr. Petrus Molemela Stadium, Bloemfontein, FS",
-      "home_team": "Siwelele",
-      "home_team_id": "umc.cst.1avmpr5m8k6q90huti8izv0u2",
-      "home_lookup_names": [
-        "Siwelele",
-        "SIW"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/n43WB0x0YhhYV6svKAYS3Q/120x120.png",
-      "away_team": "Durban City",
-      "away_team_id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
-      "away_lookup_names": [
-        "Durban City",
-        "DBN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I2e8QJdxVUdW1rke2NG-Rg/120x120.png",
       "match_start_time": "2026-12-06T13:30:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -16271,6 +16234,43 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-30T00:39:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7fcm5l1jzf9ezg6nnmtn4sp4a",
+      "apple_event_id": "umc.cse.7fcm5l1jzf9ezg6nnmtn4sp4a",
+      "title": "Siwelele vs. Durban City",
+      "sport": "football",
+      "competition": "South African Premiership",
+      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Dr. Petrus Molemela Stadium, Bloemfontein, FS",
+      "home_team": "Siwelele",
+      "home_team_id": "umc.cst.1avmpr5m8k6q90huti8izv0u2",
+      "home_lookup_names": [
+        "Siwelele",
+        "SIW"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/n43WB0x0YhhYV6svKAYS3Q/120x120.png",
+      "away_team": "Durban City",
+      "away_team_id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
+      "away_lookup_names": [
+        "Durban City",
+        "DBN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I2e8QJdxVUdW1rke2NG-Rg/120x120.png",
+      "match_start_time": "2026-12-08T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-02T16:39:20Z"
     },
     {
       "source": "apple",
