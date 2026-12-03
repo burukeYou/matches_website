@@ -52,7 +52,9 @@
     position:sticky;top:0;width:220px;height:100vh;flex:none;overflow:auto;
     padding:16px 12px;border-inline-end:1px solid var(--line);
     background:rgba(15,22,38,.94);display:flex;flex-direction:column;gap:14px;
+    transition:width .2s ease, padding .2s ease;
   }
+  .shell.rail .side{width:0;padding-inline:0;border-inline-end-color:transparent;overflow:hidden}
   .side-brand{display:flex;flex-direction:column;gap:6px}
   .side-nav{display:flex;flex-direction:column;gap:10px}
   .crest{font-size:12px;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
@@ -1103,6 +1105,81 @@ document.getElementById("list").addEventListener("focusin", event => {
   const card = event.target.closest ? event.target.closest(".match") : null;
   if(card) revealMatch(card);
 });
+
+function besideSidebar(card){
+  const list = document.getElementById("list");
+  if(!list || !card) return false;
+  const rtl = document.documentElement.dir === "rtl";
+  const listBox = list.getBoundingClientRect();
+  const cardBox = card.getBoundingClientRect();
+  const edge = rtl ? listBox.right : listBox.left;
+  const cardEdge = rtl ? cardBox.right : cardBox.left;
+  return Math.abs(cardEdge - edge) < 28;
+}
+function setSidebarCollapsed(collapsed){
+  if(!window.matchMedia("(min-width:721px)").matches) collapsed = false;
+  const shell = document.querySelector(".shell");
+  const side = document.querySelector(".side");
+  if(!shell || !side || shell.classList.contains("rail") === collapsed) return;
+  shell.classList.toggle("rail", collapsed);
+  if("inert" in side) side.inert = collapsed;
+}
+function towardSidebarKey(){
+  return document.documentElement.dir === "rtl" ? "ArrowRight" : "ArrowLeft";
+}
+function hasFocusableTowardSidebar(active){
+  const rtl = document.documentElement.dir === "rtl";
+  const box = active.getBoundingClientRect();
+  const list = document.getElementById("list");
+  const nodes = list ? list.querySelectorAll("a[href], button, [tabindex='0']") : [];
+  for(const el of nodes){
+    if(el === active) continue;
+    const rect = el.getBoundingClientRect();
+    if(rect.width < 1 || rect.height < 1) continue;
+    const overlapsY = rect.bottom > box.top + 4 && rect.top < box.bottom - 4;
+    if(!overlapsY) continue;
+    const dx = rect.left + rect.width / 2 - (box.left + box.width / 2);
+    if(!rtl && dx < -8) return true;
+    if(rtl && dx > 8) return true;
+  }
+  return false;
+}
+function nearestSidebarControl(active){
+  const side = document.querySelector(".side");
+  if(!side) return null;
+  const controls = [...side.querySelectorAll("#search, #filterSeg button, #countryBtn, #langBtn")];
+  const box = active.getBoundingClientRect();
+  const y = box.top + box.height / 2;
+  let best = null;
+  controls.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    const dist = Math.abs(rect.top + rect.height / 2 - y);
+    if(!best || dist < best.dist) best = {el, dist};
+  });
+  return best && best.el;
+}
+document.addEventListener("focusin", () => {
+  const active = document.activeElement;
+  const side = document.querySelector(".side");
+  if(!active || !side) return;
+  if(side.contains(active)){
+    setSidebarCollapsed(false);
+    return;
+  }
+  const card = active.closest ? active.closest(".match") : null;
+  if(card) setSidebarCollapsed(true);
+});
+document.addEventListener("keydown", event => {
+  if(event.key !== towardSidebarKey()) return;
+  const active = document.activeElement;
+  const card = active && active.closest ? active.closest(".match") : null;
+  if(!card || !besideSidebar(card) || hasFocusableTowardSidebar(active)) return;
+  event.preventDefault();
+  event.stopPropagation();
+  setSidebarCollapsed(false);
+  const target = nearestSidebarControl(active);
+  if(target) focusTv(target);
+}, true);
 
 let pendingHomeFocus = null;
 
