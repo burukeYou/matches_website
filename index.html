@@ -1106,6 +1106,8 @@ document.getElementById("list").addEventListener("focusin", event => {
   if(card) revealMatch(card);
 });
 
+let holdSidebarOpen = true;
+
 function besideSidebar(card){
   const list = document.getElementById("list");
   if(!list || !card) return false;
@@ -1167,18 +1169,29 @@ document.addEventListener("focusin", () => {
     return;
   }
   const card = active.closest ? active.closest(".match") : null;
-  if(card) setSidebarCollapsed(true);
+  if(card && !holdSidebarOpen) setSidebarCollapsed(true);
 });
+document.addEventListener("pointerdown", event => {
+  const side = document.querySelector(".side");
+  if(side && event.target && side.contains(event.target)) return;
+  holdSidebarOpen = false;
+}, true);
 document.addEventListener("keydown", event => {
-  if(event.key !== towardSidebarKey()) return;
+  const nav = event.key === "ArrowUp" || event.key === "ArrowDown" || event.key === "ArrowLeft" || event.key === "ArrowRight" || event.key === "Tab";
+  if(!nav) return;
+  holdSidebarOpen = false;
   const active = document.activeElement;
   const card = active && active.closest ? active.closest(".match") : null;
-  if(!card || !besideSidebar(card) || hasFocusableTowardSidebar(active)) return;
-  event.preventDefault();
-  event.stopPropagation();
-  setSidebarCollapsed(false);
-  const target = nearestSidebarControl(active);
-  if(target) focusTv(target);
+  const opening = event.key === towardSidebarKey() && card && besideSidebar(card) && !hasFocusableTowardSidebar(active);
+  if(opening){
+    event.preventDefault();
+    event.stopPropagation();
+    setSidebarCollapsed(false);
+    const target = nearestSidebarControl(active);
+    if(target) focusTv(target);
+    return;
+  }
+  if(card) setSidebarCollapsed(true);
 }, true);
 
 let pendingHomeFocus = null;
@@ -1738,6 +1751,8 @@ async function init(){
 window.addEventListener("pagehide", saveHomeView);
 window.addEventListener("pageshow", event => {
   if(!event.persisted) return;
+  holdSidebarOpen = true;
+  setSidebarCollapsed(false);
   let focusId = returnFocusId;
   try{
     const saved = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null");
