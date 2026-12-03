@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-03T16:41:43Z",
+  "updated_at": "2026-12-03T17:41:43Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2b21m5u7eqkc27vht5yinqfz5",
-      "apple_event_id": "umc.cse.2b21m5u7eqkc27vht5yinqfz5",
-      "title": "Al Faisaly vs Diriyah Club",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "King Abdullah Sport City Stadium, Buraydah (Buraidah)",
-      "home_team": "Al Faisaly",
-      "home_team_id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
-      "home_team_aliases": [
-        "FAI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
-      "away_team": "Diriyah Club",
-      "away_team_id": "umc.cst.5dbuk44p61u0s2j8b9fshjkt5",
-      "away_team_aliases": [
-        "DIR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I6gDoWh1qcb-4mexaJqEcA/120x120.png",
-      "match_start_time": "2026-11-26T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T19:41:57Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "32831",
@@ -16514,7 +16478,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bJcb6WjJk8v5N6ubeJoMkw/120x120.png",
       "match_start_time": "2026-12-03T14:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
@@ -16523,7 +16487,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T16:41:43Z"
+      "crawled_at": "2026-12-03T17:41:43Z"
     },
     {
       "source": "apple",
@@ -16634,7 +16598,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33186",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33186",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/9253c50455f9223a9ec0c8334c82e3b7-thumbnail.jpg",
       "watch_sources": [
         {
@@ -16646,7 +16610,7 @@
           "url": "https://tv.apple.com/us/sporting-event/tottenham-hotspur-vs-fulham-fc/umc.cse.6fsaatu82m6uj9fvisuuxt5c"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-03T17:41:43Z"
     },
     {
       "source": "apple",
