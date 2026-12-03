@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:41:42Z",
+  "updated_at": "2026-12-03T03:41:45Z",
   "matches": [
     {
       "source": "apple",
@@ -16021,8 +16021,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33216",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33216",
-      "source_names": "HD | Apple TV",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/92b4fce7b6c33b137c08c2f2b9699255-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -16033,7 +16033,7 @@
           "url": "https://tv.apple.com/us/sporting-event/new-england-revolution-vs-philadelphia-union/umc.cse.6uqdj4xlr84gtoz9rutiu04sa"
         }
       ],
-      "crawled_at": "2026-12-03T02:41:42Z"
+      "crawled_at": "2026-12-03T03:41:45Z"
     },
     {
       "source": "apple",
@@ -16505,8 +16505,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6lmphhRV7klfXAUYnItdsg/120x120.png",
       "match_start_time": "2026-12-03T01:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33218",
@@ -16523,7 +16523,7 @@
           "url": "https://tv.apple.com/us/sporting-event/st-louis-city-sc-vs-los-angeles-football-club/umc.cse.xgfb128q6wmgnivgiigifsio"
         }
       ],
-      "crawled_at": "2026-12-03T02:41:42Z"
+      "crawled_at": "2026-12-03T03:41:45Z"
     },
     {
       "source": "apple",
@@ -16552,9 +16552,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yPttLYvDrDKsDWjrxjDjeA/120x120.png",
       "match_start_time": "2026-12-03T03:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33219",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33219",
@@ -16570,7 +16570,7 @@
           "url": "https://tv.apple.com/us/sporting-event/san-jose-earthquakes-vs-houston-dynamo-fc/umc.cse.4gp46rhd6bj1xhaeldp8jbkts"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-03T03:41:45Z"
     },
     {
       "source": "apple",
@@ -28657,7 +28657,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo Military Academy Stadium, al-Qahirah (Cairo)",
+      "venue": "Borg El Arab Stadium, Borg El Arab",
       "home_team": "Asyut Petrol",
       "home_team_id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
       "home_team_aliases": [
@@ -28678,7 +28678,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T02:41:42Z"
+      "crawled_at": "2026-12-03T03:41:45Z"
     },
     {
       "source": "apple",
