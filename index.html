@@ -1087,6 +1087,7 @@ function revealMatch(card){
 
 function matchFocusTarget(card, part){
   if(!card) return null;
+  if(part === "watch") return card.querySelector(".watch a") || card.querySelector(".match-main");
   if(part && part !== "poster"){
     const link = [...card.querySelectorAll(".watch a")].find(anchor => anchor.getAttribute("href") === part);
     if(link) return link;
@@ -1133,7 +1134,7 @@ function placeHomeFocus(){
     if(!idle){ pendingHomeFocus = null; return; }
   }
   pendingHomeFocus = null;
-  focusMatch(card, intent.part || "poster");
+  focusMatch(card, intent.mode === "initial" ? "watch" : (intent.part || "poster"));
 }
 
 function render(){
