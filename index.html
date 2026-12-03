@@ -74,6 +74,7 @@
     padding:7px 16px;border-radius:999px;cursor:pointer;transition:.15s;white-space:nowrap
   }
   .seg button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c}
+  .seg button.on:focus{outline:3px solid #eef3ff;outline-offset:2px;box-shadow:none}
   .search{
     flex:1;min-width:140px;background:var(--card);border:1px solid var(--line);border-radius:999px;
     color:var(--text);padding:9px 16px;font-size:14px;outline:none
@@ -117,7 +118,8 @@
   .match{
     background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
     border-radius:var(--r);padding:0;display:flex;flex-direction:column;overflow:hidden;
-    box-shadow:var(--shadow);transition:.15s;cursor:pointer;
+    box-shadow:var(--shadow);transition:transform .15s;cursor:pointer;position:relative;
+    scroll-margin-top:96px;scroll-margin-bottom:24px;
   }
   .match:hover{border-color:#33508a;transform:translateY(-2px)}
   .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
@@ -233,7 +235,16 @@
   }
   .modal-btn:focus { background: var(--card2); }
   .match:focus {
-    border-color: var(--accent);
+    outline: none;
+  }
+  .match:focus::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 3px solid var(--accent);
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 6;
   }
 </style>
 <!-- SEO Hreflang & Canonical -->
@@ -291,7 +302,7 @@
       <button data-f="upcoming" class="on" id="fUpcoming">Upcoming</button>
       <button data-f="all" id="fAll">All matches</button>
     </div>
-    <input class="search" id="search" placeholder="Search team…" autocomplete="off">
+    <input class="search" id="search" placeholder="Search team…" autocomplete="off" readonly>
     <button class="lang-btn" id="countryBtn" aria-label="Country"></button>
     <button class="lang-btn" id="langBtn" aria-label="Language"></button>
   </div>
@@ -1055,7 +1066,7 @@ function watchHTML(m){
   const links = watchLinks(m);
   if(!links.length) return "";
   const anchors = links.map(link =>
-    `<a href="${esc(link.url)}" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`
+    `<a href="${esc(link.url)}" tabindex="-1" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`
   ).join("");
   return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span>${anchors}</div>`;
 }
@@ -1065,6 +1076,19 @@ function focusTv(el){
   try{ el.focus({ focusVisible: true }); }
   catch(error){ el.focus(); }
 }
+
+function revealMatch(card){
+  if(!card || typeof card.getBoundingClientRect !== "function") return;
+  const box = card.getBoundingClientRect();
+  if(box.top < 24 || box.bottom > window.innerHeight - 24){
+    card.scrollIntoView({block:"nearest", inline:"nearest"});
+  }
+}
+
+document.getElementById("list").addEventListener("focusin", event => {
+  const card = event.target.closest ? event.target.closest(".match") : null;
+  if(card) revealMatch(card);
+});
 
 let pendingHomeFocus = null;
 
@@ -1084,6 +1108,7 @@ function placeHomeFocus(){
   }
   pendingHomeFocus = null;
   focusTv(target);
+  revealMatch(target);
 }
 
 function render(){
@@ -1463,7 +1488,12 @@ async function init(){
     filter=b.dataset.f;
     [...e.currentTarget.children].forEach(x=>x.classList.toggle("on",x===b));
   
-  render();
+    render();
+    const first = document.querySelector("#list .match");
+    if(first){
+      focusTv(first);
+      revealMatch(first);
+    }
 
   // --- SEO ROUTING: Auto-open modal for the target match ---
   if (targetMatchId) {
@@ -1481,6 +1511,62 @@ async function init(){
   let searchTrackTimer = 0;
   let searchComposing = false;
   const searchInput = document.getElementById("search");
+  let searchArmed = false;
+  function openSearchKeyboard(){
+    if(!searchInput.readOnly) return;
+    searchArmed = true;
+    searchInput.readOnly = false;
+    setTimeout(() => {
+      if(document.activeElement === searchInput) searchInput.blur();
+      searchInput.readOnly = false;
+      focusTv(searchInput);
+      searchArmed = false;
+    }, 0);
+  }
+  searchInput.addEventListener("pointerdown", () => { searchInput.readOnly = false; });
+  function focusFromSearch(key){
+    const origin = searchInput.getBoundingClientRect();
+    const midX = origin.left + origin.width / 2;
+    const midY = origin.top + origin.height / 2;
+    const candidates = [...document.querySelectorAll("#filterSeg button, #countryBtn, #langBtn, #list .match")];
+    let best = null;
+    candidates.forEach(el => {
+      const box = el.getBoundingClientRect();
+      if(box.width < 1 || box.height < 1) return;
+      const dx = box.left + box.width / 2 - midX;
+      const dy = box.top + box.height / 2 - midY;
+      const horizontal = key === "ArrowLeft" || key === "ArrowRight";
+      const sameRow = box.bottom > origin.top - 4 && box.top < origin.bottom + 4;
+      if(horizontal && !sameRow) return;
+      let primary = 0;
+      if(key === "ArrowDown" && dy > 8) primary = dy;
+      else if(key === "ArrowUp" && dy < -8) primary = -dy;
+      else if(key === "ArrowRight" && dx > 8) primary = dx;
+      else if(key === "ArrowLeft" && dx < -8) primary = -dx;
+      else return;
+      const secondary = key === "ArrowDown" || key === "ArrowUp" ? Math.abs(dx) : Math.abs(dy);
+      if(!best || primary < best.primary || (primary === best.primary && secondary < best.secondary)){
+        best = {el, primary, secondary};
+      }
+    });
+    if(best) focusTv(best.el);
+  }
+  searchInput.addEventListener("keydown", event => {
+    const arrows = ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"];
+    if(searchInput.readOnly && arrows.includes(event.key)){
+      event.preventDefault();
+      event.stopPropagation();
+      focusFromSearch(event.key);
+      return;
+    }
+    if(event.key !== "Enter" || !searchInput.readOnly) return;
+    event.preventDefault();
+    openSearchKeyboard();
+  }, true);
+  searchInput.addEventListener("click", openSearchKeyboard);
+  searchInput.addEventListener("blur", () => {
+    if(!searchArmed) searchInput.readOnly = true;
+  });
   function scheduleSearchTrack(){
     clearTimeout(searchTrackTimer);
     const term = searchInput.value.trim().slice(0, 100);
