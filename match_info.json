@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:41:42Z",
+  "updated_at": "2026-12-03T22:41:42Z",
   "matches": [
     {
       "source": "apple",
@@ -14968,14 +14968,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NGfzVLcXXVN3ITdkwRvQsA/120x120.png",
       "match_start_time": "2026-12-03T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33186",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33186",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/9253c50455f9223a9ec0c8334c82e3b7-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -14986,7 +14986,7 @@
           "url": "https://tv.apple.com/us/sporting-event/tottenham-hotspur-vs-fulham-fc/umc.cse.6fsaatu82m6uj9fvisuuxt5c"
         }
       ],
-      "crawled_at": "2026-12-03T21:41:42Z"
+      "crawled_at": "2026-12-03T22:41:42Z"
     },
     {
       "source": "apple",
@@ -20780,43 +20780,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.3k33kzr4lt9lcn2rmi5ioavl1",
-      "apple_event_id": "umc.cse.3k33kzr4lt9lcn2rmi5ioavl1",
-      "title": "Deportivo Cali vs América de Cali",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Deportivo Cali, Palmira",
-      "home_team": "Deportivo Cali",
-      "home_team_id": "umc.cst.44dg365i5jmpvkjkcwbomplbp",
-      "home_team_aliases": [
-        "CAL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
-      "away_team": "América de Cali",
-      "away_team_id": "umc.cst.5w5ua6ev4hsyq819nawadjb30",
-      "away_team_aliases": [
-        "América",
-        "AME"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZKkiAVrqHyNnMDVQWBnemg/120x120.png",
-      "match_start_time": "2026-12-05T21:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-02T22:41:33Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.49tnutqd1h4n7tf3sht2ieeeh",
       "apple_event_id": "umc.cse.49tnutqd1h4n7tf3sht2ieeeh",
       "title": "Huachipato FC vs CD Ñublense",
@@ -21481,7 +21444,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Neapoli Stadium, Athens",
+      "venue": "Dimotiko Stadio Paralias, Kalamata",
       "home_team": "Kalamata FC",
       "home_team_id": "umc.cst.2dsh731kxq4kaxcef5v2v8f2t",
       "home_team_aliases": [
@@ -21506,7 +21469,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T00:42:44Z"
+      "crawled_at": "2026-12-03T22:41:42Z"
     },
     {
       "source": "apple",
@@ -25898,43 +25861,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4hebj2t7q6pg445m3n7pyom38",
-      "apple_event_id": "umc.cse.4hebj2t7q6pg445m3n7pyom38",
-      "title": "Millonarios FC vs Deportivo Cali",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
-      "home_team": "Millonarios FC",
-      "home_team_id": "umc.cst.3w0ij9a50jz5djrs8cka0is54",
-      "home_team_aliases": [
-        "Millonarios",
-        "MIL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o1USgFTlifQZNu8bleTasw/120x120.png",
-      "away_team": "Deportivo Cali",
-      "away_team_id": "umc.cst.44dg365i5jmpvkjkcwbomplbp",
-      "away_team_aliases": [
-        "CAL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UCa8thhTNSs8VAzAypl_5A/120x120.png",
-      "match_start_time": "2026-12-08T22:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-02T22:41:33Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.5vdqvx4dw1c59zdmlr1pveaf3",
       "apple_event_id": "umc.cse.5vdqvx4dw1c59zdmlr1pveaf3",
       "title": "América de Cali vs Atlético Bucaramanga",
@@ -26888,81 +26814,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BoEfQz4HG1l8gplc7jtuzg/120x120.png",
       "match_start_time": "2026-12-10T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-02T00:41:49Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.20dfxd5c5zwyze0gl6ynv9tve",
-      "apple_event_id": "umc.cse.20dfxd5c5zwyze0gl6ynv9tve",
-      "title": "NK Celje vs Olympiacos FC",
-      "sport": "football",
-      "competition": "UEFA Europa League",
-      "competition_id": "umc.csl.16ob2p75zv3aspetuakmpaf83",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadion Z'dežele, Celje",
-      "home_team": "NK Celje",
-      "home_team_id": "umc.cst.4vkxjl7s1129vd7zpvpddu91o",
-      "home_team_aliases": [
-        "Celje",
-        "CEL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rauFHxB61Hb0bnZgkd0kJg/120x120.png",
-      "away_team": "Olympiacos FC",
-      "away_team_id": "umc.cst.5yc3ksyjh0skg8amywuxngt13",
-      "away_team_aliases": [
-        "Olympiacos",
-        "OLY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lQrcuaX8XWCnK92Fe8gh7Q/120x120.png",
-      "match_start_time": "2026-12-10T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-02T00:41:49Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2i1pffsz7z7l359bynfkg1izw",
-      "apple_event_id": "umc.cse.2i1pffsz7z7l359bynfkg1izw",
-      "title": "FC Iberia 1999 vs Crvena zvezda",
-      "sport": "football",
-      "competition": "UEFA Conference League",
-      "competition_id": "umc.csl.4hoxhxkz7ztyraon4n95q76q1",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mikheil Meskhi Stadium, Tbilisi",
-      "home_team": "FC Iberia 1999",
-      "home_team_id": "umc.cst.1btah7t12msfyha9t4kgdkhm",
-      "home_team_aliases": [
-        "Iberia 1999",
-        "IBE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oT71G1I5GTrVWppyS20wiQ/120x120.png",
-      "away_team": "Crvena zvezda",
-      "away_team_id": "umc.cst.2rd38mwo7o5dy3qw20vcli8km",
-      "away_team_aliases": [
-        "ZVE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4GDggj_NF4bY1t7FcNcsEg/120x120.png",
-      "match_start_time": "2026-12-10T17:45:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
