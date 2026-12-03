@@ -1,80 +1,6 @@
 {
-  "updated_at": "2026-12-03T00:41:45Z",
+  "updated_at": "2026-12-03T01:41:42Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1k8qapooswgr63e5a50q5cd12",
-      "apple_event_id": "umc.cse.1k8qapooswgr63e5a50q5cd12",
-      "title": "Toluca FC vs Atlas FC",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nemesio Diez, Toluca",
-      "home_team": "Toluca FC",
-      "home_team_id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
-      "home_team_aliases": [
-        "Toluca",
-        "TOL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jWpg4o6BN4LMiRCQidtoVg/120x120.png",
-      "away_team": "Atlas FC",
-      "away_team_id": "umc.cst.4evnkq1050qs9rhvubhninl2c",
-      "away_team_aliases": [
-        "ATS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nYy56sSR1UMeAyEt5Jj7PQ/120x120.png",
-      "match_start_time": "2026-11-26T01:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T03:41:59Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1am1emyq4sp7luij5w8p2fxgy",
-      "apple_event_id": "umc.cse.1am1emyq4sp7luij5w8p2fxgy",
-      "title": "Atlético Nacional vs Independiente Medellín",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Atanasio Girardot, Medellín",
-      "home_team": "Atlético Nacional",
-      "home_team_id": "umc.cst.4g87uwappdvnbk7kxt4pgiavd",
-      "home_team_aliases": [
-        "Atl. Nacional",
-        "NAC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
-      "away_team": "Independiente Medellín",
-      "away_team_id": "umc.cst.4edqum8fgtx452236ufiaxbjc",
-      "away_team_aliases": [
-        "DIM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
-      "match_start_time": "2026-11-26T01:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-26T03:41:59Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.372elhxbm85dhu2fwmbo2i6g7",
@@ -16051,16 +15977,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
       "match_start_time": "2026-12-02T23:20:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 0,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16091,7 +16017,7 @@
       "match_start_time": "2026-12-03T00:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33216",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33216",
@@ -16107,7 +16033,7 @@
           "url": "https://tv.apple.com/us/sporting-event/new-england-revolution-vs-philadelphia-union/umc.cse.6uqdj4xlr84gtoz9rutiu04sa"
         }
       ],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16138,14 +16064,14 @@
       "match_start_time": "2026-12-03T00:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16211,15 +16137,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/brxTrZg78ZaD69EKdtbcCA/120x120.png",
       "match_start_time": "2026-12-03T00:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16287,14 +16213,14 @@
       "match_start_time": "2026-12-03T00:30:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16432,7 +16358,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fb86IHFpNgeAQvlFdh0g6A/120x120.png",
       "match_start_time": "2026-12-03T00:30:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16440,7 +16366,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -16469,7 +16395,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PjyGMFX4Jc5AU2AZNMMhfQ/120x120.png",
       "match_start_time": "2026-12-03T00:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -16477,7 +16403,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "livextv",
@@ -16500,7 +16426,7 @@
       "away_team_aliases": [],
       "away_team_icon": "",
       "match_start_time": "2026-12-03T01:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -16514,7 +16440,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33217"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "livextv",
@@ -16537,7 +16463,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/us.png",
       "match_start_time": "2026-12-03T01:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -16551,7 +16477,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33218"
         }
       ],
-      "crawled_at": "2026-11-30T19:42:33Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -28731,7 +28657,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Cairo Military Academy Stadium, al-Qahirah (Cairo)",
+      "venue": "Borg El Arab Stadium, Borg El Arab",
       "home_team": "Asyut Petrol",
       "home_team_id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
       "home_team_aliases": [
@@ -28752,7 +28678,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-02T21:41:36Z"
+      "crawled_at": "2026-12-03T01:41:42Z"
     },
     {
       "source": "apple",
@@ -30069,44 +29995,6 @@
         "OHL"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6NTpp5traZBsNUYfqCHVCw/120x120.png",
-      "match_start_time": "2026-12-11T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6x4ndfcqh8xweyvq5zzbzurji",
-      "apple_event_id": "umc.cse.6x4ndfcqh8xweyvq5zzbzurji",
-      "title": "Udinese Calcio vs Frosinone Calcio",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Bluenergy Stadium, Udine",
-      "home_team": "Udinese Calcio",
-      "home_team_id": "umc.cst.1jck2e4u4yx842b81fg51s9uk",
-      "home_team_aliases": [
-        "Udinese",
-        "UDI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Smsb6SJ-twptTuDdmoNRw/120x120.png",
-      "away_team": "Frosinone Calcio",
-      "away_team_id": "umc.cst.6m2s3zipuu5ihqibn0qrxn3ux",
-      "away_team_aliases": [
-        "Frosinone",
-        "FRO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/chHfaG1On0FWdEQnCjd5kw/120x120.png",
       "match_start_time": "2026-12-11T19:45:00Z",
       "status": "upcoming",
       "home_score": null,
