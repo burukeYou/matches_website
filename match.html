@@ -34,10 +34,11 @@
   :focus{outline:3px solid var(--accent);outline-offset:3px}
   body{height:100vh;overflow:hidden}
   .stage{height:100vh;display:flex;flex-direction:column;gap:16px;padding:20px 28px 24px}
+  .playbar{flex:none;display:flex;align-items:center;gap:14px}
   .scorebar{
     flex:none;display:flex;align-items:center;gap:16px;
-    padding:12px 18px;border:1px solid var(--line);border-radius:var(--r);
-    background:linear-gradient(180deg,var(--card),var(--bg2));box-shadow:var(--shadow);
+    padding:14px 16px 12px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,var(--card),var(--bg2));
   }
   .back{
     display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;flex:none;
@@ -63,15 +64,25 @@
   .scoreline{display:flex;align-items:center;gap:12px}
   .hero-score{font-size:48px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums;min-width:1.4ch;text-align:center}
   .scoreline span{color:var(--muted2);font-size:28px;font-weight:800}
-  .stage-body{flex:1;min-height:0;display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px}
-  .rail{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:18px;padding:6px}
-  .watch{display:flex;flex-direction:column;gap:10px}
-  .watch span{font-size:13px;font-weight:800;color:var(--muted);letter-spacing:.4px}
+  .stage-body{flex:1;min-height:0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px}
+  .rail{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:6px}
+  .watch{flex:1;min-width:0;display:flex;align-items:center;gap:12px}
+  .watch .watch-label{flex:none;font-size:15px;font-weight:800;color:var(--muted);letter-spacing:.4px}
   .watch a{
-    display:flex;align-items:center;min-height:56px;padding:0 16px;border-radius:14px;
-    border:1px solid var(--line);background:rgba(59,130,246,.16);color:#cfe0ff;
-    font-size:18px;font-weight:800;text-decoration:none;
+    flex:1;max-width:340px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-height:64px;padding:0 18px;border-radius:14px;border:0;
+    background:linear-gradient(90deg,#00d9a3,#15b88b);color:#04241c;
+    font-size:20px;font-weight:800;text-decoration:none;
   }
+  .watch a i{
+    width:34px;height:34px;border-radius:50%;background:#04241c;display:inline-flex;
+    align-items:center;justify-content:center;flex:none;
+  }
+  .watch a i::before{
+    content:"";border-style:solid;border-width:7px 0 7px 12px;
+    border-color:transparent transparent transparent var(--accent);margin-left:3px;
+  }
+  .watch a:focus{outline:3px solid #fff;outline-offset:3px}
   .tabs{display:flex;flex-direction:column;gap:10px}
   .tabs button{
     min-height:52px;border:1px solid var(--line);background:var(--card);color:var(--muted);
@@ -79,11 +90,14 @@
   }
   .tabs button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c;border-color:transparent}
   .tabs button.on:focus{outline-color:#eef3ff}
-  .panel{
-    min-height:0;overflow:auto;background:var(--card);border:1px solid var(--line);
-    border-radius:var(--r);padding:18px 20px;
+  .board{
+    min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
   }
-  .panel h2{font-size:16px;margin-bottom:12px}
+  .panel{
+    flex:1;min-height:0;overflow:auto;background:transparent;border:0;border-radius:0;padding:16px 18px 18px;
+  }
+  .panel h2{display:none}
   .overview{display:flex;flex-direction:column;gap:12px}
   .venue-card,.lines{
     border:1px solid var(--line);border-radius:14px;padding:14px;
@@ -153,7 +167,9 @@
   @media(max-width:800px){
     body{height:auto;overflow:auto}
     .stage{height:auto;min-height:100vh;display:block;padding:16px}
-    .scorebar{margin-bottom:14px}
+    .playbar{flex-wrap:wrap}
+    .watch{flex-wrap:wrap}
+    .watch a{min-width:180px}
     .stage-body{display:block}
     .rail{overflow:visible;padding:0;margin-bottom:14px}
     .tabs{flex-direction:row}
@@ -172,28 +188,32 @@
 </head>
 <body>
   <div class="stage">
-    <header class="scorebar">
+    <header class="playbar">
       <a class="back" id="back" href="./">←</a>
-      <div class="scorebar-main">
-        <div class="score-meta">
-          <div class="crumbs" id="crumbs"></div>
-          <p class="status" id="status"></p>
-          <p class="facts" id="facts"></p>
-        </div>
-        <h1 id="title" class="visually-hidden">Match</h1>
-        <div class="sides" id="sides"></div>
-      </div>
+      <div class="watch" id="watch"></div>
     </header>
     <div class="stage-body">
       <aside class="rail">
-        <div class="watch" id="watch"></div>
         <div class="tabs" role="tablist" id="tabs">
           <button type="button" data-tab="overview" class="on" role="tab">Overview</button>
           <button type="button" data-tab="stats" role="tab">Stats</button>
           <button type="button" data-tab="players" role="tab">Players</button>
         </div>
       </aside>
-      <section class="panel" id="panel" role="tabpanel"></section>
+      <div class="board">
+        <header class="scorebar">
+          <div class="scorebar-main">
+            <div class="score-meta">
+              <div class="crumbs" id="crumbs"></div>
+              <p class="status" id="status"></p>
+              <p class="facts" id="facts"></p>
+            </div>
+            <h1 id="title" class="visually-hidden">Match</h1>
+            <div class="sides" id="sides"></div>
+          </div>
+        </header>
+        <section class="panel" id="panel" role="tabpanel"></section>
+      </div>
     </div>
   </div>
 <script src="lib/apple-scores.js"></script>
@@ -432,8 +452,20 @@ function sourceLabel(provider){
   if(key === "appletv" || key === "apple") return "AppleTV";
   return String(provider || "");
 }
+function matchOver(){
+  const raw = String((detail && detail.status) || (catalog && catalog.status) || "").toLowerCase();
+  if(raw === "live" || raw === "halftime" || raw === "inprogress" || raw === "suspended") return false;
+  if(raw === "finished" || raw === "final" || raw === "postponed" || raw === "cancelled" || raw === "canceled") return true;
+  const stamp = (catalog && catalog.match_start_time) || (detail && detail.startTime);
+  const kickoff = stamp ? new Date(stamp).getTime() : NaN;
+  const ended = Number.isFinite(kickoff) && Date.now() > kickoff + 120 * 60 * 1000;
+  const home = catalog ? catalog.home_score : null;
+  const away = catalog ? catalog.away_score : null;
+  const scored = home != null && home !== "" && away != null && away !== "" && Number.isFinite(Number(home)) && Number.isFinite(Number(away));
+  return scored || ended;
+}
 function watchLinks(){
-  if(!catalog) return [];
+  if(!catalog || matchOver()) return [];
   const sources = Array.isArray(catalog.watch_sources) ? catalog.watch_sources : [];
   const links = sources.filter(source => source && source.url && source.provider && /^https?:\/\//i.test(source.url))
     .map(source => ({ url: source.url, label: sourceLabel(source.provider) }));
@@ -468,6 +500,11 @@ let watchFocusSettled = false;
 function settleWatchFocus(previousHref, focusWasInWatch){
   const links = [...document.querySelectorAll("#watch a")];
   if(focusWasInWatch){
+    if(!links.length){
+      focusTv(document.getElementById("back"));
+      watchFocusSettled = true;
+      return;
+    }
     const same = links.find(link => link.getAttribute("href") === previousHref);
     focusTv(same || links[0]);
     watchFocusSettled = true;
@@ -525,7 +562,7 @@ function paint(){
   document.getElementById("facts").textContent = [whenLine(), place].filter(Boolean).join(" · ");
   const links = watchLinks();
   document.getElementById("watch").innerHTML = links.length
-    ? `<span>📺 ${esc(ui("watch"))}</span>` + links.map(link => `<a href="${esc(link.url)}" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`).join("")
+    ? `<span class="watch-label">▶ ${esc(ui("watch"))}</span>` + links.map(link => `<a href="${esc(link.url)}" target="_blank" rel="noopener"><span>${esc(link.label)}</span><i aria-hidden="true"></i></a>`).join("")
     : "";
   document.querySelectorAll("#tabs button").forEach(button => {
     button.textContent = ui(button.dataset.tab);
@@ -740,11 +777,16 @@ async function loadDetail(){
   }
   paint();
 }
-document.getElementById("tabs").addEventListener("click", event => {
-  const button = event.target.closest("button");
-  if(!button) return;
+function selectTab(button){
+  if(!button || button.dataset.tab === tab) return;
   tab = button.dataset.tab;
   paint();
+}
+document.getElementById("tabs").addEventListener("focusin", event => {
+  selectTab(event.target.closest("button"));
+});
+document.getElementById("tabs").addEventListener("click", event => {
+  selectTab(event.target.closest("button"));
 });
 document.getElementById("back").addEventListener("click", event => {
   if(history.length > 1){

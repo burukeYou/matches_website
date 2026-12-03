@@ -45,47 +45,40 @@
                var(--bg);
     color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 16px 80px}
+  .wrap{flex:1;min-width:0;padding:28px 28px 64px}
 
-  header.hero{
-    padding:34px 16px 26px;text-align:center;position:relative;overflow:hidden;
+  .shell{display:flex;align-items:flex-start;min-height:100vh}
+  .side{
+    position:sticky;top:0;width:300px;height:100vh;flex:none;overflow:auto;
+    padding:28px 18px 24px;border-inline-end:1px solid var(--line);
+    background:rgba(15,22,38,.94);display:flex;flex-direction:column;gap:22px;
   }
-  .hero .pitch{
-    position:absolute;inset:0;opacity:.06;pointer-events:none;
-    background:
-      repeating-linear-gradient(90deg,transparent 0 60px,#fff 60px 62px);
-  }
-  .crest{font-size:13px;letter-spacing:3px;color:var(--accent);font-weight:700;text-transform:uppercase}
-  h1{font-size:clamp(26px,5vw,44px);font-weight:800;margin:6px 0 4px;letter-spacing:-.5px;
+  .side-brand{display:flex;flex-direction:column;gap:6px}
+  .side-nav{display:flex;flex-direction:column;gap:10px}
+  .crest{font-size:12px;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+  h1{font-size:28px;font-weight:800;letter-spacing:-.4px;line-height:1.15;
      background:linear-gradient(90deg,#fff, #bcd2ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-  .hosts{color:var(--muted);font-size:15px;font-weight:600}
-  .tznote{margin-top:12px;font-size:13px;color:var(--muted2)}
+  .tznote{font-size:12.5px;color:var(--muted2);line-height:1.45}
   .tznote b{color:var(--accent2)}
 
-  /* Controls */
-  .controls{
-    position:sticky;top:0;z-index:30;background:var(--bg2);
-    border-bottom:1px solid var(--line);padding:12px 16px;margin:0 -16px 22px;
-  }
-  .controls-inner{max-width:1080px;margin:0 auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-  .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .seg{display:flex;flex-direction:column;gap:8px}
   .seg button{
-    border:0;background:transparent;color:var(--muted);font-weight:700;font-size:13px;
-    padding:7px 16px;border-radius:999px;cursor:pointer;transition:.15s;white-space:nowrap
+    width:100%;text-align:start;border:1px solid var(--line);background:var(--card);color:var(--muted);
+    font-weight:700;font-size:16px;padding:14px 16px;border-radius:12px;cursor:pointer;white-space:nowrap
   }
-  .seg button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c}
+  .seg button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c;border-color:transparent}
   .seg button.on:focus{outline:3px solid #eef3ff;outline-offset:2px;box-shadow:none}
   .search{
-    flex:1;min-width:140px;background:var(--card);border:1px solid var(--line);border-radius:999px;
-    color:var(--text);padding:9px 16px;font-size:14px;outline:none
+    width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;
+    color:var(--text);padding:14px 16px;font-size:16px;outline:none
   }
   .search::placeholder{color:var(--muted2)}
   .lang-btn {
-    background:var(--card);border:1px solid var(--line);color:var(--text);
-    border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;outline:none;
-    display:inline-flex;align-items:center;gap:6px;transition:0.15s;
+    width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);
+    border-radius:12px;padding:14px 16px;font-size:16px;font-weight:600;cursor:pointer;outline:none;
+    display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:start
   }
-  .lang-btn::after { content:"▼"; font-size:10px; opacity:0.6; }
+  .lang-btn::after { content:"›"; font-size:18px; opacity:0.7; }
   
   /* TV Modals */
   .modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.8); z-index:100; backdrop-filter:blur(4px); }
@@ -104,7 +97,7 @@
   .modal-btn.active { background:rgba(0, 217, 163, 0.15); color:var(--accent); font-weight:bold; }
 
   /* Day groups */
-  .day{margin:26px 0 12px;display:flex;align-items:center;gap:12px}
+  .day{margin:26px 0 12px;display:flex;align-items:center;gap:12px;grid-column:1 / -1}
   .day h2{font-size:16px;font-weight:800;color:var(--text);white-space:nowrap}
   .day .badge{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;
     color:var(--gold);background:rgba(255,210,74,.12);padding:3px 10px;border-radius:999px}
@@ -112,14 +105,11 @@
 
   /* Match card: poster on top, fixture details underneath */
   .grid{display:grid;gap:16px}
-  @media(min-width:760px){
-    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
   .match{
     background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
     border-radius:var(--r);padding:0;display:flex;flex-direction:column;overflow:hidden;
     box-shadow:var(--shadow);transition:transform .15s;cursor:pointer;position:relative;
-    scroll-margin-top:96px;scroll-margin-bottom:24px;
+    scroll-margin:24px;
   }
   .match:hover{border-color:#33508a;transform:translateY(-2px)}
   .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
@@ -147,7 +137,7 @@
   .tag.ft{background:rgba(8,12,22,.42);color:#f4f7ff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
 
-  .match-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+  .match-body{padding:8px 14px 14px;display:flex;flex-direction:column;gap:10px;min-width:0}
   .teams{display:flex;flex-direction:column;gap:8px;min-width:0}
   .team{display:flex;align-items:center;gap:11px;min-width:0}
   .team .nm{font-size:15.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -170,8 +160,8 @@
     border-top-color:var(--accent);animation:rot .8s linear infinite}
   @keyframes rot{to{transform:rotate(360deg)}}
   body.booting .loader{display:flex}
+  body.booting .side{visibility:hidden}
   body.booting #list,body.booting #footer{display:none}
-  body.booting .controls,body.booting #appTitle,body.booting #tznote{visibility:hidden}
 
   .empty{text-align:center;color:var(--muted);padding:60px 20px;font-size:16px}
   footer{text-align:center;color:var(--muted2);font-size:12.5px;margin-top:40px;padding:0 10px;line-height:1.6}
@@ -194,27 +184,15 @@
     .team .nm{font-size:14.5px}
   }
 
-  /* TV / Landscape Large Screen Optimization (16:9 / 10-foot UI) */
-  @media(min-width: 1080px) and (orientation: landscape) {
-    .wrap { max-width: 1400px; padding: 0 40px 100px; }
-    .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    h1 { font-size: 54px; margin-bottom: 8px; }
-    .hero { padding-top: 50px; padding-bottom: 40px; }
-    .tznote { font-size: 16px; }
-    .controls-inner { max-width: 1320px; }
-    .fixture .time { font-size: 24px; }
-    .match-body { padding: 10px 12px 12px; gap: 8px; }
-    .team .nm { font-size: 15px; }
-    .team .sc { font-size: 22px; }
-    .meta { font-size: 14px; gap: 12px; }
-    .watch .wl { font-size: 14px; }
-    .watch a { font-size: 15px; padding: 8px 16px; }
-    .watch a i { font-size: 13px; }
+  @media(max-width:720px){
+    .shell{flex-direction:column}
+    .side{position:relative;width:auto;height:auto;border-inline-end:0;border-bottom:1px solid var(--line)}
   }
-  @media(min-width: 1600px) and (orientation: landscape) {
-    .wrap { max-width: 1800px; }
-    .controls-inner { max-width: 1720px; }
-    .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  @media(min-width:1100px){
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(min-width:1500px){
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
   
   /* Focus states for Android TV D-Pad Navigation */
@@ -224,6 +202,8 @@
     z-index: 10;
   }
   .watch a:focus {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
     background: rgba(0, 217, 163, 0.15);
     color: var(--accent);
   }
@@ -233,17 +213,24 @@
     outline-offset: -2px;
   }
   .modal-btn:focus { background: var(--card2); }
-  .match:focus {
-    outline: none;
+  .poster-frame:focus{outline:none}
+  .match-main{
+    position:relative;display:flex;flex-direction:column;width:100%;
+    cursor:pointer;border-radius:var(--r);
   }
-  .match:focus::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border: 3px solid var(--accent);
-    border-radius: var(--r);
-    pointer-events: none;
-    z-index: 6;
+  .match-main .teams{padding:12px 14px 14px}
+  .match-main:focus{
+    outline:none;
+    box-shadow:none;
+  }
+  .match-main:focus::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    border:3px solid var(--accent);
+    border-radius:var(--r);
+    pointer-events:none;
+    z-index:6;
   }
 </style>
 <!-- SEO Hreflang & Canonical -->
@@ -288,24 +275,23 @@
 <link rel="canonical" href="https://fifa-2026-streaming-guide.vercel.app/">
 </head>
 <body class="booting">
-<header class="hero">
-  <div class="pitch"></div>
-  <div class="crest" id="crest">Football Matches</div>
-  <h1 id="appTitle">Football Matches</h1>
-  <div class="tznote" id="tznote"></div>
-</header>
-
-<div class="controls">
-  <div class="controls-inner">
+<div class="shell">
+<aside class="side">
+  <div class="side-brand">
+    <div class="crest" id="crest">Football Matches</div>
+    <h1 id="appTitle">Football Matches</h1>
+    <div class="tznote" id="tznote"></div>
+  </div>
+  <div class="side-nav">
+    <input class="search" id="search" placeholder="Search team…" autocomplete="off" readonly>
     <div class="seg" id="filterSeg">
       <button data-f="upcoming" class="on" id="fUpcoming">Upcoming</button>
       <button data-f="all" id="fAll">All matches</button>
     </div>
-    <input class="search" id="search" placeholder="Search team…" autocomplete="off" readonly>
     <button class="lang-btn" id="countryBtn" aria-label="Country"></button>
     <button class="lang-btn" id="langBtn" aria-label="Language"></button>
   </div>
-</div>
+</aside>
 
 <main class="wrap">
   <div class="loader" id="loader"><div class="spin"></div></div>
@@ -313,6 +299,7 @@
   <div class="empty" id="empty" hidden></div>
   <footer id="footer"></footer>
 </main>
+</div>
 
 <!-- TV Optimized Modals -->
 <div id="modalOverlay" class="modal-overlay" hidden></div>
@@ -386,6 +373,7 @@ const T = {
   fifaSite:{en:"official FIFA site",pt:"site oficial da FIFA",es:"sitio oficial de la FIFA","zh-Hans":"国际足联官网","zh-Hant":"國際足協官網",fr:"site officiel de la FIFA",it:"sito ufficiale FIFA",ru:"официальном сайте FIFA",de:"offiziellen FIFA-Website",hi:"फ़ीफ़ा की आधिकारिक साइट",id:"situs resmi FIFA",tr:"resmi FIFA sitesi","bn":"অফিসিয়াল ফিফা সাইটে","ms":"laman web rasmi FIFA","th":"เว็บไซต์ทางการของ FIFA","vi":"trang web chính thức của FIFA","mr":"अधिकृत फिफा साइट","te":"అధికారిక ఫిఫా సైట్","ta":"அதிகாரப்பூர்வ ஃபிஃபா தளம்","gu":"સત્તાવાર ફિફા સાઇટ","ur":"آفیشل فیفا سائٹ","kn":"ಅಧಿಕೃತ ಫಿಫಾ ಸೈಟ್","ml":"ഔദ്യോഗിക ഫിഫ സൈറ്റ്","or":"ଅଫିସିଆଲ୍ ଫିଫା ସାଇଟ୍","pa":"ਅਧਿਕਾਰਤ ਫੀਫਾ ਸਾਈਟ","as":"অফিচিয়েল ফিফা ছাইট","mai":"FIFA.com","sat":"FIFA.com","ks":"FIFA.com","ne":"FIFA.com","mni":"FIFA.com","brx":"FIFA.com","doi":"FIFA.com","kok":"FIFA.com","sd":"FIFA.com","sa":"FIFA.com"},
   verified:{en:"Schedule verified against official data on",pt:"Programação verificada com dados oficiais em",es:"Calendario verificado con datos oficiales el","zh-Hans":"赛程已按官方数据校正于","zh-Hant":"賽程已按官方資料校正於",fr:"Calendrier vérifié avec les données officielles le",it:"Calendario verificato con dati ufficiali il",ru:"Расписание сверено с официальными данными",de:"Spielplan mit offiziellen Daten verifiziert am",hi:"आधिकारिक डेटा से सत्यापित कार्यक्रम, दिनांक",id:"Jadwal diverifikasi dengan data resmi pada",tr:"Program resmi verilerle doğrulandı:","bn":"অফিসিয়াল ডেটার সাথে সময়সূচী যাচাই করা হয়েছে","ms":"Jadual disahkan dengan data rasmi pada","th":"ตรวจสอบตารางเวลากับข้อมูลอย่างเป็นทางการแล้วเมื่อ","vi":"Lịch thi đấu đã được xác minh với dữ liệu chính thức vào","mr":"सत्यापित:","te":"ధృవీకరించబడింది:","ta":"சரிபார்க்கப்பட்டது:","gu":"ચકાસાયેલ:","ur":"تصدیق شدہ:","kn":"ಪರಿಶೀಲಿಸಲಾಗಿದೆ:","ml":"പരിശോധിച്ചു:","or":"ଯାଞ୍ଚ ହୋଇଛି:","pa":"ਪ੍ਰਮਾਣਿਤ:","as":"যাচাই কৰা হৈছে:","mai":"Verified:","sat":"Verified:","ks":"Verified:","ne":"Verified:","mni":"Verified:","brx":"Verified:","doi":"Verified:","kok":"Verified:","sd":"Verified:","sa":"Verified:"},
   watch:{en:"Watch",pt:"Onde assistir",es:"Dónde ver","zh-Hans":"观看","zh-Hant":"觀看",fr:"Où regarder",it:"Dove vedere",ru:"Где смотреть",de:"Ansehen",hi:"कहाँ देखें",id:"Tonton",tr:"İzle","bn":"দেখুন","ms":"Tonton","th":"รับชม","vi":"Xem","mr":"पहा","te":"చూడండి","ta":"பார்க்க","gu":"જુઓ","ur":"دیکھیں","kn":"ವೀಕ್ಷಿಸಿ","ml":"കാണുക","or":"ଦେଖନ୍ତୁ","pa":"ਦੇਖੋ","as":"চাওক","mai":"Watch","sat":"Watch","ks":"Watch","ne":"Watch","mni":"Watch","brx":"Watch","doi":"Watch","kok":"Watch","sd":"Watch","sa":"Watch"},
+  info:{en:"Info",pt:"Info",es:"Info","zh-Hans":"信息","zh-Hant":"資訊",fr:"Infos",it:"Info",ru:"Инфо",de:"Info",ar:"معلومات",hi:"जानकारी",bn:"তথ্য",id:"Info",ms:"Info",th:"ข้อมูล",vi:"Thông tin",tr:"Bilgi",mr:"माहिती",te:"సమాచారం",ta:"தகவல்",gu:"માહિતી",ur:"معلومات",kn:"ಮಾಹಿತಿ",ml:"വിവരം",or:"ସୂଚନା",pa:"ਜਾਣਕਾਰੀ",as:"তথ্য",mai:"Info",sat:"Info",ks:"Info",ne:"जानकारी",mni:"Info",brx:"Info",doi:"Info",kok:"Info",sd:"Info",sa:"सूचना"},
   replay:{en:"Full Match Replay",pt:"Reprise Completa",es:"Repetición Completa","zh-Hans":"全场回放","zh-Hant":"全場回放",fr:"Replay Complet",it:"Replay Completo",ru:"Полный повтор матча",de:"Volle Wiederholung",hi:"पूर्ण मैच रीप्ले",id:"Tayangan Ulang Penuh",tr:"Tam Maç Tekrarı","bn":"পূর্ণ ম্যাচ রিপ্লে","ms":"Tayangan Semula Penuh","th":"รีเพลย์เต็มแมตช์","vi":"Phát lại toàn bộ","mr":"पूर्ण सामना रिप्ले","te":"పూర్తి మ్యాచ్ రీప్లే","ta":"முழு போட்டி மறுஒளிபரப்பு","gu":"સંપૂર્ણ મેચ રીપ્લે","ur":"مکمل میچ ری پلے","kn":"ಪೂರ್ಣ ಪಂದ್ಯದ ರಿಪ್ಲೇ","ml":"മുഴുവൻ മാച്ച് റീപ്ലേ","or":"ପୂର୍ଣ୍ଣ ମ୍ୟାଚ୍ ରିପ୍ଲେ","pa":"ਪੂਰਾ ਮੈਚ ਰੀਪਲੇ","as":"সম্পূৰ্ণ মেচ ৰিপ্লে","mai":"Full Match Replay","sat":"Full Match Replay","ks":"Full Match Replay","ne":"Full Match Replay","mni":"Full Match Replay","brx":"Full Match Replay","doi":"Full Match Replay","kok":"Full Match Replay","sd":"Full Match Replay","sa":"Full Match Replay"},
   country:{en:"Country",pt:"País",es:"País","zh-Hans":"国家/地区","zh-Hant":"國家/地區",fr:"Pays",it:"Paese",ru:"Страна",de:"Land",hi:"देश",id:"Negara",tr:"Ülke","bn":"দেশ","ms":"Negara","th":"ประเทศ","vi":"Quốc gia","mr":"देश","te":"దేశం","ta":"நாடு","gu":"દેશ","ur":"ملک","kn":"ದೇಶ","ml":"രാജ്യം","or":"ଦେଶ","pa":"ਦੇਸ਼","as":"দেশ","mai":"Country","sat":"Country","ks":"Country","ne":"Country","mni":"Country","brx":"Country","doi":"Country","kok":"Country","sd":"Country","sa":"Country"},
   ogTitle:{en:"🔴 Watch FIFA World Cup 2026: Free Live Streams",pt:"🔴 Assistir Copa do Mundo 2026: Ao Vivo e Grátis",es:"🔴 Ver Mundial 2026: En Vivo y Gratis","zh-Hans":"🔴 2026世界杯直播：全场次免费看","zh-Hant":"🔴 2026世界盃直播：全場次免費看",fr:"🔴 Coupe du Monde 2026 : En Direct & Gratuit",it:"🔴 Mondiali 2026: Diretta Streaming Gratis",ru:"🔴 ЧМ 2026: Прямые Трансляции Бесплатно",de:"🔴 WM 2026: Live-Streams & Kostenlos",ar:"🔴 بث مباشر كأس العالم 2026 مجاناً",hi:"🔴 फीफा वर्ल्ड कप 2026: फ्री लाइव स्ट्रीम",bn:"🔴 ফিফা বিশ্বকাপ 2026: ফ্রি লাইভ স্ট্রিম",id:"🔴 Nonton Piala Dunia 2026: Streaming Gratis",ms:"🔴 Tonton Piala Dunia 2026: Penstriman Percuma",th:"🔴 ดูบอลโลก 2026: สตรีมสดฟรี",vi:"🔴 Xem World Cup 2026: Trực Tiếp Miễn Phí",tr:"🔴 2026 Dünya Kupası: Ücretsiz Canlı Yayınlar",mr:"🔴 फिफा विश्वचषक 2026: मोफत थेट प्रक्षेपण",te:"🔴 ఫిఫా వరల్డ్ కప్ 2026: ఉచిత లైవ్ స్ట్రీమ్స్",ta:"🔴 ஃபிஃபா உலகக் கோப்பை 2026: இலவச நேரலை",gu:"🔴 ફિફા વર્લ્ડ કપ 2026: મફત લાઇવ સ્ટ્રીમ્સ",ur:"🔴 فیفا ورلڈ کپ 2026: مفت لائیو اسٹریمز",kn:"🔴 ಫಿಫಾ ವಿಶ್ವಕಪ್ 2026: ಉಚಿತ ಲೈವ್ ಸ್ಟ್ರೀಮ್ಸ್",ml:"🔴 ഫിഫ ലോകകപ്പ് 2026: സൗജന്യ ലൈവ് സ്ട്രീം",or:"🔴 ଫିଫା ବିଶ୍ୱକପ୍ 2026: ମାଗଣା ଲାଇଭ୍ ଷ୍ଟ୍ରିମ୍",pa:"🔴 ਫੀਫਾ ਵਿਸ਼ਵ ਕੱਪ 2026: ਮੁਫਤ ਲਾਈਵ ਸਟ੍ਰੀਮ",as:"🔴 ফিফা বিশ্বকাপ 2026: বিনামূলীয়া লাইভ ষ্ট্ৰীম",mai:"🔴 फीफा विश्व कप 2026: फ्री लाइव स्ट्रीम",sat:"🔴 2026 FIFA World Cup: Free Live Streams",ks:"🔴 2026 FIFA World Cup: Free Live Streams",ne:"🔴 फिफा विश्वकप 2026: नि:शुल्क लाइभ स्ट्रिम",mni:"🔴 2026 FIFA World Cup: Free Live Streams",brx:"🔴 2026 FIFA World Cup: Free Live Streams",doi:"🔴 2026 FIFA World Cup: Free Live Streams",kok:"🔴 2026 FIFA World Cup: Free Live Streams",sd:"🔴 2026 FIFA World Cup: Free Live Streams",sa:"🔴 2026 FIFA World Cup: Free Live Streams"},
@@ -752,13 +740,24 @@ async function fillPastScores(){
 }
 
 const HOME_VIEW = "wc26-home-view";
+let returnFocusId = "";
+
+function currentFocusMatchId(){
+  const active = document.activeElement;
+  const card = active && active.closest ? active.closest(".match") : null;
+  return card && card.dataset.matchId || "";
+}
 
 function saveHomeView(){
+  let previous = null;
+  try{ previous = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null"); }catch(e){}
+  const focusId = currentFocusMatchId() || (previous && previous.focusId) || "";
   try{
     sessionStorage.setItem(HOME_VIEW, JSON.stringify({
       y: window.scrollY,
       filter,
-      query
+      query,
+      focusId
     }));
   }catch(e){}
 }
@@ -787,6 +786,7 @@ function restoreHomeView(){
     const search = document.getElementById("search");
     if(search) search.value = query;
   }
+  returnFocusId = typeof saved.focusId === "string" ? saved.focusId : "";
   const y = Number(saved.y);
   if(!Number.isFinite(y) || y <= 0) return;
   requestAnimationFrame(() => {
@@ -1062,10 +1062,11 @@ function officialOnly(m){
 }
 
 function watchHTML(m){
+  if(matchState(m, Date.now()).finished) return "";
   const links = watchLinks(m);
   if(!links.length) return "";
   const anchors = links.map(link =>
-    `<a href="${esc(link.url)}" tabindex="-1" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`
+    `<a href="${esc(link.url)}" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`
   ).join("");
   return `<div class="watch"><span class="wl">📺 ${tt("watch")}</span>${anchors}</div>`;
 }
@@ -1084,6 +1085,22 @@ function revealMatch(card){
   }
 }
 
+function matchFocusTarget(card, part){
+  if(!card) return null;
+  if(part && part !== "poster"){
+    const link = [...card.querySelectorAll(".watch a")].find(anchor => anchor.getAttribute("href") === part);
+    if(link) return link;
+  }
+  return card.querySelector(".match-main");
+}
+
+function focusMatch(card, part){
+  const target = matchFocusTarget(card, part);
+  if(!target) return;
+  focusTv(target);
+  revealMatch(card);
+}
+
 document.getElementById("list").addEventListener("focusin", event => {
   const card = event.target.closest ? event.target.closest(".match") : null;
   if(card) revealMatch(card);
@@ -1092,22 +1109,31 @@ document.getElementById("list").addEventListener("focusin", event => {
 let pendingHomeFocus = null;
 
 function placeHomeFocus(){
-  if(!pendingHomeFocus || document.body.classList.contains("booting")) return;
+  if(document.body.classList.contains("booting")) return;
   const list = document.getElementById("list");
+  if(returnFocusId){
+    const card = list.querySelector(`.match[data-match-id="${CSS.escape(returnFocusId)}"]`);
+    returnFocusId = "";
+    pendingHomeFocus = null;
+    if(card){
+      focusMatch(card, "poster");
+      return;
+    }
+  }
+  if(!pendingHomeFocus) return;
   const intent = pendingHomeFocus;
   const same = intent.mode === "restore" && intent.id
     ? list.querySelector(`.match[data-match-id="${CSS.escape(intent.id)}"]`)
     : null;
-  const target = same || list.querySelector(".match");
-  if(!target) return;
+  const card = same || list.querySelector(".match");
+  if(!card) return;
   if(intent.mode === "initial"){
     const active = document.activeElement;
     const idle = !active || active === document.body || active === document.documentElement;
     if(!idle){ pendingHomeFocus = null; return; }
   }
   pendingHomeFocus = null;
-  focusTv(target);
-  revealMatch(target);
+  focusMatch(card, intent.part || "poster");
 }
 
 function render(){
@@ -1118,6 +1144,8 @@ function render(){
   const active = document.activeElement;
   const focusedCard = active && active.closest ? active.closest(".match") : null;
   const focusedInList = !!(focusedCard && list.contains(focusedCard));
+  const activeLink = active && active.closest ? active.closest(".watch a") : null;
+  const focusedPart = activeLink ? (activeLink.getAttribute("href") || "") : "poster";
   const idleFocus = !active || active === document.body || active === document.documentElement;
   list.innerHTML = "";
 
@@ -1142,7 +1170,7 @@ function render(){
 
   if(!rows.length){
     empty.hidden=false; empty.textContent=tt("empty");
-    pendingHomeFocus = focusedInList ? { mode: "restore", id: focusedCard.dataset.matchId || "" } : idleFocus ? { mode: "initial" } : null;
+    pendingHomeFocus = focusedInList ? { mode: "restore", id: focusedCard.dataset.matchId || "", part: focusedPart } : idleFocus ? { mode: "initial" } : null;
     placeHomeFocus();
     return;
   }
@@ -1195,16 +1223,8 @@ function render(){
     const card = document.createElement("div");
     card.className = "match"+(live?" live":"");
     card.dataset.matchId = String(m.source_match_id || "");
-    card.tabIndex = 0;
-    card.setAttribute("role", "link");
     card.addEventListener("click", event=>{
-      if(event.target.closest("a,button")) return;
-      openMatch(m);
-    });
-    card.addEventListener("keydown", event=>{
-      if(event.target !== card) return;
-      if(event.key !== "Enter" && event.key !== " ") return;
-      event.preventDefault();
+      if(event.target.closest("a,button,.match-main")) return;
       openMatch(m);
     });
     const parts = fmtTime(dt).split(/\s+/);
@@ -1220,15 +1240,32 @@ function render(){
     const timeHTML = `
         <div class="kick"><div class="time">${timeMain}</div>${ampm?`<div class="ampm">${ampm}</div>`:""}</div>
         ${statusTag}`;
+    const watch = watchHTML(m);
     card.innerHTML = `
-      ${posterHTML(m, timeHTML)}
-      <div class="match-body">
+      <div class="match-main" tabindex="0" role="link">
+        ${posterHTML(m, timeHTML)}
         <h3 class="teams" style="margin:0; font-weight:normal; font-size:inherit;">
           ${sideHTML(teamLabel(m.home_team, m.home_team_aliases), score, 0)}
           ${sideHTML(teamLabel(m.away_team, m.away_team_aliases), score, 1)}
         </h3>
-        ${watchHTML(m)}
-      </div>`;
+      </div>
+      ${watch ? `<div class="match-body">${watch}</div>` : ""}`;
+    const main = card.querySelector(".match-main");
+    main.setAttribute("aria-label", `${teamLabel(m.home_team, m.home_team_aliases)} vs ${teamLabel(m.away_team, m.away_team_aliases)}`);
+    main.addEventListener("click", () => openMatch(m));
+    main.addEventListener("keydown", event => {
+      if(event.key === "Enter" || event.key === " "){
+        event.preventDefault();
+        openMatch(m);
+        return;
+      }
+      if(event.key !== "ArrowDown") return;
+      const first = card.querySelector(".watch a");
+      if(!first) return;
+      event.preventDefault();
+      event.stopPropagation();
+      focusTv(first);
+    });
     card.querySelectorAll("img.team-crest").forEach(img=>{
       if(img.complete && img.naturalWidth) paintCrest(img);
       else img.addEventListener("load", ()=>paintCrest(img), {once:true});
@@ -1237,7 +1274,7 @@ function render(){
   });
   list.appendChild(frag);
   pendingHomeFocus = focusedInList
-    ? { mode: "restore", id: focusedCard.dataset.matchId || "" }
+    ? { mode: "restore", id: focusedCard.dataset.matchId || "", part: focusedPart }
     : idleFocus ? { mode: "initial" } : null;
   placeHomeFocus();
 }
@@ -1383,8 +1420,9 @@ document.getElementById("modalOverlay").addEventListener("click", closeModal);
 document.addEventListener("keydown", e => {
   // Support Escape and Smart TV Back keys (Tizen 10009, WebOS 461, Backspace 8)
   const backKeys = ["Escape", 27, 10009, 461, 8];
-  if((backKeys.includes(e.key) || backKeys.includes(e.keyCode)) && activeModal) {
-    if(e.keyCode === 8 && document.activeElement.tagName === "INPUT") return; // Allow backspace in search
+  if(!(backKeys.includes(e.key) || backKeys.includes(e.keyCode))) return;
+  if(e.keyCode === 8 && document.activeElement && document.activeElement.tagName === "INPUT") return;
+  if(activeModal) {
     e.preventDefault();
     closeModal();
   }
@@ -1527,28 +1565,28 @@ async function init(){
     const origin = searchInput.getBoundingClientRect();
     const midX = origin.left + origin.width / 2;
     const midY = origin.top + origin.height / 2;
-    const candidates = [...document.querySelectorAll("#filterSeg button, #countryBtn, #langBtn, #list .match")];
+    const vertical = key === "ArrowUp" || key === "ArrowDown";
+    const towardSchedule = getComputedStyle(document.documentElement).direction === "rtl" ? "ArrowLeft" : "ArrowRight";
+    const candidates = [...document.querySelectorAll(vertical ? "#filterSeg button, #countryBtn, #langBtn" : "#list .match-main")];
     let best = null;
     candidates.forEach(el => {
       const box = el.getBoundingClientRect();
       if(box.width < 1 || box.height < 1) return;
       const dx = box.left + box.width / 2 - midX;
       const dy = box.top + box.height / 2 - midY;
-      const horizontal = key === "ArrowLeft" || key === "ArrowRight";
-      const sameRow = box.bottom > origin.top - 4 && box.top < origin.bottom + 4;
-      if(horizontal && !sameRow) return;
       let primary = 0;
       if(key === "ArrowDown" && dy > 8) primary = dy;
       else if(key === "ArrowUp" && dy < -8) primary = -dy;
       else if(key === "ArrowRight" && dx > 8) primary = dx;
       else if(key === "ArrowLeft" && dx < -8) primary = -dx;
       else return;
-      const secondary = key === "ArrowDown" || key === "ArrowUp" ? Math.abs(dx) : Math.abs(dy);
+      const secondary = vertical ? Math.abs(dx) : Math.abs(dy);
       if(!best || primary < best.primary || (primary === best.primary && secondary < best.secondary)){
         best = {el, primary, secondary};
       }
     });
-    if(best) focusTv(best.el);
+    if(!best && key === towardSchedule) best = {el: document.querySelector("#list .match-main")};
+    if(best && best.el) focusTv(best.el);
   }
   searchInput.addEventListener("keydown", event => {
     const arrows = ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"];
@@ -1623,6 +1661,17 @@ async function init(){
 }
 
 window.addEventListener("pagehide", saveHomeView);
+window.addEventListener("pageshow", event => {
+  if(!event.persisted) return;
+  let focusId = returnFocusId;
+  try{
+    const saved = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null");
+    if(saved && saved.focusId) focusId = saved.focusId;
+  }catch(e){}
+  const card = focusId ? document.querySelector(`.match[data-match-id="${CSS.escape(focusId)}"]`) : null;
+  if(!card) return;
+  focusMatch(card, "poster");
+});
 
 // 兜底：任何异常/超时都不能把页面卡在转圈上
 setTimeout(reveal, 6000);
