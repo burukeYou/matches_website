@@ -46,13 +46,25 @@
     text-decoration:none;font-weight:800;font-size:22px;
   }
   .scorebar-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
-  .score-meta{display:flex;align-items:center;gap:14px;min-width:0}
-  .crumbs{color:var(--text);font-size:15px;font-weight:800;flex:none}
+  .score-meta{
+    display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;gap:12px;min-width:0;
+  }
+  .crumbs{
+    margin:0;justify-self:end;max-width:100%;
+    color:var(--muted);font-size:13px;font-weight:600;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
   .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-  .status{font-size:14px;font-weight:800;letter-spacing:.3px;color:var(--muted);flex:none}
-  .status.live{color:var(--live)}
+  .status{
+    justify-self:start;margin:0;width:fit-content;padding:4px 14px;border-radius:999px;
+    background:rgba(255,210,74,.14);color:var(--gold);
+    font-size:18px;font-weight:800;letter-spacing:.4px;line-height:1.2;
+  }
+  .status.live{background:rgba(255,77,94,.16);color:var(--live)}
+  .status.final{background:rgba(255,255,255,.08);color:#e8eefc}
   .status.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);margin-right:6px}
-  .facts{color:var(--muted);font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .facts{margin:0;text-align:center;color:var(--text);font-size:24px;font-weight:800;letter-spacing:.2px;line-height:1.2;white-space:nowrap}
   .sides{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:18px}
   .side{display:flex;align-items:center;gap:14px;min-width:0}
   .side.away{flex-direction:row-reverse}
@@ -99,14 +111,10 @@
   }
   .panel h2{display:none}
   .overview{display:flex;flex-direction:column;gap:12px}
-  .venue-card,.lines{
+  .lines{
     border:1px solid var(--line);border-radius:14px;padding:14px;
     background:linear-gradient(180deg,#1b2744,#121a2e);
   }
-  .venue-card{display:flex;justify-content:space-between;gap:16px;align-items:center}
-  .venue-card span{color:var(--muted);font-size:12px;font-weight:800}
-  .venue-card strong{display:block;text-align:right}
-  .venue-card small{display:block;color:var(--muted);text-align:right}
   .casts{display:flex;flex-wrap:wrap;gap:6px}
   .casts span{
     background:#1a2541;border-radius:8px;padding:4px 8px;font-size:12px;font-weight:700;color:#cfe0ff;
@@ -204,9 +212,9 @@
         <header class="scorebar">
           <div class="scorebar-main">
             <div class="score-meta">
-              <div class="crumbs" id="crumbs"></div>
               <p class="status" id="status"></p>
               <p class="facts" id="facts"></p>
+              <div class="crumbs" id="crumbs"></div>
             </div>
             <h1 id="title" class="visually-hidden">Match</h1>
             <div class="sides" id="sides"></div>
@@ -526,6 +534,24 @@ function settleWatchFocus(previousHref, focusWasInWatch){
   watchFocusSettled = true;
 }
 
+function cameFromSite(){
+  if(!document.referrer) return false;
+  try{
+    return new URL(document.referrer).origin === location.origin;
+  }catch(error){
+    return false;
+  }
+}
+function homeUrl(){
+  return lang ? `./?lang=${encodeURIComponent(lang)}` : "./";
+}
+function leaveDetail(){
+  if(cameFromSite() && history.length > 1){
+    history.back();
+    return;
+  }
+  location.href = homeUrl();
+}
 function paint(){
   const watch = document.getElementById("watch");
   const activeBefore = document.activeElement;
@@ -540,13 +566,14 @@ function paint(){
   document.documentElement.lang = lang === "zh-Hans" ? "zh-CN" : lang === "zh-Hant" ? "zh-TW" : lang;
   document.documentElement.dir = ["ar","ur","fa","he","sd","ks"].includes(lang) ? "rtl" : "ltr";
   const back = document.getElementById("back");
-  back.href = history.length > 1 ? location.href : `./?lang=${encodeURIComponent(lang)}`;
+  back.href = homeUrl();
   back.setAttribute("aria-label", ui("back"));
   document.getElementById("title").textContent = title;
   const league = (catalog && catalog.competition) || (detail && detail.league) || "";
   document.getElementById("crumbs").textContent = competitionLabel(league);
   const status = document.getElementById("status");
-  status.className = "status" + (statusKey() === "live" ? " live" : "");
+  const state = statusKey();
+  status.className = "status" + (state === "live" ? " live" : state === "final" ? " final" : "");
   status.innerHTML = (statusKey() === "live" ? "<i></i>" : "") + esc(clockLine());
   const sideHTML = side => `
     <div class="side ${side.qualifier === "Home" ? "home" : "away"}">
@@ -557,9 +584,7 @@ function paint(){
       </div>
     </div>`;
   document.getElementById("sides").innerHTML = `${sideHTML(home)}<div class="scoreline"><strong class="hero-score">${esc(scoreText(home.score))}</strong><span>:</span><strong class="hero-score">${esc(scoreText(away.score))}</strong></div>${sideHTML(away)}`;
-  const venue = venueView();
-  const place = venue ? [venue.name, venue.city, venue.country].filter(Boolean).join(", ") : "";
-  document.getElementById("facts").textContent = [whenLine(), place].filter(Boolean).join(" · ");
+  document.getElementById("facts").textContent = whenLine();
   const links = watchLinks();
   document.getElementById("watch").innerHTML = links.length
     ? `<span class="watch-label">▶ ${esc(ui("watch"))}</span>` + links.map(link => `<a href="${esc(link.url)}" target="_blank" rel="noopener"><span>${esc(link.label)}</span><i aria-hidden="true"></i></a>`).join("")
@@ -610,7 +635,6 @@ function periodHead(index, total){
   return labels[key] || words.en[key] || String(index + 1);
 }
 function overviewHTML(){
-  const venue = venueView();
   const lines = detail && Array.isArray(detail.lineScores) ? detail.lineScores : [];
   const columns = lines.reduce((max, row) => Math.max(max, Array.isArray(row.values) ? row.values.length : 0), 0);
   let table = "";
@@ -625,11 +649,10 @@ function overviewHTML(){
     }).join("");
     table = `<div class="lines"><table><thead><tr><th>${esc(ui("team"))}</th>${heads}<th class="total">${esc(ui("total"))}</th></tr></thead><tbody>${body}</tbody></table></div>`;
   }
-  const venueHTML = venue ? `<div class="venue-card"><span>${esc(ui("venue"))}</span><div><strong>${esc(venue.name || "—")}</strong><small>${esc([venue.city, venue.country].filter(Boolean).join(" · "))}</small></div></div>` : "";
   const casts = detail && Array.isArray(detail.broadcasts) && detail.broadcasts.length ? `<div class="casts">${detail.broadcasts.map(name => `<span>${esc(name)}</span>`).join("")}</div>` : "";
   const recorded = detail && detail.fetchedAt ? `<p class="recorded">${esc(ui("recorded"))} ${esc(new Intl.DateTimeFormat(lang,{dateStyle:"medium",timeStyle:"short"}).format(new Date(detail.fetchedAt)))}</p>` : "";
   const error = detailError ? `<p class="note">${esc(detailError)}</p>` : "";
-  return `<h2>${esc(ui("overview"))}</h2><div class="overview">${error}${venueHTML}${casts}${table}${recorded}</div>`;
+  return `<h2>${esc(ui("overview"))}</h2><div class="overview">${error}${casts}${table}${recorded}</div>`;
 }
 function statsHTML(){
   const rows = detail && Array.isArray(detail.teamStats) ? detail.teamStats : [];
@@ -789,10 +812,16 @@ document.getElementById("tabs").addEventListener("click", event => {
   selectTab(event.target.closest("button"));
 });
 document.getElementById("back").addEventListener("click", event => {
-  if(history.length > 1){
-    event.preventDefault();
-    history.back();
-  }
+  event.preventDefault();
+  leaveDetail();
+});
+document.addEventListener("keydown", event => {
+  const backKey = event.key === "Escape" || event.key === "Backspace" || event.keyCode === 27 || event.keyCode === 8 || event.keyCode === 10009 || event.keyCode === 461;
+  if(!backKey) return;
+  if(event.keyCode === 8 && document.activeElement && document.activeElement.tagName === "INPUT") return;
+  if(cameFromSite() && history.length > 1) return;
+  event.preventDefault();
+  leaveDetail();
 });
 lang = detectLang();
 paint();
