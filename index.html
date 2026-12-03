@@ -45,18 +45,18 @@
                var(--bg);
     color:var(--text);min-height:100vh;line-height:1.5;-webkit-font-smoothing:antialiased;
   }
-  .wrap{flex:1;min-width:0;padding:28px 28px 64px}
+  .wrap{flex:1;min-width:0;padding:18px 18px 48px}
 
   .shell{display:flex;align-items:flex-start;min-height:100vh}
   .side{
-    position:sticky;top:0;width:300px;height:100vh;flex:none;overflow:auto;
-    padding:28px 18px 24px;border-inline-end:1px solid var(--line);
-    background:rgba(15,22,38,.94);display:flex;flex-direction:column;gap:22px;
+    position:sticky;top:0;width:220px;height:100vh;flex:none;overflow:auto;
+    padding:16px 12px;border-inline-end:1px solid var(--line);
+    background:rgba(15,22,38,.94);display:flex;flex-direction:column;gap:14px;
   }
   .side-brand{display:flex;flex-direction:column;gap:6px}
   .side-nav{display:flex;flex-direction:column;gap:10px}
   .crest{font-size:12px;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
-  h1{font-size:28px;font-weight:800;letter-spacing:-.4px;line-height:1.15;
+  h1{font-size:22px;font-weight:800;letter-spacing:-.4px;line-height:1.15;
      background:linear-gradient(90deg,#fff, #bcd2ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
   .tznote{font-size:12.5px;color:var(--muted2);line-height:1.45}
   .tznote b{color:var(--accent2)}
@@ -64,18 +64,18 @@
   .seg{display:flex;flex-direction:column;gap:8px}
   .seg button{
     width:100%;text-align:start;border:1px solid var(--line);background:var(--card);color:var(--muted);
-    font-weight:700;font-size:16px;padding:14px 16px;border-radius:12px;cursor:pointer;white-space:nowrap
+    font-weight:700;font-size:14px;padding:10px 12px;border-radius:12px;cursor:pointer;white-space:nowrap
   }
   .seg button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c;border-color:transparent}
   .seg button.on:focus{outline:3px solid #eef3ff;outline-offset:2px;box-shadow:none}
   .search{
     width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;
-    color:var(--text);padding:14px 16px;font-size:16px;outline:none
+    color:var(--text);padding:10px 12px;font-size:14px;outline:none
   }
   .search::placeholder{color:var(--muted2)}
   .lang-btn {
     width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);
-    border-radius:12px;padding:14px 16px;font-size:16px;font-weight:600;cursor:pointer;outline:none;
+    border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;cursor:pointer;outline:none;
     display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:start
   }
   .lang-btn::after { content:"›"; font-size:18px; opacity:0.7; }
@@ -104,7 +104,7 @@
   .day .rule{flex:1;height:1px;background:var(--line)}
 
   /* Match card: poster on top, fixture details underneath */
-  .grid{display:grid;gap:16px}
+  .grid{display:grid;gap:12px}
   .match{
     background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
     border-radius:var(--r);padding:0;display:flex;flex-direction:column;overflow:hidden;
@@ -114,14 +114,14 @@
   .match:hover{border-color:#33508a;transform:translateY(-2px)}
   .match.live{border-color:rgba(255,77,94,.55);box-shadow:0 0 0 1px rgba(255,77,94,.25),var(--shadow)}
 
-  .poster-frame{position:relative;width:100%;height:196px;overflow:hidden;background:#10182b}
+  .poster-frame{position:relative;width:100%;height:clamp(108px,16vh,168px);overflow:hidden;background:#10182b}
   .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
   .poster-empty{background:
     radial-gradient(circle at 30% 40%, rgba(0,217,163,.18), transparent 42%),
     linear-gradient(160deg,#1a2744,#0d1424)}
   .poster-crests{display:flex;align-items:stretch;padding:0;gap:0;background:#10182b}
-  .crest-half{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:12px 8px 62px}
-  .team-crest{position:relative;z-index:1;width:auto;height:100%;max-height:118px;max-width:78%;object-fit:contain;
+  .crest-half{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:8px 8px 40px}
+  .team-crest{position:relative;z-index:1;width:auto;height:100%;max-height:92px;max-width:78%;object-fit:contain;
     background:transparent;padding:0;border-radius:0;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
   .team-crest-empty{display:block;width:42%;height:42%;border-radius:50%;
     border:1px dashed rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
@@ -129,7 +129,7 @@
     padding:34px 14px 12px;
     background:linear-gradient(to top, rgba(6,10,20,.78) 0%, rgba(6,10,20,.42) 58%, rgba(6,10,20,0) 100%)}
   .fixture .kick{display:flex;align-items:baseline;gap:6px;min-width:0}
-  .fixture .time{font-size:26px;font-weight:800;letter-spacing:-.6px;line-height:1;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+  .fixture .time{font-size:22px;font-weight:800;letter-spacing:-.6px;line-height:1;text-shadow:0 1px 8px rgba(0,0,0,.45)}
   .fixture .ampm{font-size:13px;color:#f3f7ff;font-weight:800}
   .fixture .tag{flex:none;font-size:13px;font-weight:800;letter-spacing:.3px;line-height:1;
     padding:6px 11px;border-radius:999px;backdrop-filter:blur(8px)}
@@ -188,10 +188,7 @@
     .shell{flex-direction:column}
     .side{position:relative;width:auto;height:auto;border-inline-end:0;border-bottom:1px solid var(--line)}
   }
-  @media(min-width:1100px){
-    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
-  @media(min-width:1500px){
+  @media(min-width:721px){
     .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
   
@@ -218,7 +215,7 @@
     position:relative;display:flex;flex-direction:column;width:100%;
     cursor:pointer;border-radius:var(--r);
   }
-  .match-main .teams{padding:12px 14px 14px}
+  .match-main .teams{padding:8px 12px 10px}
   .match-main:focus{
     outline:none;
     box-shadow:none;
