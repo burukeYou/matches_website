@@ -19,7 +19,7 @@ CRAWLED_AT = "2026-11-06T06:00:00Z"
 
 
 class RetainRecentTests(unittest.TestCase):
-    def test_keeps_last_week_and_restores_livextv(self):
+    def test_keeps_last_three_days_and_restores_livextv(self):
         crawled = "2026-11-11T02:00:00Z"
         fresh = [{
             "source": "apple",
@@ -43,9 +43,16 @@ class RetainRecentTests(unittest.TestCase):
             },
             {
                 "source": "apple",
+                "source_match_id": "recent",
+                "match_start_time": "2026-11-09T18:00:00Z",
+                "watch_sources": [{"provider": "LivexTV", "url": "https://livextv.example/watch/9"}],
+                "status": "finished",
+            },
+            {
+                "source": "apple",
                 "source_match_id": "old",
                 "match_start_time": "2026-11-05T18:00:00Z",
-                "watch_sources": [{"provider": "LivexTV", "url": "https://livextv.example/watch/9"}],
+                "watch_sources": [{"provider": "LivexTV", "url": "https://livextv.example/watch/7"}],
                 "status": "finished",
             },
             {
@@ -59,7 +66,8 @@ class RetainRecentTests(unittest.TestCase):
         merged, restored = unify.retain_recent(fresh, previous, crawled)
         by_id = {record["source_match_id"]: record for record in merged}
         self.assertEqual(restored, 1)
-        self.assertIn("old", by_id)
+        self.assertIn("recent", by_id)
+        self.assertNotIn("old", by_id)
         self.assertNotIn("ancient", by_id)
         self.assertEqual(by_id["new"]["play_url"], "https://livextv.example/watch/1")
         self.assertFalse(unify.official_only(by_id["new"]))

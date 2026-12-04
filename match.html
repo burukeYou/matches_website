@@ -32,53 +32,89 @@
   }
   a{color:inherit}
   :focus{outline:3px solid var(--accent);outline-offset:3px}
-  :focus:not(:focus-visible){outline:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:22px 16px 80px}
-  .top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  body{height:100vh;overflow:hidden}
+  .stage{height:100vh;display:flex;flex-direction:column;gap:28px;padding:20px 28px 24px}
+  .playbar{flex:none;display:flex;align-items:center;gap:14px}
+  .scorebar{
+    flex:none;display:flex;align-items:center;gap:16px;
+    padding:14px 16px 12px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,var(--card),var(--bg2));
+  }
   .back{
-    display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;
-    border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);
-    text-decoration:none;font-weight:800;
+    display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;flex:none;
+    border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--text);
+    text-decoration:none;font-weight:800;font-size:22px;
   }
-  .crumbs{color:var(--muted);font-size:13px;font-weight:700}
-  h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.4px;margin-top:2px}
-  .board{
-    background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);
-    border-radius:var(--r);padding:18px 16px 16px;box-shadow:var(--shadow);
+  .scorebar-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+  .score-meta{
+    display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;gap:12px;min-width:0;
   }
-  .status{font-size:13px;font-weight:800;letter-spacing:.4px;color:var(--muted);margin-bottom:14px}
-  .status.live{color:var(--live)}
+  .crumbs{
+    margin:0;justify-self:end;max-width:100%;
+    color:var(--muted);font-size:13px;font-weight:600;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  }
+  .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .status{
+    justify-self:start;margin:0;width:fit-content;padding:4px 14px;border-radius:999px;
+    background:rgba(255,210,74,.14);color:var(--gold);
+    font-size:18px;font-weight:800;letter-spacing:.4px;line-height:1.2;
+  }
+  .status.live{background:rgba(255,77,94,.16);color:var(--live)}
+  .status.final{background:rgba(255,255,255,.08);color:#e8eefc}
   .status.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--live);margin-right:6px}
-  .sides{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .side{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;min-width:0}
-  .side img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
-  .side h2{font-size:18px;max-width:100%}
-  .side small{color:var(--muted);font-weight:700}
-  .hero-score{font-size:42px;line-height:1;color:var(--gold);margin-top:4px}
-  .facts{margin-top:14px;color:var(--muted);font-size:14px;text-align:center}
-  .watch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
-  .watch span{font-size:12px;font-weight:800;color:var(--muted)}
-  .watch a{font-size:14px;font-weight:700;color:#cfe0ff;background:rgba(59,130,246,.16);
-    padding:8px 14px;border-radius:8px;text-decoration:none}
-  .tabs{display:flex;gap:8px;margin:18px 0 12px}
+  .facts{margin:0;text-align:center;color:var(--text);font-size:24px;font-weight:800;letter-spacing:.2px;line-height:1.2;white-space:nowrap}
+  .sides{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:18px}
+  .side{display:flex;align-items:center;gap:14px;min-width:0}
+  .side.away{flex-direction:row-reverse}
+  .side.away .who{text-align:end}
+  .side img{width:64px;height:64px;object-fit:contain;flex:none;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
+  .who{min-width:0}
+  .who h2{font-size:26px;line-height:1.15;letter-spacing:-.3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .who small{display:block;color:var(--muted);font-weight:700;font-size:13px}
+  .scoreline{display:flex;align-items:center;gap:12px}
+  .hero-score{font-size:48px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums;min-width:1.4ch;text-align:center}
+  .scoreline span{color:var(--muted2);font-size:28px;font-weight:800}
+  .stage-body{flex:1;min-height:0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px}
+  .rail{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:6px}
+  .watch{flex:1;min-width:0;display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
+  .watch .watch-label{flex:none;font-size:14px;font-weight:800;color:var(--muted);letter-spacing:.4px}
+  .watch a{
+    flex:none;display:inline-flex;align-items:center;justify-content:space-between;gap:10px;
+    min-height:44px;padding:0 14px;border-radius:12px;border:0;
+    background:linear-gradient(90deg,#00d9a3,#15b88b);color:#04241c;
+    font-size:16px;font-weight:800;text-decoration:none;
+  }
+  .watch a i{
+    width:26px;height:26px;border-radius:50%;background:#04241c;display:inline-flex;
+    align-items:center;justify-content:center;flex:none;
+  }
+  .watch a i::before{
+    content:"";border-style:solid;border-width:5px 0 5px 9px;
+    border-color:transparent transparent transparent var(--accent);margin-left:2px;
+  }
+  .watch a:focus{outline:3px solid #fff;outline-offset:3px}
+  .tabs{display:flex;flex-direction:column;gap:10px}
   .tabs button{
-    border:1px solid var(--line);background:var(--card);color:var(--muted);font-weight:800;
-    border-radius:999px;padding:8px 16px;cursor:pointer;
+    min-height:52px;border:1px solid var(--line);background:var(--card);color:var(--muted);
+    font-weight:800;font-size:17px;border-radius:14px;padding:0 16px;cursor:pointer;text-align:start;
   }
   .tabs button.on{background:linear-gradient(90deg,var(--accent),#15b88b);color:#04241c;border-color:transparent}
-  .panel{
-    background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;
+  .tabs button.on:focus{outline-color:#eef3ff}
+  .board{
+    min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
   }
-  .panel h2{font-size:16px;margin-bottom:12px}
-  .overview{display:grid;gap:12px}
-  .venue-card,.lines{
+  .panel{
+    flex:1;min-height:0;overflow:auto;background:transparent;border:0;border-radius:0;padding:16px 18px 18px;
+  }
+  .panel h2{display:none}
+  .overview{display:flex;flex-direction:column;gap:12px}
+  .lines{
     border:1px solid var(--line);border-radius:14px;padding:14px;
     background:linear-gradient(180deg,#1b2744,#121a2e);
   }
-  .venue-card{display:flex;justify-content:space-between;gap:16px;align-items:center}
-  .venue-card span{color:var(--muted);font-size:12px;font-weight:800}
-  .venue-card strong{display:block;text-align:right}
-  .venue-card small{display:block;color:var(--muted);text-align:right}
   .casts{display:flex;flex-wrap:wrap;gap:6px}
   .casts span{
     background:#1a2541;border-radius:8px;padding:4px 8px;font-size:12px;font-weight:700;color:#cfe0ff;
@@ -95,7 +131,7 @@
   th:first-child,td:first-child{text-align:left}
   table.players th:first-child,table.players td:nth-child(2){white-space:nowrap}
   table.players td:last-child{text-align:left}
-  .compare{display:grid;gap:10px}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
   .compare-row{
     display:grid;grid-template-columns:76px minmax(0,1fr) 76px;gap:2px 12px;align-items:center;
     padding:12px 14px 10px;border:1px solid var(--line);border-radius:14px;
@@ -133,9 +169,23 @@
   .chip b{color:var(--text);font-size:13px;font-variant-numeric:tabular-nums}
   .missing{color:var(--muted)}
   .recorded{margin-top:12px;color:var(--muted2);font-size:12px}
-  @media(max-width:640px){
-    .side img{width:56px;height:56px}
-    .hero-score{font-size:34px}
+  @media(max-width:1100px){
+    .compare{grid-template-columns:1fr}
+  }
+  @media(max-width:800px){
+    body{height:auto;overflow:auto}
+    .stage{height:auto;min-height:100vh;display:block;padding:16px}
+    .playbar{flex-wrap:wrap;margin-bottom:8px}
+    .watch a{min-height:42px}
+    .stage-body{display:block}
+    .rail{overflow:visible;padding:0;margin-bottom:14px}
+    .tabs{flex-direction:row}
+    .tabs button{flex:1;text-align:center;padding:0 8px}
+    .panel{overflow:visible}
+    .who h2{font-size:16px}
+    .side img{width:44px;height:44px}
+    .hero-score{font-size:32px}
+    .compare{grid-template-columns:1fr}
     .compare-row{grid-template-columns:56px minmax(0,1fr) 56px;padding:10px}
     .compare-row strong{font-size:18px}
     .squad{grid-template-columns:1fr}
@@ -144,27 +194,35 @@
 </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="top">
-      <a class="back" id="back" href="./" data-autofocus>←</a>
-      <div>
-        <div class="crumbs" id="crumbs"></div>
-        <h1 id="title">Match</h1>
+  <div class="stage">
+    <header class="playbar">
+      <a class="back" id="back" href="./">←</a>
+      <div class="watch" id="watch"></div>
+    </header>
+    <div class="stage-body">
+      <aside class="rail">
+        <div class="tabs" role="tablist" id="tabs">
+          <button type="button" data-tab="overview" class="on" role="tab">Overview</button>
+          <button type="button" data-tab="stats" role="tab">Stats</button>
+          <button type="button" data-tab="players" role="tab">Players</button>
+        </div>
+      </aside>
+      <div class="board">
+        <header class="scorebar">
+          <div class="scorebar-main">
+            <div class="score-meta">
+              <p class="status" id="status"></p>
+              <p class="facts" id="facts"></p>
+              <div class="crumbs" id="crumbs"></div>
+            </div>
+            <h1 id="title" class="visually-hidden">Match</h1>
+            <div class="sides" id="sides"></div>
+          </div>
+        </header>
+        <section class="panel" id="panel" role="tabpanel"></section>
       </div>
     </div>
-    <section class="board" aria-label="Scores">
-      <p class="status" id="status"></p>
-      <div class="sides" id="sides"></div>
-      <p class="facts" id="facts"></p>
-    </section>
-    <div class="watch" id="watch"></div>
-    <div class="tabs" role="tablist" id="tabs">
-      <button type="button" data-tab="overview" class="on" role="tab">Overview</button>
-      <button type="button" data-tab="stats" role="tab">Stats</button>
-      <button type="button" data-tab="players" role="tab">Players</button>
-    </div>
-    <section class="panel" id="panel" role="tabpanel"></section>
-  </main>
+  </div>
 <script src="lib/apple-scores.js"></script>
 <script>
 const params = new URLSearchParams(location.search);
@@ -401,8 +459,20 @@ function sourceLabel(provider){
   if(key === "appletv" || key === "apple") return "AppleTV";
   return String(provider || "");
 }
+function matchOver(){
+  const raw = String((detail && detail.status) || (catalog && catalog.status) || "").toLowerCase();
+  if(raw === "live" || raw === "halftime" || raw === "inprogress" || raw === "suspended") return false;
+  if(raw === "finished" || raw === "final" || raw === "postponed" || raw === "cancelled" || raw === "canceled") return true;
+  const stamp = (catalog && catalog.match_start_time) || (detail && detail.startTime);
+  const kickoff = stamp ? new Date(stamp).getTime() : NaN;
+  const ended = Number.isFinite(kickoff) && Date.now() > kickoff + 120 * 60 * 1000;
+  const home = catalog ? catalog.home_score : null;
+  const away = catalog ? catalog.away_score : null;
+  const scored = home != null && home !== "" && away != null && away !== "" && Number.isFinite(Number(home)) && Number.isFinite(Number(away));
+  return scored || ended;
+}
 function watchLinks(){
-  if(!catalog) return [];
+  if(!catalog || matchOver()) return [];
   const sources = Array.isArray(catalog.watch_sources) ? catalog.watch_sources : [];
   const links = sources.filter(source => source && source.url && source.provider && /^https?:\/\//i.test(source.url))
     .map(source => ({ url: source.url, label: sourceLabel(source.provider) }));
@@ -425,7 +495,67 @@ function whenLine(){
   if(!Number.isFinite(date.getTime())) return "";
   return new Intl.DateTimeFormat(lang, { dateStyle:"long", timeStyle:"short" }).format(date);
 }
+function focusTv(el){
+  if(!el || typeof el.focus !== "function") return;
+  try{ el.focus({ focusVisible: true }); }
+  catch(error){ el.focus(); }
+}
+
+let catalogReady = false;
+let watchFocusSettled = false;
+
+function settleWatchFocus(previousHref, focusWasInWatch){
+  const links = [...document.querySelectorAll("#watch a")];
+  if(focusWasInWatch){
+    if(!links.length){
+      focusTv(document.getElementById("back"));
+      watchFocusSettled = true;
+      return;
+    }
+    const same = links.find(link => link.getAttribute("href") === previousHref);
+    focusTv(same || links[0]);
+    watchFocusSettled = true;
+    return;
+  }
+  if(watchFocusSettled || !catalogReady) return;
+  const active = document.activeElement;
+  const idle = !active || active === document.body || active === document.documentElement || active.id === "back";
+  if(!idle){
+    watchFocusSettled = true;
+    return;
+  }
+  if(links.length){
+    focusTv(links[0]);
+    watchFocusSettled = true;
+    return;
+  }
+  focusTv(document.getElementById("back"));
+  watchFocusSettled = true;
+}
+
+function cameFromSite(){
+  if(!document.referrer) return false;
+  try{
+    return new URL(document.referrer).origin === location.origin;
+  }catch(error){
+    return false;
+  }
+}
+function homeUrl(){
+  return lang ? `./?lang=${encodeURIComponent(lang)}` : "./";
+}
+function leaveDetail(){
+  if(cameFromSite() && history.length > 1){
+    history.back();
+    return;
+  }
+  location.href = homeUrl();
+}
 function paint(){
+  const watch = document.getElementById("watch");
+  const activeBefore = document.activeElement;
+  const focusWasInWatch = !!(activeBefore && watch.contains(activeBefore) && activeBefore.tagName === "A");
+  const previousHref = focusWasInWatch ? activeBefore.getAttribute("href") : "";
   const home = sideView("Home");
   const away = sideView("Away");
   const title = catalog
@@ -435,27 +565,28 @@ function paint(){
   document.documentElement.lang = lang === "zh-Hans" ? "zh-CN" : lang === "zh-Hant" ? "zh-TW" : lang;
   document.documentElement.dir = ["ar","ur","fa","he","sd","ks"].includes(lang) ? "rtl" : "ltr";
   const back = document.getElementById("back");
-  back.href = history.length > 1 ? location.href : `./?lang=${encodeURIComponent(lang)}`;
+  back.href = homeUrl();
   back.setAttribute("aria-label", ui("back"));
   document.getElementById("title").textContent = title;
   const league = (catalog && catalog.competition) || (detail && detail.league) || "";
   document.getElementById("crumbs").textContent = competitionLabel(league);
   const status = document.getElementById("status");
-  status.className = "status" + (statusKey() === "live" ? " live" : "");
+  const state = statusKey();
+  status.className = "status" + (state === "live" ? " live" : state === "final" ? " final" : "");
   status.innerHTML = (statusKey() === "live" ? "<i></i>" : "") + esc(clockLine());
-  document.getElementById("sides").innerHTML = [home, away].map(side => `
-    <div class="side">
+  const sideHTML = side => `
+    <div class="side ${side.qualifier === "Home" ? "home" : "away"}">
       ${side.logo ? `<img alt="" src="${esc(side.logo)}">` : ""}
-      <h2>${esc(side.name)}</h2>
-      <small>${esc(ui(side.qualifier === "Home" ? "home" : "away"))}</small>
-      <strong class="hero-score">${esc(scoreText(side.score))}</strong>
-    </div>`).join("");
-  const venue = venueView();
-  const place = venue ? [venue.name, venue.city, venue.country].filter(Boolean).join(", ") : "";
-  document.getElementById("facts").textContent = [whenLine(), place].filter(Boolean).join(" · ");
+      <div class="who">
+        <h2>${esc(side.name)}</h2>
+        <small>${esc(ui(side.qualifier === "Home" ? "home" : "away"))}</small>
+      </div>
+    </div>`;
+  document.getElementById("sides").innerHTML = `${sideHTML(home)}<div class="scoreline"><strong class="hero-score">${esc(scoreText(home.score))}</strong><span>:</span><strong class="hero-score">${esc(scoreText(away.score))}</strong></div>${sideHTML(away)}`;
+  document.getElementById("facts").textContent = whenLine();
   const links = watchLinks();
   document.getElementById("watch").innerHTML = links.length
-    ? `<span>📺 ${esc(ui("watch"))}</span>` + links.map(link => `<a href="${esc(link.url)}" target="_blank" rel="noopener">▶️ ${esc(link.label)}</a>`).join("")
+    ? `<span class="watch-label">▶ ${esc(ui("watch"))}</span>` + links.map(link => `<a href="${esc(link.url)}" target="_blank" rel="noopener"><span>${esc(link.label)}</span><i aria-hidden="true"></i></a>`).join("")
     : "";
   document.querySelectorAll("#tabs button").forEach(button => {
     button.textContent = ui(button.dataset.tab);
@@ -463,6 +594,7 @@ function paint(){
     button.setAttribute("aria-selected", button.dataset.tab === tab ? "true" : "false");
   });
   document.getElementById("panel").innerHTML = panelHTML();
+  settleWatchFocus(previousHref, focusWasInWatch);
 }
 function namesFor(row){
   const side = sideView(row && row.qualifier === "Away" ? "Away" : "Home");
@@ -502,7 +634,6 @@ function periodHead(index, total){
   return labels[key] || words.en[key] || String(index + 1);
 }
 function overviewHTML(){
-  const venue = venueView();
   const lines = detail && Array.isArray(detail.lineScores) ? detail.lineScores : [];
   const columns = lines.reduce((max, row) => Math.max(max, Array.isArray(row.values) ? row.values.length : 0), 0);
   let table = "";
@@ -517,11 +648,10 @@ function overviewHTML(){
     }).join("");
     table = `<div class="lines"><table><thead><tr><th>${esc(ui("team"))}</th>${heads}<th class="total">${esc(ui("total"))}</th></tr></thead><tbody>${body}</tbody></table></div>`;
   }
-  const venueHTML = venue ? `<div class="venue-card"><span>${esc(ui("venue"))}</span><div><strong>${esc(venue.name || "—")}</strong><small>${esc([venue.city, venue.country].filter(Boolean).join(" · "))}</small></div></div>` : "";
   const casts = detail && Array.isArray(detail.broadcasts) && detail.broadcasts.length ? `<div class="casts">${detail.broadcasts.map(name => `<span>${esc(name)}</span>`).join("")}</div>` : "";
   const recorded = detail && detail.fetchedAt ? `<p class="recorded">${esc(ui("recorded"))} ${esc(new Intl.DateTimeFormat(lang,{dateStyle:"medium",timeStyle:"short"}).format(new Date(detail.fetchedAt)))}</p>` : "";
   const error = detailError ? `<p class="note">${esc(detailError)}</p>` : "";
-  return `<h2>${esc(ui("overview"))}</h2><div class="overview">${error}${venueHTML}${casts}${table}${recorded}</div>`;
+  return `<h2>${esc(ui("overview"))}</h2><div class="overview">${error}${casts}${table}${recorded}</div>`;
 }
 function statsHTML(){
   const rows = detail && Array.isArray(detail.teamStats) ? detail.teamStats : [];
@@ -669,22 +799,39 @@ async function loadDetail(){
   }
   paint();
 }
-document.getElementById("tabs").addEventListener("click", event => {
-  const button = event.target.closest("button");
-  if(!button) return;
+function selectTab(button){
+  if(!button || button.dataset.tab === tab) return;
   tab = button.dataset.tab;
   paint();
+}
+document.getElementById("tabs").addEventListener("focusin", event => {
+  selectTab(event.target.closest("button"));
+});
+document.getElementById("tabs").addEventListener("click", event => {
+  selectTab(event.target.closest("button"));
 });
 document.getElementById("back").addEventListener("click", event => {
-  if(history.length > 1){
-    event.preventDefault();
-    history.back();
-  }
+  event.preventDefault();
+  leaveDetail();
+});
+document.addEventListener("keydown", event => {
+  const backKey = event.key === "Escape" || event.key === "Backspace" || event.keyCode === 27 || event.keyCode === 8 || event.keyCode === 10009 || event.keyCode === 461;
+  if(!backKey) return;
+  if(event.keyCode === 8 && document.activeElement && document.activeElement.tagName === "INPUT") return;
+  if(cameFromSite() && history.length > 1) return;
+  event.preventDefault();
+  leaveDetail();
 });
 lang = detectLang();
 paint();
-document.getElementById("back").focus();
-Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => { paint(); return loadDetail(); }).catch(() => paint());
+Promise.all([loadCatalog(), loadNames(), loadStatLabels()]).then(() => {
+  catalogReady = true;
+  paint();
+  return loadDetail();
+}).catch(() => {
+  catalogReady = true;
+  paint();
+});
 detailTimer = setInterval(() => {
   if(detail && detail.status === "final"){ stopDetailRefresh(); return; }
   if(!document.hidden) loadDetail();
