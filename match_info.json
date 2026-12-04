@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:42:02Z",
+  "updated_at": "2026-12-04T22:42:00Z",
   "matches": [
     {
       "source": "apple",
@@ -3396,7 +3396,6 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
-        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -3415,8 +3414,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33168",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33168",
-      "source_names": "HD | Bundesliga",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/2053ea9d677bb58d8cc6b417962ba103-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3427,7 +3426,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-sc-paderborn-07/umc.cse.2ffu4dr2yq0tbvookn5vjpdt6"
         }
       ],
-      "crawled_at": "2026-12-04T21:42:02Z"
+      "crawled_at": "2026-12-04T22:42:00Z"
     },
     {
       "source": "apple",
@@ -3574,8 +3573,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33197",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33197",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/bedf7631f51f3562da6653e22d54fed3-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3586,7 +3585,7 @@
           "url": "https://tv.apple.com/us/sporting-event/bologna-fc-1909-vs-as-roma/umc.cse.6p0or6izorywcaialvxjxjxd7"
         }
       ],
-      "crawled_at": "2026-12-04T21:42:02Z"
+      "crawled_at": "2026-12-04T22:42:00Z"
     },
     {
       "source": "apple",
@@ -3620,8 +3619,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33207",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33207",
-      "source_names": "HD | Ligue 1+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3aa480b33d8995092bb6142833b67a16-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3632,7 +3631,7 @@
           "url": "https://tv.apple.com/us/sporting-event/toulouse-fc-vs-paris-saint-germain/umc.cse.voc6mxum0i2rogp45sp88e1t"
         }
       ],
-      "crawled_at": "2026-12-04T21:42:02Z"
+      "crawled_at": "2026-12-04T22:42:00Z"
     },
     {
       "source": "apple",
@@ -3661,14 +3660,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4abyXijQiB9_AGrIdnXkhA/120x120.png",
       "match_start_time": "2026-12-04T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33157",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33157",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e812cf2fbdd1cdde74250678001dc7a7-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3679,7 +3678,7 @@
           "url": "https://tv.apple.com/us/sporting-event/deportivo-alaves-vs-rcd-espanyol/umc.cse.15bc8bl6ppws7yfl5w5bay36b"
         }
       ],
-      "crawled_at": "2026-12-04T21:42:02Z"
+      "crawled_at": "2026-12-04T22:42:00Z"
     },
     {
       "source": "apple",
@@ -3708,8 +3707,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/AMcTPMYZ5gJv_b6u82dSxw/120x120.png",
       "match_start_time": "2026-12-04T20:15:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -3717,7 +3716,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-04T21:42:02Z"
+      "crawled_at": "2026-12-04T22:42:00Z"
     },
     {
       "source": "apple",
