@@ -1075,12 +1075,15 @@ function focusTv(el){
   catch(error){ el.focus(); }
 }
 
-function revealMatch(card){
-  if(!card || typeof card.getBoundingClientRect !== "function") return;
-  const box = card.getBoundingClientRect();
-  if(box.top < 24 || box.bottom > window.innerHeight - 24){
-    card.scrollIntoView({block:"nearest", inline:"nearest"});
-  }
+function revealMatch(el){
+  if(!el || typeof el.getBoundingClientRect !== "function") return;
+  const box = el.getBoundingClientRect();
+  if(box.top >= 0 && box.bottom <= window.innerHeight) return;
+  const root = document.documentElement;
+  const previous = root.style.scrollBehavior;
+  root.style.scrollBehavior = "auto";
+  el.scrollIntoView({block:"nearest", inline:"nearest"});
+  root.style.scrollBehavior = previous;
 }
 
 function matchFocusTarget(card, part){
@@ -1097,12 +1100,12 @@ function focusMatch(card, part){
   const target = matchFocusTarget(card, part);
   if(!target) return;
   focusTv(target);
-  revealMatch(card);
+  revealMatch(target);
 }
 
 document.getElementById("list").addEventListener("focusin", event => {
   const card = event.target.closest ? event.target.closest(".match") : null;
-  if(card) revealMatch(card);
+  if(card) revealMatch(event.target);
 });
 
 let holdSidebarOpen = true;
