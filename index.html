@@ -162,7 +162,55 @@
   @keyframes rot{to{transform:rotate(360deg)}}
   body.booting .loader{display:flex}
   body.booting .side{visibility:hidden}
-  body.booting #list,body.booting #footer{display:none}
+  body.booting #list,body.booting #footer,body.booting #daybar{display:none}
+
+  .wrap{position:relative}
+  .daybar{
+    position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;
+    margin:0 0 14px;padding:8px;border:1px solid var(--line);border-radius:16px;
+    background:rgba(10,14,26,.9);backdrop-filter:blur(12px)
+  }
+  .daybar[hidden]{display:none}
+  .day-strip{display:flex;gap:6px;flex:1;min-width:0}
+  .day-chip,.day-nav,.day-cal{
+    border:1px solid var(--line);background:var(--card);color:var(--muted);
+    cursor:pointer;font-weight:800
+  }
+  .day-chip{
+    flex:1;min-width:0;border-radius:12px;padding:7px 2px 6px;
+    display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1
+  }
+  .day-chip b{font-size:18px;color:var(--text);font-variant-numeric:tabular-nums}
+  .day-chip small{font-size:10px;letter-spacing:.2px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .day-chip.on{background:linear-gradient(180deg,var(--accent),#12a883);color:#04241c;border-color:transparent}
+  .day-chip.on b,.day-chip.on small{color:#04241c}
+  .day-nav,.day-cal{
+    width:40px;height:48px;flex:none;border-radius:12px;font-size:22px;
+    display:flex;align-items:center;justify-content:center
+  }
+  .day-nav:disabled{opacity:.28;cursor:default}
+  [dir="rtl"] .day-nav span{display:inline-block;transform:scaleX(-1)}
+  .day-sheet{
+    position:absolute;z-index:30;top:74px;inset-inline-end:18px;width:min(340px,calc(100% - 36px));
+    background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px;
+    box-shadow:0 16px 40px rgba(0,0,0,.45)
+  }
+  .day-sheet[hidden]{display:none}
+  .day-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .day-sheet-head strong{font-size:15px}
+  .day-sheet-head button,.day-cell{
+    border:0;background:transparent;color:var(--text);cursor:pointer;font-weight:800
+  }
+  .day-sheet-head button{width:36px;height:36px;border-radius:10px;font-size:20px}
+  .day-sheet-head button:disabled{opacity:.28;cursor:default}
+  .day-week,.day-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .day-week span{text-align:center;font-size:10px;font-weight:800;color:var(--muted2);padding-bottom:4px}
+  .day-cell{
+    height:36px;border-radius:10px;font-size:13px;color:var(--text)
+  }
+  .day-cell.on{background:var(--accent);color:#04241c}
+  .day-cell.today:not(.on){box-shadow:inset 0 0 0 1px var(--accent)}
+  .day-empty{height:36px}
 
   .empty{text-align:center;color:var(--muted);padding:60px 20px;font-size:16px}
   footer{text-align:center;color:var(--muted2);font-size:12.5px;margin-top:40px;padding:0 10px;line-height:1.6}
@@ -300,6 +348,23 @@
 
 <main class="wrap">
   <div class="loader" id="loader"><div class="spin"></div></div>
+  <div class="daybar" id="daybar" hidden>
+    <button type="button" class="day-nav" id="dayPrev"><span aria-hidden="true">‹</span></button>
+    <div class="day-strip" id="dayStrip"></div>
+    <button type="button" class="day-nav" id="dayNext"><span aria-hidden="true">›</span></button>
+    <button type="button" class="day-cal" id="dayCal" aria-label="Calendar">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    </button>
+  </div>
+  <div class="day-sheet" id="daySheet" hidden>
+    <div class="day-sheet-head">
+      <button type="button" id="dayMonthPrev" aria-label="Previous month"><span aria-hidden="true">‹</span></button>
+      <strong id="dayMonthLabel"></strong>
+      <button type="button" id="dayMonthNext" aria-label="Next month"><span aria-hidden="true">›</span></button>
+    </div>
+    <div class="day-week" id="dayWeek"></div>
+    <div class="day-grid" id="dayGrid"></div>
+  </div>
   <div id="list" class="grid"></div>
   <div class="empty" id="empty" hidden></div>
   <footer id="footer"></footer>
@@ -413,7 +478,7 @@ let SEARCH_TEAMS = {};
 let SEARCH_COMPS = {};
 
 /* ---------- State & helpers ---------- */
-let lang = "en", filter = "upcoming", query = "", country = null;
+let lang = "en", filter = "upcoming", query = "", country = null, selectedDay = "";
   const MATCH_LEN_GROUP = 130*60*1000;
   const MATCH_LEN_KO    = 165*60*1000;
   const matchLen = m => m.g ? MATCH_LEN_GROUP : MATCH_LEN_KO;
@@ -1086,15 +1151,60 @@ function focusTv(el){
   catch(error){ el.focus(); }
 }
 
-function revealMatch(el){
-  if(!el || typeof el.getBoundingClientRect !== "function") return;
-  const box = el.getBoundingClientRect();
-  if(box.top >= 0 && box.bottom <= window.innerHeight) return;
+function revealCard(card){
+  if(!card || typeof card.getBoundingClientRect !== "function") return;
+  const box = card.getBoundingClientRect();
+  const margin = 16;
+  const view = window.innerHeight;
+  let delta = 0;
+  if(box.height >= view - margin * 2) delta = box.top - margin;
+  else if(box.bottom > view - margin) delta = box.bottom - (view - margin);
+  else if(box.top < margin) delta = box.top - margin;
+  if(!delta) return;
   const root = document.documentElement;
   const previous = root.style.scrollBehavior;
   root.style.scrollBehavior = "auto";
-  el.scrollIntoView({block:"nearest", inline:"nearest"});
+  window.scrollBy(0, delta);
   root.style.scrollBehavior = previous;
+}
+
+function revealMatch(el){
+  const card = el && el.closest ? el.closest(".match") : null;
+  revealCard(card || el);
+}
+
+function focusableBelow(active){
+  const card = active && active.closest ? active.closest(".match") : null;
+  if(!card) return false;
+  const box = active.getBoundingClientRect();
+  const nodes = card.querySelectorAll("a[href], button, [tabindex='0']");
+  for(const el of nodes){
+    if(el === active) continue;
+    const rect = el.getBoundingClientRect();
+    if(rect.width < 1 || rect.height < 1) continue;
+    const overlapsX = rect.right > box.left + 4 && rect.left < box.right - 4;
+    if(overlapsX && rect.top > box.top + 8) return true;
+  }
+  return false;
+}
+
+function nextCardBelow(card){
+  const box = card.getBoundingClientRect();
+  const x = box.left + box.width / 2;
+  let best = null;
+  document.querySelectorAll("#list .match").forEach(other => {
+    if(other === card) return;
+    const rect = other.getBoundingClientRect();
+    if(rect.top < box.bottom - 24) return;
+    const dx = Math.abs(rect.left + rect.width / 2 - x);
+    const dy = rect.top - box.top;
+    const sameCol = dx < box.width * 0.6;
+    const closer = !best
+      || (sameCol && !best.sameCol)
+      || (sameCol === best.sameCol && (dy < best.dy - 4 || (Math.abs(dy - best.dy) <= 4 && dx < best.dx)));
+    if(closer) best = {card: other, dx, dy, sameCol};
+  });
+  return best && best.card;
 }
 
 function matchFocusTarget(card, part){
@@ -1225,6 +1335,15 @@ document.addEventListener("keydown", event => {
     return;
   }
   if(card) setSidebarCollapsed(true);
+  if(event.key !== "ArrowDown" || !card || focusableBelow(active)) return;
+  const next = nextCardBelow(card);
+  const target = next && next.querySelector(".match-main");
+  if(!target) return;
+  event.preventDefault();
+  event.stopPropagation();
+  try{ target.focus({ preventScroll: true, focusVisible: true }); }
+  catch(error){ target.focus(); }
+  revealCard(next);
 }, true);
 
 let pendingHomeFocus = null;
@@ -1257,9 +1376,156 @@ function placeHomeFocus(){
   focusMatch(card, intent.mode === "initial" ? "watch" : (intent.part || "poster"));
 }
 
+function localDay(key){
+  const parts = String(key || "").split("-").map(Number);
+  if(parts.length !== 3 || parts.some(n => !Number.isFinite(n))) return new Date(NaN);
+  return new Date(parts[0], parts[1] - 1, parts[2]);
+}
+function schedulePool(now){
+  const q = query.trim().toLowerCase();
+  return M.filter(m => {
+    if(officialOnly(m)) return false;
+    const state = matchState(m, now);
+    const keptFinished = !watchLinks(m).length && String(m.source || "") === "livextv" && state.finished;
+    if(!watchLinks(m).length && !keptFinished) return false;
+    if(filter === "upcoming" && state.finished) return false;
+    if(q){
+      const names = [
+        ...teamNames(m.home_team, m.home_team_aliases),
+        ...teamNames(m.away_team, m.away_team_aliases),
+        ...competitionNames(m.competition),
+        ...(Array.isArray(m.watch_sources) ? m.watch_sources.map(source => source && source.provider) : []),
+        m.title, m.source_names
+      ].filter(Boolean).map(s => String(s).toLowerCase());
+      if(!names.some(n => n.includes(q))) return false;
+    }
+    const when = new Date(m.match_start_time);
+    if(!Number.isFinite(when.getTime())) return false;
+    return true;
+  }).sort((a, b) => new Date(a.match_start_time) - new Date(b.match_start_time));
+}
+let scheduleDays = [];
+let sheetMonth = "";
+function pickScheduleDay(days){
+  if(selectedDay && days.includes(selectedDay)) return selectedDay;
+  const today = dayKey(new Date());
+  if(days.includes(today)) return today;
+  return days.find(day => day >= today) || days[days.length - 1] || "";
+}
+function chipText(key){
+  const today = dayKey(new Date());
+  const tomorrow = dayKey(new Date(Date.now() + 86400000));
+  if(key === today) return tt("today");
+  if(key === tomorrow) return tt("tomorrow");
+  return new Intl.DateTimeFormat(lang, {weekday:"short"}).format(localDay(key));
+}
+function dayWindow(days, selected){
+  const size = 5;
+  const index = Math.max(0, days.indexOf(selected));
+  let start = index - Math.floor(size / 2);
+  if(start < 0) start = 0;
+  if(start > days.length - size) start = Math.max(0, days.length - size);
+  return days.slice(start, start + size);
+}
+function closeDaySheet(){
+  const sheet = document.getElementById("daySheet");
+  if(!sheet || sheet.hidden) return;
+  sheet.hidden = true;
+}
+function paintDaybar(days){
+  const bar = document.getElementById("daybar");
+  const strip = document.getElementById("dayStrip");
+  if(!bar || !strip) return;
+  if(!days.length){
+    bar.hidden = true;
+    closeDaySheet();
+    return;
+  }
+  bar.hidden = false;
+  const shown = dayWindow(days, selectedDay);
+  const index = days.indexOf(selectedDay);
+  document.getElementById("dayPrev").disabled = index <= 0;
+  document.getElementById("dayNext").disabled = index < 0 || index >= days.length - 1;
+  strip.innerHTML = shown.map(key => {
+    const on = key === selectedDay ? " on" : "";
+    return `<button type="button" class="day-chip${on}" data-day="${key}"><b>${localDay(key).getDate()}</b><small>${chipText(key)}</small></button>`;
+  }).join("");
+  if(!document.getElementById("daySheet").hidden) paintDaySheet();
+}
+function monthsOf(days){
+  const months = [];
+  days.forEach(day => {
+    const month = day.slice(0, 7);
+    if(months[months.length - 1] !== month) months.push(month);
+  });
+  return months;
+}
+function paintDaySheet(){
+  const months = monthsOf(scheduleDays);
+  if(!months.length){ closeDaySheet(); return; }
+  if(!months.includes(sheetMonth)) sheetMonth = (selectedDay || scheduleDays[0]).slice(0, 7);
+  const [year, month] = sheetMonth.split("-").map(Number);
+  const first = new Date(year, month - 1, 1);
+  document.getElementById("dayMonthLabel").textContent = new Intl.DateTimeFormat(lang, {month:"long", year:"numeric"}).format(first);
+  document.getElementById("dayMonthPrev").disabled = months[0] === sheetMonth;
+  document.getElementById("dayMonthNext").disabled = months[months.length - 1] === sheetMonth;
+  const week = document.getElementById("dayWeek");
+  week.innerHTML = "";
+  for(let i = 0; i < 7; i++){
+    const sample = new Date(2024, 0, 7 + i);
+    const span = document.createElement("span");
+    span.textContent = new Intl.DateTimeFormat(lang, {weekday:"narrow"}).format(sample);
+    week.appendChild(span);
+  }
+  const grid = document.getElementById("dayGrid");
+  grid.innerHTML = "";
+  for(let i = 0; i < first.getDay(); i++){
+    const blank = document.createElement("span");
+    blank.className = "day-empty";
+    grid.appendChild(blank);
+  }
+  const count = new Date(year, month, 0).getDate();
+  const today = dayKey(new Date());
+  for(let day = 1; day <= count; day++){
+    const key = `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    if(!scheduleDays.includes(key)){
+      const blank = document.createElement("span");
+      blank.className = "day-empty";
+      grid.appendChild(blank);
+      continue;
+    }
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "day-cell" + (key === selectedDay ? " on" : "") + (key === today ? " today" : "");
+    button.dataset.day = key;
+    button.textContent = String(day);
+    grid.appendChild(button);
+  }
+}
+function chooseDay(key){
+  if(!key || key === selectedDay) { closeDaySheet(); return; }
+  selectedDay = key;
+  closeDaySheet();
+  render();
+}
+function shiftDay(step){
+  const index = scheduleDays.indexOf(selectedDay);
+  const next = scheduleDays[index + step];
+  if(!next) return;
+  chooseDay(next);
+}
+function shiftMonth(step){
+  const months = monthsOf(scheduleDays);
+  const index = months.indexOf(sheetMonth);
+  const next = months[index + step];
+  if(!next) return;
+  sheetMonth = next;
+  document.getElementById("dayWeek").innerHTML = "";
+  paintDaySheet();
+}
+
 function render(){
   const now = Date.now();
-  const q = query.trim().toLowerCase();
   const list = document.getElementById("list");
   const empty = document.getElementById("empty");
   const active = document.activeElement;
@@ -1268,26 +1534,22 @@ function render(){
   const activeLink = active && active.closest ? active.closest(".watch a") : null;
   const focusedPart = activeLink ? (activeLink.getAttribute("href") || "") : "poster";
   const idleFocus = !active || active === document.body || active === document.documentElement;
+  const focusedDay = active && active.dataset ? active.dataset.day : "";
+  const focusedControl = active && active.id && ["dayPrev", "dayNext", "dayCal", "dayMonthPrev", "dayMonthNext"].includes(active.id) ? active.id : "";
   list.innerHTML = "";
 
-  const rows = M.filter(m=>{
-    if(officialOnly(m)) return false;
-    const state = matchState(m, now);
-    const keptFinished = !watchLinks(m).length && String(m.source || "") === "livextv" && state.finished;
-    if(!watchLinks(m).length && !keptFinished) return false;
-    if(filter==="upcoming" && state.finished) return false;
-    if(q){
-      const names = [
-        ...teamNames(m.home_team, m.home_team_aliases),
-        ...teamNames(m.away_team, m.away_team_aliases),
-        ...competitionNames(m.competition),
-        ...(Array.isArray(m.watch_sources) ? m.watch_sources.map(source=>source && source.provider) : []),
-        m.title, m.source_names
-      ].filter(Boolean).map(s=>String(s).toLowerCase());
-      if(!names.some(n=>n.includes(q))) return false;
-    }
-    return true;
-  }).sort((a,b)=> new Date(a.match_start_time)-new Date(b.match_start_time));
+  const pool = schedulePool(now);
+  scheduleDays = [...new Set(pool.map(m => dayKey(new Date(m.match_start_time))))];
+  selectedDay = pickScheduleDay(scheduleDays);
+  paintDaybar(scheduleDays);
+  if(focusedDay){
+    const again = document.querySelector(`#dayStrip [data-day="${CSS.escape(focusedDay)}"], #dayGrid [data-day="${CSS.escape(focusedDay)}"]`);
+    if(again) focusTv(again);
+  } else if(focusedControl){
+    const again = document.getElementById(focusedControl);
+    if(again) focusTv(again);
+  }
+  const rows = selectedDay ? pool.filter(m => dayKey(new Date(m.match_start_time)) === selectedDay) : [];
 
   if(!rows.length){
     empty.hidden=false; empty.textContent=tt("empty");
@@ -1563,6 +1825,14 @@ document.addEventListener("keydown", e => {
   if(activeModal) {
     e.preventDefault();
     closeModal();
+    return;
+  }
+  const daySheet = document.getElementById("daySheet");
+  if(daySheet && !daySheet.hidden){
+    e.preventDefault();
+    closeDaySheet();
+    const cal = document.getElementById("dayCal");
+    if(cal) focusTv(cal);
   }
 });
 
@@ -1627,6 +1897,35 @@ function ensureSearchNames(){
   if(!searchNamesPromise) searchNamesPromise = loadSearchNames();
   return searchNamesPromise;
 }
+
+document.getElementById("dayStrip").addEventListener("click", event => {
+  const button = event.target.closest("[data-day]");
+  if(button) chooseDay(button.dataset.day);
+});
+document.getElementById("dayGrid").addEventListener("click", event => {
+  const button = event.target.closest("[data-day]");
+  if(button) chooseDay(button.dataset.day);
+});
+document.getElementById("dayPrev").addEventListener("click", () => shiftDay(-1));
+document.getElementById("dayNext").addEventListener("click", () => shiftDay(1));
+document.getElementById("dayCal").addEventListener("click", () => {
+  const sheet = document.getElementById("daySheet");
+  if(!sheet.hidden){ closeDaySheet(); return; }
+  sheetMonth = (selectedDay || scheduleDays[0] || "").slice(0, 7);
+  paintDaySheet();
+  sheet.hidden = false;
+  const current = sheet.querySelector(".day-cell.on") || sheet.querySelector(".day-cell");
+  if(current) focusTv(current);
+});
+document.getElementById("dayMonthPrev").addEventListener("click", () => shiftMonth(-1));
+document.getElementById("dayMonthNext").addEventListener("click", () => shiftMonth(1));
+document.addEventListener("pointerdown", event => {
+  const sheet = document.getElementById("daySheet");
+  if(!sheet || sheet.hidden) return;
+  const cal = document.getElementById("dayCal");
+  if(sheet.contains(event.target) || (cal && cal.contains(event.target))) return;
+  closeDaySheet();
+});
 
 async function init(){
   // 发起并行的网络请求：IP 定位、赛程。队名等语言确定后再拉当前语言。
