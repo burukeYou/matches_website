@@ -1,6 +1,49 @@
 {
   "teams": [
     {
+      "id": "umc.cst.1028pfg6n2rroqg4evmxqhmy1",
+      "apple_team_ids": [
+        "umc.cst.1028pfg6n2rroqg4evmxqhmy1"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Auckland FC",
+        "as": "অকলেণ্ড এফ চি",
+        "bn": "অকল্যান্ড এফসি",
+        "brx": "अकलेण्ड एफ.सि.",
+        "doi": "ऑकलैंड एफसी",
+        "gu": "ઓકલેન્ડ એફસી",
+        "hi": "ऑकलैंड एफ़सी",
+        "ja": "オークランドFC",
+        "kn": "ಆಕ್ಲೆಂಡ್ ಎಫ್‌ಸಿ",
+        "ko": "오클랜드 FC",
+        "kok": "ऑकलंड एफसी",
+        "ks": "آکلینڈ ایف سی",
+        "mai": "अकल्याण्ड एफसी",
+        "ml": "ഓക്‌ലൻഡ് എഫ്.സി.",
+        "mr": "ऑकलंड एफसी",
+        "ne": "अकल्याण्ड एफसी",
+        "or": "ଅକଲାଣ୍ଡ ଏଫସି",
+        "pa": "ਆਕਲੈਂਡ FC",
+        "ru": "ФК «Окленд»",
+        "sa": "ऑकलैंड एफसी",
+        "sd": "آڪلينڊ ايف سي",
+        "ta": "ஆக்லாந்து எஃப்சி",
+        "te": "ఆక్లాండ్ FC",
+        "ur": "آکلینڈ ایف سی",
+        "zh-Hans": "奥克兰足球俱乐部",
+        "zh-Hant": "奧克蘭足球俱樂部"
+      },
+      "aliases": [
+        "AKL",
+        "Auckland"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.11ig4c9yqw127c08nahv3t421",
       "apple_team_ids": [
         "umc.cst.11ig4c9yqw127c08nahv3t421"
@@ -1443,24 +1486,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.1aws2zlk1w8e427f9lm3x0iup",
-      "apple_team_ids": [
-        "umc.cst.1aws2zlk1w8e427f9lm3x0iup"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "RS Gimnástica de Torrelavega"
-      },
-      "aliases": [
-        "RSG",
-        "Torrelavega"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.1brsctcykhwvv4q4wzgfmohnx",
       "apple_team_ids": [
         "umc.cst.1brsctcykhwvv4q4wzgfmohnx"
@@ -2385,7 +2410,6 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal",
         "UEFA Champions League"
       ],
       "names": {
@@ -2563,49 +2587,6 @@
       "aliases": [
         "CHA",
         "Chapecoense"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.1j5scybmuxpf24djqddo2o1q3",
-      "apple_team_ids": [
-        "umc.cst.1j5scybmuxpf24djqddo2o1q3"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Reus FC Reddis",
-        "ar": "ريوس ريديس",
-        "as": "ৰেউচ এফ চি ৰেডিছ",
-        "bn": "রেউস এফসি রেদ্দিস",
-        "brx": "रेउस एफ.सि. रेड्डिस",
-        "doi": "रेउस एफसी रेड्डिस",
-        "gu": "રેઉસ એફસી રેડિસ",
-        "hi": "रेउस एफसी रेडिस",
-        "kn": "ರಿಯುಸ್ ಎಫ್‌ಸಿ ರೆಡ್ಡಿಸ್",
-        "kok": "रेउस एफसी रेड्डिस",
-        "ks": "ریوس ایف سی ریڈِس",
-        "mai": "रेउस एफसी रेडिस",
-        "ml": "റെയൂസ് എഫ്.സി. റെഡ്ഡിസ്",
-        "mr": "रेउस एफसी रेडिस",
-        "ne": "रेउस एफसी रेडिस",
-        "or": "ରେଉସ୍ ଏଫ୍‌ସି ରେଡିସ୍",
-        "pa": "ਰਿਊਸ ਐਫਸੀ ਰੈਡਿਸ",
-        "ru": "Реус Реддис",
-        "sa": "रेउस एफ.सी. रेडिस",
-        "sat": "ᱨᱮᱣᱩᱥ ᱮᱯᱷ.ᱥᱤ. ᱨᱮᱰᱤᱥ",
-        "sd": "ريوس ايف سي ريڊس",
-        "ta": "ரூயிஸ் எஃப்சி ரெட்டிஸ்",
-        "te": "రియస్ ఎఫ్.సి. రెడ్డిస్",
-        "th": "เรอุส เรดดิส",
-        "ur": "ریؤس ایف سی ریڈیس",
-        "zh-Hans": "雷乌斯雷迪斯",
-        "zh-Hant": "雷烏斯"
-      },
-      "aliases": [
-        "REU"
       ],
       "wikidata": null
     },
@@ -4324,8 +4305,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "Bundesliga",
-        "DFB Pokal"
+        "Bundesliga"
       ],
       "names": {
         "en": "Borussia Mönchengladbach",
@@ -4599,8 +4579,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "2. Bundesliga",
-        "DFB Pokal"
+        "2. Bundesliga"
       ],
       "names": {
         "en": "SV Darmstadt 98",
@@ -4642,6 +4621,46 @@
       "aliases": [
         "Darmstadt",
         "SVD"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.24ntmfvyqtkxopzt17tv8vnw6",
+      "apple_team_ids": [
+        "umc.cst.24ntmfvyqtkxopzt17tv8vnw6"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "SK Beveren",
+        "as": "এছ কে বেভেৰেন",
+        "bn": "এসকে বেভেরেন",
+        "doi": "एसके बेवेरेन",
+        "gu": "એસકે બેવરેન",
+        "hi": "एसके बेवेरेन",
+        "ja": "SKベフェレン",
+        "kn": "ಎಸ್‌ಕೆ ಬೆವೆರೆನ್",
+        "ko": "SK 베베런",
+        "kok": "एसके बेव्हेरेन",
+        "mai": "एसके बेवेरेन",
+        "ml": "എസ്.കെ. ബെവറൻ",
+        "mr": "एसके बेव्हेरेन",
+        "ne": "एसके बेभरेन",
+        "or": "ଏସ୍‌କେ ବେଭେରେନ୍",
+        "pa": "ਐਸਕੇ ਬੇਵਰੇਨ",
+        "ru": "СК «Беверен»",
+        "sd": "ايس ڪي بيورن",
+        "ta": "எஸ்.கே. பெவரென்",
+        "te": "SK బెవెరెన్",
+        "ur": "ایس کے بیویرن",
+        "zh-Hans": "贝弗伦体育足球俱乐部",
+        "zh-Hant": "貝弗倫體育俱樂部"
+      },
+      "aliases": [
+        "Beveren",
+        "SKB"
       ],
       "wikidata": null
     },
@@ -5713,6 +5732,51 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2f316y69reqps5mnrooei4a8z",
+      "apple_team_ids": [
+        "umc.cst.2f316y69reqps5mnrooei4a8z"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "Standard de Liège",
+        "ar": "ستاندارد لييج",
+        "as": "ষ্টেণ্ডাৰ্ড ডি লিয়েজ",
+        "bn": "স্ট্যান্ডার্ড লিয়েজ",
+        "de": "Standard Lüttich",
+        "doi": "स्टैंडर्ड डी लिएज",
+        "es": "Standard Lieja",
+        "gu": "સ્ટાન્ડર્ડ ડી લિએજ",
+        "hi": "स्टैंडर्ड लिगे",
+        "it": "Royal Standard de Liège",
+        "ja": "スタンダール・リエージュ",
+        "kn": "ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಲೀಜ್",
+        "ko": "스탕다르 리에주",
+        "kok": "स्टँडर्ड डी लियूज",
+        "mai": "स्ट्यान्डर्ड डी लीज",
+        "ml": "സ്റ്റാൻഡേർഡ് ലീജ്",
+        "mr": "स्टँडर्ड लीएज",
+        "ne": "स्ट्यान्डर्ड लिज",
+        "or": "ଷ୍ଟାଣ୍ଡାର୍ଡ ଡି ଲିଏଜ୍",
+        "pa": "ਸਟੈਂਡਰਡ ਡੀ ਲੀਏਜ",
+        "ru": "Стандард",
+        "sd": "اسٽينڊرڊ ليئيج",
+        "ta": "ஸ்டாண்டர்ட் லீஜ்",
+        "te": "స్టాండర్డ్ లీజ్",
+        "th": "สต็องดาร์ลีแยฌ",
+        "ur": "سٹینڈرڈ لئیج",
+        "zh-Hans": "标准列日",
+        "zh-Hant": "標準列日足球俱樂部"
+      },
+      "aliases": [
+        "Standard Liège",
+        "STL"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2fvqn1uoyoet31q20panv13qi",
       "apple_team_ids": [
         "umc.cst.2fvqn1uoyoet31q20panv13qi"
@@ -6036,7 +6100,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -6381,23 +6444,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.2kxy3nm7fu9mczfcnatd1rsgl",
-      "apple_team_ids": [
-        "umc.cst.2kxy3nm7fu9mczfcnatd1rsgl"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Ponferradina"
-      },
-      "aliases": [
-        "PNF"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.2l3nar9blsvwekkayuyhy13e2",
       "apple_team_ids": [
         "umc.cst.2l3nar9blsvwekkayuyhy13e2"
@@ -6601,7 +6647,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -6984,24 +7029,6 @@
       "aliases": [
         "MUS",
         "Mushuc Runa"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.2py1x95avrawezxe1uyobj4sh",
-      "apple_team_ids": [
-        "umc.cst.2py1x95avrawezxe1uyobj4sh"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "CD Numancia"
-      },
-      "aliases": [
-        "NUM",
-        "Numancia"
       ],
       "wikidata": null
     },
@@ -8175,7 +8202,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Coppa Italia",
         "Serie A"
       ],
       "names": {
@@ -9080,23 +9106,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.37w5rtb18tfipm3i16m423zio",
-      "apple_team_ids": [
-        "umc.cst.37w5rtb18tfipm3i16m423zio"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Europa"
-      },
-      "aliases": [
-        "EUR"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.38lhqtbw712rth4ivnjzzxxlr",
       "apple_team_ids": [
         "umc.cst.38lhqtbw712rth4ivnjzzxxlr"
@@ -9145,23 +9154,6 @@
       "aliases": [
         "FCH",
         "Heidenheim"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.38qv6daba7wdul3txqqx74wcb",
-      "apple_team_ids": [
-        "umc.cst.38qv6daba7wdul3txqqx74wcb"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Extremadura"
-      },
-      "aliases": [
-        "EXT"
       ],
       "wikidata": null
     },
@@ -9518,8 +9510,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "2. Bundesliga",
-        "DFB Pokal"
+        "2. Bundesliga"
       ],
       "names": {
         "en": "Hertha BSC",
@@ -9872,27 +9863,6 @@
       },
       "aliases": [
         "EXC"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.3gmsmzy6hjqph1knvarpjuwo7",
-      "apple_team_ids": [
-        "umc.cst.3gmsmzy6hjqph1knvarpjuwo7"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Huesca",
-        "ja": "ウエスカ",
-        "ko": "우에스카",
-        "ru": "Уэска",
-        "zh-Hans": "韦斯卡足球俱乐部"
-      },
-      "aliases": [
-        "HUE"
       ],
       "wikidata": null
     },
@@ -10575,8 +10545,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "2. Bundesliga",
-        "DFB Pokal"
+        "2. Bundesliga"
       ],
       "names": {
         "en": "Holstein Kiel",
@@ -12341,7 +12310,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Coppa Italia",
         "Serie A",
         "UEFA Champions League"
       ],
@@ -12985,7 +12953,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -13024,6 +12991,59 @@
       "aliases": [
         "GIR",
         "Girona"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.45j6ecpafnxymt8y7zkt5uzvg",
+      "apple_team_ids": [
+        "umc.cst.45j6ecpafnxymt8y7zkt5uzvg"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "Cercle Brugge KSV",
+        "ar": "سيركل بروج",
+        "as": "চাৰ্কল ব্ৰুজ কে এছ ভি",
+        "bn": "সার্কেল ব্রুজ কেএসভি",
+        "brx": "सर्कल ब्रुग केएसवी",
+        "doi": "सर्कल ब्रुग केएसवी",
+        "es": "Círculo de Brujas",
+        "fr": "Cercle Bruges",
+        "gu": "સર્કલ બ્રુ Server કેએસવી",
+        "hi": "सर्कल ब्रुग केएसवी",
+        "id": "Cercle Brugge",
+        "it": "Cercle Bruges",
+        "ja": "セルクル・ブルッヘKSV",
+        "kn": "ಸರ್ಕಲ್ ಬ್ರೂಗ್ ಕೆಎಸ್‌ವಿ",
+        "ko": "세르클러 브뤼허 KSV",
+        "kok": "सर्कल ब्रुग केएसव्ही",
+        "ks": "سرکل بروج کے ایس وی",
+        "mai": "सर्कल ब्रुग केएसवी",
+        "ml": "സെർക്കിൾ ബ്രൂഗ് കെ.എസ്.വി.",
+        "mr": "सर्कल ब्रुग केएसव्ही",
+        "ms": "Cercle Brugge",
+        "ne": "सर्कल ब्रुग केएसभी",
+        "or": "ସର୍କଲ୍ ବ୍ରୁଜ୍ କେ.ଏସ୍‌.ଭି.",
+        "pa": "ਸਰਕਲ ਬਰੂਗ ਕੇਐਸਵੀ",
+        "pt": "Cercle Brugge",
+        "ru": "ФК «Серкль Брюгге»",
+        "sa": "सर्कल् ब्रूज् के एस् वी",
+        "sd": "سرڪل بروگ ڪي ايس وي",
+        "ta": "செர்க்கிள் புரூஜ் கேஎஸ்வி",
+        "te": "సెర్కిల్ బ్రూజ్ కెఎస్‌వి",
+        "th": "แซร์ก บรูช",
+        "tr": "Cercle Brugge",
+        "ur": "سرکل بروژ کے ایس وی",
+        "vi": "Cercle Brugge",
+        "zh-Hans": "色格拉布鲁日足球俱乐部",
+        "zh-Hant": "布魯日塞克爾皇家體育俱樂部"
+      },
+      "aliases": [
+        "CER",
+        "Cercle Brugge"
       ],
       "wikidata": null
     },
@@ -14821,7 +14841,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -14959,6 +14978,50 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.4ij5b601g40zzr4zn8he83h8q",
+      "apple_team_ids": [
+        "umc.cst.4ij5b601g40zzr4zn8he83h8q"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "KV Kortrijk",
+        "as": "কে ভি কৰ্টৰাইক",
+        "bn": "কেভি কোর্তরাইক",
+        "brx": "के.भि. करट्राइक",
+        "doi": "केवी कोर्ट्रिज्क",
+        "fr": "KV Courtrai",
+        "gu": "કેવી કોર્ટ્રાઈક",
+        "hi": "केवी कॉर्ट्राइक",
+        "ja": "KVコルトレイク",
+        "kn": "ಕೆವಿ ಕೋರ್ಟ್ರಿಜ್ಕ್",
+        "ko": "KV 코르트레이크",
+        "kok": "केव्ही कोर्ट्राइक",
+        "ks": "کے وی کورٹریک",
+        "mai": "केभी कोर्ट्राइक",
+        "ml": "കെ.വി. കോർട്രൈക്ക്",
+        "mr": "केव्ही कोर्ट्राइक",
+        "ne": "केभी कोर्ट्राइक",
+        "or": "କେଭି କୋର୍ଟ୍ରାଇକ୍",
+        "pa": "ਕੇਵੀ ਕੋਰਟ੍ਰਿਜਕ",
+        "ru": "ФК «Кортрейк»",
+        "sa": "के.वी. कोर्ट्रिज्क",
+        "sd": "ڪي وي ڪورٽريڪ",
+        "ta": "கேவி கோர்ட்ரிஜ்க்",
+        "te": "కె.వి. కోర్ట్రిజ్క్",
+        "ur": "کے وی کورٹرجک",
+        "zh-Hans": "科特赖克足球俱乐部",
+        "zh-Hant": "皇家科特賴克足球俱樂部"
+      },
+      "aliases": [
+        "Kortrijk",
+        "KVK"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.4ijswm8js8lhy53ornprs9hwl",
       "apple_team_ids": [
         "umc.cst.4ijswm8js8lhy53ornprs9hwl"
@@ -15010,13 +15073,54 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.4j4l7idn2mv1q0ykmdwlpfcnj",
+      "apple_team_ids": [
+        "umc.cst.4j4l7idn2mv1q0ykmdwlpfcnj"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "RAAL La Louvière",
+        "as": "আৰ এ এ এল লা লুভিয়েৰ",
+        "bn": "রাল লা লুভিয়ের",
+        "brx": "राल ला लुविएर",
+        "doi": "आरएएएल ला लुविएर",
+        "gu": "આરએએએલ લા લુવિયેર",
+        "hi": "आरएएएल ला लुविएर",
+        "ja": "RAALラ・ルヴィエール",
+        "kn": "ಆರ್‌ಎಎಎಲ್ ಲಾ ಲೌವಿಯೆರ್",
+        "ko": "RAAL 라 루비에르",
+        "kok": "आरएएएल ला लुवियेर",
+        "ks": "آر اے اے ایل لا لوویئر",
+        "mai": "आरएएएल ला लूवियेर",
+        "ml": "ആർ.എ.എ.എൽ. ലാ ലൂവിയേർ",
+        "mr": "आरएएएल ला लुव्हिएर",
+        "ne": "आरएएएल ला लुभिएर",
+        "or": "ଆର୍.ଏ.ଏ.ଏଲ୍‌. ଲା ଲୁଭିଏର୍",
+        "pa": "ਆਰਏਏਐਲ ਲਾ ਲੂਵੀਏਰ",
+        "ru": "РААЛ Ла-Лувьер",
+        "sa": "राल् ला लूविएर्",
+        "sd": "آر اي اي ايل لا لوويئر",
+        "ta": "ஆர்ஏஏஎல் லா லூவியர்",
+        "te": "ఆర్‌ఎఎఎల్ లా లౌవియర్",
+        "ur": "رال لا لوویئر",
+        "zh-Hans": "拉卢维维耶尔足球俱乐部",
+        "zh-Hant": "RAAL 拉盧維埃"
+      },
+      "aliases": [
+        "LAL"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.4l9cbki4zxpy0z9exfhci5mxb",
       "apple_team_ids": [
         "umc.cst.4l9cbki4zxpy0z9exfhci5mxb"
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -15054,6 +15158,48 @@
       "aliases": [
         "AND",
         "Andorra"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.4lh1oeqforeuu6mnnv2qlz9t5",
+      "apple_team_ids": [
+        "umc.cst.4lh1oeqforeuu6mnnv2qlz9t5"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Brisbane Roar FC",
+        "as": "ব্ৰিছবেন ৰোৰ এফ চি",
+        "bn": "ব্রিসবেন রোর এফসি",
+        "brx": "ब्रिसबेन र'र एफ सि",
+        "doi": "ब्रिस्बेन रोर एफसी",
+        "gu": "બ્રિસ્બેન રોર એફસી",
+        "hi": "ब्रिस्बेन रोर एफसी",
+        "ja": "ブリスベン・ロアーFC",
+        "kn": "ಬ್ರಿಸ್ಬೇನ್ ರೋರ್ ಎಫ್‌ಸಿ",
+        "ko": "브리즈번 로어 FC",
+        "kok": "ब्रिस्बेन रोअर एफ.सी.",
+        "mai": "ब्रिस्बेन रोर एफसी",
+        "ml": "ബ്രിസ്ബേൻ റോർ എഫ്.സി.",
+        "mr": "ब्रिस्बेन रोअर एफसी",
+        "ne": "ब्रिस्बेन रोर एफसी",
+        "or": "ବ୍ରିସବେନ୍ ରୋର୍ ଏଫସି",
+        "pa": "ਬ੍ਰਿਸਬੇਨ ਰੋਰ ਐਫਸੀ",
+        "ru": "ФК «Брисбен Роар»",
+        "sa": "ब्रिस्बेन रोर् एफ॰सी॰",
+        "sd": "برسبين روئر ايف سي",
+        "ta": "பிரிஸ்பேன் ரோர் எஃப்.சி.",
+        "te": "బ్రిస్బేన్ రోర్ ఎఫ్.సి.",
+        "ur": "برسبین رور ایف سی",
+        "zh-Hans": "布里斯班狮吼足球俱乐部",
+        "zh-Hant": "布里斯本獅吼足球俱樂部"
+      },
+      "aliases": [
+        "BRI",
+        "Brisbane"
       ],
       "wikidata": null
     },
@@ -15482,6 +15628,48 @@
       "aliases": [
         "Nagasaki",
         "NGS"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.4qlgliaqwxzxkvbxnh0a5p7qy",
+      "apple_team_ids": [
+        "umc.cst.4qlgliaqwxzxkvbxnh0a5p7qy"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Challenger Pro League"
+      ],
+      "names": {
+        "en": "Patro Eisden",
+        "as": "পাট্ৰ' আইছডেন",
+        "bn": "প্যাট্রো আইসডেন",
+        "brx": "पात्रो आइसडेन",
+        "doi": "पात्रो आइसडेन",
+        "gu": "પેટ્રો આઈસ્ડેન",
+        "hi": "पात्रो आइसडेन",
+        "ja": "パトロ・アイスデン",
+        "kn": "ಪ್ಯಾಟ್ರೊ ಐಸ್ಡೆನ್",
+        "ko": "파트로 에이스던",
+        "kok": "पात्रो आयस्डेन",
+        "ks": "پیٹرو آیِسڈَن",
+        "mai": "पाट्रो आइस्डेन",
+        "ml": "പാട്രോ ഐസ്ഡൻ",
+        "mr": "पाट्रो आइसडेन",
+        "ne": "पाट्रो आइसडेन",
+        "or": "ପାଟ୍ରୋ ଆଇସଡେନ୍",
+        "pa": "ਪੈਟਰੋ ਆਈਸਡਨ",
+        "ru": "Патро Эйсден",
+        "sa": "पात्रो आइस्डेन्",
+        "sd": "پيٽرو ايسڊن",
+        "ta": "பாட்ரோ ஈஸ்டன்",
+        "te": "పాట్రో ఐస్‌డెన్",
+        "ur": "پیٹرو آئزڈن",
+        "zh-Hans": "帕特罗埃斯登",
+        "zh-Hant": "馬斯梅赫倫"
+      },
+      "aliases": [
+        "PAT"
       ],
       "wikidata": null
     },
@@ -18774,6 +18962,48 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.5lk47kejalg1h1u5vte44n3n0",
+      "apple_team_ids": [
+        "umc.cst.5lk47kejalg1h1u5vte44n3n0"
+      ],
+      "gender": "women",
+      "competitions": [
+        "English Women's Super League"
+      ],
+      "names": {
+        "en": "London City Lionesses",
+        "as": "লণ্ডন চিটি লায়নেছেছ",
+        "bn": "লন্ডন সিটি লায়নেসেস",
+        "brx": "लन्डन सिटी लायनेसेस",
+        "doi": "लंदन सिटी लायनेसेस",
+        "gu": "લંડન સિટી લાયનેસીસ",
+        "hi": "लंदन सिटी लायनेसेस",
+        "ja": "ロンドンシティ・ライオネス",
+        "kn": "ಲಂಡನ್ ಸಿಟಿ ಲಯನೆಸಸ್",
+        "ko": "런던 시티 라이어니시스",
+        "kok": "लंडन सिटी लायनेसेस",
+        "ks": "لندن سٹی لایونیسِز",
+        "mai": "लन्डन सिटी लायनेसेस",
+        "ml": "ലണ്ടൻ സിറ്റി ലയണസസ്",
+        "mr": "लंडन सिटी लायनेसेस",
+        "ne": "लन्डन सिटी लायनेसेस",
+        "or": "ଲଣ୍ଡନ ସିଟି ଲାୟନେସେସ୍",
+        "pa": "ਲੰਡਨ ਸਿਟੀ ਲਾਇਨੈਸਿਜ਼",
+        "ru": "Лондон Сити Лайонессис",
+        "sa": "लण्डन् सिटी लायनेसेस्",
+        "sd": "لنڊن سٽي لائينيسز",
+        "te": "లండన్ సిటీ లయనెసెస్",
+        "ur": "لندن سٹی لائنزس",
+        "zh-Hans": "伦敦城雌狮",
+        "zh-Hant": "倫敦城雌獅"
+      },
+      "aliases": [
+        "LCL",
+        "London City"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.5m017ec3439sw9xsxyiakhes9",
       "apple_team_ids": [
         "umc.cst.5m017ec3439sw9xsxyiakhes9"
@@ -19159,6 +19389,56 @@
       },
       "aliases": [
         "HAZ"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.5pwzbiav96no5knc34y922v2k",
+      "apple_team_ids": [
+        "umc.cst.5pwzbiav96no5knc34y922v2k"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "SV Zulte Waregem",
+        "as": "এছভি জুল্টে ৱাৰেগেম",
+        "bn": "এসভি জুল্টে ওয়ারেগেম",
+        "brx": "एसभी जुल्टे वारेगेम",
+        "de": "SZ Zulte Waregem",
+        "doi": "एसवी ज़ुल्टे वारेगेम",
+        "es": "SZ Zulte Waregem",
+        "fr": "SZ Zulte Waregem",
+        "gu": "એસવી ઝુલ્ટે વારેગેમ",
+        "hi": "एसवी ज़ुल्टे वारेगेम",
+        "it": "SZ Zulte Waregem",
+        "ja": "SZズルテ・ワレへム",
+        "kn": "ಎಸ್‌ವಿ ಜುಲ್ಟೆ ವಾರೆಗೆಮ್",
+        "ko": "SZ 쥘터 바레험",
+        "kok": "एसव्ही झुल्टे वारेगेम",
+        "ks": "ایس وی زولٹے واریجیم",
+        "mai": "एसवी जुल्टे वारेगेम",
+        "ml": "എസ്.വി. സുൾട്ടെ വാരെഗെം",
+        "mni": "ꯑꯦꯁ.ꯚꯤ. ꯖꯨꯜꯇꯦ ꯋꯥꯔꯦꯒꯦꯝ",
+        "mr": "एसव्ही झुल्टे वारेगेम",
+        "ne": "एसभी जुल्टे वारेगेम",
+        "or": "ଏସଭି ଜୁଲ୍ଟେ ୱାରେଗେମ୍",
+        "pa": "ਐਸਵੀ ਜ਼ੁਲਟੇ ਵਾਰੇਗੇਮ",
+        "pt": "SZ Zulte Waregem",
+        "ru": "ФК «Зюлте-Варегем»",
+        "sa": "एस्.वी. ज़ुल्टे वारेगेम्",
+        "sat": "ᱮᱥ.ᱵᱷᱤ. ᱡᱩᱞᱴᱮ ᱣᱟᱨᱮᱜᱮᱢ",
+        "sd": "ايس وي زولٽ واريگيم",
+        "ta": "எஸ்.வி. சுல்டே வாரெகெம்",
+        "te": "ఎస్‌వి జుల్టే వారెగెమ్",
+        "ur": "ایس وی زولٹے واریجیم",
+        "zh-Hans": "威尔郡足球俱乐部",
+        "zh-Hant": "瓦勒海姆聚爾特體育俱樂部"
+      },
+      "aliases": [
+        "ZUL",
+        "Zulte Waregem"
       ],
       "wikidata": null
     },
@@ -19557,7 +19837,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -19805,14 +20084,30 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.5vsvwxicc35i1yfmgw2rbmn2o",
+      "apple_team_ids": [
+        "umc.cst.5vsvwxicc35i1yfmgw2rbmn2o"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Newcastle Jets"
+      },
+      "aliases": [
+        "NEW"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.5vvzaqs6zj68v5fp1ud5d0y6",
       "apple_team_ids": [
         "umc.cst.5vvzaqs6zj68v5fp1ud5d0y6"
       ],
       "gender": "men",
       "competitions": [
-        "Bundesliga",
-        "DFB Pokal"
+        "Bundesliga"
       ],
       "names": {
         "en": "1. FC Köln",
@@ -19917,23 +20212,6 @@
       "aliases": [
         "Atlético Paso",
         "PAS"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.5wsduxh1kbyay2d4c8o5wn4kf",
-      "apple_team_ids": [
-        "umc.cst.5wsduxh1kbyay2d4c8o5wn4kf"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Cartagena"
-      },
-      "aliases": [
-        "CAR"
       ],
       "wikidata": null
     },
@@ -20269,7 +20547,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -21829,8 +22106,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "2. Bundesliga",
-        "DFB Pokal"
+        "2. Bundesliga"
       ],
       "names": {
         "en": "SG Dynamo Dresden",
@@ -22106,7 +22382,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga",
         "UEFA Champions League"
       ],
@@ -22149,23 +22424,6 @@
       "aliases": [
         "BET",
         "Real Betis"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.6gcoko9lc8k9dat9qwp6e2g1s",
-      "apple_team_ids": [
-        "umc.cst.6gcoko9lc8k9dat9qwp6e2g1s"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Copa del Rey"
-      ],
-      "names": {
-        "en": "Antequera"
-      },
-      "aliases": [
-        "ANT"
       ],
       "wikidata": null
     },
@@ -22862,7 +23120,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -24479,7 +24736,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -25209,6 +25465,49 @@
       "aliases": [
         "HEA",
         "Hearts"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.77im9vrpmbto8076aisowxjg9",
+      "apple_team_ids": [
+        "umc.cst.77im9vrpmbto8076aisowxjg9"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Australian A-League Men"
+      ],
+      "names": {
+        "en": "Central Coast Mariners FC",
+        "as": "চেন্ট্ৰেল ক'ষ্ট মেৰিনাৰ্ছ এফ চি",
+        "bn": "সেন্ট্রাল কোস্ট মেরিনার্স",
+        "brx": "सेन्ट्रेल कस्ट मेरिनार्स एफसी",
+        "doi": "सेंट्रल कोस्ट मैरिनर्स एफसी",
+        "gu": "સેન્ટ્રલ કોસ્ટ મરીનર્સ એફસી",
+        "hi": "सेंट्रल कोस्ट मैरिनर्स एफसी",
+        "ja": "セントラルコーストマリナーズFC",
+        "kn": "ಸೆಂಟ್ರಲ್ ಕೋಸ್ಟ್ ಮ್ಯಾರಿನರ್ಸ್ ಎಫ್‌ಸಿ",
+        "ko": "센트럴 코스트 매리너스 FC",
+        "kok": "सेंट्रल कोस्ट मरिनर्स एफसी",
+        "ks": "سینٹرل کوسٹ میرینرز ایف سی",
+        "mai": "सेन्ट्रल कोस्ट मेरिनर्स एफसी",
+        "ml": "സെൻട്രൽ കോസ്റ്റ് മറീനേഴ്‌സ് എഫ്‌സി",
+        "mr": "सेंट्रल कोस्ट मरिनर्स एफ.सी.",
+        "ne": "सेन्ट्रल कोस्ट मरिनर्स एफसी",
+        "pa": "ਸੈਂਟਰਲ ਕੋਸਟ ਮੈਰੀਨਰਜ਼ ਐਫਸੀ",
+        "ru": "ФК «Сентрал Кост Маринерс»",
+        "sa": "सेण्ट्रल् कोस्ट् मरीनर्स् एफ़् सी",
+        "sat": "ᱥᱮᱱᱴᱨᱟᱞ ᱠᱚᱥᱴ ᱢᱮᱨᱤᱱᱟᱨᱥ ᱮᱯᱷᱥᱤ",
+        "sd": "سينٽرل ڪوسٽ ميرينرز ايف سي",
+        "ta": "சென்ட்ரல் கோஸ்ட் மரைனர்ஸ் எஃப்சி",
+        "te": "సెంట్రల్ కోస్ట్ మెరైనర్స్ FC",
+        "ur": "سینٹرل کوسٹ میرینرز",
+        "zh-Hans": "中央海岸水手足球俱乐部",
+        "zh-Hant": "中部海岸海員足球俱樂部"
+      },
+      "aliases": [
+        "CCM",
+        "Central Coast"
       ],
       "wikidata": null
     },
@@ -27227,6 +27526,49 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.ejgab7oykus0xb9z8cp8tint",
+      "apple_team_ids": [
+        "umc.cst.ejgab7oykus0xb9z8cp8tint"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "Lommel SK",
+        "as": "লমেল এছ কে",
+        "bn": "লোমেল এসকে",
+        "brx": "लोमेल एसके",
+        "doi": "लोमेल एसके",
+        "gu": "લોમેલ એસકે",
+        "hi": "लोमेल एसके",
+        "ja": "ロンメルSK",
+        "kn": "ಲೊಮ್ಮೆಲ್ ಎಸ್‌ಕೆ",
+        "ko": "로멀 SK",
+        "kok": "लोमेल एसके",
+        "ks": "لومیل ایس کے",
+        "mai": "लोमेल एसके",
+        "ml": "ലോമ്മൽ എസ്.കെ.",
+        "mr": "लोमेल एसके",
+        "ne": "लोमेल एसके",
+        "or": "ଲୋମେଲ୍ ଏସ୍‌.କେ.",
+        "pa": "ਲੋਮੇਲ ਐਸਕੇ",
+        "ru": "ФК «Ломмел»",
+        "sa": "लोमेल् एस् के",
+        "sd": "لوميل ايس ڪي",
+        "ta": "லோமல் எஸ்கே",
+        "te": "లోమెల్ ఎస్‌కె",
+        "ur": "لومیل ایس کے",
+        "zh-Hans": "洛默尔联足球俱乐部",
+        "zh-Hant": "洛默爾體育俱樂部"
+      },
+      "aliases": [
+        "LOM",
+        "Lommel"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.eo4p74b5p7ta1ctbhuejdh6s",
       "apple_team_ids": [
         "umc.cst.eo4p74b5p7ta1ctbhuejdh6s"
@@ -27300,6 +27642,50 @@
       },
       "aliases": [
         "FLA"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.f3wkze8nrgt7cpuf5200lvub",
+      "apple_team_ids": [
+        "umc.cst.f3wkze8nrgt7cpuf5200lvub"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Pro League"
+      ],
+      "names": {
+        "en": "Royal Antwerp FC",
+        "as": "ৰয়েল এণ্টৱাৰ্প এফ চি",
+        "bn": "রয়্যাল অ্যান্টওয়ার্প এফসি",
+        "brx": "रॉयल एन्टवर्प एफसी",
+        "de": "Royal Antwerpen FC",
+        "doi": "रॉयल एंटवर्प एफसी",
+        "gu": "રોયલ એન્ટવર્પ એફસી",
+        "hi": "रॉयल एंटवर्प एफसी",
+        "ja": "ロイヤル・アントワープFC",
+        "kn": "ರಾಯಲ್ ಆಂಟ್‌ವರ್ಪ್ ಎಫ್‌ಸಿ",
+        "ko": "로열 앤트워프 FC",
+        "kok": "रॉयल अँटवर्प एफसी",
+        "ks": "رائل اینٹورپ ایف سی",
+        "mai": "रॉयल एंटवर्प एफसी",
+        "ml": "റോയൽ ആന്റ്‌വെർപ്പ് എഫ്.സി.",
+        "mr": "रॉयल अँटवर्प एफसी",
+        "ne": "रोयल एन्टवर्प एफसी",
+        "or": "ରୟାଲ୍ ଆଣ୍ଟୱର୍ପ ଏଫ୍‌.ସି.",
+        "pa": "ਰਾਇਲ ਐਂਟਵਰਪ ਐਫਸੀ",
+        "ru": "ФК «Антверпен»",
+        "sa": "रॉयल् एण्ट्वर्प् एफ् सी",
+        "sd": "رائل اينٽورپ ايف سي",
+        "ta": "ராயல் ஆண்ட்வெர்ப் எஃப்சி",
+        "te": "రాయల్ ఆంట్వెర్ప్ ఎఫ్‌సి",
+        "ur": "رائل اینٹورپ ایف سی",
+        "zh-Hans": "皇家安特卫普足球俱乐部",
+        "zh-Hant": "皇家安特衛普足球俱樂部"
+      },
+      "aliases": [
+        "ANT",
+        "Antwerp"
       ],
       "wikidata": null
     },
@@ -27487,6 +27873,55 @@
       "aliases": [
         "RAV",
         "Rio Ave"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.g50qbbxebaytvsleggag4vol",
+      "apple_team_ids": [
+        "umc.cst.g50qbbxebaytvsleggag4vol"
+      ],
+      "gender": "women",
+      "competitions": [
+        "English Women's Super League"
+      ],
+      "names": {
+        "en": "Chelsea FC",
+        "ar": "نادي تشيلسي",
+        "as": "চেলচি",
+        "bn": "চেলসি ফুটবল ক্লাব",
+        "brx": "चेलसि",
+        "doi": "चेल्सी",
+        "gu": "ચેલ્સી ફૂટબોલ ક્લબ",
+        "he": "צ'לסי",
+        "hi": "चेल्सी एफ़.सी.",
+        "ja": "チェルシー",
+        "kn": "ಚೆಲ್ಸೀ ಎಫ಼್. ಸಿ",
+        "ko": "첼시",
+        "kok": "चेल्सी",
+        "ks": "چیلسی",
+        "mai": "चेल्सी फुटबल क्लब",
+        "ml": "ചെൽസി എഫ്.സി.",
+        "mni": "ꯆꯦꯜꯁꯤ",
+        "mr": "चेल्सी एफ.सी.",
+        "ne": "चेल्सी फुटबल क्लब",
+        "or": "ଚେଲସି",
+        "pa": "ਚੈਲਸੀ ਫੁੱਟਬਾਲ ਕਲੱਬ",
+        "ru": "Челси",
+        "sa": "चेल्सी",
+        "sd": "چيلسي",
+        "ta": "செல்சீ கால்பந்துக் கழகம்",
+        "te": "చెల్సీ",
+        "th": "สโมสรฟุตบอลเชลซี",
+        "uk": "Челсі",
+        "ur": "چیلسی فٹ بال کلب",
+        "zh-Hans": "切尔西足球俱乐部",
+        "zh-Hant": "切爾西足球俱樂部",
+        "zh-TW": "車路士"
+      },
+      "aliases": [
+        "CHE",
+        "Chelsea"
       ],
       "wikidata": null
     },
@@ -28841,7 +29276,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -29825,6 +30259,50 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.vihgo7akrtfw8rwv7juzk906",
+      "apple_team_ids": [
+        "umc.cst.vihgo7akrtfw8rwv7juzk906"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Belgian Challenger Pro League"
+      ],
+      "names": {
+        "en": "Beerschot",
+        "as": "বীৰশ্বট",
+        "bn": "বেরসখট",
+        "brx": "बीरशट",
+        "doi": "बीरशॉट",
+        "gu": "બીરશોટ",
+        "hi": "बीरशॉट",
+        "id": "K. Beerschot V.A.",
+        "ja": "ベールスホット",
+        "kn": "ಬೀರ್‌ಶಾಟ್",
+        "ko": "베이르스호트",
+        "kok": "बीर्शॉट",
+        "ks": "بیرسکوٹ",
+        "mai": "बीरशॉट",
+        "ml": "ബീർഷോട്ട്",
+        "mr": "बीअरशॉट",
+        "ms": "K Beerschot VA",
+        "ne": "बियरशट",
+        "or": "ବିରଶଟ୍",
+        "pa": "ਬੀਰਸ਼ੌਟ",
+        "ru": "Берсхот",
+        "sa": "बीर्स्खोट्",
+        "sd": "بيئرشوت",
+        "ta": "பீர்ஷாட்",
+        "te": "బీర్‌షాట్",
+        "ur": "بیئرسخوٹ",
+        "zh-Hans": "比尔肖特足球俱乐部",
+        "zh-Hant": "比爾肖特足球俱樂部"
+      },
+      "aliases": [
+        "BEE"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.vttrl922xqne4dwimttux951",
       "apple_team_ids": [
         "umc.cst.vttrl922xqne4dwimttux951"
@@ -29832,7 +30310,6 @@
       "gender": "men",
       "competitions": [
         "Bundesliga",
-        "DFB Pokal",
         "UEFA Champions League"
       ],
       "names": {
