@@ -751,11 +751,13 @@ function saveHomeView(){
   try{ previous = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null"); }catch(e){}
   const focusId = currentFocusMatchId() || (previous && previous.focusId) || "";
   try{
+    const shell = document.querySelector(".shell");
     sessionStorage.setItem(HOME_VIEW, JSON.stringify({
       y: window.scrollY,
       filter,
       query,
-      focusId
+      focusId,
+      rail: !!(shell && shell.classList.contains("rail"))
     }));
   }catch(e){}
 }
@@ -785,6 +787,7 @@ function restoreHomeView(){
     if(search) search.value = query;
   }
   returnFocusId = typeof saved.focusId === "string" ? saved.focusId : "";
+  applySavedSidebar(saved);
   const y = Number(saved.y);
   if(!Number.isFinite(y) || y <= 0) return;
   requestAnimationFrame(() => {
@@ -1127,6 +1130,11 @@ function setSidebarCollapsed(collapsed){
   if(!shell || !side || shell.classList.contains("rail") === collapsed) return;
   shell.classList.toggle("rail", collapsed);
   if("inert" in side) side.inert = collapsed;
+}
+function applySavedSidebar(saved){
+  const collapsed = !!(saved && saved.rail);
+  holdSidebarOpen = !collapsed;
+  setSidebarCollapsed(collapsed);
 }
 function towardSidebarKey(){
   return document.documentElement.dir === "rtl" ? "ArrowRight" : "ArrowLeft";
@@ -1753,13 +1761,11 @@ async function init(){
 window.addEventListener("pagehide", saveHomeView);
 window.addEventListener("pageshow", event => {
   if(!event.persisted) return;
-  holdSidebarOpen = true;
-  setSidebarCollapsed(false);
+  let saved = null;
+  try{ saved = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null"); }catch(e){}
+  applySavedSidebar(saved);
   let focusId = returnFocusId;
-  try{
-    const saved = JSON.parse(sessionStorage.getItem(HOME_VIEW) || "null");
-    if(saved && saved.focusId) focusId = saved.focusId;
-  }catch(e){}
+  if(saved && saved.focusId) focusId = saved.focusId;
   const card = focusId ? document.querySelector(`.match[data-match-id="${CSS.escape(focusId)}"]`) : null;
   if(!card) return;
   focusMatch(card, "poster");
