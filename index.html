@@ -176,6 +176,13 @@
     padding:5px 11px;border-radius:8px;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
   .watch a:hover{background:rgba(59,130,246,.30)}
   .watch a i{font-style:normal;opacity:.55;font-size:11px;text-transform:uppercase}
+  .to-top{
+    grid-column:1 / -1;width:100%;margin-top:8px;
+    border:1px solid var(--line);background:var(--card);color:var(--text);
+    font-weight:800;font-size:16px;padding:14px 16px;border-radius:12px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:8px
+  }
+  .to-top svg{width:22px;height:22px;flex:none}
   #countrySel{max-width:160px}
 
   @media(max-width:560px){
@@ -371,6 +378,7 @@ const T = {
   fifaSite:{en:"official FIFA site",pt:"site oficial da FIFA",es:"sitio oficial de la FIFA","zh-Hans":"国际足联官网","zh-Hant":"國際足協官網",fr:"site officiel de la FIFA",it:"sito ufficiale FIFA",ru:"официальном сайте FIFA",de:"offiziellen FIFA-Website",hi:"फ़ीफ़ा की आधिकारिक साइट",id:"situs resmi FIFA",tr:"resmi FIFA sitesi","bn":"অফিসিয়াল ফিফা সাইটে","ms":"laman web rasmi FIFA","th":"เว็บไซต์ทางการของ FIFA","vi":"trang web chính thức của FIFA","mr":"अधिकृत फिफा साइट","te":"అధికారిక ఫిఫా సైట్","ta":"அதிகாரப்பூர்வ ஃபிஃபா தளம்","gu":"સત્તાવાર ફિફા સાઇટ","ur":"آفیشل فیفا سائٹ","kn":"ಅಧಿಕೃತ ಫಿಫಾ ಸೈಟ್","ml":"ഔദ്യോഗിക ഫിഫ സൈറ്റ്","or":"ଅଫିସିଆଲ୍ ଫିଫା ସାଇଟ୍","pa":"ਅਧਿਕਾਰਤ ਫੀਫਾ ਸਾਈਟ","as":"অফিচিয়েল ফিফা ছাইট","mai":"FIFA.com","sat":"FIFA.com","ks":"FIFA.com","ne":"FIFA.com","mni":"FIFA.com","brx":"FIFA.com","doi":"FIFA.com","kok":"FIFA.com","sd":"FIFA.com","sa":"FIFA.com"},
   verified:{en:"Schedule verified against official data on",pt:"Programação verificada com dados oficiais em",es:"Calendario verificado con datos oficiales el","zh-Hans":"赛程已按官方数据校正于","zh-Hant":"賽程已按官方資料校正於",fr:"Calendrier vérifié avec les données officielles le",it:"Calendario verificato con dati ufficiali il",ru:"Расписание сверено с официальными данными",de:"Spielplan mit offiziellen Daten verifiziert am",hi:"आधिकारिक डेटा से सत्यापित कार्यक्रम, दिनांक",id:"Jadwal diverifikasi dengan data resmi pada",tr:"Program resmi verilerle doğrulandı:","bn":"অফিসিয়াল ডেটার সাথে সময়সূচী যাচাই করা হয়েছে","ms":"Jadual disahkan dengan data rasmi pada","th":"ตรวจสอบตารางเวลากับข้อมูลอย่างเป็นทางการแล้วเมื่อ","vi":"Lịch thi đấu đã được xác minh với dữ liệu chính thức vào","mr":"सत्यापित:","te":"ధృవీకరించబడింది:","ta":"சரிபார்க்கப்பட்டது:","gu":"ચકાસાયેલ:","ur":"تصدیق شدہ:","kn":"ಪರಿಶೀಲಿಸಲಾಗಿದೆ:","ml":"പരിശോധിച്ചു:","or":"ଯାଞ୍ଚ ହୋଇଛି:","pa":"ਪ੍ਰਮਾਣਿਤ:","as":"যাচাই কৰা হৈছে:","mai":"Verified:","sat":"Verified:","ks":"Verified:","ne":"Verified:","mni":"Verified:","brx":"Verified:","doi":"Verified:","kok":"Verified:","sd":"Verified:","sa":"Verified:"},
   watch:{en:"Watch",pt:"Onde assistir",es:"Dónde ver","zh-Hans":"观看","zh-Hant":"觀看",fr:"Où regarder",it:"Dove vedere",ru:"Где смотреть",de:"Ansehen",hi:"कहाँ देखें",id:"Tonton",tr:"İzle","bn":"দেখুন","ms":"Tonton","th":"รับชม","vi":"Xem","mr":"पहा","te":"చూడండి","ta":"பார்க்க","gu":"જુઓ","ur":"دیکھیں","kn":"ವೀಕ್ಷಿಸಿ","ml":"കാണുക","or":"ଦେଖନ୍ତୁ","pa":"ਦੇਖੋ","as":"চাওক","mai":"Watch","sat":"Watch","ks":"Watch","ne":"Watch","mni":"Watch","brx":"Watch","doi":"Watch","kok":"Watch","sd":"Watch","sa":"Watch"},
+  top:{en:"Back to top",pt:"Voltar ao topo",es:"Volver arriba","zh-Hans":"回到顶部","zh-Hant":"回到頂部",fr:"Retour en haut",it:"Torna su",ru:"Наверх",de:"Nach oben",hi:"ऊपर जाएँ",id:"Kembali ke atas",tr:"Başa dön","bn":"উপরে ফিরুন","ms":"Kembali ke atas","th":"กลับขึ้นด้านบน","vi":"Về đầu trang","mr":"वर जा","te":"పైకి వెళ్ళండి","ta":"மேலே செல்","gu":"ઉપર જાઓ","ur":"اوپر جائیں","kn":"ಮೇಲಕ್ಕೆ","ml":"മുകളിലേക്ക്","or":"ଉପରକୁ","pa":"ਉੱਪਰ ਜਾਓ","as":"ওপৰলৈ যাওক","mai":"Back to top","sat":"Back to top","ks":"Back to top","ne":"Back to top","mni":"Back to top","brx":"Back to top","doi":"Back to top","kok":"Back to top","sd":"Back to top","sa":"Back to top"},
   info:{en:"Info",pt:"Info",es:"Info","zh-Hans":"信息","zh-Hant":"資訊",fr:"Infos",it:"Info",ru:"Инфо",de:"Info",ar:"معلومات",hi:"जानकारी",bn:"তথ্য",id:"Info",ms:"Info",th:"ข้อมูล",vi:"Thông tin",tr:"Bilgi",mr:"माहिती",te:"సమాచారం",ta:"தகவல்",gu:"માહિતી",ur:"معلومات",kn:"ಮಾಹಿತಿ",ml:"വിവരം",or:"ସୂଚନା",pa:"ਜਾਣਕਾਰੀ",as:"তথ্য",mai:"Info",sat:"Info",ks:"Info",ne:"जानकारी",mni:"Info",brx:"Info",doi:"Info",kok:"Info",sd:"Info",sa:"सूचना"},
   replay:{en:"Full Match Replay",pt:"Reprise Completa",es:"Repetición Completa","zh-Hans":"全场回放","zh-Hant":"全場回放",fr:"Replay Complet",it:"Replay Completo",ru:"Полный повтор матча",de:"Volle Wiederholung",hi:"पूर्ण मैच रीप्ले",id:"Tayangan Ulang Penuh",tr:"Tam Maç Tekrarı","bn":"পূর্ণ ম্যাচ রিপ্লে","ms":"Tayangan Semula Penuh","th":"รีเพลย์เต็มแมตช์","vi":"Phát lại toàn bộ","mr":"पूर्ण सामना रिप्ले","te":"పూర్తి మ్యాచ్ రీప్లే","ta":"முழு போட்டி மறுஒளிபரப்பு","gu":"સંપૂર્ણ મેચ રીપ્લે","ur":"مکمل میچ ری پلے","kn":"ಪೂರ್ಣ ಪಂದ್ಯದ ರಿಪ್ಲೇ","ml":"മുഴുവൻ മാച്ച് റീപ്ലേ","or":"ପୂର୍ଣ୍ଣ ମ୍ୟାଚ୍ ରିପ୍ଲେ","pa":"ਪੂਰਾ ਮੈਚ ਰੀਪਲੇ","as":"সম্পূৰ্ণ মেচ ৰিপ্লে","mai":"Full Match Replay","sat":"Full Match Replay","ks":"Full Match Replay","ne":"Full Match Replay","mni":"Full Match Replay","brx":"Full Match Replay","doi":"Full Match Replay","kok":"Full Match Replay","sd":"Full Match Replay","sa":"Full Match Replay"},
   country:{en:"Country",pt:"País",es:"País","zh-Hans":"国家/地区","zh-Hant":"國家/地區",fr:"Pays",it:"Paese",ru:"Страна",de:"Land",hi:"देश",id:"Negara",tr:"Ülke","bn":"দেশ","ms":"Negara","th":"ประเทศ","vi":"Quốc gia","mr":"देश","te":"దేశం","ta":"நாடு","gu":"દેશ","ur":"ملک","kn":"ದೇಶ","ml":"രാജ്യം","or":"ଦେଶ","pa":"ਦੇਸ਼","as":"দেশ","mai":"Country","sat":"Country","ks":"Country","ne":"Country","mni":"Country","brx":"Country","doi":"Country","kok":"Country","sd":"Country","sa":"Country"},
@@ -1106,6 +1114,21 @@ function focusMatch(card, part){
   revealMatch(target);
 }
 
+function scrollHomeTop(){
+  const first = document.querySelector("#list .match-main");
+  if(first){
+    try{ first.focus({ preventScroll: true, focusVisible: true }); }
+    catch(error){ first.focus(); }
+  }
+  const root = document.documentElement;
+  const previous = root.style.scrollBehavior;
+  root.style.scrollBehavior = "auto";
+  window.scrollTo(0, 0);
+  root.scrollTop = 0;
+  document.body.scrollTop = 0;
+  root.style.scrollBehavior = previous;
+}
+
 document.getElementById("list").addEventListener("focusin", event => {
   const card = event.target.closest ? event.target.closest(".match") : null;
   if(card) revealMatch(event.target);
@@ -1370,11 +1393,28 @@ function render(){
     });
     frag.appendChild(card);
   });
+  const top = document.createElement("button");
+  top.type = "button";
+  top.className = "to-top";
+  top.id = "toTop";
+  top.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6.5 11.5 12 6l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${esc(tt("top"))}</span>`;
+  top.addEventListener("click", scrollHomeTop);
+  top.addEventListener("keydown", event => {
+    if(event.key !== "Enter" && event.key !== " ") return;
+    event.preventDefault();
+    scrollHomeTop();
+  });
+  frag.appendChild(top);
+  const focusedTop = active && active.id === "toTop";
   list.appendChild(frag);
   pendingHomeFocus = focusedInList
     ? { mode: "restore", id: focusedCard.dataset.matchId || "", part: focusedPart }
     : idleFocus ? { mode: "initial" } : null;
   placeHomeFocus();
+  if(focusedTop){
+    const again = document.getElementById("toTop");
+    if(again) focusTv(again);
+  }
 }
 
 /* ---------- UI strings ---------- */
