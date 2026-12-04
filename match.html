@@ -33,7 +33,7 @@
   a{color:inherit}
   :focus{outline:3px solid var(--accent);outline-offset:3px}
   body{height:100vh;overflow:hidden}
-  .stage{height:100vh;display:flex;flex-direction:column;gap:16px;padding:20px 28px 24px}
+  .stage{height:100vh;display:flex;flex-direction:column;gap:28px;padding:20px 28px 24px}
   .playbar{flex:none;display:flex;align-items:center;gap:14px}
   .scorebar{
     flex:none;display:flex;align-items:center;gap:16px;
@@ -78,21 +78,21 @@
   .scoreline span{color:var(--muted2);font-size:28px;font-weight:800}
   .stage-body{flex:1;min-height:0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px}
   .rail{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:6px}
-  .watch{flex:1;min-width:0;display:flex;align-items:center;gap:12px}
-  .watch .watch-label{flex:none;font-size:15px;font-weight:800;color:var(--muted);letter-spacing:.4px}
+  .watch{flex:1;min-width:0;display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
+  .watch .watch-label{flex:none;font-size:14px;font-weight:800;color:var(--muted);letter-spacing:.4px}
   .watch a{
-    flex:1;max-width:340px;display:flex;align-items:center;justify-content:space-between;gap:12px;
-    min-height:64px;padding:0 18px;border-radius:14px;border:0;
+    flex:none;display:inline-flex;align-items:center;justify-content:space-between;gap:10px;
+    min-height:44px;padding:0 14px;border-radius:12px;border:0;
     background:linear-gradient(90deg,#00d9a3,#15b88b);color:#04241c;
-    font-size:20px;font-weight:800;text-decoration:none;
+    font-size:16px;font-weight:800;text-decoration:none;
   }
   .watch a i{
-    width:34px;height:34px;border-radius:50%;background:#04241c;display:inline-flex;
+    width:26px;height:26px;border-radius:50%;background:#04241c;display:inline-flex;
     align-items:center;justify-content:center;flex:none;
   }
   .watch a i::before{
-    content:"";border-style:solid;border-width:7px 0 7px 12px;
-    border-color:transparent transparent transparent var(--accent);margin-left:3px;
+    content:"";border-style:solid;border-width:5px 0 5px 9px;
+    border-color:transparent transparent transparent var(--accent);margin-left:2px;
   }
   .watch a:focus{outline:3px solid #fff;outline-offset:3px}
   .tabs{display:flex;flex-direction:column;gap:10px}
@@ -175,9 +175,8 @@
   @media(max-width:800px){
     body{height:auto;overflow:auto}
     .stage{height:auto;min-height:100vh;display:block;padding:16px}
-    .playbar{flex-wrap:wrap}
-    .watch{flex-wrap:wrap}
-    .watch a{min-width:180px}
+    .playbar{flex-wrap:wrap;margin-bottom:8px}
+    .watch a{min-height:42px}
     .stage-body{display:block}
     .rail{overflow:visible;padding:0;margin-bottom:14px}
     .tabs{flex-direction:row}
