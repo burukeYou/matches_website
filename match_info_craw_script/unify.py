@@ -3,8 +3,8 @@
 
 同一场比赛只留一张卡片。队名先精确对上候选球队，开球相差不超过 15 分钟就合并。
 男足和女足同名时，用开球时间和联赛名拆开。精确对不上的，只在这个时间窗里做高阈值相似度。
-发布 upcoming、live，以及开球时间在抓取时刻之前 7 天内的 finished。
-上一份首页赛程里、开球时间仍落在这 7 天内的比赛会留下来。
+发布 upcoming、live，以及开球时间在抓取时刻之前 3 天内的 finished。
+上一份首页赛程里、开球时间仍落在这 3 天内的比赛会留下来。
 LivexTV 这次没再返回、并且已经开球的比赛改为 finished。观看链接保持原样。
 只有 appleTv 这类官方播放源、没有 liveTV 这类第三方播放源的比赛不写入首页赛程。
 Apple 提供队名、联赛、球场、比分和状态。
@@ -28,7 +28,7 @@ KICKOFF_TOLERANCE_SECONDS = 15 * 60
 AUTO_SCORE = 92.0
 REVIEW_SCORE = 80.0
 ACTIVE_STATUS = {"upcoming", "live"}
-FINISHED_KEEP = timedelta(days=7)
+FINISHED_KEEP = timedelta(days=3)
 OFFICIAL_PROVIDERS = {"appletv", "apple"}
 THIRD_PARTY_PROVIDERS = {"livetv", "livextv"}
 BROADCAST_TOKENS = {"hd", "sd", "uhd", "4k", "tv", "and"}
@@ -434,7 +434,7 @@ def official_only(record: dict) -> bool:
 
 
 def within_week(record: dict, crawled_at: str) -> bool:
-    """开球时间不早于本次抓取时刻往前 7 天，含未开赛。"""
+    """开球时间不早于本次抓取时刻往前 3 天，含未开赛。"""
     kickoff = parse_kickoff(record.get("match_start_time"))
     crawled = parse_kickoff(crawled_at)
     if kickoff is None or crawled is None:
@@ -491,7 +491,7 @@ def close_dropped_stream(record: dict) -> dict:
 
 
 def retain_recent(fresh: list[dict], existing: list, crawled_at: str) -> tuple[list[dict], int]:
-    """新赛程覆盖同场比赛。上一份里最近 7 天、这次没再抓到的比赛继续保留。"""
+    """新赛程覆盖同场比赛。上一份里最近 3 天、这次没再抓到的比赛继续保留。"""
     previous = {match_key(match): match for match in existing if isinstance(match, dict)}
     merged = []
     kept = set()
@@ -514,7 +514,7 @@ def retain_recent(fresh: list[dict], existing: list, crawled_at: str) -> tuple[l
 
 
 def publishable(record: dict, crawled_at: str) -> bool:
-    """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 7 天内的比赛。"""
+    """未开赛和进行中都发布。完场只留开球时间在抓取时刻往前 3 天内的比赛。"""
     if active(record):
         return True
     if str(record.get("status") or "") != "finished":
