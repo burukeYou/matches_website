@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:39:17Z",
+  "updated_at": "2026-12-04T18:39:22Z",
   "matches": [
     {
       "source": "apple",
@@ -2762,15 +2762,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ywFzC1czpCxNSf-fnvLTCA/120x120.png",
       "match_start_time": "2026-12-04T16:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T17:39:17Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -2803,13 +2803,13 @@
       "match_start_time": "2026-12-04T17:00:00Z",
       "status": "live",
       "home_score": 2,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T17:39:17Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -2841,14 +2841,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qIhMdHSWNiRvF32-669evw/120x120.png",
       "match_start_time": "2026-12-04T17:00:00Z",
       "status": "live",
-      "home_score": 2,
-      "away_score": 0,
+      "home_score": 3,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/galatasaray-as-vs-caykur-rizespor/umc.cse.58jt4z1bhbje70fwdtrze9qmx",
       "play_url": "https://tv.apple.com/us/sporting-event/galatasaray-as-vs-caykur-rizespor/umc.cse.58jt4z1bhbje70fwdtrze9qmx",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T17:39:17Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -2993,14 +2993,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wFyoks6U-yz5EoQD0fWB1Q/120x120.png",
       "match_start_time": "2026-12-04T17:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T17:39:17Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -3031,15 +3031,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6_RzM-gOwBzltri_yZ9dsQ/120x120.png",
       "match_start_time": "2026-12-04T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T00:39:14Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -3070,15 +3070,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/m2dpGcQ7D8hc8j-hw0V2zQ/120x120.png",
       "match_start_time": "2026-12-04T18:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-26T00:39:14Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -20645,11 +20645,11 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
+      "page_url": "https://tv.apple.com/us/sporting-event/sc-paderborn-07-vs-sv-07-elversberg/umc.cse.4dv2fal3ke30aw3diqltpgr62",
+      "play_url": "https://tv.apple.com/us/sporting-event/sc-paderborn-07-vs-sv-07-elversberg/umc.cse.4dv2fal3ke30aw3diqltpgr62",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T00:39:27Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -20723,11 +20723,11 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
+      "page_url": "https://tv.apple.com/us/sporting-event/vfb-stuttgart-vs-1-fc-union-berlin/umc.cse.62x57atka4pdgx83u0o4wzulk",
+      "play_url": "https://tv.apple.com/us/sporting-event/vfb-stuttgart-vs-1-fc-union-berlin/umc.cse.62x57atka4pdgx83u0o4wzulk",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T00:39:27Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
@@ -20761,11 +20761,11 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
+      "page_url": "https://tv.apple.com/us/sporting-event/1-fc-koln-vs-rb-leipzig/umc.cse.6osbi6z3cebj7ky4jzbk1yz9s",
+      "play_url": "https://tv.apple.com/us/sporting-event/1-fc-koln-vs-rb-leipzig/umc.cse.6osbi6z3cebj7ky4jzbk1yz9s",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-04T00:39:27Z"
+      "crawled_at": "2026-12-04T18:39:22Z"
     },
     {
       "source": "apple",
