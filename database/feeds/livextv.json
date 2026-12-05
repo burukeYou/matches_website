@@ -1,56 +1,6 @@
 {
-  "updated_at": "2026-12-05T14:39:12Z",
+  "updated_at": "2026-12-05T15:39:15Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33187",
-      "title": "Chelsea vs Liverpool",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Chelsea",
-      "home_team_icon": "https://flagcdn.com/w80/gb-eng.png",
-      "away_team": "Liverpool",
-      "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
-      "match_start_time": "2026-12-05T12:30:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33187",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33187",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/84c9da9953e0f36486ca09573b558b21-thumbnail.jpg",
-      "crawled_at": "2026-12-05T12:39:17Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33159",
-      "title": "Racing Santander vs Deportivo",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Racing Santander",
-      "home_team_icon": "",
-      "away_team": "Deportivo",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-05T13:00:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33159",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33159",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f8e5690ee34e02ee9edfb59b95eb4efe-thumbnail.jpg",
-      "crawled_at": "2026-12-05T13:39:16Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33198",
@@ -216,7 +166,7 @@
       "away_team": "Hull City",
       "away_team_icon": "",
       "match_start_time": "2026-12-05T15:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +174,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33188",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/bfb4200b89e061a9b981e3d735400c05-thumbnail.jpg",
-      "crawled_at": "2026-12-05T10:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
@@ -241,7 +191,7 @@
       "away_team": "Crystal Palace",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-05T15:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -249,7 +199,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33189",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/979215d240c8a3bf8ab18e9e3a162c9c-thumbnail.jpg",
-      "crawled_at": "2026-12-05T10:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
@@ -266,7 +216,7 @@
       "away_team": "Ipswich Town",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-05T15:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -274,7 +224,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33190",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/e4495cefe2cf53084972cee05e682376-thumbnail.jpg",
-      "crawled_at": "2026-12-05T10:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
@@ -291,7 +241,7 @@
       "away_team": "Coventry City",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-05T15:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -299,7 +249,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33191",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/07ce678de48b34ab5dacee04e37d9e2e-thumbnail.jpg",
-      "crawled_at": "2026-12-05T10:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
@@ -316,7 +266,7 @@
       "away_team": "Levante",
       "away_team_icon": "",
       "match_start_time": "2026-12-05T15:15:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -324,7 +274,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33160",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/ec007181a6b116ae57ec68869aeea0d2-thumbnail.jpg",
-      "crawled_at": "2026-11-30T05:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
@@ -341,7 +291,7 @@
       "away_team": "Feyenoord Rotterdam",
       "away_team_icon": "https://flagcdn.com/w80/nl.png",
       "match_start_time": "2026-12-05T15:30:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -349,7 +299,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33221",
       "source_names": "HD | ESPN",
       "match_poster": "https://static.ppvservices.st/assets/thumb/326102f58a867f8c0f603d2c4eeddd2b-thumbnail.jpg",
-      "crawled_at": "2026-11-30T05:39:13Z"
+      "crawled_at": "2026-12-05T15:39:15Z"
     },
     {
       "source": "livextv",
