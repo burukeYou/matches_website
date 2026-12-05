@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:42:19Z",
+  "updated_at": "2026-12-05T11:42:16Z",
   "matches": [
     {
       "source": "apple",
@@ -3971,16 +3971,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_5mB2o2yjJrcbCHqrTpQMg/120x120.png",
       "match_start_time": "2026-12-05T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-27T00:42:28Z"
+      "crawled_at": "2026-12-05T11:42:16Z"
     },
     {
       "source": "apple",
@@ -13175,7 +13175,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Monumental U Marathon, Lima",
+      "venue": null,
       "home_team": "Universitario de Deportes",
       "home_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
       "home_team_aliases": [
@@ -13199,7 +13199,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T08:42:19Z"
+      "crawled_at": "2026-12-05T11:42:16Z"
     },
     {
       "source": "apple",
