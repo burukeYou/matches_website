@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:39:14Z",
+  "updated_at": "2026-12-05T07:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -2703,7 +2703,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YJwWBk120LNra-cGNdB6vQ/120x120.png",
       "match_start_time": "2026-12-05T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -2711,7 +2711,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-05T05:39:20Z"
+      "crawled_at": "2026-12-05T07:39:16Z"
     },
     {
       "source": "apple",
@@ -2741,7 +2741,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nf3-ANTGP0d5zjN8GbeizA/120x120.png",
       "match_start_time": "2026-12-05T05:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -2749,7 +2749,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-05T06:39:14Z"
+      "crawled_at": "2026-12-05T07:39:16Z"
     },
     {
       "source": "apple",
@@ -2782,13 +2782,13 @@
       "match_start_time": "2026-12-05T06:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-05T06:39:14Z"
+      "crawled_at": "2026-12-05T07:39:16Z"
     },
     {
       "source": "apple",
@@ -2820,14 +2820,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0Ave1PjU2P-2TA0h9aXNZQ/120x120.png",
       "match_start_time": "2026-12-05T06:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-05T06:39:14Z"
+      "crawled_at": "2026-12-05T07:39:16Z"
     },
     {
       "source": "apple",
@@ -12558,44 +12558,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.157urmx6jpovlv2o4lxbadyx",
-      "apple_event_id": "umc.cse.157urmx6jpovlv2o4lxbadyx",
-      "title": "Universitario vs. Alianza Lima",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Universitario de Deportes",
-      "home_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
-      "home_lookup_names": [
-        "Universitario de Deportes",
-        "Universitario",
-        "UNI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
-      "away_team": "Alianza Lima",
-      "away_team_id": "umc.cst.p0lfk5s4kxesdzv9e10lzz9j",
-      "away_lookup_names": [
-        "Alianza Lima",
-        "ALI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eGlZSWzqUPKEzQekqht_zw/120x120.png",
-      "match_start_time": "2026-12-08T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-05T06:39:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.1ps86ema6rtglsegn5j4amokb",
       "apple_event_id": "umc.cse.1ps86ema6rtglsegn5j4amokb",
       "title": "Barcelona vs. Espanyol",
@@ -13512,6 +13474,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-11-30T00:39:15Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.157urmx6jpovlv2o4lxbadyx",
+      "apple_event_id": "umc.cse.157urmx6jpovlv2o4lxbadyx",
+      "title": "Universitario vs. Alianza Lima",
+      "sport": "football",
+      "competition": "Peruvian Primera División",
+      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Universitario de Deportes",
+      "home_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
+      "home_lookup_names": [
+        "Universitario de Deportes",
+        "Universitario",
+        "UNI"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
+      "away_team": "Alianza Lima",
+      "away_team_id": "umc.cst.p0lfk5s4kxesdzv9e10lzz9j",
+      "away_lookup_names": [
+        "Alianza Lima",
+        "ALI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eGlZSWzqUPKEzQekqht_zw/120x120.png",
+      "match_start_time": "2026-12-08T23:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-05T07:39:16Z"
     },
     {
       "source": "apple",
@@ -25557,44 +25557,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
-      "apple_event_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
-      "title": "Alianza Lima vs. Universitario",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Alejandro Villanueva, Lima",
-      "home_team": "Alianza Lima",
-      "home_team_id": "umc.cst.p0lfk5s4kxesdzv9e10lzz9j",
-      "home_lookup_names": [
-        "Alianza Lima",
-        "ALI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eGlZSWzqUPKEzQekqht_zw/120x120.png",
-      "away_team": "Universitario de Deportes",
-      "away_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
-      "away_lookup_names": [
-        "Universitario de Deportes",
-        "Universitario",
-        "UNI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
-      "match_start_time": "2026-12-13T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-05T06:39:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.ai346xwjzshvnwwxtc38d741",
       "apple_event_id": "umc.cse.ai346xwjzshvnwwxtc38d741",
       "title": "Delfín vs. Técnico U",
@@ -26365,6 +26327,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-05T00:39:18Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
+      "apple_event_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
+      "title": "Alianza Lima vs. Universitario",
+      "sport": "football",
+      "competition": "Peruvian Primera División",
+      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Alejandro Villanueva, Lima",
+      "home_team": "Alianza Lima",
+      "home_team_id": "umc.cst.p0lfk5s4kxesdzv9e10lzz9j",
+      "home_lookup_names": [
+        "Alianza Lima",
+        "ALI"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eGlZSWzqUPKEzQekqht_zw/120x120.png",
+      "away_team": "Universitario de Deportes",
+      "away_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
+      "away_lookup_names": [
+        "Universitario de Deportes",
+        "Universitario",
+        "UNI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
+      "match_start_time": "2026-12-13T22:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-05T07:39:16Z"
     }
   ]
 }
