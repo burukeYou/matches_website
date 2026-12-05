@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:42:19Z",
+  "updated_at": "2026-12-05T08:42:19Z",
   "matches": [
     {
       "source": "apple",
@@ -3821,8 +3821,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JgiicTvqS-K4ELYAhk6fHA/120x120.png",
       "match_start_time": "2026-12-05T06:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -3830,7 +3830,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T07:42:19Z"
+      "crawled_at": "2026-12-05T08:42:19Z"
     },
     {
       "source": "apple",
@@ -3859,16 +3859,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0Ave1PjU2P-2TA0h9aXNZQ/120x120.png",
       "match_start_time": "2026-12-05T06:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T07:42:19Z"
+      "crawled_at": "2026-12-05T08:42:19Z"
     },
     {
       "source": "apple",
@@ -13176,7 +13176,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Monumental U Marathon, Lima",
       "home_team": "Universitario de Deportes",
       "home_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
       "home_team_aliases": [
@@ -13200,7 +13200,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T07:42:19Z"
+      "crawled_at": "2026-12-05T08:42:19Z"
     },
     {
       "source": "apple",
@@ -18018,6 +18018,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4reybci3t9uau9kztybgfvmz4",
+      "apple_event_id": "umc.cse.4reybci3t9uau9kztybgfvmz4",
+      "title": "Levadiakos FC vs Asteras Tripolis FC",
+      "sport": "football",
+      "competition": "Greek Super League",
+      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Livadia Municipal Stadium, Livadia",
+      "home_team": "Levadiakos FC",
+      "home_team_id": "umc.cst.1vimzf9v1toscrp2gxhkwitvj",
+      "home_team_aliases": [
+        "Levadiakos",
+        "LEV"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GBVfzuBU4ROuzY0-oyYQZA/120x120.png",
+      "away_team": "Asteras Tripolis FC",
+      "away_team_id": "umc.cst.5htwgbx03bmv8vfrjoki0uqhq",
+      "away_team_aliases": [
+        "Asteras",
+        "AST"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Ov_3TcQDCmmiZiKOGvzrTA/120x120.png",
+      "match_start_time": "2026-12-12T16:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-05T08:42:19Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.qz5kq6hu38ato2l9adx2ulj1",
       "apple_event_id": "umc.cse.qz5kq6hu38ato2l9adx2ulj1",
       "title": "Motor Lublin vs Widzew Łódź",
@@ -18228,44 +18266,6 @@
         "RSB"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zEwZH5d9SNJhG3AsWzpNUg/120x120.png",
-      "match_start_time": "2026-12-12T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-04T00:42:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4reybci3t9uau9kztybgfvmz4",
-      "apple_event_id": "umc.cse.4reybci3t9uau9kztybgfvmz4",
-      "title": "Levadiakos FC vs Asteras Tripolis FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Livadia Municipal Stadium, Livadia",
-      "home_team": "Levadiakos FC",
-      "home_team_id": "umc.cst.1vimzf9v1toscrp2gxhkwitvj",
-      "home_team_aliases": [
-        "Levadiakos",
-        "LEV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GBVfzuBU4ROuzY0-oyYQZA/120x120.png",
-      "away_team": "Asteras Tripolis FC",
-      "away_team_id": "umc.cst.5htwgbx03bmv8vfrjoki0uqhq",
-      "away_team_aliases": [
-        "Asteras",
-        "AST"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Ov_3TcQDCmmiZiKOGvzrTA/120x120.png",
       "match_start_time": "2026-12-12T17:30:00Z",
       "status": "upcoming",
       "home_score": null,
