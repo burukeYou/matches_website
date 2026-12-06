@@ -1,31 +1,6 @@
 {
-  "updated_at": "2026-12-06T14:39:16Z",
+  "updated_at": "2026-12-06T15:39:17Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33163",
-      "title": "Osasuna vs Elche",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Osasuna",
-      "home_team_icon": "https://flagcdn.com/w80/es.png",
-      "away_team": "Elche",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-06T13:00:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33163",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33163",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/62d143162cb32f64ef3a7a32d3e4c448-thumbnail.jpg",
-      "crawled_at": "2026-12-06T13:39:14Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33226",
@@ -216,7 +191,7 @@
       "away_team": "Real Madrid",
       "away_team_icon": "https://flagcdn.com/w80/es.png",
       "match_start_time": "2026-12-06T15:15:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +199,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33164",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/43831e45d98f3b66c849afaa9cd7012b-thumbnail.jpg",
-      "crawled_at": "2026-11-30T05:39:13Z"
+      "crawled_at": "2026-12-06T15:39:17Z"
     },
     {
       "source": "livextv",
