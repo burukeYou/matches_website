@@ -1,53 +1,6 @@
 {
-  "updated_at": "2026-12-06T01:42:17Z",
+  "updated_at": "2026-12-06T03:42:16Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4gp46rhd6bj1xhaeldp8jbkts",
-      "apple_event_id": "umc.cse.4gp46rhd6bj1xhaeldp8jbkts",
-      "title": "San Jose Earthquakes vs Houston Dynamo FC",
-      "sport": "football",
-      "competition": "MLS",
-      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "PayPal Park, San Jose",
-      "home_team": "San Jose Earthquakes",
-      "home_team_id": "umc.cst.6gspym9ull3fqbw9tylmhs7jr",
-      "home_team_aliases": [
-        "San Jose",
-        "SJ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2_JYcA_-ENokz5GDqHn8w/120x120.png",
-      "away_team": "Houston Dynamo FC",
-      "away_team_id": "umc.cst.1ezmelgoxyocte9j0w8pidblh",
-      "away_team_aliases": [
-        "Houston",
-        "HOU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yPttLYvDrDKsDWjrxjDjeA/120x120.png",
-      "match_start_time": "2026-12-03T03:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33219",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33219",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33219"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/san-jose-earthquakes-vs-houston-dynamo-fc/umc.cse.4gp46rhd6bj1xhaeldp8jbkts"
-        }
-      ],
-      "crawled_at": "2026-12-03T06:41:42Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.77ro7xy3mlizj4bphtqz20s67",
