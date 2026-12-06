@@ -1,56 +1,6 @@
 {
-  "updated_at": "2026-12-06T13:39:14Z",
+  "updated_at": "2026-12-06T14:39:16Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33225",
-      "title": "Heerenveen vs SC Cambuur",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Heerenveen",
-      "home_team_icon": "",
-      "away_team": "SC Cambuur",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-06T11:15:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33225",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33225",
-      "source_names": "HD | ESPN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/4eea98ffffd1ebca0006cc3282f3b0ea-thumbnail.jpg",
-      "crawled_at": "2026-12-06T11:39:14Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33201",
-      "title": "Genoa vs Torino",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Genoa",
-      "home_team_icon": "https://flagcdn.com/w80/it.png",
-      "away_team": "Torino",
-      "away_team_icon": "https://flagcdn.com/w80/it.png",
-      "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33201",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33201",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5f86cb256d6c03567a9946bb9f5a7cc5-thumbnail.jpg",
-      "crawled_at": "2026-12-06T11:39:14Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33163",
@@ -141,7 +91,7 @@
       "away_team": "Fulham",
       "away_team_icon": "",
       "match_start_time": "2026-12-06T14:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -149,7 +99,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33194",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/67286dc502b5b295229d77bae58166c7-thumbnail.jpg",
-      "crawled_at": "2026-12-06T10:39:15Z"
+      "crawled_at": "2026-12-06T14:39:16Z"
     },
     {
       "source": "livextv",
@@ -166,7 +116,7 @@
       "away_team": "Sunderland",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-06T14:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -174,7 +124,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33195",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/e4c48d036032e5e3a0d32f1e8a59e7f4-thumbnail.jpg",
-      "crawled_at": "2026-12-06T10:39:15Z"
+      "crawled_at": "2026-12-06T14:39:16Z"
     },
     {
       "source": "livextv",
@@ -191,7 +141,7 @@
       "away_team": "Atalanta",
       "away_team_icon": "https://flagcdn.com/w80/it.png",
       "match_start_time": "2026-12-06T14:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -199,7 +149,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33202",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c9f86946f6d7ca5411f95a912de91567-thumbnail.jpg",
-      "crawled_at": "2026-11-30T05:39:13Z"
+      "crawled_at": "2026-12-06T14:39:16Z"
     },
     {
       "source": "livextv",
@@ -216,7 +166,7 @@
       "away_team": "Lyon",
       "away_team_icon": "https://flagcdn.com/w80/fr.png",
       "match_start_time": "2026-12-06T14:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +174,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33213",
       "source_names": "HD | Ligue 1+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/e89d9253b6d06e5482836400981022b2-thumbnail.jpg",
-      "crawled_at": "2026-11-30T05:39:13Z"
+      "crawled_at": "2026-12-06T14:39:16Z"
     },
     {
       "source": "livextv",
@@ -241,7 +191,7 @@
       "away_team": "Borussia Dortmund",
       "away_team_icon": "https://flagcdn.com/w80/de.png",
       "match_start_time": "2026-12-06T14:30:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -249,7 +199,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33175",
       "source_names": "HD | USA",
       "match_poster": "https://static.ppvservices.st/assets/thumb/6ca8941af601eb90529367d8f6cbdaa4-thumbnail.jpg",
-      "crawled_at": "2026-12-06T10:39:15Z"
+      "crawled_at": "2026-12-06T14:39:16Z"
     },
     {
       "source": "livextv",
