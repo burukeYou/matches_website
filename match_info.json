@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:42:19Z",
+  "updated_at": "2026-12-06T11:42:17Z",
   "matches": [
     {
       "source": "apple",
@@ -6329,16 +6329,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8SYE95cUMCpQsfTjvd29mg/120x120.png",
       "match_start_time": "2026-12-06T11:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T00:42:44Z"
+      "crawled_at": "2026-12-06T11:42:17Z"
     },
     {
       "source": "apple",
@@ -6366,9 +6366,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/t0YNIB-hapbLZhI8tVdSqg/120x120.png",
       "match_start_time": "2026-12-06T11:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33225",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33225",
@@ -6380,7 +6380,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33225"
         }
       ],
-      "crawled_at": "2026-11-30T05:42:34Z"
+      "crawled_at": "2026-12-06T11:42:17Z"
     },
     {
       "source": "apple",
@@ -6409,16 +6409,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0k-97fhWx4JFvZPiM-lHQ/120x120.png",
       "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T00:42:44Z"
+      "crawled_at": "2026-12-06T11:42:17Z"
     },
     {
       "source": "apple",
@@ -6447,9 +6447,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kRkis3CTU0B4ZxO_22b4pQ/120x120.png",
       "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33201",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33201",
@@ -6465,7 +6465,7 @@
           "url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-torino-fc/umc.cse.6m5jsmysrlq42jn7htaaqq4wd"
         }
       ],
-      "crawled_at": "2026-12-01T19:42:15Z"
+      "crawled_at": "2026-12-06T11:42:17Z"
     },
     {
       "source": "apple",
@@ -6494,16 +6494,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N_6BlxoSW6Hyt3PzNIPWFQ/120x120.png",
       "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-28T00:42:44Z"
+      "crawled_at": "2026-12-06T11:42:17Z"
     },
     {
       "source": "apple",
@@ -15358,44 +15358,6 @@
         "SWI"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y0WJBrl4oh_gnd8-nGZiRQ/120x120.png",
-      "match_start_time": "2026-12-12T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-04T00:42:20Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.csbrzbifa7pkb90ga288tvxn",
-      "apple_event_id": "umc.cse.csbrzbifa7pkb90ga288tvxn",
-      "title": "Liverpool FC vs Leeds United",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Anfield, Liverpool",
-      "home_team": "Liverpool FC",
-      "home_team_id": "umc.cst.tn8stv1q1733klw2lhjlhd5u",
-      "home_team_aliases": [
-        "Liverpool",
-        "LIV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
-      "away_team": "Leeds United",
-      "away_team_id": "umc.cst.62yqybrdww796c82xfk7w69xb",
-      "away_team_aliases": [
-        "Leeds",
-        "LEE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sGuZCOx0o_pAHp-2rsQDLw/120x120.png",
       "match_start_time": "2026-12-12T15:00:00Z",
       "status": "upcoming",
       "home_score": null,
