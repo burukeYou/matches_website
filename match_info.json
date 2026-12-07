@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-07T11:42:09Z",
+  "updated_at": "2026-12-07T12:42:14Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3hindpn4sur8ydbxr1durvuwm",
-      "apple_event_id": "umc.cse.3hindpn4sur8ydbxr1durvuwm",
-      "title": "NEOM vs Al Kholood",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "King Khalid Sport City Stadium, Tabuk",
-      "home_team": "NEOM",
-      "home_team_id": "umc.cst.6bbiqipkvp2vhf654183nl9vg",
-      "home_team_aliases": [
-        "NEO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3x-L6e9m3Q96vx6V0GNH_g/120x120.png",
-      "away_team": "Al Kholood",
-      "away_team_id": "umc.cst.465jx94c6or82hr0q2dpxmm5n",
-      "away_team_aliases": [
-        "KLD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q1fP6fzZP2C-BoIqlqC8oA/120x120.png",
-      "match_start_time": "2026-12-04T12:40:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-04T14:42:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4yvt5vgic1zeomxrptxo6pqji",
@@ -6825,7 +6789,7 @@
       "source": "apple",
       "source_match_id": "umc.cse.5c95w9xvafgksbi1u9l33weak",
       "apple_event_id": "umc.cse.5c95w9xvafgksbi1u9l33weak",
-      "title": "SV Ried vs WSG Tirol",
+      "title": "Ried vs WSG Tirol",
       "sport": "football",
       "competition": "Austrian Bundesliga",
       "competition_id": "umc.csl.2l76zvp3172st1newp19mz1ql",
@@ -6833,10 +6797,9 @@
       "season": null,
       "round_name": null,
       "venue": "BWT Oberösterreichische Arena, Ried Im Innkreis",
-      "home_team": "SV Ried",
+      "home_team": "Ried",
       "home_team_id": "umc.cst.6f0apawblnzpz3q4ksi6eln6b",
       "home_team_aliases": [
-        "Ried",
         "SVR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aOrZtVfF4Kp7xyOBtKm2Dw/120x120.png",
@@ -6857,7 +6820,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T10:42:11Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -15669,7 +15632,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Mushuc Runa Cooperativa de Ahorro y Crédito, Ambato",
+      "venue": null,
       "home_team": "Mushuc Runa SC",
       "home_team_id": "umc.cst.2ppzbrs1a4p87c7b9a1bq3d6p",
       "home_team_aliases": [
@@ -15694,7 +15657,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -19420,7 +19383,7 @@
       "source": "apple",
       "source_match_id": "umc.cse.3a4j04ccrg7wjlthlip97war7",
       "apple_event_id": "umc.cse.3a4j04ccrg7wjlthlip97war7",
-      "title": "SK Rapid Wien vs SV Ried",
+      "title": "SK Rapid Wien vs Ried",
       "sport": "football",
       "competition": "Austrian Bundesliga",
       "competition_id": "umc.csl.2l76zvp3172st1newp19mz1ql",
@@ -19435,10 +19398,9 @@
         "SCR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vEDSOtg5VPC8dHJA8EeB2A/120x120.png",
-      "away_team": "SV Ried",
+      "away_team": "Ried",
       "away_team_id": "umc.cst.6f0apawblnzpz3q4ksi6eln6b",
       "away_team_aliases": [
-        "Ried",
         "SVR"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aOrZtVfF4Kp7xyOBtKm2Dw/120x120.png",
@@ -19452,7 +19414,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T10:42:11Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -20192,7 +20154,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio 9 de Mayo Banco de Machala, Machala",
+      "venue": null,
       "home_team": "Orense SC",
       "home_team_id": "umc.cst.2mzy5z2g4i3jtc7sxkp25kapm",
       "home_team_aliases": [
@@ -20217,7 +20179,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -20230,7 +20192,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Jocay, Manta",
+      "venue": null,
       "home_team": "Delfín SC",
       "home_team_id": "umc.cst.3c1cyqjya4n6veogaxah72hb5",
       "home_team_aliases": [
@@ -20255,7 +20217,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -23015,7 +22977,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Akron, Zapopan",
+      "venue": null,
       "home_team": "Chivas de Guadalajara",
       "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
       "home_team_aliases": [
@@ -23039,7 +23001,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T10:42:11Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -23466,7 +23428,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Banco Guayaquil, Quito",
+      "venue": null,
       "home_team": "Independiente del Valle",
       "home_team_id": "umc.cst.ogqmpdrys9lus3ym66noxw0j",
       "home_team_aliases": [
@@ -23490,7 +23452,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -23720,7 +23682,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Olímpico Atahualpa, Quito",
+      "venue": null,
       "home_team": "C.D. Universidad Católica",
       "home_team_id": "umc.cst.5lf4aohwrmo4w3v4gwouve6zj",
       "home_team_aliases": [
@@ -23744,7 +23706,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
@@ -23757,7 +23719,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Bellavista Universidad Indoamérica, Ambato",
+      "venue": null,
       "home_team": "C.D. Macará",
       "home_team_id": "umc.cst.3u29y0cszy26b5njcvxwqryv4",
       "home_team_aliases": [
@@ -23782,7 +23744,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T11:42:09Z"
+      "crawled_at": "2026-12-07T12:42:14Z"
     },
     {
       "source": "apple",
