@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:42:11Z",
+  "updated_at": "2026-12-07T03:42:11Z",
   "matches": [
     {
       "source": "apple",
@@ -9389,7 +9389,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
       "match_start_time": "2026-12-07T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -9398,7 +9398,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T01:42:11Z"
+      "crawled_at": "2026-12-07T03:42:11Z"
     },
     {
       "source": "apple",
@@ -19583,44 +19583,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VIrKDT20CJp7SmwODcQYvA/120x120.png",
       "match_start_time": "2026-12-14T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4se2tukilrihbxd9a6vt7ecmy",
-      "apple_event_id": "umc.cse.4se2tukilrihbxd9a6vt7ecmy",
-      "title": "Hull City vs Tottenham Hotspur",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "MKM Stadium, Hull",
-      "home_team": "Hull City",
-      "home_team_id": "umc.cst.3735qjle7lejce4800winlh0f",
-      "home_team_aliases": [
-        "Hull",
-        "HUL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3PikQKuXIZPkqNnvd3R2cQ/120x120.png",
-      "away_team": "Tottenham Hotspur",
-      "away_team_id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
-      "away_team_aliases": [
-        "Spurs",
-        "TOT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
-      "match_start_time": "2026-12-14T20:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,

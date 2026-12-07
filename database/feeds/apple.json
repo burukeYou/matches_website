@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:39:15Z",
+  "updated_at": "2026-12-07T03:39:15Z",
   "matches": [
     {
       "source": "apple",
@@ -8644,7 +8644,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2_JYcA_-ENokz5GDqHn8w/120x120.png",
       "match_start_time": "2026-12-06T23:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
       "away_score": 2,
       "popular": 0,
@@ -8652,7 +8652,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/vancouver-whitecaps-fc-vs-san-jose-earthquakes/umc.cse.1qsbchdk0hac0nzbgwwk18apc",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T01:39:15Z"
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
@@ -8683,7 +8683,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
       "match_start_time": "2026-12-07T00:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -8691,7 +8691,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T01:39:15Z"
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
@@ -8722,15 +8722,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/i2h6z860YXJeVGAvqActWg/120x120.png",
       "match_start_time": "2026-12-07T01:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-ca-boca-juniors/umc.cse.59fg8d68illuube3qtagzieso",
       "play_url": "https://tv.apple.com/us/sporting-event/ca-rosario-central-vs-ca-boca-juniors/umc.cse.59fg8d68illuube3qtagzieso",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T01:39:15Z"
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
@@ -8761,15 +8761,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Yi2woeH9qHPACrGT3oEwA/120x120.png",
       "match_start_time": "2026-12-07T02:07:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/chivas-de-guadalajara-vs-cf-monterrey/umc.cse.627zbfwbwu8gzzepbbn30v07d",
       "play_url": "https://tv.apple.com/us/sporting-event/chivas-de-guadalajara-vs-cf-monterrey/umc.cse.627zbfwbwu8gzzepbbn30v07d",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T04:39:18Z"
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
@@ -19913,6 +19913,45 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.2jz6b7jfrel4hexpkrud3djp6",
+      "apple_event_id": "umc.cse.2jz6b7jfrel4hexpkrud3djp6",
+      "title": "Vancouver vs. St. Louis",
+      "sport": "football",
+      "competition": "MLS",
+      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "BC Place, Vancouver",
+      "home_team": "Vancouver Whitecaps FC",
+      "home_team_id": "umc.cst.15c11taipmwzsqxnkokxnxhdr",
+      "home_lookup_names": [
+        "Vancouver Whitecaps FC",
+        "Vancouver",
+        "VAN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XKLkgeEYuv8zK3K5n5rGng/120x120.png",
+      "away_team": "St. Louis CITY SC",
+      "away_team_id": "umc.cst.7d17qr6f7cdtd2pok0m84gyoz",
+      "away_lookup_names": [
+        "St. Louis CITY SC",
+        "St. Louis",
+        "STL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gFbvavggxiCp_jS7Y4dn3A/120x120.png",
+      "match_start_time": "2026-12-13T02:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/vancouver-whitecaps-fc-vs-st-louis-city-sc/umc.cse.2jz6b7jfrel4hexpkrud3djp6",
+      "play_url": "https://tv.apple.com/us/sporting-event/vancouver-whitecaps-fc-vs-st-louis-city-sc/umc.cse.2jz6b7jfrel4hexpkrud3djp6",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-07T03:39:15Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.78zvi5dt9mff6veg9hpo4esy3",
       "apple_event_id": "umc.cse.78zvi5dt9mff6veg9hpo4esy3",
       "title": "Yokohama FM vs. Nagasaki",
@@ -20143,45 +20182,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.739sbdvk8w9cepmhaer8i1868",
-      "apple_event_id": "umc.cse.739sbdvk8w9cepmhaer8i1868",
-      "title": "Western Sydney vs. Wellington",
-      "sport": "football",
-      "competition": "Australian A-League Men",
-      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "CommBank Stadium, Sydney",
-      "home_team": "Western Sydney Wanderers FC",
-      "home_team_id": "umc.cst.33h8535ixp2i8yn99vuioygiw",
-      "home_lookup_names": [
-        "Western Sydney Wanderers FC",
-        "Western Sydney",
-        "WSW"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_3cAuiPPt7WOuZFTOjfDSw/120x120.png",
-      "away_team": "Wellington Phoenix FC",
-      "away_team_id": "umc.cst.qovwqpuxnv306t1tlmumma4w",
-      "away_lookup_names": [
-        "Wellington Phoenix FC",
-        "Wellington",
-        "WEL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/siNl9uNqL0fz0_Tv4WG5LA/120x120.png",
-      "match_start_time": "2026-12-13T06:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/western-sydney-wanderers-fc-vs-wellington-phoenix-fc/umc.cse.739sbdvk8w9cepmhaer8i1868",
-      "play_url": "https://tv.apple.com/us/sporting-event/western-sydney-wanderers-fc-vs-wellington-phoenix-fc/umc.cse.739sbdvk8w9cepmhaer8i1868",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-05T00:39:18Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.b4h0irhgcwox8lgwnn64oosi",
       "apple_event_id": "umc.cse.b4h0irhgcwox8lgwnn64oosi",
       "title": "Urawa vs. Kawasaki F",
@@ -20218,6 +20218,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-05T00:39:18Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.739sbdvk8w9cepmhaer8i1868",
+      "apple_event_id": "umc.cse.739sbdvk8w9cepmhaer8i1868",
+      "title": "Western Sydney vs. Wellington",
+      "sport": "football",
+      "competition": "Australian A-League Men",
+      "competition_id": "umc.csl.5xzv41kvrekamfj632uu9ww3b",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "CommBank Stadium, Sydney",
+      "home_team": "Western Sydney Wanderers FC",
+      "home_team_id": "umc.cst.33h8535ixp2i8yn99vuioygiw",
+      "home_lookup_names": [
+        "Western Sydney Wanderers FC",
+        "Western Sydney",
+        "WSW"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_3cAuiPPt7WOuZFTOjfDSw/120x120.png",
+      "away_team": "Wellington Phoenix FC",
+      "away_team_id": "umc.cst.qovwqpuxnv306t1tlmumma4w",
+      "away_lookup_names": [
+        "Wellington Phoenix FC",
+        "Wellington",
+        "WEL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/siNl9uNqL0fz0_Tv4WG5LA/120x120.png",
+      "match_start_time": "2026-12-13T08:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/western-sydney-wanderers-fc-vs-wellington-phoenix-fc/umc.cse.739sbdvk8w9cepmhaer8i1868",
+      "play_url": "https://tv.apple.com/us/sporting-event/western-sydney-wanderers-fc-vs-wellington-phoenix-fc/umc.cse.739sbdvk8w9cepmhaer8i1868",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
@@ -24376,11 +24415,11 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
+      "page_url": "https://tv.apple.com/us/sporting-event/hull-city-vs-tottenham-hotspur/umc.cse.4se2tukilrihbxd9a6vt7ecmy",
+      "play_url": "https://tv.apple.com/us/sporting-event/hull-city-vs-tottenham-hotspur/umc.cse.4se2tukilrihbxd9a6vt7ecmy",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-06T00:39:13Z"
+      "crawled_at": "2026-12-07T03:39:15Z"
     },
     {
       "source": "apple",
