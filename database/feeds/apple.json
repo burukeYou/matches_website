@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:39:15Z",
+  "updated_at": "2026-12-07T18:39:15Z",
   "matches": [
     {
       "source": "apple",
@@ -8877,14 +8877,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WzKONoIRPj3w1rVpvmkXuw/120x120.png",
       "match_start_time": "2026-12-07T17:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T17:39:15Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -8916,14 +8916,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RMHHxPTvA3GkoYi1UUn2MQ/120x120.png",
       "match_start_time": "2026-12-07T17:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T17:39:15Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -8956,13 +8956,13 @@
       "match_start_time": "2026-12-07T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/venezia-fc-vs-us-sassuolo-calcio/umc.cse.2h95x3fqk5ogane2x8ra7d33o",
       "play_url": "https://tv.apple.com/us/sporting-event/venezia-fc-vs-us-sassuolo-calcio/umc.cse.2h95x3fqk5ogane2x8ra7d33o",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T17:39:15Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -9032,15 +9032,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1LgNZs97pNSMqwHBDSY4-w/120x120.png",
       "match_start_time": "2026-12-07T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T00:39:14Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -9071,15 +9071,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/McQgFKCjX-gEHmJxjorD-A/120x120.png",
       "match_start_time": "2026-12-07T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T00:39:14Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -9109,15 +9109,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vBHlkXRjurx8wcjiLrRkgQ/120x120.png",
       "match_start_time": "2026-12-07T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T00:39:14Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -9148,15 +9148,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PhM2t1TClrJ_XWiXvB4XCg/120x120.png",
       "match_start_time": "2026-12-07T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-11-29T00:39:14Z"
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -13871,6 +13871,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-02T00:39:14Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5h1pnai0465p1b5yd59u7697r",
+      "apple_event_id": "umc.cse.5h1pnai0465p1b5yd59u7697r",
+      "title": "Cruz Azul vs. Chivas",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Banorte, Ciudad de México",
+      "home_team": "Cruz Azul",
+      "home_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "home_lookup_names": [
+        "Cruz Azul",
+        "CAZ"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "away_team": "Chivas de Guadalajara",
+      "away_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "away_lookup_names": [
+        "Chivas de Guadalajara",
+        "Chivas",
+        "GDL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "match_start_time": "2026-12-11T02:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
@@ -22966,44 +23004,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
-      "apple_event_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
-      "title": "Chivas vs. Cruz Azul",
-      "sport": "football",
-      "competition": "LIGA MX",
-      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Akron, Zapopan",
-      "home_team": "Chivas de Guadalajara",
-      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
-      "home_lookup_names": [
-        "Chivas de Guadalajara",
-        "Chivas",
-        "GDL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
-      "away_team": "Cruz Azul",
-      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
-      "away_lookup_names": [
-        "Cruz Azul",
-        "CAZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
-      "match_start_time": "2026-12-13T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-07T13:39:17Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.2rtah5ltqd70rc63zfjawsla6",
       "apple_event_id": "umc.cse.2rtah5ltqd70rc63zfjawsla6",
       "title": "Logroño vs. Deportivo",
@@ -23849,6 +23849,44 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-05T07:39:16Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
+      "apple_event_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
+      "title": "Chivas vs. Cruz Azul",
+      "sport": "football",
+      "competition": "LIGA MX",
+      "competition_id": "umc.csl.17bw49ba4e76fklk4prrvw56l",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Akron, Zapopan",
+      "home_team": "Chivas de Guadalajara",
+      "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
+      "home_lookup_names": [
+        "Chivas de Guadalajara",
+        "Chivas",
+        "GDL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOnCVkpV2Nq95o9CH6hzQ/120x120.png",
+      "away_team": "Cruz Azul",
+      "away_team_id": "umc.cst.197d31em7vg3axecv5m7xev2s",
+      "away_lookup_names": [
+        "Cruz Azul",
+        "CAZ"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYuBOwlWglbzud6ooSWNUg/120x120.png",
+      "match_start_time": "2026-12-14T02:07:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-07T18:39:15Z"
     },
     {
       "source": "apple",
