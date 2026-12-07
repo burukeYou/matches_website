@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:42:11Z",
+  "updated_at": "2026-12-07T08:42:13Z",
   "matches": [
     {
       "source": "apple",
@@ -15743,7 +15743,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Mushuc Runa Cooperativa de Ahorro y Crédito, Ambato",
+      "venue": null,
       "home_team": "Mushuc Runa SC",
       "home_team_id": "umc.cst.2ppzbrs1a4p87c7b9a1bq3d6p",
       "home_team_aliases": [
@@ -15768,7 +15768,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -19038,6 +19038,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.27fteb7aroo82wtarbnqpg0ey",
+      "apple_event_id": "umc.cse.27fteb7aroo82wtarbnqpg0ey",
+      "title": "CA Rosario Central vs CA River Plate",
+      "sport": "football",
+      "competition": "Argentine Liga Profesional",
+      "competition_id": "umc.csl.5qp09yom82xl1jtvlxi1cxrwc",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Unico Diego Armando Maradona, La Plata",
+      "home_team": "CA Rosario Central",
+      "home_team_id": "umc.cst.7dfq0v9jxnw78ko0yxxes927k",
+      "home_team_aliases": [
+        "Rosario Central",
+        "CEN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dCih9HNlyoBqkf4tjHT8_Q/120x120.png",
+      "away_team": "CA River Plate",
+      "away_team_id": "umc.cst.1kvf4fi8lx4fnf3p7wqh2q6su",
+      "away_team_aliases": [
+        "River Plate",
+        "RIV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GrbtxU4EcHvZWsz0CHRHCA/120x120.png",
+      "match_start_time": "2026-12-12T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-07T08:42:13Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.2cg47bu5cge3kbtt8931gym4t",
       "apple_event_id": "umc.cse.2cg47bu5cge3kbtt8931gym4t",
       "title": "FC St. Gallen 1879 vs FC Vaduz",
@@ -20227,7 +20265,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio 9 de Mayo Banco de Machala, Machala",
+      "venue": null,
       "home_team": "Orense SC",
       "home_team_id": "umc.cst.2mzy5z2g4i3jtc7sxkp25kapm",
       "home_team_aliases": [
@@ -20252,7 +20290,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -20265,7 +20303,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Jocay, Manta",
+      "venue": null,
       "home_team": "Delfín SC",
       "home_team_id": "umc.cst.3c1cyqjya4n6veogaxah72hb5",
       "home_team_aliases": [
@@ -20290,7 +20328,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -23050,7 +23088,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Akron, Zapopan",
       "home_team": "Chivas de Guadalajara",
       "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
       "home_team_aliases": [
@@ -23074,7 +23112,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -23501,7 +23539,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Banco Guayaquil, Quito",
+      "venue": null,
       "home_team": "Independiente del Valle",
       "home_team_id": "umc.cst.ogqmpdrys9lus3ym66noxw0j",
       "home_team_aliases": [
@@ -23525,7 +23563,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -23755,7 +23793,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Olímpico Atahualpa, Quito",
+      "venue": null,
       "home_team": "C.D. Universidad Católica",
       "home_team_id": "umc.cst.5lf4aohwrmo4w3v4gwouve6zj",
       "home_team_aliases": [
@@ -23779,7 +23817,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
@@ -23792,7 +23830,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Bellavista Universidad Indoamérica, Ambato",
+      "venue": null,
       "home_team": "C.D. Macará",
       "home_team_id": "umc.cst.3u29y0cszy26b5njcvxwqryv4",
       "home_team_aliases": [
@@ -23817,7 +23855,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T07:42:11Z"
+      "crawled_at": "2026-12-07T08:42:13Z"
     },
     {
       "source": "apple",
