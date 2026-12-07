@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:42:13Z",
+  "updated_at": "2026-12-07T09:42:12Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.12obf9tb7cq8leqb73mfrla62",
-      "apple_event_id": "umc.cse.12obf9tb7cq8leqb73mfrla62",
-      "title": "FC Tokyo vs Kawasaki Frontale",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "MUFG Stadium, Tokyo (Tokyo)",
-      "home_team": "FC Tokyo",
-      "home_team_id": "umc.cst.6ukcg5en6l1dvbr7negwsnxvw",
-      "home_team_aliases": [
-        "FCT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3EEjSQ61sqKwfdNNDWlO4Q/120x120.png",
-      "away_team": "Kawasaki Frontale",
-      "away_team_id": "umc.cst.6t6h77vdlastmn5pkuotclix",
-      "away_team_aliases": [
-        "Kawasaki F",
-        "KWS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/62CR-MYe4GwCxhUGRncJLQ/120x120.png",
-      "match_start_time": "2026-12-04T09:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-04T11:42:04Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4maybtjs9adwi04qw8161x93d",
@@ -23088,7 +23051,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Estadio Akron, Zapopan",
+      "venue": null,
       "home_team": "Chivas de Guadalajara",
       "home_team_id": "umc.cst.17upcg81kxnym7zzd5u83e4tt",
       "home_team_aliases": [
@@ -23112,7 +23075,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T08:42:13Z"
+      "crawled_at": "2026-12-07T09:42:12Z"
     },
     {
       "source": "apple",
