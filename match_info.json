@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-07T13:42:13Z",
+  "updated_at": "2026-12-07T14:42:12Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6jd67rorhemklmdjayii5q8yw",
-      "apple_event_id": "umc.cse.6jd67rorhemklmdjayii5q8yw",
-      "title": "East Bengal FC vs Punjab FC",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
-      "home_team": "East Bengal FC",
-      "home_team_id": "umc.cst.3054ntb3rtajheyo7zzor064o",
-      "home_team_aliases": [
-        "East Bengal",
-        "EBFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o4tFz9qkCK004O1gZdIm4A/120x120.png",
-      "away_team": "Punjab FC",
-      "away_team_id": "umc.cst.42qn6sayne2iof531slewef7n",
-      "away_team_aliases": [
-        "Punjab",
-        "PFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6gyvkVhetPgkSTnWvQ1O3g/120x120.png",
-      "match_start_time": "2026-12-04T14:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-04T16:42:02Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.39hvy49ddordj5zqi0e0mkva",
@@ -9278,16 +9240,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q1fP6fzZP2C-BoIqlqC8oA/120x120.png",
       "match_start_time": "2026-12-07T13:40:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-29T00:42:40Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
@@ -15596,7 +15558,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Mushuc Runa Cooperativa de Ahorro y Crédito, Ambato",
       "home_team": "Mushuc Runa SC",
       "home_team_id": "umc.cst.2ppzbrs1a4p87c7b9a1bq3d6p",
       "home_team_aliases": [
@@ -15621,7 +15583,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T12:42:14Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
@@ -20118,7 +20080,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio 9 de Mayo Banco de Machala, Machala",
       "home_team": "Orense SC",
       "home_team_id": "umc.cst.2mzy5z2g4i3jtc7sxkp25kapm",
       "home_team_aliases": [
@@ -20143,7 +20105,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T12:42:14Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
@@ -23392,7 +23354,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Banco Guayaquil, Quito",
       "home_team": "Independiente del Valle",
       "home_team_id": "umc.cst.ogqmpdrys9lus3ym66noxw0j",
       "home_team_aliases": [
@@ -23416,7 +23378,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T12:42:14Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
@@ -23646,7 +23608,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Olímpico Atahualpa, Quito",
       "home_team": "C.D. Universidad Católica",
       "home_team_id": "umc.cst.5lf4aohwrmo4w3v4gwouve6zj",
       "home_team_aliases": [
@@ -23670,7 +23632,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T12:42:14Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
@@ -23683,7 +23645,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": null,
+      "venue": "Estadio Bellavista Universidad Indoamérica, Ambato",
       "home_team": "C.D. Macará",
       "home_team_id": "umc.cst.3u29y0cszy26b5njcvxwqryv4",
       "home_team_aliases": [
@@ -23708,7 +23670,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T12:42:14Z"
+      "crawled_at": "2026-12-07T14:42:12Z"
     },
     {
       "source": "apple",
