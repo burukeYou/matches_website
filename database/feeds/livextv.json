@@ -1,56 +1,6 @@
 {
-  "updated_at": "2026-12-08T18:39:17Z",
+  "updated_at": "2026-12-08T20:39:15Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33508",
-      "title": "Viking FK vs Feyenoord Rotterdam",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Viking FK",
-      "home_team_icon": "",
-      "away_team": "Feyenoord Rotterdam",
-      "away_team_icon": "https://flagcdn.com/w80/nl.png",
-      "match_start_time": "2026-12-08T17:45:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33508",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33508",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c44b3ab1d67c1ef6d66ed651d6aee84c-thumbnail.jpg",
-      "crawled_at": "2026-12-08T18:39:17Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33509",
-      "title": "Villarreal vs Sabah FK",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Villarreal",
-      "home_team_icon": "https://flagcdn.com/w80/es.png",
-      "away_team": "Sabah FK",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-08T17:45:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33509",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33509",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3e9b00abf295362f76e80b59d0b1027d-thumbnail.jpg",
-      "crawled_at": "2026-12-08T18:39:17Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33510",
@@ -66,7 +16,7 @@
       "away_team": "Galatasaray",
       "away_team_icon": "https://flagcdn.com/w80/tr.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -74,7 +24,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33510",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f43371d9eea5877eb1463f49dd079038-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -91,7 +41,7 @@
       "away_team": "Sporting CP",
       "away_team_icon": "https://flagcdn.com/w80/pt.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -99,7 +49,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33511",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/dfd241bb89ff88789e722493fc573d24-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -116,7 +66,7 @@
       "away_team": "Paris Saint-Germain",
       "away_team_icon": "",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -124,7 +74,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33512",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/3aa81caefc8dd6bd6a2a5c7ab5fefefd-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -141,7 +91,7 @@
       "away_team": "Manchester City",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -149,7 +99,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33513",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/e51923af6a2d16d2a7ab5b283200bf9b-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -166,7 +116,7 @@
       "away_team": "Slavia Prague",
       "away_team_icon": "",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -174,7 +124,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33514",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/94c5df2ada3141bcc3681dd94e472b29-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -191,7 +141,7 @@
       "away_team": "RB Leipzig",
       "away_team_icon": "https://flagcdn.com/w80/de.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -199,7 +149,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33515",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a17bbf2101e5059c34d0a5e3ce48fd62-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -216,7 +166,7 @@
       "away_team": "Club Brugge",
       "away_team_icon": "",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +174,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33516",
       "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/e00685983a9e893ded12e7a34639d79b-thumbnail.jpg",
-      "crawled_at": "2026-12-08T17:39:14Z"
+      "crawled_at": "2026-12-08T20:39:15Z"
     },
     {
       "source": "livextv",
