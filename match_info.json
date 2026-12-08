@@ -1,359 +1,6 @@
 {
-  "updated_at": "2026-12-08T15:41:54Z",
+  "updated_at": "2026-12-08T16:41:51Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.16vnev81wxc9sybuhs79qyfpe",
-      "apple_event_id": "umc.cse.16vnev81wxc9sybuhs79qyfpe",
-      "title": "Sekhukhune United vs AmaZulu",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Peter Mokaba Stadium, Polokwane (Pietersburg)",
-      "home_team": "Sekhukhune United",
-      "home_team_id": "umc.cst.739tivrgod9n74l7yqx0th08y",
-      "home_team_aliases": [
-        "SEK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WT6HuPXBfP3bDsyjqlEpog/120x120.png",
-      "away_team": "AmaZulu",
-      "away_team_id": "umc.cst.1hjilzmahi0rdnfhx1ugz6tp",
-      "away_team_aliases": [
-        "AMA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CoB5jOdyqmQDZkg1kGTHVg/120x120.png",
-      "match_start_time": "2026-12-05T16:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2lvofpfdncm3mxi32oj3jgrou",
-      "apple_event_id": "umc.cse.2lvofpfdncm3mxi32oj3jgrou",
-      "title": "Hapoel Ramat Gan FC vs Hapoel Jerusalem FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Rehovot Stadium, Rehovot",
-      "home_team": "Hapoel Ramat Gan FC",
-      "home_team_id": "umc.cst.4mpwz5rkahv2i50imj7ckk49k",
-      "home_team_aliases": [
-        "H. Ramat Gan",
-        "HRG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gCYqqW5r-UBJNn3Sdxo-nw/120x120.png",
-      "away_team": "Hapoel Jerusalem FC",
-      "away_team_id": "umc.cst.1luxgp8lx455kodtxcnc473xi",
-      "away_team_aliases": [
-        "H. Jerusalem",
-        "HJM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4aqNZAeI6D713CU5G1aexQ/120x120.png",
-      "match_start_time": "2026-12-05T16:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2oya0z6kvh71x93b9ssnaw7id",
-      "apple_event_id": "umc.cse.2oya0z6kvh71x93b9ssnaw7id",
-      "title": "Mamelodi Sundowns vs Polokwane City",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Loftus Versfeld Stadium, Pretoria (Tshwane)",
-      "home_team": "Mamelodi Sundowns",
-      "home_team_id": "umc.cst.1d8xuelagxeirp9k2d4rllx1p",
-      "home_team_aliases": [
-        "SUN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5_G1aO-WIaCf6DbGQAYpUQ/120x120.png",
-      "away_team": "Polokwane City",
-      "away_team_id": "umc.cst.7j15uwgvdf8je2fh9iq5i0tex",
-      "away_team_aliases": [
-        "PLK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VXZH3Uw1ak9rCnjpn5taoQ/120x120.png",
-      "match_start_time": "2026-12-05T16:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4bczyvw4a9iva79a2uktqea2a",
-      "apple_event_id": "umc.cse.4bczyvw4a9iva79a2uktqea2a",
-      "title": "AGF Aarhus vs Randers FC",
-      "sport": "football",
-      "competition": "Danish Superliga",
-      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ceres Park Vejlby, Risskov",
-      "home_team": "AGF Aarhus",
-      "home_team_id": "umc.cst.kcbupaykhfvop0vx1gxstlwo",
-      "home_team_aliases": [
-        "AGF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8PMXrWxa-4hmRwJnIKO-Ew/120x120.png",
-      "away_team": "Randers FC",
-      "away_team_id": "umc.cst.2ov6yll3c1bg7c8xf8gld4l5",
-      "away_team_aliases": [
-        "Randers",
-        "RFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T9wViHn7W2riz9GMm826lw/120x120.png",
-      "match_start_time": "2026-12-05T16:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5gwi2vq11wa7g8mvntawq2ktp",
-      "apple_event_id": "umc.cse.5gwi2vq11wa7g8mvntawq2ktp",
-      "title": "TSV Hartberg vs Grazer AK",
-      "sport": "football",
-      "competition": "Austrian Bundesliga",
-      "competition_id": "umc.csl.2l76zvp3172st1newp19mz1ql",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Profertil Arena, Hartberg",
-      "home_team": "TSV Hartberg",
-      "home_team_id": "umc.cst.54rhuf7blbpgv84iykrp8ho6e",
-      "home_team_aliases": [
-        "Hartberg",
-        "HTB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dU2XPWzs3Pmfjn-P4oqvpQ/120x120.png",
-      "away_team": "Grazer AK",
-      "away_team_id": "umc.cst.4adkz994slpzob2usi16rid20",
-      "away_team_aliases": [
-        "GAK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HrKu-n6YbbjAeaHY9zUYQw/120x120.png",
-      "match_start_time": "2026-12-05T16:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ipa1udq74yedx60gqu8ann39",
-      "apple_event_id": "umc.cse.3ipa1udq74yedx60gqu8ann39",
-      "title": "Calcio Padova vs L.R. Vicenza",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Euganeo, Padova",
-      "home_team": "Calcio Padova",
-      "home_team_id": "umc.cst.62qfr5jvev86ub4scwiqrc12o",
-      "home_team_aliases": [
-        "Padova",
-        "PAD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BA8C2Q2v-UG6aZtD10ifPA/120x120.png",
-      "away_team": "L.R. Vicenza",
-      "away_team_id": "umc.cst.31gopxqtatqn04gwreba69med",
-      "away_team_aliases": [
-        "Vicenza",
-        "VIC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KC2u0bVgYpkYIgaJGi4eaw/120x120.png",
-      "match_start_time": "2026-12-05T16:15:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.753h7sjeewmglp4p0zb8pvk1b",
-      "apple_event_id": "umc.cse.753h7sjeewmglp4p0zb8pvk1b",
-      "title": "Lille OSC vs AJ Auxerre",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Decathlon Arena - Stade Pierre-Mauroy, Villeneuve d'Ascq",
-      "home_team": "Lille OSC",
-      "home_team_id": "umc.cst.rillxqpldaofibyytwq473xp",
-      "home_team_aliases": [
-        "Lille",
-        "LOSC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6H6xkjgVClR224GmYwdYsQ/120x120.png",
-      "away_team": "AJ Auxerre",
-      "away_team_id": "umc.cst.5b2d8arqrxerprjszhk6foh9l",
-      "away_team_aliases": [
-        "Auxerre",
-        "AJA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/crX7_Wh-zVVtHfBJ2VPzJg/120x120.png",
-      "match_start_time": "2026-12-05T16:15:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33208",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33208",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33208"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/lille-osc-vs-aj-auxerre/umc.cse.753h7sjeewmglp4p0zb8pvk1b"
-        }
-      ],
-      "crawled_at": "2026-12-05T19:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.9zc4xksk7yyk8wlj71xaih3o",
-      "apple_event_id": "umc.cse.9zc4xksk7yyk8wlj71xaih3o",
-      "title": "Motor Lublin vs KKS Lech Poznań",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Motor Lublin Arena, Lublin",
-      "home_team": "Motor Lublin",
-      "home_team_id": "umc.cst.6sxcigv83x0xh7rcrdmvsa5qs",
-      "home_team_aliases": [
-        "MOT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jCIhq_elQG8ZENx3y-8QJQ/120x120.png",
-      "away_team": "KKS Lech Poznań",
-      "away_team_id": "umc.cst.4r00gq05fla6uvzyo1ushs400",
-      "away_team_aliases": [
-        "Lech Poznań",
-        "LPO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SDwTzgZ1BdDcwhaqsSibqQ/120x120.png",
-      "match_start_time": "2026-12-05T16:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T18:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6klccnrb4q0xjf8ukf9cu3mnb",
-      "apple_event_id": "umc.cse.6klccnrb4q0xjf8ukf9cu3mnb",
-      "title": "Manchester United vs Coventry City",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Old Trafford, Manchester",
-      "home_team": "Manchester United",
-      "home_team_id": "umc.cst.4ijswm8js8lhy53ornprs9hwl",
-      "home_team_aliases": [
-        "Man United",
-        "MUN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/602TSr-p3OFUiw4h0YQF9w/120x120.png",
-      "away_team": "Coventry City",
-      "away_team_id": "umc.cst.2c58bnxft6uyzqfzlharj5n9",
-      "away_team_aliases": [
-        "Coventry",
-        "COV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GFHd7WpX8lH0cea3TmW-Qg/120x120.png",
-      "match_start_time": "2026-12-05T16:35:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33191",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33191",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33191"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/manchester-united-vs-coventry-city/umc.cse.6klccnrb4q0xjf8ukf9cu3mnb"
-        }
-      ],
-      "crawled_at": "2026-12-05T19:42:17Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4sb3kv7kmfkqt6dtkm5yar1w1",
@@ -6210,7 +5857,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ficJ_LXTS8PbJYuZ-Qda_w/120x120.png",
       "match_start_time": "2026-12-08T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
@@ -6219,7 +5866,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T15:41:54Z"
+      "crawled_at": "2026-12-08T16:41:51Z"
     },
     {
       "source": "apple",
@@ -6248,8 +5895,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UdgzGEZzUzkx3pNeKIz3Ug/120x120.png",
       "match_start_time": "2026-12-08T14:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 4,
       "popular": 0,
       "page_url": "",
@@ -6257,7 +5904,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T15:41:54Z"
+      "crawled_at": "2026-12-08T16:41:51Z"
     },
     {
       "source": "apple",
@@ -6323,7 +5970,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
       "match_start_time": "2026-12-08T15:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -6331,7 +5978,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T15:41:54Z"
+      "crawled_at": "2026-12-08T16:41:51Z"
     },
     {
       "source": "apple",
@@ -6359,7 +6006,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wyycko35rGw8yF356wqn4Q/120x120.png",
       "match_start_time": "2026-12-08T15:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -6367,7 +6014,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T15:41:54Z"
+      "crawled_at": "2026-12-08T16:41:51Z"
     },
     {
       "source": "apple",
@@ -6396,16 +6043,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yN0vNNL4c84mE-hEbMW1tw/120x120.png",
       "match_start_time": "2026-12-08T16:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-11-30T00:42:39Z"
+      "crawled_at": "2026-12-08T16:41:51Z"
     },
     {
       "source": "apple",
