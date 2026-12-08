@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:41:46Z",
+  "updated_at": "2026-12-08T22:41:49Z",
   "matches": [
     {
       "source": "apple",
@@ -4967,7 +4967,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sOwtW2GSO5t5A6JapG9WgA/120x120.png",
       "match_start_time": "2026-12-08T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
@@ -4976,7 +4976,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5081,7 +5081,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nq0zO5x9vYWIPL4YUS3z0Q/120x120.png",
       "match_start_time": "2026-12-08T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -5090,7 +5090,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5119,14 +5119,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d3c5ucdsB5SGlYQ0gFvySQ/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33510",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33510",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f43371d9eea5877eb1463f49dd079038-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5137,7 +5137,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aek-athens-fc-vs-galatasaray-as/umc.cse.13tqg9awreona8kbfqqiercq9"
         }
       ],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5165,14 +5165,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zFjiBRzrZIIWbgMmz0kE4w/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33515",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33515",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a17bbf2101e5059c34d0a5e3ce48fd62-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5183,7 +5183,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-united-vs-rb-leipzig/umc.cse.18c7ey5hhwy1uh8dfo540vz6"
         }
       ],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5212,7 +5212,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8AnaQr9nNxdXc2QBU4YuXA/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 3,
       "popular": 0,
@@ -5221,7 +5221,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5238,7 +5238,6 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
-        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -5246,19 +5245,18 @@
       "away_team": "Slavia Praha",
       "away_team_id": "umc.cst.52fjbndhp79ywmwut2a0rzwm5",
       "away_team_aliases": [
-        "Slavia Prague",
         "SLA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/h0vyn-mytuUqB11SjjthVQ/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 5,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33514",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33514",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/94c5df2ada3141bcc3681dd94e472b29-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5269,7 +5267,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-slavia-praha/umc.cse.3h242d3gcees8eudc5y4ozgjt"
         }
       ],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5296,14 +5294,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dt2VZseLwc920ij2BmOXwQ/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33512",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33512",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3aa81caefc8dd6bd6a2a5c7ab5fefefd-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5314,7 +5312,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-paris-saint-germain/umc.cse.450axgwj7i8g366swu0rold1r"
         }
       ],
-      "crawled_at": "2026-12-08T20:41:52Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5343,14 +5341,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/t2O0s80buTbp1tnDY84SiQ/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33511",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33511",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/dfd241bb89ff88789e722493fc573d24-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5361,7 +5359,7 @@
           "url": "https://tv.apple.com/us/sporting-event/as-roma-vs-sporting-cp/umc.cse.4ipgughu9itmpf6dib0lsy1rl"
         }
       ],
-      "crawled_at": "2026-12-08T20:41:52Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5390,14 +5388,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zsudBtQ9EjQWFD9-hv15vA/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33513",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33513",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e51923af6a2d16d2a7ab5b283200bf9b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5408,7 +5406,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-barcelona-vs-manchester-city/umc.cse.706420ve668lq7b6em7xpl863"
         }
       ],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
@@ -5437,14 +5435,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lbQGxyG7VdCuYqZdEXB3GA/120x120.png",
       "match_start_time": "2026-12-08T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33516",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33516",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e00685983a9e893ded12e7a34639d79b-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -5455,7 +5453,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ssc-napoli-vs-club-brugge-kv/umc.cse.qsfo7p5lquvynszdnivcmw20"
         }
       ],
-      "crawled_at": "2026-12-08T21:41:46Z"
+      "crawled_at": "2026-12-08T22:41:49Z"
     },
     {
       "source": "apple",
