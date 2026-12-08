@@ -1,81 +1,6 @@
 {
-  "updated_at": "2026-12-08T04:41:50Z",
+  "updated_at": "2026-12-08T05:41:49Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.nmh3gc5plsasf2u4wk99qgdm",
-      "apple_event_id": "umc.cse.nmh3gc5plsasf2u4wk99qgdm",
-      "title": "Urawa Red Diamonds vs Nagoya Grampus",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Saitama Stadium 2002, Saitama",
-      "home_team": "Urawa Red Diamonds",
-      "home_team_id": "umc.cst.2alfbjv39n9f57v6zeyto6y2m",
-      "home_team_aliases": [
-        "Urawa",
-        "URA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CRNLD9Z43InxwPJ8UNxlhA/120x120.png",
-      "away_team": "Nagoya Grampus",
-      "away_team_id": "umc.cst.6abcqej00pgdynsy3iagv7u3k",
-      "away_team_aliases": [
-        "Nagoya",
-        "NAG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YJwWBk120LNra-cGNdB6vQ/120x120.png",
-      "match_start_time": "2026-12-05T05:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T07:42:19Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.w3s53zt0tzawda7sukuh8zi8",
-      "apple_event_id": "umc.cse.w3s53zt0tzawda7sukuh8zi8",
-      "title": "Tokyo Verdy vs Kyoto Sanga",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ajinomoto Stadium, Chofu",
-      "home_team": "Tokyo Verdy",
-      "home_team_id": "umc.cst.46r9ie9fzmlarwm7s3y2sv3ah",
-      "home_team_aliases": [
-        "Tokyo V",
-        "VER"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Apv_8UHt4L1ytiqcHOplEQ/120x120.png",
-      "away_team": "Kyoto Sanga",
-      "away_team_id": "umc.cst.3gyyoz5l7ev67079rnkdwoc7x",
-      "away_team_aliases": [
-        "KYO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nf3-ANTGP0d5zjN8GbeizA/120x120.png",
-      "match_start_time": "2026-12-05T05:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-05T07:42:19Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2plan77ifp6del666k9aht1hi",
@@ -11867,7 +11792,7 @@
         "Braga",
         "BRA"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/E4odYIp8_7uQfM415BAWRA/120x120.png",
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Mu-tSg4MTIgV3rLLZUDn1g/120x120.png",
       "match_start_time": "2026-12-10T17:45:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -11887,7 +11812,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sk-brann-vs-sc-braga/umc.cse.503gtqw2ohm8de7nc7uqi36r6"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-08T05:41:49Z"
     },
     {
       "source": "apple",
@@ -13116,44 +13041,6 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rSTHTn_5fXWcU3ltHRsFpg/120x120.png",
       "match_start_time": "2026-12-11T12:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-03T00:41:45Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3hy20dk7a9wykwod2bxyq0fov",
-      "apple_event_id": "umc.cse.3hy20dk7a9wykwod2bxyq0fov",
-      "title": "Çorum FK vs Amed Sportif Faaliyetler",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Çorum City Stadium, Çorum",
-      "home_team": "Çorum FK",
-      "home_team_id": "umc.cst.1ooimn9d7ndns40yam96umuy6",
-      "home_team_aliases": [
-        "Çorum",
-        "CRM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/se7lplBNGKCQtCRqwqY51Q/120x120.png",
-      "away_team": "Amed Sportif Faaliyetler",
-      "away_team_id": "umc.cst.6er3fvaidg3u7xtb5djospwkv",
-      "away_team_aliases": [
-        "Amedspor",
-        "AMD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PToNAiAOpjTFDBr02Ms_eQ/120x120.png",
-      "match_start_time": "2026-12-11T17:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
@@ -18446,9 +18333,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33503"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/le-havre-fc-vs-le-mans-fc/umc.cse.15lso0del55woboh5j8w5iz5g"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-08T05:41:49Z"
     },
     {
       "source": "apple",
@@ -18565,9 +18456,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33502"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/stade-brestois-29-vs-es-troyes-ac/umc.cse.4yk3k9i70esxn38noxc2bmwuq"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-08T05:41:49Z"
     },
     {
       "source": "apple",
@@ -18702,9 +18597,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33501"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/angers-sco-vs-rc-strasbourg/umc.cse.7btqy6frhsx4eiy8shfwuowp6"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-08T05:41:49Z"
     },
     {
       "source": "apple",
@@ -23203,7 +23102,7 @@
         "Braga",
         "BRA"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/E4odYIp8_7uQfM415BAWRA/120x120.png",
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Mu-tSg4MTIgV3rLLZUDn1g/120x120.png",
       "match_start_time": "2026-12-14T20:15:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -23214,7 +23113,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-08T05:41:49Z"
     },
     {
       "source": "apple",
