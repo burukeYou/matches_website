@@ -1,194 +1,6 @@
 {
-  "updated_at": "2026-12-09T17:41:37Z",
+  "updated_at": "2026-12-09T18:41:39Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3dyj59zxdzgiw8n26gnbbm52l",
-      "apple_event_id": "umc.cse.3dyj59zxdzgiw8n26gnbbm52l",
-      "title": "Estoril Praia vs Vitória S.C.",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio António Coimbra da Mota, Estoril",
-      "home_team": "Estoril Praia",
-      "home_team_id": "umc.cst.1wwyuuu8ia7w0kap1xst8pyu7",
-      "home_team_aliases": [
-        "Estoril",
-        "EST"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gvD-2IschjKUnZMAF4LLSQ/120x120.png",
-      "away_team": "Vitória S.C.",
-      "away_team_id": "umc.cst.2db5srbjqwn55d0fm92p8cuuy",
-      "away_team_aliases": [
-        "Vitória",
-        "VSC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zGR0favvPCoPrsTVUmqM_A/120x120.png",
-      "match_start_time": "2026-12-06T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T20:42:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2ihp5avfcotbquny0p8wiq50b",
-      "apple_event_id": "umc.cse.2ihp5avfcotbquny0p8wiq50b",
-      "title": "Anderlecht II vs FCV Dender EH",
-      "sport": "football",
-      "competition": "Belgian Challenger Pro League",
-      "competition_id": "umc.csl.4mapkkdiipr98pb689ml0fg45",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Burg Van De Wielestadion, Deinze",
-      "home_team": "Anderlecht II",
-      "home_team_id": "umc.cst.54unb3nnhafx6zrx1qa1qy9m5",
-      "home_team_aliases": [
-        "ANF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y5Z7junhDhKa5HWm4jKpMQ/120x120.png",
-      "away_team": "FCV Dender EH",
-      "away_team_id": "umc.cst.5f4436qc209rtcb6tuueld8dh",
-      "away_team_aliases": [
-        "Dender",
-        "FCV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cFR7JsKPBK-fsa9myhkdlA/120x120.png",
-      "match_start_time": "2026-12-06T18:15:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-07T16:42:09Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4yir59itimzxfr9xporchvssb",
-      "apple_event_id": "umc.cse.4yir59itimzxfr9xporchvssb",
-      "title": "HamKam Fotball vs Sandefjord Fotball",
-      "sport": "football",
-      "competition": "Norwegian Eliteserien",
-      "competition_id": "umc.csl.4gqao98n0ir1uzu7om3osqs89",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Briskeby, Hamar",
-      "home_team": "HamKam Fotball",
-      "home_team_id": "umc.cst.3spc24w6251x7zcl7igb0xjaq",
-      "home_team_aliases": [
-        "HamKam",
-        "HAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/riWeFPEdNr5xbJzVY5aR_Q/120x120.png",
-      "away_team": "Sandefjord Fotball",
-      "away_team_id": "umc.cst.1panofvms9u3ej43gbvrk9hom",
-      "away_team_aliases": [
-        "Sandefjord",
-        "SAN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/p8ehbu1N-XXNIeRlL2p_mg/120x120.png",
-      "match_start_time": "2026-12-06T18:15:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T20:42:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1b3gnxtp7dontqdtp96qee6de",
-      "apple_event_id": "umc.cse.1b3gnxtp7dontqdtp96qee6de",
-      "title": "Virtus Entella vs Empoli FC",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Enrico Sannazzari, Chiavari",
-      "home_team": "Virtus Entella",
-      "home_team_id": "umc.cst.4a9qxc9u4k2rrxyj7syur4sbc",
-      "home_team_aliases": [
-        "ENT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N2DfYLPGv9h1M5dIJj6dow/120x120.png",
-      "away_team": "Empoli FC",
-      "away_team_id": "umc.cst.6t6ryj0njv8u8vguuoddwcilj",
-      "away_team_aliases": [
-        "Empoli",
-        "EMP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HgtM4wpUhKfsLBN0C70PRA/120x120.png",
-      "match_start_time": "2026-12-06T18:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T20:42:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3whlvxl96cndtwecobc2m04ho",
-      "apple_event_id": "umc.cse.3whlvxl96cndtwecobc2m04ho",
-      "title": "Beitar Jerusalem FC vs Hapoel Beer-Sheeva FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Teddy Stadium, Jerusalem",
-      "home_team": "Beitar Jerusalem FC",
-      "home_team_id": "umc.cst.1h3nj3l886k0ufeyv02akyuyc",
-      "home_team_aliases": [
-        "Beitar",
-        "BEI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/V7zg2sF0b4thez_qSInxtw/120x120.png",
-      "away_team": "Hapoel Beer-Sheeva FC",
-      "away_team_id": "umc.cst.36tmh5k1thf76mh2712wksrf7",
-      "away_team_aliases": [
-        "H. Beer-Sheva",
-        "HBS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
-      "match_start_time": "2026-12-06T18:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T20:42:16Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1ahnb50f3k7mgn335insvl7lq",
@@ -2785,14 +2597,14 @@
       "match_start_time": "2026-12-09T17:00:00Z",
       "status": "live",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-09T17:41:37Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -2857,9 +2669,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QQhmF9mKAshrZlSIRRAxmA/120x120.png",
       "match_start_time": "2026-12-09T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33518",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33518",
@@ -2875,7 +2687,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slovan-bratislava-vs-fc-shakhtar-donetsk/umc.cse.1c9qlb5pqsskuq5ovkddboaqd"
         }
       ],
-      "crawled_at": "2026-12-09T17:41:37Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -2904,9 +2716,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PqVUVJo8xU1ZoJKStw8BGQ/120x120.png",
       "match_start_time": "2026-12-09T17:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33517",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33517",
@@ -2922,7 +2734,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-betis-balompie-vs-como-1907/umc.cse.3lb4w4zp2o0tfya7qu0lagemx"
         }
       ],
-      "crawled_at": "2026-12-09T17:41:37Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -2951,16 +2763,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/geyKUfseP3d7U1hbsDTgOA/120x120.png",
       "match_start_time": "2026-12-09T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -2987,16 +2799,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DQJpK09xXhREXlrB_CIj8g/120x120.png",
       "match_start_time": "2026-12-09T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -3023,16 +2835,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
       "match_start_time": "2026-12-09T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "apple",
@@ -3061,16 +2873,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
       "match_start_time": "2026-12-09T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T18:41:39Z"
     },
     {
       "source": "livextv",
