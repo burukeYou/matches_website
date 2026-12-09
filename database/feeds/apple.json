@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-09T05:39:18Z",
+  "updated_at": "2026-12-09T08:39:15Z",
   "matches": [
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2sm8teoymeh6ij0rnp7oslret",
+      "apple_event_id": "umc.cse.2sm8teoymeh6ij0rnp7oslret",
+      "title": "Rayo Vallecano vs. Athletic Club",
+      "sport": "football",
+      "competition": "LaLiga",
+      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio de Vallecas, Madrid",
+      "home_team": "Rayo Vallecano de Madrid",
+      "home_team_id": "umc.cst.5ysqcm6duj46lba8l0qrytmw7",
+      "home_lookup_names": [
+        "Rayo Vallecano de Madrid",
+        "Rayo Vallecano",
+        "RAY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cL5SisIr2QsUGY3oaGLnnw/120x120.png",
+      "away_team": "Athletic Club",
+      "away_team_id": "umc.cst.2iorc3gnau0r66re9j4bsovo9",
+      "away_lookup_names": [
+        "Athletic Club",
+        "ATH"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/llRvSOlR52--ABYOWuH-6A/120x120.png",
+      "match_start_time": "2026-10-10T12:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/rayo-vallecano-de-madrid-vs-athletic-club/umc.cse.2sm8teoymeh6ij0rnp7oslret",
+      "play_url": "https://tv.apple.com/us/sporting-event/rayo-vallecano-de-madrid-vs-athletic-club/umc.cse.2sm8teoymeh6ij0rnp7oslret",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-09T08:39:15Z"
+    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4fo7oo61hgkwsszcba8vtte9h",
