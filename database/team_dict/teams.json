@@ -101,8 +101,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League Two",
-        "FA Cup"
+        "English League Two"
       ],
       "names": {
         "en": "Crewe Alexandra",
@@ -146,7 +145,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Dutch Eredivisie",
         "UEFA Conference League"
       ],
       "names": {
@@ -618,50 +616,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.15d8qe31xemkx7kdgt0hsdfdl",
-      "apple_team_ids": [
-        "umc.cst.15d8qe31xemkx7kdgt0hsdfdl"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Argentine Liga Profesional"
-      ],
-      "names": {
-        "en": "C.A. Independiente",
-        "as": "চি.এ. ইণ্ডেপেণ্ডিয়েণ্টে",
-        "bn": "ইন্দেপেন্দিয়েন্তে",
-        "brx": "सि.ए. इन्डेपेन्डियेन्टे",
-        "doi": "सी.ए. इंडिपेंडिएंटे",
-        "gu": "સી.એ. ઇન્ડેપેન્ડિયેન્ટે",
-        "hi": "इंडेपेंडिएंटे",
-        "ja": "C.A.インデペンディエンテ",
-        "kn": "ಸಿ.ಎ. ಇಂಡಿಪೆಂಡಿಯೆಂಟೆ",
-        "ko": "C.A. 인데펜디엔테",
-        "kok": "सीए इंडिपेंडिएंटे",
-        "ks": "انڈیپینڈینٹے",
-        "mai": "सीए इन्डिपेन्डिएन्टे",
-        "ml": "ഇൻഡിപെൻഡിയന്റെ",
-        "mr": "सी.ए. इंडिपेंडियंटे",
-        "ne": "सीए इन्डिपेन्डिएन्टे",
-        "or": "ସି.ଏ. ଇଣ୍ଡିପେଣ୍ଡେଣ୍ଟେ",
-        "pa": "ਸੀ.ਏ. ਇੰਡੀਪੈਂਡੀਐਂਟੇ",
-        "ru": "ФК «Индепендьенте»",
-        "sa": "सी.ए. इन्डिपेन्डियेन्टे",
-        "sd": "سي اي انڊپينڊينٽي",
-        "ta": "இண்டிபெண்டியன்டே",
-        "te": "సి.ఎ. ఇండిపెండియెంటే",
-        "tr": "Independiente",
-        "ur": "انڈیپینڈینٹے",
-        "zh-Hans": "独立竞技足球俱乐部",
-        "zh-Hant": "獨立體育會體育俱樂部"
-      },
-      "aliases": [
-        "IND",
-        "Independiente"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.15lcym478d1ko06emtk0w120a",
       "apple_team_ids": [
         "umc.cst.15lcym478d1ko06emtk0w120a"
@@ -893,59 +847,6 @@
       "aliases": [
         "ALV",
         "Alverca"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.17l16cu5cvdsjiiq7948meuh0",
-      "apple_team_ids": [
-        "umc.cst.17l16cu5cvdsjiiq7948meuh0"
-      ],
-      "gender": "men",
-      "competitions": [
-        "LIGA MX"
-      ],
-      "names": {
-        "en": "Toluca FC",
-        "ar": "ديبورتيفو تولوكا",
-        "as": "ট'লুকা",
-        "bn": "তোলুকা",
-        "brx": "तोलुका",
-        "doi": "टोलुका",
-        "es": "Deportivo Toluca Fútbol Club",
-        "fr": "Deportivo Toluca Fútbol Club",
-        "gu": "ટોલુકા",
-        "hi": "टोलुका",
-        "it": "Deportivo Toluca Fútbol Club",
-        "ja": "トルーカFC",
-        "kn": "ಟೊಲುಕಾ",
-        "ko": "톨루카 FC",
-        "kok": "टोलुका",
-        "ks": "ٹولوکا",
-        "mai": "तोलुका",
-        "ml": "ടൊലൂക്ക",
-        "mni": "ꯇꯣꯂꯨꯀꯥ",
-        "mr": "टोलुका",
-        "ne": "टोलुका",
-        "or": "ଟୋଲୁକା",
-        "pa": "ਟੋਲੂਕਾ",
-        "pt": "Deportivo Toluca Fútbol Club",
-        "ru": "Толука (футбольный клуб)",
-        "sa": "तोलुका",
-        "sat": "ᱴᱚᱞᱩᱠᱟ",
-        "sd": "ٽولوڪا",
-        "ta": "டொலுகா",
-        "te": "టోలుకా",
-        "th": "โตลูก้า",
-        "tr": "Deportivo Toluca",
-        "ur": "ٹولوکا",
-        "zh-Hans": "托卢卡足球俱乐部",
-        "zh-Hant": "托盧卡足球俱樂部"
-      },
-      "aliases": [
-        "Deportivo Toluca",
-        "TOL",
-        "Toluca"
       ],
       "wikidata": null
     },
@@ -1294,6 +1195,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "EFL Cup",
         "English League Two"
       ],
       "names": {
@@ -2177,54 +2079,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.1hfydpl040xqh78dmnd2cuvc",
-      "apple_team_ids": [
-        "umc.cst.1hfydpl040xqh78dmnd2cuvc"
-      ],
-      "gender": "men",
-      "competitions": [
-        "FA Cup"
-      ],
-      "names": {
-        "en": "Salisbury",
-        "as": "চেলিচবেৰী",
-        "bn": "সলসবারি",
-        "brx": "सालिसबुरि",
-        "de": "St Albans City",
-        "doi": "सैलिसबरी",
-        "es": "St Albans City",
-        "fr": "St Albans City",
-        "gu": "સેલિસબરી",
-        "hi": "सेलिसबरी",
-        "it": "St Albans City",
-        "ja": "セント・オールバンズ・シティ",
-        "kn": "ಸಾಲಿಸ್‌ಬರಿ",
-        "ko": "세인트 올번스 시티",
-        "kok": "सॅलिसबरी",
-        "ks": "سیلزبری",
-        "mai": "सेलिसबरी",
-        "ml": "സാലിസ്ബറി",
-        "mr": "सालिसबरी",
-        "ne": "सालिसबरी",
-        "or": "ସାଲିସବରୀ",
-        "pa": "ਸੈਲਿਸਬਰੀ",
-        "pt": "St Albans City",
-        "ru": "Сент-Олбанс Сити",
-        "sa": "सैलिसबरी",
-        "sd": "سيلسبري",
-        "ta": "சாலிஸ்பரி",
-        "te": "సాలిస్‌బరీ",
-        "ur": "سیلسبری",
-        "zh-Hans": "圣奥尔本斯足球俱乐部",
-        "zh-Hant": "St Albans City"
-      },
-      "aliases": [
-        "SAL",
-        "Salisbury FC"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.1hjilzmahi0rdnfhx1ugz6tp",
       "apple_team_ids": [
         "umc.cst.1hjilzmahi0rdnfhx1ugz6tp"
@@ -2295,49 +2149,6 @@
       "aliases": [
         "Stuttgart",
         "VFB"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.1i6qwv2k01742g9253jko5jix",
-      "apple_team_ids": [
-        "umc.cst.1i6qwv2k01742g9253jko5jix"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Brøndby IF",
-        "as": "ব্ৰণ্ডবী আই এফ",
-        "bn": "ব্রন্ডবি আইএফ",
-        "brx": "ब्रन्डबी आइ.एफ.",
-        "doi": "ब्रॉन्डबी आईएफ",
-        "gu": "બ્રોન્ડબી આઈએફ",
-        "hi": "ब्रॉन्डबी आईएफ",
-        "ja": "ブレンビーIF",
-        "kn": "ಬ್ರಾಂಡ್‌ಬಿ ಐಎಫ್",
-        "ko": "브뢴비 IF",
-        "kok": "ब्रोंडबी आय.एफ.",
-        "ks": "برونڈبی آی ایف",
-        "mai": "ब्रॉन्डबी आईएफ",
-        "ml": "ബ്രോണ്ട്ബി ഐ.എഫ്.",
-        "mr": "ब्रॉन्डबी आयएफ",
-        "ne": "ब्रोन्डबी आईएफ",
-        "or": "ବ୍ରୋଣ୍ଡବି ଆଇ.ଏଫ୍.",
-        "pa": "ਬ੍ਰੋਂਡਬੀ ਆਈਐੱਫ",
-        "ru": "ФК «Брондбю»",
-        "sd": "برونڊبي آءِ ايف",
-        "ta": "பிராண்ட்பி ஐஎஃப்",
-        "te": "బ్రాండ్‌బై ఐఎఫ్",
-        "tr": "Brøndby",
-        "ur": "برونڈبی آئی ایف",
-        "zh-Hans": "布隆德比足球俱乐部",
-        "zh-Hant": "邦比足球俱樂部"
-      },
-      "aliases": [
-        "BIF",
-        "Brøndby"
       ],
       "wikidata": null
     },
@@ -2997,58 +2808,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.1ql1la8wjjidz8xn62kjuhbyt",
-      "apple_team_ids": [
-        "umc.cst.1ql1la8wjjidz8xn62kjuhbyt"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Dynamo Moscow",
-        "as": "এফ চি ডাইনামো মস্কো",
-        "bn": "এফসি ডায়নামো মস্কো",
-        "brx": "एफ सि डाइनाम' मस्क'",
-        "de": "FK Dynamo Moskau",
-        "doi": "एफसी डायनामो मॉस्को",
-        "es": "FC Dynamo de Moscú",
-        "fr": "FC Dynamo Moscou",
-        "gu": "એફસી ડાયનામો મોસ્કો",
-        "hi": "एफसी डायनामो मॉस्को",
-        "id": "FC Dynamo Moskwa",
-        "it": "FC Dinamo Mosca",
-        "ja": "FCディナモ・モスクワ",
-        "kn": "ಎಫ್‌ಸಿ ಡೈನಮೋ ಮಾಸ್ಕೋ",
-        "ko": "FC 디나모 모스크바",
-        "kok": "एफसी डायनामो मॉस्को",
-        "ks": "ایف سی ڈائنامو ماسکو",
-        "mai": "एफसी डाइनामो मास्को",
-        "ml": "എഫ്.സി. ഡൈനാമോ മോസ്കോ",
-        "mni": "ꯑꯦꯐ.ꯁꯤ. ꯗꯥꯏꯅꯥꯃꯣ ꯃꯣꯁ꯭ꯀꯣ",
-        "mr": "एफसी डायनामो मॉस्को",
-        "ne": "एफसी डिनामो मस्को",
-        "or": "ଏଫ୍.ସି. ଡାଇନାମୋ ମସ୍କୋ",
-        "pa": "ਐੱਫ.ਸੀ. ਡਾਇਨਾਮੋ ਮਾਸਕੋ",
-        "pt": "FC Dínamo Moscou",
-        "ru": "ФК «Динамо» Москва",
-        "sa": "एफसी डायनामो मॉस्को",
-        "sat": "ᱮᱯᱷᱥᱤ ᱰᱟᱭᱱᱟᱢᱳ ᱢᱚᱥᱠᱳ",
-        "sd": "ايف سي ڊائنامو ماسڪو",
-        "ta": "எஃப்.சி. டைனமோ மாஸ்கோ",
-        "te": "FC డైనమో మాస్కో",
-        "tr": "Dinamo Moskova",
-        "ur": "ایف سی ڈائنامو ماسکو",
-        "zh-Hans": "莫斯科迪纳摩足球俱乐部",
-        "zh-Hant": "莫斯科發電機足球俱樂部"
-      },
-      "aliases": [
-        "DIN",
-        "Dynamo Moscow"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.1qwbqh459v3y4g3spp6ai4fw8",
       "apple_team_ids": [
         "umc.cst.1qwbqh459v3y4g3spp6ai4fw8"
@@ -3240,54 +2999,6 @@
       "aliases": [
         "ARS",
         "Arsenal"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.1saaqtdxsrj9wgubtxwxh1o5",
-      "apple_team_ids": [
-        "umc.cst.1saaqtdxsrj9wgubtxwxh1o5"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Fakel Voronezh",
-        "as": "এফ চি ফাকেল ভৰোনেঝ",
-        "bn": "এফসি ফাকেল ভোরোনেজ",
-        "brx": "एफ सि फाकेल भ'र'नेझ",
-        "de": "FK Fakel Woronesch",
-        "doi": "एफसी फाकेल वोरोनेझ",
-        "fr": "FC Fakel Voronej",
-        "gu": "એફસી ફાકેલ વોરોનેઝ",
-        "hi": "एफसी फाकेल वोरोनेज़",
-        "ja": "FKファケル・ヴォロネジ",
-        "kn": "ಎಫ್‌ಸಿ ಫಕೆಲ್ ವೊರೊನೆಜ್",
-        "ko": "FC 파켈 보로네시",
-        "kok": "एफसी फाकेल वोरोनेझ",
-        "ks": "ایف سی فاکل وورونیژ",
-        "mai": "एफसी फाकेल भोरोनेझ",
-        "ml": "എഫ്.സി. ഫക്കൽ വോറോനെഷ്",
-        "mni": "ꯑꯦꯐ.ꯁꯤ. ꯐꯥꯀꯦꯜ ꯚꯣꯔꯣꯅꯦꯓ",
-        "mr": "एफसी फाकेल वोरोनेझ",
-        "ne": "एफसी फाकेल भोरोनेझ",
-        "or": "ଏଫ୍.ସି. ଫାକେଲ୍ ଭୋରୋନେଜ୍",
-        "pa": "ਐੱਫ.ਸੀ. ਫਾਕੇਲ ਵੋਰੋਨੇਜ਼",
-        "ru": "ФК «Факел» Воронеж",
-        "sa": "एफसी फाकेल वोरोनेझ",
-        "sat": "ᱮᱯᱷᱥᱤ ᱯᱷᱟᱠᱮᱞ ᱵᱷᱳᱨᱳᱱᱮᱡᱽ",
-        "sd": "ايف سي فڪيل وورونز",
-        "ta": "எஃப்.சி. ஃபகெல் வோரோனெஷ்",
-        "te": "FC ఫాకెల్ వొరోనెజ్",
-        "tr": "Fakel Voronej",
-        "ur": "ایف سی فکل ورونیژ",
-        "zh-Hans": "沃罗涅日火炬足球俱乐部",
-        "zh-Hant": "沃羅涅日火炬足球俱樂部"
-      },
-      "aliases": [
-        "Fakel",
-        "FKL"
       ],
       "wikidata": null
     },
@@ -3535,50 +3246,6 @@
       "aliases": [
         "BVB",
         "Dortmund"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.1u1ti212ycntnu41xpmcqexcl",
-      "apple_team_ids": [
-        "umc.cst.1u1ti212ycntnu41xpmcqexcl"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "CD Universidad Católica",
-        "as": "চি ডি ইউনিভাৰ্ছিদাদ কাট'লিকা",
-        "bn": "সিডি উনিভার্সিদাদ কাতোলিকা",
-        "brx": "सीडी युनिभर्सिदाद कात'लिका",
-        "doi": "सीडी उनािवर्सिदाद कैतोलिका",
-        "gu": "સીડી યુનિવર્સિડાડ કેટોલિકા",
-        "hi": "सीडी यूनिवर्सिदाद कैटोलिका",
-        "id": "Universidad Católica",
-        "ja": "CDウニベルシダ・カトリカ",
-        "kn": "ಸಿಡಿ ಯೂನಿವರ್ಸಿಡಾಡ್ ಕ್ಯಾಟೋಲಿಕಾ",
-        "ko": "CD 우니베르시다드 카톨리카",
-        "kok": "CD युनिवर्सिदाद कातोलिका",
-        "ks": "سی ڈی یونیورسیداد کاتولِکا",
-        "mai": "सीडी यूनिवर्सिदाद कैटोलिका",
-        "ml": "സി.ഡി. യൂണിവേഴ്സിഡാഡ് കത്തോലിക്ക",
-        "mr": "सीडी युनिव्हर्सिदाद कातोलिका",
-        "ne": "सीडी युनिभर्सिदाद कातोलिका",
-        "or": "CD ୟୁନିଭର୍ସିଦାଦ କାଟୋଲିକା",
-        "pa": "ਸੀ.ਡੀ. ਯੂਨੀਵਰਸੀਦਾਦ ਕੈਤੋਲਿਕਾ",
-        "ru": "ФК Универсидад Католика",
-        "sa": "सी डी यूनिवर्सिदाद कातोलिका",
-        "sd": "سي ڊي يونيورسيڊاد ڪيٽوليڪا",
-        "ta": "சிடி யுனிவர்சிடாட் கத்தோலிக்கா",
-        "te": "CD యూనివర్సిడాడ్ క్యాటోలికా",
-        "ur": "سی ڈی یونیورسیداد کاتولیکا",
-        "zh-Hans": "天主大学足球俱乐部",
-        "zh-Hant": "天主教大學競技俱樂部"
-      },
-      "aliases": [
-        "U Católica",
-        "UC"
       ],
       "wikidata": null
     },
@@ -4771,54 +4438,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.2ayif78wa4ej69k2pfyq9rjum",
-      "apple_team_ids": [
-        "umc.cst.2ayif78wa4ej69k2pfyq9rjum"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Silkeborg IF",
-        "as": "চিল্কেবৰ্গ আই এফ",
-        "bn": "সিল্কেবর্গ আইএফ",
-        "brx": "सिल्केब'र्ग आइएफ",
-        "doi": "सिल्केबोर्ग आईएफ",
-        "es": "Silkeborg",
-        "fr": "Silkeborg",
-        "gu": "સિલ્કેબોર્ગ આઈએફ",
-        "hi": "सिल्केबोर्ग आईएफ",
-        "it": "Silkeborg",
-        "ja": "シルケボーIF",
-        "kn": "ಸಿಲ್ಕೆಬೋರ್ಗ್ ಐಎಫ್",
-        "ko": "실케보르 IF",
-        "kok": "सिल्केबोर्ग IF",
-        "ks": "سلکیبورگ آئی ایف",
-        "mai": "सिल्केबोर्ग आईएफ",
-        "ml": "സിൽക്കെബോർഗ് ഐ.എഫ്.",
-        "mni": "ꯁꯤꯜꯀꯦꯕꯣꯔꯒ ꯑꯥꯏ.ꯑꯦꯐ.",
-        "mr": "सिल्केबोर्ग आयएफ",
-        "ne": "सिल्केबोर्ग आईएफ",
-        "or": "ସିଲକେବର୍ଗ ଆଇଏଫ",
-        "pa": "ਸਿਲਕੇਬੋਰਗ ਆਈਐਫ",
-        "pt": "Silkeborg",
-        "ru": "Силькеборг",
-        "sa": "सिल्केबोर्ग् आइ एफ",
-        "sd": "سلڪيبورگ آءِ ايف",
-        "ta": "சில்கேபோர்க் IF",
-        "te": "సిల్కెబోర్గ్ IF",
-        "ur": "سلکیبورگ آئی ایف",
-        "zh-Hans": "锡尔克堡",
-        "zh-Hant": "錫爾克堡體育協會"
-      },
-      "aliases": [
-        "SIF",
-        "Silkeborg"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.2b09tb8r1bs00eq1w3oel4qpn",
       "apple_team_ids": [
         "umc.cst.2b09tb8r1bs00eq1w3oel4qpn"
@@ -5785,7 +5404,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Danish Superliga",
         "UEFA Conference League"
       ],
       "names": {
@@ -5832,6 +5450,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "LaLiga"
       ],
       "names": {
@@ -6309,51 +5928,6 @@
       "aliases": [
         "PIS",
         "Pisa"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.2lgcgnq6csg1xx5wulc9uj696",
-      "apple_team_ids": [
-        "umc.cst.2lgcgnq6csg1xx5wulc9uj696"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "Unión La Calera",
-        "ar": "يونيون لا كاليرا",
-        "as": "ইউনিয়ন লা কালেৰা",
-        "bn": "উনিয়ন লা কালেরা",
-        "brx": "उनियन ला कालेरा",
-        "doi": "यूनियन ला कालेरा",
-        "gu": "યુનિયન લા કલેરા",
-        "hi": "यूनियन ला कैलेरा",
-        "ja": "ウニオン・ラ・カレラ",
-        "kn": "ಯೂನಿಯನ್ ಲಾ ಕ್ಯಾಲೆರಾ",
-        "ko": "우니온 라 칼레라",
-        "kok": "युनियन ला कालेरा",
-        "ks": "یونین لا کالیرا",
-        "mai": "यूनियन ला कैलेरा",
-        "ml": "യൂണിയൻ ലാ കലേര",
-        "mr": "उनिओन ला कालेरा",
-        "ne": "युनियन ला कालेरा",
-        "or": "ୟୁନିଅନ୍ ଲା କାଲେରା",
-        "pa": "ਯੂਨੀਅਨ ਲਾ ਕਾਲੇਰਾ",
-        "ru": "Унион Ла-Калера",
-        "sa": "यूनियन ला कालेरा",
-        "sd": "يونين لا ڪاليرا",
-        "ta": "யூனியன் லா கலேரா",
-        "te": "యూనియన్ లా కలెరా",
-        "th": "ยูเนี่ยน ลา คาเลร่า",
-        "ur": "اونیون لا کالیرا",
-        "zh-Hans": "拉卡莱拉联盟足球俱乐部",
-        "zh-Hant": "卡萊拉聯體育俱樂部"
-      },
-      "aliases": [
-        "La Calera",
-        "ULC"
       ],
       "wikidata": null
     },
@@ -7221,6 +6795,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2t2zzpvz9tngtpkiel8zpxy2s",
+      "apple_team_ids": [
+        "umc.cst.2t2zzpvz9tngtpkiel8zpxy2s"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Copa del Rey"
+      ],
+      "names": {
+        "en": "Real Ávila CF"
+      },
+      "aliases": [
+        "AVI",
+        "Real Ávila"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2vb6tvdffm7syeds4y93mq3jw",
       "apple_team_ids": [
         "umc.cst.2vb6tvdffm7syeds4y93mq3jw"
@@ -7275,8 +6867,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One",
-        "FA Cup"
+        "English League One"
       ],
       "names": {
         "en": "Luton Town",
@@ -7997,56 +7588,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.32xoy3c2yw6zq9uhk4fhwd2pk",
-      "apple_team_ids": [
-        "umc.cst.32xoy3c2yw6zq9uhk4fhwd2pk"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Spartak Moscow",
-        "as": "এফ চি স্পাৰ্টাক মস্কো",
-        "bn": "এফসি স্পার্তাক মস্কো",
-        "brx": "एफसी स्पार्टाक मस्को",
-        "de": "FK Spartak Moskau",
-        "doi": "एफसी स्पार्टक मास्को",
-        "es": "FC Spartak de Moscú",
-        "fr": "FC Spartak Moscou",
-        "gu": "એફસી સ્પાર્ટાક મોસ્કો",
-        "hi": "एफ़सी स्पार्तक मॉस्को",
-        "id": "Spartak Moskwa",
-        "it": "FC Spartak Mosca",
-        "ja": "FCスパルタク・モスクワ",
-        "kn": "ಎಫ್‌ಸಿ ಸ್ಪಾರ್ಟಕ್ ಮಾಸ್ಕೋ",
-        "ko": "FC 스파르타크 모스크바",
-        "kok": "एफसी स्पार्टक मॉस्को",
-        "ks": "ایف سی سپارٹک ماسکو",
-        "mai": "एफसी स्पार्टक मस्को",
-        "ml": "എഫ്‌സി സ്പാർട്ടക് മോസ്കോ",
-        "mr": "एफसी स्पार्ताक मॉस्को",
-        "ne": "एफसी स्पार्टक मस्को",
-        "or": "ଏଫ୍.ସି. ସ୍ପାର୍ଟାକ୍ ମସ୍କୋ",
-        "pa": "ਐੱਫਸੀ ਸਪਾਰਤਕ ਮਾਸਕੋ",
-        "pt": "FC Spartak Moscou",
-        "ru": "ФК «Спартак» Москва",
-        "sa": "एफसी स्पार्ताक मॉस्को",
-        "sd": "ايف سي اسپارتڪ ماسڪو",
-        "ta": "ஸ்பார்டக் மாஸ்கோ",
-        "te": "ఎఫ్‌సి స్పార్టక్ మాస్కో",
-        "tr": "Spartak Moskova",
-        "ur": "ایف سی اسپارٹک ماسکو",
-        "zh-Hans": "莫斯科斯巴达足球俱乐部",
-        "zh-Hant": "莫斯科斯巴達克足球俱樂部"
-      },
-      "aliases": [
-        "SPA",
-        "Spartak"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.33b7c1uukxe2x8o0zx7cgv669",
       "apple_team_ids": [
         "umc.cst.33b7c1uukxe2x8o0zx7cgv669"
@@ -8134,60 +7675,6 @@
       "aliases": [
         "Western Sydney",
         "WSW"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.33myfv567bng03osat0om4s0p",
-      "apple_team_ids": [
-        "umc.cst.33myfv567bng03osat0om4s0p"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "CD Cobresal",
-        "ar": "نادي كوبريسال",
-        "as": "চিডি কব্ৰেছাল",
-        "bn": "সিডি কোব্রেসাল",
-        "brx": "सीडी कोब्रेसाल",
-        "doi": "सीडी कोब्रेसल",
-        "es": "Cobresal",
-        "gu": "સીડી કોબ્રેસલ",
-        "hi": "सीडी कोब्रेसल",
-        "id": "Cobresal",
-        "it": "Cobresal",
-        "ja": "CDコブレサル",
-        "kn": "ಸಿಡಿ ಕೋಬ್ರೆಸಾಲ್",
-        "ko": "CD 코브레살",
-        "kok": "सीडी कोब्रेसाल",
-        "ks": "سی ڈی کوبریسل",
-        "mai": "सीडी कोब्रेसल",
-        "ml": "സി.ഡി. കോബ്രെസൽ",
-        "mni": "ꯁꯤ.ꯗꯤ. ꯀꯣꯕ꯭ꯔꯦꯁꯥꯜ",
-        "mr": "सीडी कोब्रेसाल",
-        "ms": "Cobresal",
-        "ne": "सीडी कोब्रेसल",
-        "or": "ସିଡି କୋବ୍ରେସାଲ୍",
-        "pa": "ਸੀਡੀ ਕੋਬਰੇਸਲ",
-        "pt": "Cobresal",
-        "ru": "ФК «Кобресаль»",
-        "sa": "सी.डी. कोब्रेसाल्",
-        "sat": "ᱥᱤ.ᱰᱤ. ᱠᱚᱵᱽᱨᱮᱥᱟᱞ",
-        "sd": "سي ڊي ڪوبريسل",
-        "ta": "சி.டி. கோப்ரசல்",
-        "te": "సిడి కోబ్రెసల్",
-        "th": "โคเบรซาล",
-        "tr": "Cobresal",
-        "ur": "سی ڈی کوبریسال",
-        "vi": "Cobresal",
-        "zh-Hans": "萨尔瓦多科布塞尔足球俱乐部",
-        "zh-Hant": "科布雷薩爾體育俱樂部"
-      },
-      "aliases": [
-        "Cobresal",
-        "CSL"
       ],
       "wikidata": null
     },
@@ -8285,6 +7772,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -10517,7 +10005,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Danish Superliga",
         "UEFA Conference League"
       ],
       "names": {
@@ -11386,53 +10873,13 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.3xwo81u2f5nza6o46mr0ku8zt",
-      "apple_team_ids": [
-        "umc.cst.3xwo81u2f5nza6o46mr0ku8zt"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Odense BK",
-        "as": "অডেন্স বি কে",
-        "bn": "ওদেন্সে বিকে",
-        "brx": "अदेन्से बीके",
-        "doi": "ओदेंसे बीके",
-        "gu": "ઓડેન્સે બીકે",
-        "hi": "ओडेंस बीके",
-        "ja": "オーデンセBK",
-        "kn": "ಒಡೆನ್ಸ್ ಬಿಕೆ",
-        "ko": "오덴세 BK",
-        "kok": "ओडेन्स बीके",
-        "mai": "ओडेन्स बीके",
-        "ml": "ഒഡെൻസ് ബി.കെ.",
-        "mr": "ओडेन्स बीके",
-        "ne": "ओडेन्स बीके",
-        "or": "ଓଡେନ୍ସ ବିକେ",
-        "pa": "ਓਡੈਂਸੇ ਬੀਕੇ",
-        "ru": "ФК «Оденсе»",
-        "sa": "ओदेन्से बी के",
-        "sd": "اوڊينس بي ڪي",
-        "ta": "ஓடென்ஸ் பி.கே.",
-        "te": "ఒడెన్స్ బికె",
-        "ur": "اوڈینسے بی کے",
-        "zh-Hans": "欧登塞足球俱乐部",
-        "zh-Hant": "奧登斯足球俱樂部"
-      },
-      "aliases": [
-        "OB"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.3xz4r1d0gchxtw46ufnv7061n",
       "apple_team_ids": [
         "umc.cst.3xz4r1d0gchxtw46ufnv7061n"
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "LaLiga",
         "UEFA Champions League"
       ],
@@ -11816,47 +11263,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.41qwa4wyn2rf03h2htwj1au6l",
-      "apple_team_ids": [
-        "umc.cst.41qwa4wyn2rf03h2htwj1au6l"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "O'Higgins FC",
-        "bn": "ও'হিগিন্স এফসি",
-        "doi": "ओ'हिगिन्स एफसी",
-        "gu": "ઓ'હિગિન્સ એફસી",
-        "hi": "ओ'हिगिन्स एफसी",
-        "ja": "オヒギンスFC",
-        "kn": "ಒ'ಹಿಗ್ಗಿನ್ಸ್ ಎಫ್‌ಸಿ",
-        "ko": "오히긴스 FC",
-        "kok": "ओ'हिगिन्स एफसी",
-        "ks": "اوہِگِنز ایف سی",
-        "mai": "ओ'हिगिन्स एफसी",
-        "ml": "ഒ'ഹിഗ്ഗിൻസ് എഫ്‌സി",
-        "mr": "ओ'हिगिन्स एफ.सी.",
-        "ms": "CD O'Higgins",
-        "ne": "ओ'हिगिन्स एफसी",
-        "pa": "ਓ'ਹਿਗਿੰਸ ਐਫਸੀ",
-        "ru": "ФК «О’Хиггинс»",
-        "sa": "ओ'हिगिन्स् एफ़् सी",
-        "sd": "او هيگنس ايف سي",
-        "ta": "ஓ'ஹிக்கின்ஸ் எஃப்சி",
-        "te": "ఓ'హిగ్గిన్స్ FC",
-        "ur": "اوہیگنز ایف سی",
-        "zh-Hans": "奥希金斯足球俱乐部",
-        "zh-Hant": "奧希金斯足球俱樂部"
-      },
-      "aliases": [
-        "O'Higgins",
-        "OHI"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
       "apple_team_ids": [
         "umc.cst.42baiyedzrudv4cvlamo8hoez"
@@ -12175,6 +11581,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -12273,55 +11680,6 @@
       },
       "aliases": [
         "CAL"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.44iebapjr7nczcbt7itwpmqp",
-      "apple_team_ids": [
-        "umc.cst.44iebapjr7nczcbt7itwpmqp"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Rostov",
-        "ar": "روستوف",
-        "as": "এফ চি ৰস্তভ",
-        "bn": "এফসি রস্তভ",
-        "brx": "एफ.सि. रस्टभ",
-        "de": "FK Rostow",
-        "doi": "एफसी रोस्तोव",
-        "fr": "FK Rostov",
-        "gu": "એફસી રોસ્ટોવ",
-        "hi": "एफसी रोस्तोव",
-        "ja": "FCロストフ",
-        "kn": "ಎಫ್‌ಸಿ ರೋಸ್ಟೋವ್",
-        "ko": "FC 로스토프",
-        "kok": "एफसी रोस्तोव",
-        "ks": "ایف سی روستوف",
-        "mai": "एफसी रोस्तोव",
-        "ml": "എഫ്.സി. റോസ്റ്റോവ്",
-        "mni": "ꯑꯦꯐ.ꯁꯤ. ꯔꯣꯁ꯭ꯇꯣꯚ",
-        "mr": "एफसी रोस्तोव",
-        "ne": "एफसी रोस्तोभ",
-        "or": "ଏଫସି ରୋଷ୍ଟୋଭ",
-        "pa": "ਐਫ.ਸੀ. ਰੋਸਤੋਵ",
-        "ru": "ФК «Ростов»",
-        "sa": "FC रोस्तोव्",
-        "sat": "ᱮᱯᱷ.ᱥᱤ. ᱨᱚᱥᱛᱚᱵᱷ",
-        "sd": "ايف سي روستوف",
-        "ta": "எஃப்.சி. ரோஸ்டோவ்",
-        "te": "FC రోస్టోవ్",
-        "th": "เอฟซี รอสตอฟ",
-        "ur": "ایف سی روستوف",
-        "zh-Hans": "罗斯托夫足球俱乐部",
-        "zh-Hant": "羅斯托夫足球俱樂部"
-      },
-      "aliases": [
-        "ROS",
-        "Rostov"
       ],
       "wikidata": null
     },
@@ -13098,53 +12456,6 @@
       },
       "aliases": [
         "AST"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.4audno0n68mo4sshugqoqsoav",
-      "apple_team_ids": [
-        "umc.cst.4audno0n68mo4sshugqoqsoav"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "CSD Colo-Colo",
-        "as": "চিএছডি কলো-কলো",
-        "bn": "সিএসডি কোলো-কোলো",
-        "brx": "सीएसडी कोलो-कोलो",
-        "doi": "सीएसडी कोलो-कोलो",
-        "gu": "સીએસડી કોલો-કોલો",
-        "hi": "कोलो-कोलो",
-        "ja": "CSDコロコロ",
-        "kn": "ಸಿಎಸ್‌ಡಿ ಕೊಲೊ-ಕೊಲೊ",
-        "ko": "CSD 콜로-콜로",
-        "kok": "सीएसडी कोलो-कोलो",
-        "ks": "سی ایس ڈی کولو-کولو",
-        "mai": "सीएसडी कोलो-कोलो",
-        "ml": "കൊളോ-കൊളോ",
-        "mni": "ꯁꯤ.ꯑꯦꯁ.ꯗꯤ. ꯀꯣꯂꯣ-ꯀꯣꯂꯣ",
-        "mr": "सीएसडी कोलो-कोलो",
-        "ms": "Colo-Colo",
-        "ne": "सीएसडी कोलो-कोलो",
-        "or": "ସିଏସଡି କୋଲୋ-କୋଲୋ",
-        "pa": "ਕੋਲੋ-ਕੋਲੋ",
-        "ru": "ФК «Коло-Коло»",
-        "sa": "सी.एस्.डी. कोलो-कोलो",
-        "sat": "ᱥᱤ.ᱮᱥ.ᱰᱤ. ᱠᱚᱞᱚ-ᱠᱚᱞᱚ",
-        "sd": "ڪولو-ڪولو",
-        "ta": "சி.எஸ்.டி. கோலோ-கோலோ",
-        "te": "సిఎస్‌డి కొలో-కొలో",
-        "tr": "Colo-Colo",
-        "ur": "سی ایس ڈی کولو-کولو",
-        "zh-Hans": "科洛科洛竞技俱乐部",
-        "zh-Hant": "科洛科洛體育會"
-      },
-      "aliases": [
-        "CC",
-        "Colo-Colo"
       ],
       "wikidata": null
     },
@@ -14540,6 +13851,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -15337,94 +14649,6 @@
       },
       "aliases": [
         "RED"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.4toxhgikyejnouoiebq3ddwku",
-      "apple_team_ids": [
-        "umc.cst.4toxhgikyejnouoiebq3ddwku"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Krasnodar",
-        "as": "এফ চি ক্ৰাছনোদাৰ",
-        "bn": "এফসি ক্রাসনোদার",
-        "brx": "एफसी क्रास्नोदार",
-        "de": "FK Krasnodar",
-        "doi": "एफसी क्रास्नोदार",
-        "gu": "એફસી ક્રાસ્નોદાર",
-        "hi": "एफसी क्रास्नोडार",
-        "ja": "FCクラスノダール",
-        "kn": "ಎಫ್‌ಸಿ ಕ್ರಾಸ್ನೋಡರ್",
-        "ko": "FC 크라스노다르",
-        "kok": "एफसी क्रास्नोडार",
-        "mai": "एफसी क्रास्नोडार",
-        "ml": "എഫ്.സി. ക്രാസ്നോഡാർ",
-        "mr": "एफसी क्रास्नोडार",
-        "ne": "एफसी क्रास्नोडार",
-        "or": "ଏଫସି କ୍ରାসনୋଦାର",
-        "pa": "ਐਫਸੀ ਕ੍ਰਾਸਨੋਦਾਰ",
-        "ru": "ФК «Краснодар»",
-        "sa": "एफ सी क्रास्नोदार्",
-        "sd": "ايف سي ڪراسنودار",
-        "ta": "எஃப்.சி. கிராஸ்னோடர்",
-        "te": "ఎఫ్‌సి క్రాస్నోడార్",
-        "tr": "FK Krasnodar",
-        "ur": "ایف سی کراسنودار",
-        "zh-Hans": "克拉斯诺达尔足球俱乐部",
-        "zh-Hant": "克拉斯諾達爾足球俱樂部"
-      },
-      "aliases": [
-        "KRA",
-        "Krasnodar"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.4u6gw9xqxjqmg1qpkn5yjfzy6",
-      "apple_team_ids": [
-        "umc.cst.4u6gw9xqxjqmg1qpkn5yjfzy6"
-      ],
-      "gender": "men",
-      "competitions": [
-        "FA Cup"
-      ],
-      "names": {
-        "en": "Plymouth Parkway",
-        "ar": "بليموث باركواي",
-        "as": "প্লাইমাউথ পাৰ্কৱে",
-        "bn": "প্লিমাউথ পার্কওয়ে",
-        "brx": "प्लिमाउथ पार्कवे",
-        "doi": "प्लिमाउथ पार्कवे",
-        "gu": "પ્લાયમાઉથ પાર્કવે",
-        "hi": "प्लायमाउथ पार्कवे",
-        "ja": "プリマス・パークウェイ",
-        "kn": "ಪ್ಲೈಮೌತ್ ಪಾರ್ಕ್‌ವೇ",
-        "ko": "플리머스 파크웨이",
-        "kok": "प्लिमाउथ पार्कवे",
-        "ks": "پلایموتھ پارک وے",
-        "mai": "प्लिमाउथ पार्कवे",
-        "ml": "പ്ലിമൗത്ത് പാർക്ക്‌വേ",
-        "mr": "प्लिमाउथ पार्कवे",
-        "ne": "प्लिमोथ पार्कवे",
-        "or": "ପ୍ଲାଏমাଉଥ୍ ପାର୍କୱେ",
-        "pa": "ਪਲਾਈਮਾਊਥ ਪਾਰਕਵੇਅ",
-        "ru": "Плимут Паркуэй",
-        "sa": "प्लिमाउथ पार्कवे",
-        "sd": "پلائيموٿ پارڪ وي",
-        "ta": "பிளைமவுத் பார்க்வே",
-        "te": "ప్లైమౌత్ పార్క్‌వే",
-        "th": "พลีมัธ พาร์คเวย์",
-        "ur": "پلائی ماؤتھ پارک وے",
-        "zh-Hans": "普利茅斯帕克韦",
-        "zh-Hant": "普利茅斯帕克韋"
-      },
-      "aliases": [
-        "PLP"
       ],
       "wikidata": null
     },
@@ -16756,51 +15980,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.587zw131a571s5kd5thmzuvx3",
-      "apple_team_ids": [
-        "umc.cst.587zw131a571s5kd5thmzuvx3"
-      ],
-      "gender": "men",
-      "competitions": [
-        "MLS"
-      ],
-      "names": {
-        "en": "Columbus Crew",
-        "ar": "كولومبوس كرو",
-        "as": "কলম্বাছ ক্ৰু",
-        "bn": "কলম্বাস ক্রু",
-        "brx": "कलम्बास क्रु",
-        "doi": "कोलंबस क्रू",
-        "fr": "Crew de Columbus",
-        "gu": "કોલંબસ ક્રૂ",
-        "hi": "कोलंबस क्रू एससी",
-        "ja": "コロンバス・クルー",
-        "kn": "ಕೊಲಂಬಸ್ ಕ್ರೂ",
-        "ko": "콜럼버스 크루",
-        "kok": "कोलंबस क्रू",
-        "ks": "کولَمبَس کِرو",
-        "mai": "कोलम्बस क्रू",
-        "ml": "കൊളംബസ് ക്രൂ",
-        "mr": "कोलंबस क्रू",
-        "ne": "कोलम्बस क्रू",
-        "or": "କଲମ୍ବସ୍ କ୍ରୁ",
-        "pa": "ਕੋਲੰਬਸ ਕਰੂ",
-        "ru": "Коламбус Крю",
-        "sa": "कोलम्बस् क्रू",
-        "sd": "ڪولمبس ڪرو",
-        "ta": "கொலம்பஸ் க்ரூ",
-        "te": "కొలంబస్ క్రూ",
-        "ur": "کولمبس عملہ",
-        "zh-Hans": "哥伦布机员",
-        "zh-Hant": "哥倫布機員"
-      },
-      "aliases": [
-        "CLB",
-        "Columbus"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
       "apple_team_ids": [
         "umc.cst.58f4bbc78l86rkfy345coiwhl"
@@ -17906,6 +17085,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "EFL Cup",
         "Premier League"
       ],
       "names": {
@@ -18583,50 +17763,6 @@
       "aliases": [
         "EIB",
         "Eibar"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.5o0zsc41gl10rvafh3anhqicp",
-      "apple_team_ids": [
-        "umc.cst.5o0zsc41gl10rvafh3anhqicp"
-      ],
-      "gender": "men",
-      "competitions": [
-        "MLS"
-      ],
-      "names": {
-        "en": "FC Dallas",
-        "ar": "نادي دالاس",
-        "as": "এফ চি ডালাছ",
-        "bn": "ফুটবল ক্লাব ডালাস",
-        "brx": "एफ.सि. डलास",
-        "doi": "एफसी डलास",
-        "gu": "એફસી ડલ્લાસ",
-        "hi": "एससी डैलस",
-        "ja": "FCダラス",
-        "kn": "ಎಫ್‌ಸಿ ಡಲ್ಲಾಸ್",
-        "ko": "FC 댈러스",
-        "kok": "एफसी डॅलस",
-        "ks": "ایف سی ڈیلاس",
-        "mai": "एफसी डालास",
-        "ml": "എഫ്‌സി ഡാലസ്",
-        "mr": "एफसी डॅलस",
-        "ne": "एफसी डालस",
-        "or": "ଏଫ୍.ସି. ଡାଲାସ୍",
-        "pa": "ਐਫਸੀ ਡੈਲਸ",
-        "ru": "Даллас",
-        "sa": "एफ़्.सी. डालस्",
-        "sd": "ايف سي ڊالاس",
-        "ta": "எஃப்சி டல்லாஸ்",
-        "te": "FC డల్లాస్",
-        "ur": "ایف سی ڈلاس",
-        "zh-Hans": "达拉斯足球俱乐部",
-        "zh-Hant": "達拉斯足球俱樂部"
-      },
-      "aliases": [
-        "DAL",
-        "Dallas"
       ],
       "wikidata": null
     },
@@ -19908,8 +19044,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One",
-        "FA Cup"
+        "English League One"
       ],
       "names": {
         "en": "Plymouth Argyle",
@@ -20973,8 +20108,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One",
-        "FA Cup"
+        "English League One"
       ],
       "names": {
         "en": "Blackpool",
@@ -21118,51 +20252,6 @@
       "aliases": [
         "NAG",
         "Nagoya"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.6auexvc9tohuriobcdjr57ssp",
-      "apple_team_ids": [
-        "umc.cst.6auexvc9tohuriobcdjr57ssp"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "Club Universidad de Chile",
-        "as": "ক্লাব ইউনিভাৰ্চিডাড ডি চিলি",
-        "bn": "ক্লাব উনিভার্সিদাদ দে চিলে",
-        "brx": "क्लाब उनावार्सिदाद दे चिले",
-        "doi": "क्लब यूनिवर्सिडाड डी चिली",
-        "gu": "ક્લબ યુનિવર્સિદાદ ડી ચિલી",
-        "hi": "क्लब यूनिवर्सिडाड डी चिली",
-        "ja": "クルブ・ウニベルシダ・デ・チレ",
-        "kn": "ಕ್ಲಬ್ ಯೂನಿವರ್ಸಿಡಾಡ್ ಡಿ ಚಿಲಿ",
-        "ko": "클루브 우니베르시다드 데 칠레",
-        "kok": "क्लब युनिव्हर्सिदाद दे चिले",
-        "ks": "کلب یونیورسڈاڈ ڈی چلی",
-        "mai": "क्लब यूनिवर्सिदाद डी चिली",
-        "ml": "യൂണിവേഴ്സിഡാഡ് ഡി ചിലി",
-        "mni": "ꯀ꯭ꯂꯕ ꯌꯨꯅꯤꯚꯔꯁꯤꯗꯥꯗ ꯗꯦ ꯆꯤꯂꯤ",
-        "mr": "क्लब युनिव्हर्सिदाद दे चिले",
-        "ne": "क्लब युनिभर्सिदाद दे चिले",
-        "or": "କ୍ଲବ୍ ୟୁନିଭର୍ସିଡାଡ୍ ଡି ଚିଲି",
-        "pa": "ਕਲੱਬ ਯੂਨੀਵਰਸਿਦਾਦ ਡੇ ਚਿਲੀ",
-        "ru": "Клуб «Универсидад де Чили»",
-        "sa": "क्लब् उनिवेर्सिदाद् दे चीले",
-        "sat": "ᱠᱞᱚᱵᱽ ᱩᱱᱤᱵᱷᱟᱨᱥᱤᱫᱟᱫᱽ ᱫᱮ ᱪᱤᱞᱤ",
-        "sd": "ڪلب يونيورسٽي ڊي چلي",
-        "ta": "கிளப் யுனிவர்சிடாட் டி சிலி",
-        "te": "క్లబ్ యూనివర్సిడాడ్ డి చిలీ",
-        "ur": "کلب یونیورسٹی ڈی چلی",
-        "zh-Hans": "智利大学职业足球俱乐部",
-        "zh-Hant": "智利大學足球俱樂部"
-      },
-      "aliases": [
-        "U. de Chile",
-        "UCH"
       ],
       "wikidata": null
     },
@@ -21419,6 +20508,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -21764,52 +20854,6 @@
       "aliases": [
         "Boulogne",
         "USB"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.6gspym9ull3fqbw9tylmhs7jr",
-      "apple_team_ids": [
-        "umc.cst.6gspym9ull3fqbw9tylmhs7jr"
-      ],
-      "gender": "men",
-      "competitions": [
-        "MLS"
-      ],
-      "names": {
-        "en": "San Jose Earthquakes",
-        "ar": "سان خوسيه إيرثكويكس",
-        "as": "ছান হোজে আৰ্থকুইকছ",
-        "bn": "সান হোসে আর্থকুয়েকস",
-        "brx": "सान हजे आर्थकुयेक्स",
-        "doi": "सैन जोस अर्थक्वेक्स",
-        "fr": "Earthquakes de San José",
-        "gu": "સાન જોસ અર્થક્વેક્સ",
-        "hi": "सैन जोस अर्थक्वेक्स",
-        "ja": "サンノゼ・アースクエイクス",
-        "kn": "ಸ್ಯಾನ್ ಜೋಸ್ ಅರ್ತ್‌ಕ್ವೇಕ್ಸ್",
-        "ko": "샌호제이 어스퀘이크스",
-        "kok": "सॅन होजे अर्थक्वेक्स",
-        "ks": "سان ہوزے اَرتھ کُویکٕس",
-        "mai": "सैन जोस अर्थक्वेक्स",
-        "ml": "സാൻ ജോസ് എർത്ത്‌ക്വേക്സ്",
-        "mr": "सॅन होजे अर्थक्वेक्स",
-        "ne": "सान होसे अर्थक्वेक्स",
-        "or": "ସାନ୍ ଜୋସ୍ ଆର୍ଥକ୍ୱେକ୍ସ",
-        "pa": "ਸੈਨ ਹੋਜ਼ੇ ਅਰਥਕੁਏਕਸ",
-        "ru": "Сан-Хосе Эртквейкс",
-        "sa": "सैन् होजे अर्थक्वेक्स्",
-        "sd": "سان حوزي ارٿڪوئيڪس",
-        "ta": "சான் ஜோஸ் எர்த்குவெக்ஸ்",
-        "te": "శాన్ జోస్ ఎర్త్‌క్వేక్స్",
-        "th": "แซนโฮเซเอิร์ทเควกส์",
-        "ur": "سان ہوزے ارتھ کوئیکس",
-        "zh-Hans": "圣何塞地震",
-        "zh-Hant": "聖荷西地震"
-      },
-      "aliases": [
-        "San Jose",
-        "SJ"
       ],
       "wikidata": null
     },
@@ -22265,47 +21309,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.6kt6yuevqxwvdey4vnruapxm",
-      "apple_team_ids": [
-        "umc.cst.6kt6yuevqxwvdey4vnruapxm"
-      ],
-      "gender": "men",
-      "competitions": [
-        "FA Cup"
-      ],
-      "names": {
-        "en": "AFC Fylde",
-        "as": "এ এফ চি ফাইল্ড",
-        "bn": "এএফসি ফাইল্ড",
-        "brx": "ए एफ सि फाइल्ड",
-        "doi": "एएफसी फाइल्ड",
-        "gu": "એએફસી ફાઈલ્ડ",
-        "hi": "एएफसी फाइल्ड",
-        "kn": "ಎಎಫ್‌ಸಿ ಫೈಲ್ಡ್",
-        "ko": "AFC 파일드",
-        "kok": "एएफसी फिल्डे",
-        "ks": "اے ایف سی فیلڈ",
-        "mai": "एएफसी फाइल्ड",
-        "ml": "എ.എഫ്.സി. ഫൈൽഡ്",
-        "mr": "एएफसी फिल्ड",
-        "ne": "एएफसी फाइल्ड",
-        "or": "ଏ.ଏଫ୍.ସି. ଫାଇଲ୍ଡ",
-        "pa": "ਏ.ਐਫ.ਸੀ. ਫਾਈਲਡ",
-        "ru": "Файлд",
-        "sa": "ए.एफ्.सी. फाइल्ड्",
-        "sd": "اي ايف سي فائيلڊ",
-        "ta": "ஏஎஃப்சி ஃபைல்ட்",
-        "te": "ఎ.ఎఫ్.సి. ఫైల్డ్",
-        "ur": "اے ایف سی فائلڈ",
-        "zh-Hans": "弗尔德"
-      },
-      "aliases": [
-        "FYL",
-        "Fylde"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.6m1ay8tk0wxqfkztfhliyg4te",
       "apple_team_ids": [
         "umc.cst.6m1ay8tk0wxqfkztfhliyg4te"
@@ -22489,6 +21492,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Copa del Rey",
         "Segunda División"
       ],
       "names": {
@@ -23344,47 +22348,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.6uyldxoftmaya9wdqex48phu9",
-      "apple_team_ids": [
-        "umc.cst.6uyldxoftmaya9wdqex48phu9"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "CD Universidad de Concepción",
-        "bn": "উনিভার্সিদাদ দে কনসেপসিওন",
-        "doi": "सीडी कॉनसेप्सियन यूनिवर्सिटी",
-        "gu": "સીડી યુનિવર્સિદાદ દે કોન્સેપ્સિયોન",
-        "hi": "सीडी युनिवर्सिदाद दे काँसेपसियोन",
-        "ja": "CDウニベルシダ・デ・コンセプシオン",
-        "kn": "ಸಿಡಿ ಯೂನಿವರ್ಸಿಡಾಡ್ ಡಿ ಕಾನ್ಸೆಪ್ಸಿಯಾನ್",
-        "ko": "CD 우니베르시다드 데 콘셉시온",
-        "kok": "सीडी युनिवर्सिदाद दे कोन्सेप्सियोन",
-        "ks": "سی ڈی یونیورسِداد دے کونسپسیون",
-        "mai": "सीडी युनिभर्सिडाड डी कन्सेपसियोन",
-        "ml": "യൂണിവേഴ്സിഡാഡ് ഡി കൺസെപ്സിയോൺ",
-        "mr": "सीडी युनिव्हर्सिदाद दे कोन्सेप्सियोन",
-        "ne": "सीडी युनिभर्सिडाड डे कन्सेप्सियन",
-        "pa": "ਯੂਨੀਵਰਸਿਡਾਡ ਡੇ ਕੌਨਸੈਪਸੀਓਨ",
-        "ru": "СК «Универсидад де Консепсьон»",
-        "sa": "सी डी उनिवर्सिदाद् दे कोन्सेप्सियोन्",
-        "sd": "سي ڊي يونيورسڊاڊ ڊي ڪونسيپسيون",
-        "ta": "யுனிவர்சிடாட் டி கான்செப்சியன்",
-        "te": "CD యూనివర్సిడాడ్ డి కాన్సెప్సియన్",
-        "tr": "Universidad de Concepción",
-        "ur": "یونیورسٹی آف کونسیپسیون",
-        "zh-Hans": "康塞普西翁大学足球俱乐部",
-        "zh-Hant": "康塞普西翁大學競技俱樂部"
-      },
-      "aliases": [
-        "U. de Concepción",
-        "UDC"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.6v2avmmc42ag2vjo0ueu8hex5",
       "apple_team_ids": [
         "umc.cst.6v2avmmc42ag2vjo0ueu8hex5"
@@ -23620,7 +22583,6 @@
       ],
       "gender": "men",
       "competitions": [
-        "Danish Superliga",
         "UEFA Conference League"
       ],
       "names": {
@@ -23700,50 +22662,6 @@
       },
       "aliases": [
         "MAS"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.70bqak2pdo8eyfmn3d5z7xa0l",
-      "apple_team_ids": [
-        "umc.cst.70bqak2pdo8eyfmn3d5z7xa0l"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Chilean Primera División"
-      ],
-      "names": {
-        "en": "Coquimbo Unido",
-        "as": "কোকিম্বো উনিডো",
-        "bn": "কোকিম্বো উনিদো",
-        "brx": "क'किम्ब' उनिड'",
-        "doi": "कोकिम्बो उनिदो",
-        "gu": "કોકિમ્બો યુનિડો",
-        "hi": "कोकिम्बो उनिदो",
-        "ja": "コキンボ・ウニド",
-        "kn": "ಕೊಕ್ವಿಂಬೊ ಯುನಿಡೊ",
-        "ko": "코킴보 우니도",
-        "kok": "कोकिम्बो उनिदो",
-        "ks": "کوکیمبو یونِڈو",
-        "mai": "कोकिम्बो युनिडो",
-        "ml": "കൊക്വിംബോ യുണിഡോ",
-        "mni": "ꯀꯣꯀꯤꯝꯕꯣ ꯌꯨꯅꯤꯗꯣ",
-        "mr": "कोकिम्बो युनिडो",
-        "ne": "कोकिम्बो युनिडो",
-        "or": "କୋକିମ୍ବୋ ୟୁନିଡୋ",
-        "pa": "ਕੋਕਿੰਬੋ ਯੂਨੀਦੋ",
-        "ru": "Кокимбо Унидо",
-        "sa": "कोकिम्बो युनिडो",
-        "sd": "ڪوڪيمبو يونيدو",
-        "ta": "கோகிம்போ யுனிடோ",
-        "te": "కొక్వింబో యునిడో",
-        "ur": "کوکیمبو یونیدو",
-        "zh-Hans": "科金博联合足球俱乐部",
-        "zh-Hant": "科金博聯合體育俱樂部"
-      },
-      "aliases": [
-        "COQ",
-        "Coquimbo"
       ],
       "wikidata": null
     },
@@ -23914,48 +22832,6 @@
       },
       "aliases": [
         "CVF"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.72ehiqilzcbyk70f51bursrer",
-      "apple_team_ids": [
-        "umc.cst.72ehiqilzcbyk70f51bursrer"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "AC Horsens",
-        "as": "এ চি হৰচেন্স",
-        "bn": "এসি হরসেন্স",
-        "brx": "एसी हर्सेन्स",
-        "doi": "एसी होर्सेंस",
-        "gu": "એસી હોર્સેન્સ",
-        "hi": "एसी हॉर्सेंस",
-        "ja": "ACホーセンス",
-        "kn": "ಎಸಿ ಹಾರ್ಸೆನ್ಸ್",
-        "ko": "AC 호르센스",
-        "kok": "एसी हॉर्सेन्स",
-        "ks": "اے سی ہورسینز",
-        "mai": "एसी होर्सेन्स",
-        "ml": "എസി ഹോർസെൻസ്",
-        "mr": "एसी हॉर्सेन्स",
-        "ne": "एसी हर्सेन्स",
-        "or": "ଏସି ହର୍ସେନ୍ସ",
-        "pa": "ਏਸੀ ਹੌਰਸੇਂਸ",
-        "ru": "ФК «Хорсенс»",
-        "sa": "एसी होर्सेन्स्",
-        "sd": "اي سي هورسنس",
-        "te": "ఎసి హార్సెన్స్",
-        "ur": "اے سی ہورسنز",
-        "zh-Hans": "霍森斯联合俱乐部",
-        "zh-Hant": "霍森斯聯合俱樂部"
-      },
-      "aliases": [
-        "ACH",
-        "Horsens"
       ],
       "wikidata": null
     },
@@ -26040,8 +24916,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League Two",
-        "FA Cup"
+        "English League Two"
       ],
       "names": {
         "en": "Barnet",
@@ -26351,52 +25226,6 @@
       },
       "aliases": [
         "ROT"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.clcir04fefab35xs6e8pklov",
-      "apple_team_ids": [
-        "umc.cst.clcir04fefab35xs6e8pklov"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Russian Premier League"
-      ],
-      "names": {
-        "en": "FC Rubin Kazan",
-        "as": "এফ চি ৰুবিন কাজান",
-        "bn": "রুবিন কাজান",
-        "brx": "एफसी रुबिन काजान",
-        "de": "FK Rubin Kasan",
-        "doi": "एफसी रुबिन कज़ान",
-        "es": "FC Rubin de Kazán",
-        "gu": "એફસી રુબિન કઝાન",
-        "hi": "एफसी रुबिन कज़ान",
-        "ja": "FCルビン・カザン",
-        "kn": "ಎಫ್‌ಸಿ ರೂಬಿನ್ ಕಜಾನ್",
-        "ko": "FC 루빈 카잔",
-        "kok": "FC रुबिन काझान",
-        "ks": "ایف سی روبن کازان",
-        "mai": "एफसी रुबिन कजान",
-        "ml": "റൂബിൻ കസാൻ",
-        "mni": "ꯑꯦꯐ.ꯁꯤ. ꯔꯨꯕꯤꯟ ꯀꯥꯖꯥꯟ",
-        "mr": "एफसी रुबिन कझान",
-        "ne": "एफसी रुबिन कजान",
-        "or": "ଏଫସି ରୁବିନ୍ କାଜାନ୍",
-        "pa": "ਐਫਸੀ ਰੂਬਿਨ ਕਜ਼ਾਨ",
-        "ru": "ФК «Рубин» Казань",
-        "sa": "एफ सी रुबिन् कझान्",
-        "sd": "ايف سي روبن قازان",
-        "ta": "FC ரூபின் கசான்",
-        "te": "FC రూబిన్ కజాన్",
-        "ur": "روبن کازان",
-        "zh-Hans": "喀山红宝石足球俱乐部",
-        "zh-Hant": "喀山紅寶石足球俱樂部"
-      },
-      "aliases": [
-        "RUB",
-        "Rubin"
       ],
       "wikidata": null
     },
@@ -28747,55 +27576,6 @@
       "aliases": [
         "Shakhtar",
         "SHK"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.tjgpfy282bm4kb6pn1bcjizc",
-      "apple_team_ids": [
-        "umc.cst.tjgpfy282bm4kb6pn1bcjizc"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Lyngby BK",
-        "ar": "لينغبي",
-        "as": "লিংগবী বি কে",
-        "bn": "লিংবি বিকে",
-        "brx": "लिंगबी बीके",
-        "doi": "लिंगबी बीके",
-        "gu": "લિંગ્બી બીકે",
-        "hi": "लिंगबी बीके",
-        "it": "Lyngby",
-        "ja": "リュンビューBK",
-        "kn": "ಲಿಂಗ್ಬಿ ಬಿಕೆ",
-        "ko": "링비 BK",
-        "kok": "लिंगबी BK",
-        "ks": "لنگبی بی کے",
-        "mai": "लिंगबी बीके",
-        "ml": "ലിങ്ബി ബി.കെ.",
-        "mni": "ꯂꯤꯡꯕꯤ ꯕꯤ.ꯀꯦ.",
-        "mr": "लिंगबी बीके",
-        "ne": "लिङ्गबी बिके",
-        "or": "ଲିଙ୍ଗবি ବିକେ",
-        "pa": "ਲਿੰਗਬੀ ਬੀਕੇ",
-        "ru": "ФК «Люнгбю»",
-        "sa": "लिंग्बी बी के",
-        "sat": "ᱞᱤᱝᱵᱤ ᱵᱤ.ᱠᱮ.",
-        "sd": "لنگبي بي ڪي",
-        "ta": "லிங்பி BK",
-        "te": "లింగ్బీ BK",
-        "th": "ลิงบี้",
-        "tr": "Lyngby",
-        "ur": "لنگبی بی کے",
-        "zh-Hans": "林比足球俱乐部",
-        "zh-Hant": "林比足球俱樂部"
-      },
-      "aliases": [
-        "LBK",
-        "Lyngby"
       ],
       "wikidata": null
     },
