@@ -1,288 +1,6 @@
 {
-  "updated_at": "2026-12-09T16:41:33Z",
+  "updated_at": "2026-12-09T17:41:37Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5myuhj8nh5a7w5whhc40bf4ko",
-      "apple_event_id": "umc.cse.5myuhj8nh5a7w5whhc40bf4ko",
-      "title": "Independiente Medellín vs Atlético Nacional",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Atanasio Girardot, Medellín",
-      "home_team": "Independiente Medellín",
-      "home_team_id": "umc.cst.4edqum8fgtx452236ufiaxbjc",
-      "home_team_aliases": [
-        "DIM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SwTvdbu-l7U1Q7wo9gpqtA/120x120.png",
-      "away_team": "Atlético Nacional",
-      "away_team_id": "umc.cst.4g87uwappdvnbk7kxt4pgiavd",
-      "away_team_aliases": [
-        "Atl. Nacional",
-        "NAC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3P7oQa0PEtCpmXK_ZcTxrw/120x120.png",
-      "match_start_time": "2026-12-06T17:00:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6btepmbhv6uxv6f9k4l9p7dgv",
-      "apple_event_id": "umc.cse.6btepmbhv6uxv6f9k4l9p7dgv",
-      "title": "Juventus FC vs Udinese Calcio",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Allianz Stadium, Torino",
-      "home_team": "Juventus FC",
-      "home_team_id": "umc.cst.2i2rs3jrrq5kosrfo5m3zclah",
-      "home_team_aliases": [
-        "Juventus",
-        "JUV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qUZLQO_KG5PCml2FcCSCKg/120x120.png",
-      "away_team": "Udinese Calcio",
-      "away_team_id": "umc.cst.1jck2e4u4yx842b81fg51s9uk",
-      "away_team_aliases": [
-        "Udinese",
-        "UDI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Smsb6SJ-twptTuDdmoNRw/120x120.png",
-      "match_start_time": "2026-12-06T17:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33203",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33203",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33203"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/juventus-fc-vs-udinese-calcio/umc.cse.6btepmbhv6uxv6f9k4l9p7dgv"
-        }
-      ],
-      "crawled_at": "2026-12-06T19:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6gcs6wxpxbvzgc0ula4t20z85",
-      "apple_event_id": "umc.cse.6gcs6wxpxbvzgc0ula4t20z85",
-      "title": "Charlotte FC vs FC Cincinnati",
-      "sport": "football",
-      "competition": "MLS",
-      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Charlotte FC",
-      "home_team_id": "umc.cst.2j10c80n0os1d2h7sr598s6w1",
-      "home_team_aliases": [
-        "Charlotte",
-        "CLT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7tDpuD6yM7ath8QcXLNfGA/120x120.png",
-      "away_team": "FC Cincinnati",
-      "away_team_id": "umc.cst.2pg5pl1t93b37j0bv8hu6qmua",
-      "away_team_aliases": [
-        "Cincinnati",
-        "CIN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
-      "match_start_time": "2026-12-06T17:00:00Z",
-      "status": "finished",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-11-29T09:42:41Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6wqiiyc8rzr2zbsoeskb90n45",
-      "apple_event_id": "umc.cse.6wqiiyc8rzr2zbsoeskb90n45",
-      "title": "AC Horsens vs F.C. Copenhagen",
-      "sport": "football",
-      "competition": "Danish Superliga",
-      "competition_id": "umc.csl.2eeu10yscd5eztq527z8y585f",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Hybel Arena Horsens, Horsens",
-      "home_team": "AC Horsens",
-      "home_team_id": "umc.cst.72ehiqilzcbyk70f51bursrer",
-      "home_team_aliases": [
-        "Horsens",
-        "ACH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IvMQu3Ia218_NcDWYWBqEQ/120x120.png",
-      "away_team": "F.C. Copenhagen",
-      "away_team_id": "umc.cst.2ignfvr26gsusq5uqc176pcx0",
-      "away_team_aliases": [
-        "Copenhagen",
-        "FCK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-qAD-LHMMBqAGs1840twhw/120x120.png",
-      "match_start_time": "2026-12-06T17:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T19:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ne8u9fmqiq37cbhq33kcvay0",
-      "apple_event_id": "umc.cse.3ne8u9fmqiq37cbhq33kcvay0",
-      "title": "AD Ceuta FC vs Albacete Balompié",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal Alfonso Murube, Ceuta",
-      "home_team": "AD Ceuta FC",
-      "home_team_id": "umc.cst.6tdk38l949da3usqlmp2642l8",
-      "home_team_aliases": [
-        "Ceuta",
-        "ADC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/asz4Ha5i7O97T3Tjg1g9Yw/120x120.png",
-      "away_team": "Albacete Balompié",
-      "away_team_id": "umc.cst.731298f6sqtrx4n4wgvfc3pzb",
-      "away_team_aliases": [
-        "Albacete",
-        "ALB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LB8xfEzadmbGBZgC37RFMA/120x120.png",
-      "match_start_time": "2026-12-06T17:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T19:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.50yaiwokxi8qzt77z0a9i8tg6",
-      "apple_event_id": "umc.cse.50yaiwokxi8qzt77z0a9i8tg6",
-      "title": "PAOK FC vs Volos NFC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Toumba Stadium, Thessaloniki",
-      "home_team": "PAOK FC",
-      "home_team_id": "umc.cst.7ipfk79otjzqmuxei6lh0vv35",
-      "home_team_aliases": [
-        "PAOK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3o4il55tzgiUCF2z-dkc1g/120x120.png",
-      "away_team": "Volos NFC",
-      "away_team_id": "umc.cst.4dg989ekh2n5n3jvgylx5b1rz",
-      "away_team_aliases": [
-        "Volos",
-        "VOL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d_FlcrXd7QWfsDAgma7jwg/120x120.png",
-      "match_start_time": "2026-12-06T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T19:42:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.v0q6zfi1fn9666aoy19yniwv",
-      "apple_event_id": "umc.cse.v0q6zfi1fn9666aoy19yniwv",
-      "title": "Getafe CF vs Valencia CF",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Coliseum, Getafe",
-      "home_team": "Getafe CF",
-      "home_team_id": "umc.cst.2dt6yw7tslneqir4ypr4iy73x",
-      "home_team_aliases": [
-        "Getafe",
-        "GET"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wuWWCTMb8fNNn9_Tss-w0Q/120x120.png",
-      "away_team": "Valencia CF",
-      "away_team_id": "umc.cst.51f77io1v991lsw0zf7nz6k12",
-      "away_team_aliases": [
-        "Valencia",
-        "VAL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nDfAJkRU80whe4dN14rEPA/120x120.png",
-      "match_start_time": "2026-12-06T17:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33165",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33165",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33165"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/getafe-cf-vs-valencia-cf/umc.cse.v0q6zfi1fn9666aoy19yniwv"
-        }
-      ],
-      "crawled_at": "2026-12-06T20:42:16Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3dyj59zxdzgiw8n26gnbbm52l",
@@ -3065,16 +2783,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/MPh1i3RtZA3T_tYoZUWGzg/120x120.png",
       "match_start_time": "2026-12-09T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3101,16 +2819,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OyT8u3ZIcKHvjhJvkpIVyg/120x120.png",
       "match_start_time": "2026-12-09T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T14:42:07Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3145,7 +2863,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33518",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33518",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/bd27e17b730f136c0b9176907aad9416-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3157,7 +2875,7 @@
           "url": "https://tv.apple.com/us/sporting-event/slovan-bratislava-vs-fc-shakhtar-donetsk/umc.cse.1c9qlb5pqsskuq5ovkddboaqd"
         }
       ],
-      "crawled_at": "2026-12-07T16:42:09Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3192,7 +2910,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33517",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33517",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f5e0c98440746db1f99f41684cf3b7cc-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3204,7 +2922,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-betis-balompie-vs-como-1907/umc.cse.3lb4w4zp2o0tfya7qu0lagemx"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3689,7 +3407,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33520",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33520",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/4c30f0f4718a1fa7848c5d3a8077cc95-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3701,7 +3419,7 @@
           "url": "https://tv.apple.com/us/sporting-event/borussia-dortmund-vs-fc-internazionale-milano/umc.cse.2zhlyxmqo96wftopkbqn9do32"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3736,7 +3454,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33525",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33525",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f94705f09a69310b6c387c6aedcc588d-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3748,7 +3466,7 @@
           "url": "https://tv.apple.com/us/sporting-event/vfb-stuttgart-vs-lille-osc/umc.cse.3gdf1jzl5bnvt2buglgzgit32"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3783,7 +3501,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33521",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33521",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/0153baa6276029199df66fe2b8336d45-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3795,7 +3513,7 @@
           "url": "https://tv.apple.com/us/sporting-event/lask-vs-fenerbahce-sk/umc.cse.3p8esgsoza6lj72dy208ap76m"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3829,7 +3547,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33524",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33524",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/272f79db517610e89b21aa3064404bea-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3841,7 +3559,7 @@
           "url": "https://tv.apple.com/us/sporting-event/psv-vs-atletico-de-madrid/umc.cse.3vjrzb1v2fafr56wgknmmg3kf"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3876,7 +3594,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33523",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33523",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/fc8e38392837120b06bdfaa71975d2a8-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3888,7 +3606,7 @@
           "url": "https://tv.apple.com/us/sporting-event/liverpool-fc-vs-fc-porto/umc.cse.45o01bcq48em2cgmn0klrmr18"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3924,7 +3642,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33522",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33522",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/bd1a73acb0309af1cfd9d92fd8e29695-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3936,7 +3654,7 @@
           "url": "https://tv.apple.com/us/sporting-event/rc-lens-vs-fk-bod%C3%B8glimt/umc.cse.49rjjxs2q35h0xqomadtg0pwn"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",
@@ -3971,7 +3689,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33519",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33519",
-      "source_names": "HD | Champions League",
+      "source_names": "HD | Stan Sport",
       "match_poster": "https://static.ppvservices.st/assets/thumb/3a4973e58d96b26d93d4a1e2dc3ea7b4-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3983,7 +3701,7 @@
           "url": "https://tv.apple.com/us/sporting-event/arsenal-fc-vs-real-madrid-cf/umc.cse.6aa7fzz89m0tplq5o8uehdj7n"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-09T17:41:37Z"
     },
     {
       "source": "apple",

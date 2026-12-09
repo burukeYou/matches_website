@@ -1,45 +1,6 @@
 {
-  "updated_at": "2026-12-09T16:39:16Z",
+  "updated_at": "2026-12-09T17:39:20Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4fo7oo61hgkwsszcba8vtte9h",
-      "apple_event_id": "umc.cse.4fo7oo61hgkwsszcba8vtte9h",
-      "title": "Charlotte vs. Cincinnati",
-      "sport": "football",
-      "competition": "MLS",
-      "competition_id": "umc.csl.3c9plmy5skze52ff5ce24mo4g",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Bank of America Stadium, Charlotte",
-      "home_team": "Charlotte FC",
-      "home_team_id": "umc.cst.2j10c80n0os1d2h7sr598s6w1",
-      "home_lookup_names": [
-        "Charlotte FC",
-        "Charlotte",
-        "CLT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7tDpuD6yM7ath8QcXLNfGA/120x120.png",
-      "away_team": "FC Cincinnati",
-      "away_team_id": "umc.cst.2pg5pl1t93b37j0bv8hu6qmua",
-      "away_lookup_names": [
-        "FC Cincinnati",
-        "Cincinnati",
-        "CIN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYALxp5Rk5ibKv6l82bLkw/120x120.png",
-      "match_start_time": "2026-12-06T17:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/charlotte-fc-vs-fc-cincinnati/umc.cse.4fo7oo61hgkwsszcba8vtte9h",
-      "play_url": "https://tv.apple.com/us/sporting-event/charlotte-fc-vs-fc-cincinnati/umc.cse.4fo7oo61hgkwsszcba8vtte9h",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-06T19:39:16Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2mh638tkh1f8fq70qkpok6dg4",
@@ -2411,15 +2372,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/MPh1i3RtZA3T_tYoZUWGzg/120x120.png",
       "match_start_time": "2026-12-09T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-01T00:39:18Z"
+      "crawled_at": "2026-12-09T17:39:20Z"
     },
     {
       "source": "apple",
@@ -2448,15 +2409,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OyT8u3ZIcKHvjhJvkpIVyg/120x120.png",
       "match_start_time": "2026-12-09T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-01T14:39:16Z"
+      "crawled_at": "2026-12-09T17:39:20Z"
     },
     {
       "source": "apple",
