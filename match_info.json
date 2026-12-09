@@ -1,208 +1,6 @@
 {
-  "updated_at": "2026-12-09T10:41:34Z",
+  "updated_at": "2026-12-09T11:41:34Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4rs406mp05tqo2ybwj1i4mn4m",
-      "apple_event_id": "umc.cse.4rs406mp05tqo2ybwj1i4mn4m",
-      "title": "Radomiak Radom vs Raków Częstochowa",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Czachor Brothers Stadium, Radom",
-      "home_team": "Radomiak Radom",
-      "home_team_id": "umc.cst.3fd220sabnd6zzsvtzese2wip",
-      "home_team_aliases": [
-        "Radomiak",
-        "RAD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/S_tfTA0S9teb3ulFiTGdkA/120x120.png",
-      "away_team": "Raków Częstochowa",
-      "away_team_id": "umc.cst.6m1ay8tk0wxqfkztfhliyg4te",
-      "away_team_aliases": [
-        "Raków",
-        "RCZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8SYE95cUMCpQsfTjvd29mg/120x120.png",
-      "match_start_time": "2026-12-06T11:15:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T13:42:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.8ptz5dm7dlp9vk8cbfm9ic0a",
-      "apple_event_id": "umc.cse.8ptz5dm7dlp9vk8cbfm9ic0a",
-      "title": "Heerenveen vs Cambuur",
-      "sport": "football",
-      "competition": "Dutch Eredivisie",
-      "competition_id": "umc.csl.orn27hsx1v8ezdx6pgz5s61b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Abe Lenstra Stadion, Heerenveen",
-      "home_team": "Heerenveen",
-      "home_team_id": "umc.cst.4zfgd41x2xs9yo9ng6bbg98mi",
-      "home_team_aliases": [
-        "HEE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NOGfS_MyOK_mxeqRY-w31g/120x120.png",
-      "away_team": "Cambuur",
-      "away_team_id": "umc.cst.43fu6etbhvpemq7mtx2q7xy9l",
-      "away_team_aliases": [
-        "CAM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/t0YNIB-hapbLZhI8tVdSqg/120x120.png",
-      "match_start_time": "2026-12-06T11:15:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33225",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33225",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33225"
-        }
-      ],
-      "crawled_at": "2026-12-06T14:42:19Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.29mbkaysr26bn22hkua4he01",
-      "apple_event_id": "umc.cse.29mbkaysr26bn22hkua4he01",
-      "title": "FC Fakel Voronezh vs FC Rostov",
-      "sport": "football",
-      "competition": "Russian Premier League",
-      "competition_id": "umc.csl.1xwvbkxdw6lb2nrmsiok1krnk",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Fakel Stadium, Voronezh",
-      "home_team": "FC Fakel Voronezh",
-      "home_team_id": "umc.cst.1saaqtdxsrj9wgubtxwxh1o5",
-      "home_team_aliases": [
-        "Fakel",
-        "FKL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/74uNJ8Qvo_uWZUt6bZY8_w/120x120.png",
-      "away_team": "FC Rostov",
-      "away_team_id": "umc.cst.44iebapjr7nczcbt7itwpmqp",
-      "away_team_aliases": [
-        "Rostov",
-        "ROS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0k-97fhWx4JFvZPiM-lHQ/120x120.png",
-      "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T13:42:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6m5jsmysrlq42jn7htaaqq4wd",
-      "apple_event_id": "umc.cse.6m5jsmysrlq42jn7htaaqq4wd",
-      "title": "Genoa CFC vs Torino FC",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Luigi Ferraris, Genova",
-      "home_team": "Genoa CFC",
-      "home_team_id": "umc.cst.31dtg782sq2r3rqulrpo7dj09",
-      "home_team_aliases": [
-        "Genoa",
-        "GEN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
-      "away_team": "Torino FC",
-      "away_team_id": "umc.cst.163x4qw1467azndgzim32dx60",
-      "away_team_aliases": [
-        "Torino",
-        "TOR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kRkis3CTU0B4ZxO_22b4pQ/120x120.png",
-      "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33201",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33201",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33201"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-torino-fc/umc.cse.6m5jsmysrlq42jn7htaaqq4wd"
-        }
-      ],
-      "crawled_at": "2026-12-06T14:42:19Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6w9dq5uhq9z0m4jbkxpixl7zv",
-      "apple_event_id": "umc.cse.6w9dq5uhq9z0m4jbkxpixl7zv",
-      "title": "Kerala Blasters FC vs Churchill Brothers FC Goa",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Jawaharlal Nehru Stadium, Kochi",
-      "home_team": "Kerala Blasters FC",
-      "home_team_id": "umc.cst.93a3ep8yxtk151d3rrr17ran",
-      "home_team_aliases": [
-        "Kerala Blasters",
-        "KBFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gC3xc1pLLOZ9L3_e-ZLP9Q/120x120.png",
-      "away_team": "Churchill Brothers FC Goa",
-      "away_team_id": "umc.cst.3thx67gzah9qdaeh3ol8naj7g",
-      "away_team_aliases": [
-        "Churchill Brothers",
-        "CB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N_6BlxoSW6Hyt3PzNIPWFQ/120x120.png",
-      "match_start_time": "2026-12-06T11:30:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-06T13:42:16Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5kx3pj4vp9cblfgkmepr6vux1",
@@ -5257,16 +5055,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LOdSx4tWRUHTRgs6i7ifpA/120x120.png",
       "match_start_time": "2026-12-09T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-01T00:42:13Z"
+      "crawled_at": "2026-12-09T11:41:34Z"
     },
     {
       "source": "apple",
