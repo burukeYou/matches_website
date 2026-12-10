@@ -763,6 +763,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 2"
       ],
       "names": {
@@ -1632,6 +1633,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 1"
       ],
       "names": {
@@ -2653,6 +2655,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 1"
       ],
       "names": {
@@ -4577,6 +4580,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 1"
       ],
       "names": {
@@ -5129,6 +5133,23 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.2f6ooqsqbh5ikuv93lovjwbt0",
+      "apple_team_ids": [
+        "umc.cst.2f6ooqsqbh5ikuv93lovjwbt0"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Pontarlier"
+      },
+      "aliases": [
+        "PON"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.2fvqn1uoyoet31q20panv13qi",
       "apple_team_ids": [
         "umc.cst.2fvqn1uoyoet31q20panv13qi"
@@ -5494,46 +5515,6 @@
       },
       "aliases": [
         "ATH"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.2iq2adwyit59d1zd1c0lqdikq",
-      "apple_team_ids": [
-        "umc.cst.2iq2adwyit59d1zd1c0lqdikq"
-      ],
-      "gender": "men",
-      "competitions": [
-        "FA Cup"
-      ],
-      "names": {
-        "en": "Guiseley AFC",
-        "as": "গাইজলি এ এফ চি",
-        "bn": "গাইজলি এএফসি",
-        "brx": "गाइजलि एफसि",
-        "doi": "गाइस्ली एएफसी",
-        "gu": "ગિઝલી એએફસી",
-        "hi": "गाइज़ली एएफसी",
-        "kn": "ಗೈಸ್ಲಿ ಎಎಫ್‌ಸಿ",
-        "ko": "귀즐리 AFC",
-        "kok": "गाईझली एएफसी",
-        "mai": "गिजली एएफसी",
-        "ml": "ഗൈസ്‌ലി എ.എഫ്.സി.",
-        "mr": "गायझली एएफसी",
-        "ne": "गाइज्ली एएफसी",
-        "or": "ଗାଇଜଲି AFC",
-        "pa": "ਗਾਈਜ਼ਲੀ ਏਐਫਸੀ",
-        "ru": "Гайзли",
-        "sa": "गिजली एएफसी",
-        "sd": "گائيزلي اي ايف سي",
-        "ta": "கீஸ்லி ஏஎஃப்சி",
-        "te": "గైస్లీ AFC",
-        "ur": "گائزلی اے ایف سی",
-        "zh-Hans": "盖斯利"
-      },
-      "aliases": [
-        "GAFC",
-        "Guiseley"
       ],
       "wikidata": null
     },
@@ -7525,6 +7506,28 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.32079t05t6zw2jmpz2nuo7d3y",
+      "apple_team_ids": [
+        "umc.cst.32079t05t6zw2jmpz2nuo7d3y"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Stade Bordelais",
+        "ar": "الملعب البوردولي",
+        "ja": "スタッド・ボルドゥレ",
+        "vi": "Stade Bordelais (bóng đá)",
+        "zh-Hans": "波尔多球场",
+        "zh-Hant": "波爾多球場"
+      },
+      "aliases": [
+        "SBO"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
       "apple_team_ids": [
         "umc.cst.32cd85je4xfvy5j68srqa6drj"
@@ -9097,49 +9100,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.3is6c153vyafaihf007rj422q",
-      "apple_team_ids": [
-        "umc.cst.3is6c153vyafaihf007rj422q"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Scottish Premiership"
-      ],
-      "names": {
-        "en": "Hibernian FC",
-        "as": "হাইবাৰ্নিয়ান এফ চি",
-        "bn": "হাইবার্নিয়ান এফসি",
-        "brx": "हाइबरनियन एफ.सी.",
-        "doi": "हाइबरनियन एफसी",
-        "gu": "હિબર્નિયન એફસી",
-        "hi": "हिबर्नियन एफसी",
-        "ja": "ハイバーニアンFC",
-        "kn": "ಹಿಬರ್ನಿಯನ್ ಎಫ್‌ಸಿ",
-        "ko": "히버니언 FC",
-        "kok": "हिबर्नियन एफसी",
-        "ks": "ہبرنین ایف سی",
-        "mai": "हिबर्नियन एफसी",
-        "ml": "ഹൈബർനിയൻ എഫ്.സി.",
-        "mr": "हिबर्नियन एफसी",
-        "ne": "हाइबर्नियन एफसी",
-        "or": "ହିବର୍ନିଆନ୍ ଏଫ୍.ସି.",
-        "pa": "ਹਿਬਰਨੀਅਨ ਐਫਸੀ",
-        "ru": "ФК «Хиберниан»",
-        "sa": "हिबर्नियन एफ.सी.",
-        "sd": "هائيبرنين ايف سي",
-        "ta": "ஹைபர்னியன் எஃப்சி",
-        "te": "హిబెర్నియన్ ఎఫ్.సి.",
-        "ur": "ہبرنین ایف سی",
-        "zh-Hans": "爱尔兰人足球俱乐部",
-        "zh-Hant": "希伯尼足球俱樂部"
-      },
-      "aliases": [
-        "Hibernian",
-        "HIBS"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.3jlfy4pzdu47lozdacsusel88",
       "apple_team_ids": [
         "umc.cst.3jlfy4pzdu47lozdacsusel88"
@@ -9655,6 +9615,24 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.3mkdcycgu61n0lnn8ovaezx6a",
+      "apple_team_ids": [
+        "umc.cst.3mkdcycgu61n0lnn8ovaezx6a"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Nîmes Olympique"
+      },
+      "aliases": [
+        "NIM",
+        "Nîmes"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.3mpf1nrpl0twdsir21tkorqaz",
       "apple_team_ids": [
         "umc.cst.3mpf1nrpl0twdsir21tkorqaz"
@@ -10142,6 +10120,23 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.3t21d0148ieszkis35ztcni0s",
+      "apple_team_ids": [
+        "umc.cst.3t21d0148ieszkis35ztcni0s"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Cannes"
+      },
+      "aliases": [
+        "CAN"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.3thx67gzah9qdaeh3ol8naj7g",
       "apple_team_ids": [
         "umc.cst.3thx67gzah9qdaeh3ol8naj7g"
@@ -10196,6 +10191,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 2"
       ],
       "names": {
@@ -10964,52 +10960,6 @@
       "aliases": [
         "Lausanne-Sport",
         "LS"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.403xqq0axbbhjql2fz6slmgih",
-      "apple_team_ids": [
-        "umc.cst.403xqq0axbbhjql2fz6slmgih"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Argentine Liga Profesional"
-      ],
-      "names": {
-        "en": "CA Boca Juniors",
-        "ar": "بوكا جونيورز",
-        "as": "বোকা জুনিয়ৰ্ছ",
-        "bn": "বোকা জুনিয়র্স",
-        "doi": "बोका जूनियर्स",
-        "gu": "સીએ બોકા જુનિયર્સ",
-        "he": "בוקה חוניורס",
-        "hi": "बोका जूनियर्स",
-        "ja": "ボカ・ジュニオールズ",
-        "kn": "ಬೊಕಾ ಜೂನಿಯರ್ಸ್",
-        "ko": "보카 주니어스",
-        "kok": "सीए बोका ज्युनियर्स",
-        "ks": "سی اے بوکا جونیئرز",
-        "mai": "सीए बोका जूनियर्स",
-        "ml": "ബൊക്ക ജൂനിയേഴ്സ്",
-        "mr": "सीए बोका जुनियर्स",
-        "ne": "बोका जुनियर्स",
-        "or": "ସିଏ ବୋକା ଜୁନିଅର୍ସ",
-        "pa": "ਸੀ.ਏ. ਬੋਕਾ ਜੂਨੀਅਰਜ਼",
-        "ru": "Бока Хуниорс",
-        "sa": "सीए बोका जूनियर्स्",
-        "sd": "بوڪا جونيئرز",
-        "ta": "சிஏ போகா ஜூனியர்ஸ்",
-        "te": "బోకా జూనియర్స్",
-        "th": "โบกา จูเนียร์ส",
-        "uk": "Бока Хуніорс",
-        "ur": "سی اے بوکا جونیئرز",
-        "zh-Hans": "博卡青年",
-        "zh-Hant": "博卡青年"
-      },
-      "aliases": [
-        "BOC",
-        "Boca Juniors"
       ],
       "wikidata": null
     },
@@ -13187,55 +13137,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.4ewvissv3gkb0kbmcxzxmk1e",
-      "apple_team_ids": [
-        "umc.cst.4ewvissv3gkb0kbmcxzxmk1e"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Sønderjyske Fodbold",
-        "as": "চণ্ডাৰজিস্কে ফডবোল্ড",
-        "bn": "সন্ডারজিস্কে ফডবোল্ড",
-        "brx": "सन्डेरयिस्के फदबल्ड",
-        "doi": "सोंडर्जस्के फोडबोल्ड",
-        "fr": "SonderjyskE",
-        "gu": "સોન્ડરજિસ્કે ફોડબોલ્ડ",
-        "hi": "सोंडर्जस्के फुटबॉल",
-        "it": "Sonderjyske",
-        "ja": "スナユスケ・フッボルト",
-        "kn": "ಸೊಂಡರ್ಜಿಸ್ಕೆ ಫುಟ್ಬಾಲ್",
-        "ko": "쇠네르위스케 포드볼드",
-        "kok": "सोंडरजिस्के फोडबोल्ड",
-        "ks": "سوندریسکے فودبولد",
-        "mai": "सोन्डरजिस्के फोडबोल्ड",
-        "ml": "സോണ്ടർജിസ്കെ ഫുട്ബോൾഡ്",
-        "mr": "सोंडरजुस्के फोडबोल्ड",
-        "ms": "SønderjyskE",
-        "ne": "सोन्डरजिस्के",
-        "or": "ସୋଣ୍ଡରଜିସ୍କେ ଫୁଟବଲ୍",
-        "pa": "ਸੋਂਡਰਜਿਸਕੇ ਫੁੱਟਬਾਲ",
-        "pt": "SonderjyskE",
-        "ru": "Сеннерюске",
-        "sa": "सोन्डेरयिस्के फ़ोड्बोल्ड्",
-        "sat": "ᱥᱳᱱᱰᱟᱨᱡᱤᱥᱠᱮ ᱯᱷᱳᱰᱵᱳᱞᱰ",
-        "sd": "سونڊرجيسڪ فوڊبولڊ",
-        "ta": "சோண்டர்ஜிஸ்கே ஃபோட்போல்ட்",
-        "te": "సోండర్‌జిస్కే ఫాడ్‌బోల్డ్",
-        "tr": "Sønderjyske",
-        "ur": "سونڈرجسک فٹ بال",
-        "zh-Hans": "桑德捷斯基足球俱乐部",
-        "zh-Hant": "桑德捷斯基足球俱樂部"
-      },
-      "aliases": [
-        "SJF",
-        "Sønderjyske"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.4f0zv6o84nn38zrnp6i95rp3h",
       "apple_team_ids": [
         "umc.cst.4f0zv6o84nn38zrnp6i95rp3h"
@@ -14597,6 +14498,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 2"
       ],
       "names": {
@@ -15505,48 +15407,6 @@
       "aliases": [
         "BRA",
         "Braga"
-      ],
-      "wikidata": null
-    },
-    {
-      "id": "umc.cst.53ehqwnb1qdsdfysmhbk3ghk4",
-      "apple_team_ids": [
-        "umc.cst.53ehqwnb1qdsdfysmhbk3ghk4"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Danish Superliga"
-      ],
-      "names": {
-        "en": "Viborg FF",
-        "as": "ভিবৰ্গ এফ এফ",
-        "bn": "ভিবোর্গ এফএফ",
-        "brx": "भिबर्ग एफएफ",
-        "doi": "विबोर्ग एफएफ",
-        "gu": "વિબોર્ગ એફએફ",
-        "hi": "विबोर्ग एफएफ",
-        "ja": "ヴィボーFF",
-        "kn": "ವಿಬೋರ್ಗ್ ಎಫ್‌ಎಫ್",
-        "ko": "비보르 FF",
-        "kok": "विबोर्ग एफएफ",
-        "mai": "विबोर्ग एफएफ",
-        "ml": "വിബോർഗ് എഫ്.എഫ്.",
-        "mr": "विबोर्ग एफएफ",
-        "ne": "भिबोर्ग एफएफ",
-        "or": "ଭିବୋର୍ଗ ଏଫଏଫ",
-        "pa": "ਵੀਬੋਰਗ ਐਫਐਫ",
-        "ru": "ФК «Виборг»",
-        "sa": "विबोर्ग् एफ एफ",
-        "sd": "وائبرگ ايف ايف",
-        "ta": "விபோர்க் எஃப்.எஃப்.",
-        "te": "విబోర్గ్ ఎఫ్ఎఫ్",
-        "ur": "ویبورگ ایف ایف",
-        "zh-Hans": "维堡足球俱乐部",
-        "zh-Hant": "維堡足球俱樂部"
-      },
-      "aliases": [
-        "VFF",
-        "Viborg"
       ],
       "wikidata": null
     },
@@ -20215,49 +20075,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.6avoiyvdw7e41mxjwun787egz",
-      "apple_team_ids": [
-        "umc.cst.6avoiyvdw7e41mxjwun787egz"
-      ],
-      "gender": "men",
-      "competitions": [
-        "Scottish Premiership"
-      ],
-      "names": {
-        "en": "Rangers FC",
-        "as": "ৰেঞ্জাৰ্ছ এফ চি",
-        "bn": "রেঞ্জার্স এফসি",
-        "brx": "रेंजर्स एफसी",
-        "doi": "रेंजर्स एफसी",
-        "gu": "રેન્જર્સ એફસી",
-        "hi": "रेंजर्स एफसी",
-        "ja": "レンジャーズFC",
-        "kn": "ರೇಂಜರ್ಸ್ ಎಫ್‌ಸಿ",
-        "ko": "레인저스 FC",
-        "kok": "रेंजर्स एफसी",
-        "ks": "رینجرز ایف سی",
-        "mai": "रेंजर्स एफसी",
-        "ml": "റേഞ്ചേഴ്സ് എഫ്.സി.",
-        "mr": "रेंजर्स एफसी",
-        "ne": "रेन्जर्स एफसी",
-        "or": "ରେଞ୍ଜର୍ସ ଏଫ୍‌.ସି.",
-        "pa": "ਰੇਂਜਰਸ ਐਫਸੀ",
-        "ru": "ФК «Рейнджерс»",
-        "sa": "रेञ्जर्स् एफ् सी",
-        "sd": "رينجرز ايف سي",
-        "ta": "ரேஞ்சர்ஸ் எஃப்சி",
-        "te": "రేంజర్స్ ఎఫ్‌సి",
-        "ur": "رینجرز ایف سی",
-        "zh-Hans": "格拉斯哥流浪者足球俱乐部",
-        "zh-Hant": "流浪者足球俱樂部"
-      },
-      "aliases": [
-        "RAN",
-        "Rangers"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.6b7x6pvjn1hblmx1r2ge57i1e",
       "apple_team_ids": [
         "umc.cst.6b7x6pvjn1hblmx1r2ge57i1e"
@@ -21070,57 +20887,6 @@
       "wikidata": null
     },
     {
-      "id": "umc.cst.6j4prpz8wxrxgdltqgfldfu4f",
-      "apple_team_ids": [
-        "umc.cst.6j4prpz8wxrxgdltqgfldfu4f"
-      ],
-      "gender": "men",
-      "competitions": [
-        "LIGA MX"
-      ],
-      "names": {
-        "en": "CF Monterrey",
-        "ar": "نادي مونتيري",
-        "as": "মণ্টেৰী",
-        "bn": "মন্তেররেই",
-        "brx": "मोन्तेरे",
-        "doi": "मोंटेरे",
-        "es": "Club de Fútbol Monterrey",
-        "fr": "Club de Fútbol Monterrey",
-        "gu": "મોન્ટેરે",
-        "hi": "मॉन्टेरी",
-        "it": "Club de Fútbol Monterrey",
-        "ja": "CFモンテレイ",
-        "kn": "ಮಾಂಟೆರ್ರಿ",
-        "ko": "CF 몬테레이",
-        "kok": "मॉन्टेरे",
-        "ks": "مونٹیری",
-        "mai": "मोन्तेरे",
-        "ml": "മോണ്ടെറി",
-        "mni": "ꯃꯣꯟꯇꯦꯔꯦ",
-        "mr": "मॉन्टेरे",
-        "ne": "मोन्टेरे",
-        "or": "ମଣ୍ଟେରେ",
-        "pa": "ਮੋਂਟੇਰੀ",
-        "pt": "Club de Fútbol Monterrey",
-        "ru": "Монтеррей (футбольный клуб)",
-        "sa": "मोन्तेरे",
-        "sat": "ᱢᱚᱱᱴᱮᱨᱨᱮ",
-        "sd": "مونٽري",
-        "ta": "மான்டெர்ரே",
-        "te": "మాంటెర్రే",
-        "th": "มอนเตร์เรย์",
-        "ur": "مونٹیری",
-        "zh-Hans": "蒙特雷足球俱乐部",
-        "zh-Hant": "蒙特雷足球俱樂部"
-      },
-      "aliases": [
-        "Monterrey",
-        "MTY"
-      ],
-      "wikidata": null
-    },
-    {
       "id": "umc.cst.6j69ohv61xff0eb3kpkh90mt0",
       "apple_team_ids": [
         "umc.cst.6j69ohv61xff0eb3kpkh90mt0"
@@ -21853,6 +21619,23 @@
       "aliases": [
         "CEL",
         "Celtic"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.6sjeacnr1uroka175v11qf546",
+      "apple_team_ids": [
+        "umc.cst.6sjeacnr1uroka175v11qf546"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Oberlauterbach"
+      },
+      "aliases": [
+        "OBE"
       ],
       "wikidata": null
     },
@@ -24208,6 +23991,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 2"
       ],
       "names": {
@@ -24677,6 +24461,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 1"
       ],
       "names": {
@@ -25748,6 +25533,23 @@
       "aliases": [
         "CHE",
         "Chelsea"
+      ],
+      "wikidata": null
+    },
+    {
+      "id": "umc.cst.gvfno05m6b3c9dfbygenvpp",
+      "apple_team_ids": [
+        "umc.cst.gvfno05m6b3c9dfbygenvpp"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Versailles"
+      },
+      "aliases": [
+        "VRS"
       ],
       "wikidata": null
     },
@@ -27590,6 +27392,23 @@
       "wikidata": null
     },
     {
+      "id": "umc.cst.tz2uxi4qyabwo3tpq25zj2cc",
+      "apple_team_ids": [
+        "umc.cst.tz2uxi4qyabwo3tpq25zj2cc"
+      ],
+      "gender": "men",
+      "competitions": [
+        "Coupe de France"
+      ],
+      "names": {
+        "en": "Aviron Bayonnais"
+      },
+      "aliases": [
+        "BAY"
+      ],
+      "wikidata": null
+    },
+    {
       "id": "umc.cst.u0esum4d2bxs5vdh0t4o68w9",
       "apple_team_ids": [
         "umc.cst.u0esum4d2bxs5vdh0t4o68w9"
@@ -28108,8 +27927,7 @@
       ],
       "gender": "men",
       "competitions": [
-        "English League One",
-        "FA Cup"
+        "English League One"
       ],
       "names": {
         "en": "Notts County",
@@ -28593,6 +28411,7 @@
       ],
       "gender": "men",
       "competitions": [
+        "Coupe de France",
         "Ligue 1"
       ],
       "names": {
