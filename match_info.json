@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:41:26Z",
+  "updated_at": "2026-12-10T22:41:23Z",
   "matches": [
     {
       "source": "apple",
@@ -3618,7 +3618,7 @@
       "away_team_aliases": [],
       "away_team_icon": "",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -3649,26 +3649,24 @@
       "home_team": "Sint-Truiden",
       "home_team_id": "umc.cst.68gu9k11i3v2nv9dk4jjpf5m7",
       "home_team_aliases": [
-        "Sint-Truidense",
         "STVV"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj50MLNFS70nuaxfc4orMQ/120x120.png",
       "away_team": "Ajax",
       "away_team_id": "umc.cst.3xrw26vu8hp27hkaywuplbres",
       "away_team_aliases": [
-        "Ajax Amsterdam",
         "AJA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9Xc21WTDikFhDvzS8V264w/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33561",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33561",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/1fb9f944c8dfa18b37654d920b536825-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3679,7 +3677,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sint-truiden-vs-ajax/umc.cse.10f3a8m0u65gjofaigmyfcwte"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3708,14 +3706,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Qs_PWi3keGRUXv57Oci8MQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33555",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33555",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/70da2b8724ad5fa809fd29ecfac5605e-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3726,7 +3724,7 @@
           "url": "https://tv.apple.com/us/sporting-event/brighton--hove-albion-vs-as-monaco/umc.cse.12ut3wlm8w8tnk3wvek7v09zv"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3743,7 +3741,6 @@
       "home_team": "KKS Lech Poznań",
       "home_team_id": "umc.cst.4r00gq05fla6uvzyo1ushs400",
       "home_team_aliases": [
-        "Lech Poznan",
         "Lech Poznań",
         "LPO"
       ],
@@ -3751,20 +3748,19 @@
       "away_team": "Ferencvárosi TC",
       "away_team_id": "umc.cst.5pb8ht6zcum44hamjv3848cbm",
       "away_team_aliases": [
-        "Ferencvaros",
         "Ferencváros",
         "FER"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FAQu4-rn_kNpkSPdfytDgQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33539",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33539",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/dca99a3deb767e1c2802e2e340351829-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3775,7 +3771,7 @@
           "url": "https://tv.apple.com/us/sporting-event/kks-lech-poznan-vs-ferencvarosi-tc/umc.cse.1brl5tvzstit54ev0usogbiis"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3792,7 +3788,6 @@
       "home_team": "Heart of Midlothian FC",
       "home_team_id": "umc.cst.77h6j2syosn5m0bw5h47iuv11",
       "home_team_aliases": [
-        "Heart of Midlothian",
         "Hearts",
         "HEA"
       ],
@@ -3800,20 +3795,19 @@
       "away_team": "FK Borac",
       "away_team_id": "umc.cst.s8bc3rst4bim35i5jz8pxxqh",
       "away_team_aliases": [
-        "Borac Banja Luka",
         "Borac",
         "BOR"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dCBvtcj0KhpQK_Dgqw7dYA/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33559",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33559",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/cc60abc2dc0cdee5fe38f3c95016db13-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3824,7 +3818,7 @@
           "url": "https://tv.apple.com/us/sporting-event/heart-of-midlothian-fc-vs-fk-borac/umc.cse.1dla6k6cvueffr6xdzqq4is1d"
         }
       ],
-      "crawled_at": "2026-12-10T20:41:24Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3852,14 +3846,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/x4Ogkxzlrex3j1f_KrgIJQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33543",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33543",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/aac27332da9d97ad0efd43a883d143ad-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3870,7 +3864,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-sociedad-de-futbol-vs-torreense/umc.cse.2c0khqxrcxwd6ic1rssd4dthg"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3887,7 +3881,6 @@
       "home_team": "Bayer 04 Leverkusen",
       "home_team_id": "umc.cst.3mjnyiuvgaxozelaum2v72jrl",
       "home_team_aliases": [
-        "Bayer Leverkusen",
         "Leverkusen",
         "B04"
       ],
@@ -3895,20 +3888,19 @@
       "away_team": "Beşiktaş JK",
       "away_team_id": "umc.cst.21lfma3t7kvcyyjl4ruxkaz80",
       "away_team_aliases": [
-        "Besiktas",
         "Beşiktaş",
         "BJK"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/r9uYaE-XszhPTdEPO6nnQw/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33537",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33537",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/48aaf416b649743dbb367193eab11cb7-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3919,7 +3911,7 @@
           "url": "https://tv.apple.com/us/sporting-event/bayer-04-leverkusen-vs-besiktas-jk/umc.cse.2r5yihzs8txznwj785fgxuoa"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3948,14 +3940,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYS_y7OQ3L0nry9HyNFtLA/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33560",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33560",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e4bae13525a6d2471b061d133f50d590-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3966,7 +3958,7 @@
           "url": "https://tv.apple.com/us/sporting-event/mjallby-aif-vs-pafos-fc/umc.cse.3lv901hnjtpl1ug6cqndgrc47"
         }
       ],
-      "crawled_at": "2026-12-10T20:41:24Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -3990,19 +3982,18 @@
       "away_team": "OFI Crete FC",
       "away_team_id": "umc.cst.1vq7dwv98oxyj5p6ie8uan48",
       "away_team_aliases": [
-        "OFI Crete",
         "OFI"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mz1bGsJEQJWruuL888wVfQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 5,
+      "status": "finished",
+      "home_score": 6,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33538",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33538",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/d59557b2e33a2c5f4ec6ec53305a1904-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4013,7 +4004,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sl-benfica-vs-ofi-crete-fc/umc.cse.4nscms86wrbdn1peh4qjnheif"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4042,14 +4033,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33535",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33535",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/dca1480a3f9f2124baa8ce4e1c5a917f-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4060,7 +4051,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ac-milan-vs-sunderland-afc/umc.cse.4qoqae0yctmpxbjhxkfudkbxt"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4077,7 +4068,6 @@
       "home_team": "FC Red Bull Salzburg",
       "home_team_id": "umc.cst.4emqsk2vegewf71a90jfyrhlt",
       "home_team_aliases": [
-        "RB Salzburg",
         "Salzburg",
         "RBS"
       ],
@@ -4085,19 +4075,18 @@
       "away_team": "Sparta Praha",
       "away_team_id": "umc.cst.5rxn5ches4wdvfxrh0163keeh",
       "away_team_aliases": [
-        "Sparta Prague",
         "SPA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pEx_b8ddq0NDiWKNCtS6jA/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33542",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33542",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/8c2c2932bbe334451c3ebcf8e50d8428-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4108,7 +4097,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-red-bull-salzburg-vs-sparta-praha/umc.cse.4wswour9vkhyh62y1zrapc2d2"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4132,20 +4121,19 @@
       "away_team": "FK Kauno Žalgiris",
       "away_team_id": "umc.cst.4c1ilcq76ytvdf4m25fkrfn5s",
       "away_team_aliases": [
-        "Kauno Zalgiris",
         "Kauno Žalgiris",
         "KZA"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oVBb0VYRI46zLgng5UetjA/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33556",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33556",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/87d47da9ec75e71531016db801cfe2ae-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4156,7 +4144,7 @@
           "url": "https://tv.apple.com/us/sporting-event/kf-egnatia-vs-fk-kauno-zalgiris/umc.cse.51lhwcwlvdbqqfsyz11md7wz1"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4185,14 +4173,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6zRU0iEDbo9zbJY9btz2eg/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33557",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33557",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a8360185ee7e67d99aead122cf3fd1d6-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4203,7 +4191,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-thun-vs-kaa-gent/umc.cse.529lhfhmdwwgvh2wu38f0jen7"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4220,7 +4208,6 @@
       "home_team": "HNK Hajduk Split",
       "home_team_id": "umc.cst.vwblc2dx6cgm04hx709waw8o",
       "home_team_aliases": [
-        "Hajduk Split",
         "Hajduk",
         "HAJ"
       ],
@@ -4233,14 +4220,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SfTjzqdpAg96hSGpZKfDjw/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 4,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33558",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33558",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3fe1db6be35f3d30d22f4db55ac87495-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4251,7 +4238,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hnk-hajduk-split-vs-fc-nordsj%C3%A6lland/umc.cse.626r7he9y4ca8lvppl2j32k3l"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4275,20 +4262,19 @@
       "away_team": "Lillestrøm SK",
       "away_team_id": "umc.cst.5umpl1ttwoccl06rb4mo6fr",
       "away_team_aliases": [
-        "Lillestrom",
         "Lillestrøm",
         "LSK"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rDTIk0YNOvhFLT1zKEDu7Q/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33540",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33540",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/cb936e07cbde1d894e68c2568223d3a4-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4299,7 +4285,7 @@
           "url": "https://tv.apple.com/us/sporting-event/pfc-levski-sofia-vs-lillestr%C3%B8m-sk/umc.cse.65pgut0q2d51ejvsipxs8jwmh"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4322,19 +4308,18 @@
       "away_team": "Twente",
       "away_team_id": "umc.cst.11ww9uh8zeuql979opie976xm",
       "away_team_aliases": [
-        "FC Twente",
         "TWE"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WywN2G4abt8esC4DRsgyIw/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33554",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33554",
-      "source_names": "HD | Conference League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/fba482a4cdcaaea1db29c67f74ff0aae-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4345,7 +4330,7 @@
           "url": "https://tv.apple.com/us/sporting-event/agf-aarhus-vs-twente/umc.cse.72epg2fm5kd7s3q0sxyz7ffck"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",
@@ -4373,14 +4358,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZdZz3IZBcxshIjBTB4aqIQ/120x120.png",
       "match_start_time": "2026-12-10T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33536",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33536",
-      "source_names": "HD | Europa League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/77cc99d8c55fb6049c5371aebaabd060-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4391,7 +4376,7 @@
           "url": "https://tv.apple.com/us/sporting-event/afc-bournemouth-vs-viktoria-plzen/umc.cse.7jnxbnrqfxgzkm0myf86gsbzb"
         }
       ],
-      "crawled_at": "2026-12-10T21:41:26Z"
+      "crawled_at": "2026-12-10T22:41:23Z"
     },
     {
       "source": "apple",

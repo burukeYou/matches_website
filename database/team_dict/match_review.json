@@ -1,24 +1,4 @@
 {
-  "review": [
-    {
-      "live_id": "33541",
-      "title": "Lyon vs Union St.-Gilloise",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "apple_event_id": "umc.cse.lfed24aoihvlgcfrsgg4bykj",
-      "apple_title": "Lyon vs. Union SG",
-      "apple_competition": "UEFA Europa League",
-      "score": 91.9,
-      "reason": "below_auto_threshold"
-    }
-  ],
-  "unmatched": [
-    {
-      "live_id": "33541",
-      "title": "Lyon vs Union St.-Gilloise",
-      "home_team": "Lyon",
-      "away_team": "Union St.-Gilloise",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "source_names": "HD | Europa League"
-    }
-  ]
+  "review": [],
+  "unmatched": []
 }
