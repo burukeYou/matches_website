@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-10T12:41:25Z",
+  "updated_at": "2026-12-10T13:41:24Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ysexpbmoh5owjkjl76c5i8xr",
-      "apple_event_id": "umc.cse.3ysexpbmoh5owjkjl76c5i8xr",
-      "title": "Abha vs Al Kholood",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium, Abha",
-      "home_team": "Abha",
-      "home_team_id": "umc.cst.6yi1545adexevs3638f7waqav",
-      "home_team_aliases": [
-        "ABH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bJcb6WjJk8v5N6ubeJoMkw/120x120.png",
-      "away_team": "Al Kholood",
-      "away_team_id": "umc.cst.465jx94c6or82hr0q2dpxmm5n",
-      "away_team_aliases": [
-        "KLD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q1fP6fzZP2C-BoIqlqC8oA/120x120.png",
-      "match_start_time": "2026-12-07T13:40:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-07T15:42:12Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1b5z3oeobucr52cx3qufnt2rg",
@@ -3098,16 +3062,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NRzYt_RIa5yQijEG-tOGow/120x120.png",
       "match_start_time": "2026-12-10T11:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-10T12:41:25Z"
+      "crawled_at": "2026-12-10T13:41:24Z"
     },
     {
       "source": "apple",
@@ -11115,7 +11079,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Thermoplan Arena, Lucerne",
+      "venue": "Stade de Genève, Lancy",
       "home_team": "FC Luzern",
       "home_team_id": "umc.cst.1awpuof9z2vkjqdwmccqkugya",
       "home_team_aliases": [
@@ -11140,7 +11104,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-10T10:41:22Z"
+      "crawled_at": "2026-12-10T13:41:24Z"
     },
     {
       "source": "apple",
