@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:39:19Z",
+  "updated_at": "2026-12-10T15:39:17Z",
   "matches": [
     {
       "source": "apple",
@@ -2681,14 +2681,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/N_6BlxoSW6Hyt3PzNIPWFQ/120x120.png",
       "match_start_time": "2026-12-10T14:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-10T14:39:19Z"
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
@@ -2717,15 +2717,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O3xuhcAEdatOMrW3Oycvtw/120x120.png",
       "match_start_time": "2026-12-10T14:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-02T00:39:14Z"
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
@@ -2754,15 +2754,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
       "match_start_time": "2026-12-10T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-08T00:39:13Z"
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
@@ -2790,15 +2790,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TISuUkM0I-VOkKCbZEUK1A/120x120.png",
       "match_start_time": "2026-12-10T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-03T04:39:15Z"
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
@@ -2828,15 +2828,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/w4i28q8z-hnGyx0y3qWHXA/120x120.png",
       "match_start_time": "2026-12-10T15:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/fc-kairat-vs-universitatea-craiova/umc.cse.6y7mqphlx3p44et2o33awjapm",
       "play_url": "https://tv.apple.com/us/sporting-event/fc-kairat-vs-universitatea-craiova/umc.cse.6y7mqphlx3p44et2o33awjapm",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T16:39:13Z"
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
@@ -14314,6 +14314,45 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4xbvj0sk7c2o5cxq0phqlhbxo",
+      "apple_event_id": "umc.cse.4xbvj0sk7c2o5cxq0phqlhbxo",
+      "title": "Santa Fe vs. Bucaramanga",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
+      "home_team": "Independiente Santa Fe",
+      "home_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
+      "home_lookup_names": [
+        "Independiente Santa Fe",
+        "Santa Fe",
+        "SFE"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
+      "away_team": "Atlético Bucaramanga",
+      "away_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "away_lookup_names": [
+        "Atlético Bucaramanga",
+        "Bucaramanga",
+        "BUC"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "match_start_time": "2026-12-13T23:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-10T15:39:17Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
       "apple_event_id": "umc.cse.7eein1sejydpqvzaglg8lciok",
       "title": "Chivas vs. Cruz Azul",
@@ -17231,6 +17270,45 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-09T15:39:16Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.68f8rvs4pjo5awx3npf2h8r62",
+      "apple_event_id": "umc.cse.68f8rvs4pjo5awx3npf2h8r62",
+      "title": "Bucaramanga vs. Santa Fe",
+      "sport": "football",
+      "competition": "Colombian Primera A",
+      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Américo Montanini, Bucaramanga",
+      "home_team": "Atlético Bucaramanga",
+      "home_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
+      "home_lookup_names": [
+        "Atlético Bucaramanga",
+        "Bucaramanga",
+        "BUC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
+      "away_team": "Independiente Santa Fe",
+      "away_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
+      "away_lookup_names": [
+        "Independiente Santa Fe",
+        "Santa Fe",
+        "SFE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
+      "match_start_time": "2026-12-17T00:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-10T15:39:17Z"
     },
     {
       "source": "apple",
