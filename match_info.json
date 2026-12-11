@@ -1,82 +1,6 @@
 {
-  "updated_at": "2026-12-11T13:42:06Z",
+  "updated_at": "2026-12-11T14:41:51Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5pflwscv3mxumgqz9f0dvejts",
-      "apple_event_id": "umc.cse.5pflwscv3mxumgqz9f0dvejts",
-      "title": "Carrarese Calcio 1908 vs Pisa SC",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio dei Marmi, Carrara",
-      "home_team": "Carrarese Calcio 1908",
-      "home_team_id": "umc.cst.34rs3lzmlremhxfha0fci95rm",
-      "home_team_aliases": [
-        "Carrarese",
-        "CAR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Al3z-17M8czQi_D5IFtXQA/120x120.png",
-      "away_team": "Pisa SC",
-      "away_team_id": "umc.cst.2ldq3fkzrkg5seg6ejn0f7bpa",
-      "away_team_aliases": [
-        "Pisa",
-        "PIS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ficJ_LXTS8PbJYuZ-Qda_w/120x120.png",
-      "match_start_time": "2026-12-08T14:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-08T16:41:51Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6ggjb55oy951xem75w6oh1j36",
-      "apple_event_id": "umc.cse.6ggjb55oy951xem75w6oh1j36",
-      "title": "L.R. Vicenza vs Mantova 1911",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Romeo Menti, Vicenza",
-      "home_team": "L.R. Vicenza",
-      "home_team_id": "umc.cst.31gopxqtatqn04gwreba69med",
-      "home_team_aliases": [
-        "Vicenza",
-        "VIC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KC2u0bVgYpkYIgaJGi4eaw/120x120.png",
-      "away_team": "Mantova 1911",
-      "away_team_id": "umc.cst.4botskl4sv2tymerr54p5f4w5",
-      "away_team_aliases": [
-        "Mantova",
-        "MAN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UdgzGEZzUzkx3pNeKIz3Ug/120x120.png",
-      "match_start_time": "2026-12-08T14:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 4,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-08T16:41:51Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1gnsm6qwj4mb7kzzz460t5dwk",
@@ -4292,16 +4216,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rSTHTn_5fXWcU3ltHRsFpg/120x120.png",
       "match_start_time": "2026-12-11T12:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
-      "away_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T13:42:06Z"
+      "crawled_at": "2026-12-11T14:41:51Z"
     },
     {
       "source": "apple",
