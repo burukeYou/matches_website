@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:41:51Z",
+  "updated_at": "2026-12-11T22:41:52Z",
   "matches": [
     {
       "source": "apple",
@@ -4074,7 +4074,6 @@
       "home_team": "Hamburger SV",
       "home_team_id": "umc.cst.47hwd00kskl8rs2lxbjb8wbn0",
       "home_team_aliases": [
-        "Hamburg SV",
         "Hamburg",
         "HSV"
       ],
@@ -4082,7 +4081,6 @@
       "away_team": "FC Schalke 04",
       "away_team_id": "umc.cst.ockeeqh1y977ltidkhy2rz36",
       "away_team_aliases": [
-        "Schalke 04",
         "Schalke",
         "S04"
       ],
@@ -4094,8 +4092,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33470",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33470",
-      "source_names": "HD | USA",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/da73a785d4120635d28f1489c8f8125e-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4106,7 +4104,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hamburger-sv-vs-fc-schalke-04/umc.cse.1xhi5jyu4ua173n19qeukivuh"
         }
       ],
-      "crawled_at": "2026-12-11T21:41:51Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -4141,8 +4139,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33499",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33499",
-      "source_names": "HD | Ligue 1+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/61248b8e60559507a676b6b083b45a44-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4153,7 +4151,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aj-auxerre-vs-toulouse-fc/umc.cse.331tuzp37tc73n1krpxufozhg"
         }
       ],
-      "crawled_at": "2026-12-11T21:41:51Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -4219,14 +4217,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/chHfaG1On0FWdEQnCjd5kw/120x120.png",
       "match_start_time": "2026-12-11T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33489",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33489",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/66e68a978729ad3254a227e680fcffd7-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4237,7 +4235,7 @@
           "url": "https://tv.apple.com/us/sporting-event/udinese-calcio-vs-frosinone-calcio/umc.cse.6x4ndfcqh8xweyvq5zzbzurji"
         }
       ],
-      "crawled_at": "2026-12-11T21:41:51Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -4266,14 +4264,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YwZ4iXd7x7Hd7hhYUeUiog/120x120.png",
       "match_start_time": "2026-12-11T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33460",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33460",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/63440840822768998d5a77727e4d6e35-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4284,7 +4282,7 @@
           "url": "https://tv.apple.com/us/sporting-event/elche-cf-vs-sevilla-fc/umc.cse.4iqf9mfp0iuwy2w6z56tbdk99"
         }
       ],
-      "crawled_at": "2026-12-11T20:41:52Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -4313,8 +4311,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nhtbkkVIVcXeoFb-9hQuCw/120x120.png",
       "match_start_time": "2026-12-11T20:15:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -4322,7 +4320,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T20:41:52Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -4351,7 +4349,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VTRKyq5SOlytokqa7Zsdeg/120x120.png",
       "match_start_time": "2026-12-11T20:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -4360,7 +4358,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T21:41:51Z"
+      "crawled_at": "2026-12-11T22:41:52Z"
     },
     {
       "source": "apple",
@@ -11898,44 +11896,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4xbvj0sk7c2o5cxq0phqlhbxo",
-      "apple_event_id": "umc.cse.4xbvj0sk7c2o5cxq0phqlhbxo",
-      "title": "Independiente Santa Fe vs Atlético Bucaramanga",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Nemesio Camacho El Campín, Bogotá",
-      "home_team": "Independiente Santa Fe",
-      "home_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
-      "home_team_aliases": [
-        "Santa Fe",
-        "SFE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
-      "away_team": "Atlético Bucaramanga",
-      "away_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
-      "away_team_aliases": [
-        "Bucaramanga",
-        "BUC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
-      "match_start_time": "2026-12-13T23:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-10T15:41:25Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6m9loxf0w26r7f0zqw3mncpgu",
       "apple_event_id": "umc.cse.6m9loxf0w26r7f0zqw3mncpgu",
       "title": "Kerala Blasters FC vs Punjab FC",
@@ -12892,42 +12852,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.255b3vsralxl66xexyktctpyt",
-      "apple_event_id": "umc.cse.255b3vsralxl66xexyktctpyt",
-      "title": "Peterborough United vs Notts County",
-      "sport": "football",
-      "competition": "English League One",
-      "competition_id": "umc.csl.leb57i760d3dfnqeb07flu2j",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Weston Homes Stadium, Peterborough",
-      "home_team": "Peterborough United",
-      "home_team_id": "umc.cst.3b21jxnibhqp6gz3n766ptlhw",
-      "home_team_aliases": [
-        "PET"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zYvycGW2ZDmkdSTJZa3IMw/120x120.png",
-      "away_team": "Notts County",
-      "away_team_id": "umc.cst.w75gjbamjvrzjqn29iqokx5s",
-      "away_team_aliases": [
-        "NCO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/usGFZMYfm-vpGMU6Xl2Jiw/120x120.png",
-      "match_start_time": "2026-12-15T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-07T00:42:14Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.4ta6mytpr57v0ihyxxi3crjq6",
       "apple_event_id": "umc.cse.4ta6mytpr57v0ihyxxi3crjq6",
       "title": "Barnsley vs MK Dons",
@@ -13547,44 +13471,6 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-08T00:41:52Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.68f8rvs4pjo5awx3npf2h8r62",
-      "apple_event_id": "umc.cse.68f8rvs4pjo5awx3npf2h8r62",
-      "title": "Atlético Bucaramanga vs Independiente Santa Fe",
-      "sport": "football",
-      "competition": "Colombian Primera A",
-      "competition_id": "umc.csl.qj0h2npr30z2keccchzxvep6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Américo Montanini, Bucaramanga",
-      "home_team": "Atlético Bucaramanga",
-      "home_team_id": "umc.cst.faj3t811iv5gtahss99frqxa",
-      "home_team_aliases": [
-        "Bucaramanga",
-        "BUC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GLUpTpeRABvaDsE5C4onXg/120x120.png",
-      "away_team": "Independiente Santa Fe",
-      "away_team_id": "umc.cst.2q0xg0f41k8aog8qd6a35jmzj",
-      "away_team_aliases": [
-        "Santa Fe",
-        "SFE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UclvnRfr-k74h5LJha8lhg/120x120.png",
-      "match_start_time": "2026-12-17T00:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-10T15:41:25Z"
     },
     {
       "source": "apple",
