@@ -1,116 +1,6 @@
 {
-  "updated_at": "2026-12-11T14:41:51Z",
+  "updated_at": "2026-12-11T15:41:51Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1gnsm6qwj4mb7kzzz460t5dwk",
-      "apple_event_id": "umc.cse.1gnsm6qwj4mb7kzzz460t5dwk",
-      "title": "Atlético de Madrid vs CD Tenerife",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Centro Deportivo Wanda, Madrid",
-      "home_team": "Atlético de Madrid",
-      "home_team_id": "umc.cst.1qwbqh459v3y4g3spp6ai4fw8",
-      "home_team_aliases": [
-        "Atlético Madrid",
-        "ATM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BpW7bXUf5CIz5YUPYraPuA/120x120.png",
-      "away_team": "CD Tenerife",
-      "away_team_id": "umc.cst.yq5kk1ixnlsrzai76r8u2x7b",
-      "away_team_aliases": [
-        "Tenerife",
-        "CAT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KjluudbqjI_4teAC93E2Xw/120x120.png",
-      "match_start_time": "2026-12-08T15:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-08T17:41:48Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4zap5o9jrc4ke0ux84fhsvy4d",
-      "apple_event_id": "umc.cse.4zap5o9jrc4ke0ux84fhsvy4d",
-      "title": "National Bank of Egypt vs El Gouna",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Suez Stadium, as-Suways (Suez)",
-      "home_team": "National Bank of Egypt",
-      "home_team_id": "umc.cst.6yk2a74168909lx87vabz9qpq",
-      "home_team_aliases": [
-        "NBE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UrLTFpFytV8JNF8-NFHl6Q/120x120.png",
-      "away_team": "El Gouna",
-      "away_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
-      "away_team_aliases": [
-        "GOU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
-      "match_start_time": "2026-12-08T15:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-08T17:41:48Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7f7p6sxunf3ub3yhfc5l5x3x1",
-      "apple_event_id": "umc.cse.7f7p6sxunf3ub3yhfc5l5x3x1",
-      "title": "El Gaish vs Wadi Degla",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Gehaz El Reyada Stadium, al-Qahirah (Cairo)",
-      "home_team": "El Gaish",
-      "home_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
-      "home_team_aliases": [
-        "TLG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
-      "away_team": "Wadi Degla",
-      "away_team_id": "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1",
-      "away_team_aliases": [
-        "WDFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wyycko35rGw8yF356wqn4Q/120x120.png",
-      "match_start_time": "2026-12-08T15:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-08T17:41:48Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3ddut31d87zr4v4y3gjyi3yk0",
@@ -5104,7 +4994,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33470",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33470",
-      "source_names": "HD | Bundesliga",
+      "source_names": "HD | Fandango",
       "match_poster": "https://static.ppvservices.st/assets/thumb/da73a785d4120635d28f1489c8f8125e-thumbnail.jpg",
       "watch_sources": [
         {
@@ -5116,7 +5006,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hamburger-sv-vs-fc-schalke-04/umc.cse.1xhi5jyu4ua173n19qeukivuh"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-11T15:41:51Z"
     },
     {
       "source": "apple",
