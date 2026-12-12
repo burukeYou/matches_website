@@ -1,106 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:39:13Z",
+  "updated_at": "2026-12-12T20:39:14Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33463",
-      "title": "Málaga vs Barcelona",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Málaga",
-      "home_team_icon": "",
-      "away_team": "Barcelona",
-      "away_team_icon": "https://flagcdn.com/w80/es.png",
-      "match_start_time": "2026-12-12T17:30:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33463",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33463",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5a32586f5f090648cc4793d20bf584ef-thumbnail.jpg",
-      "crawled_at": "2026-12-12T17:39:13Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33475",
-      "title": "Borussia Mönchengladbach vs Eintracht Frankfurt",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Borussia Mönchengladbach",
-      "home_team_icon": "",
-      "away_team": "Eintracht Frankfurt",
-      "away_team_icon": "https://flagcdn.com/w80/de.png",
-      "match_start_time": "2026-12-12T17:30:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33475",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33475",
-      "source_names": "HD | Fandango",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/594590ed5fd61ec7232af2f8ab6dc183-thumbnail.jpg",
-      "crawled_at": "2026-12-12T17:39:13Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33482",
-      "title": "Manchester City vs Chelsea",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Manchester City",
-      "home_team_icon": "https://flagcdn.com/w80/gb-eng.png",
-      "away_team": "Chelsea",
-      "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
-      "match_start_time": "2026-12-12T17:30:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33482",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33482",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/e072a7d30b256ef72bb0978e1e2db409-thumbnail.jpg",
-      "crawled_at": "2026-12-12T17:39:13Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33563",
-      "title": "Heerenveen vs Go Ahead Eagles",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Heerenveen",
-      "home_team_icon": "",
-      "away_team": "Go Ahead Eagles",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-12T17:45:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33563",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33563",
-      "source_names": "HD | ESPN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/a4cd2d8a772638b2fb7fc6f66b6e148d-thumbnail.jpg",
-      "crawled_at": "2026-12-12T18:39:11Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33492",
@@ -116,7 +16,7 @@
       "away_team": "Bologna",
       "away_team_icon": "https://flagcdn.com/w80/it.png",
       "match_start_time": "2026-12-12T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -124,7 +24,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33492",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c3f152ad388324e9ff21901cbead85fb-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -141,7 +41,7 @@
       "away_team": "Strasbourg",
       "away_team_icon": "https://flagcdn.com/w80/fr.png",
       "match_start_time": "2026-12-12T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -149,7 +49,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33501",
       "source_names": "HD | Ligue 1+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/863cc846d3da094671e43d37378898a2-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -166,7 +66,7 @@
       "away_team": "Troyes",
       "away_team_icon": "",
       "match_start_time": "2026-12-12T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -174,7 +74,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33502",
       "source_names": "HD | Ligue 1+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f065f60dbb3d46a051c86e54991d8f30-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -191,7 +91,7 @@
       "away_team": "Le Mans",
       "away_team_icon": "",
       "match_start_time": "2026-12-12T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -199,7 +99,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33503",
       "source_names": "HD | Ligue 1+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/5ebc33174991a15d536ed50a3635136d-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -216,7 +116,7 @@
       "away_team": "Lens",
       "away_team_icon": "https://flagcdn.com/w80/fr.png",
       "match_start_time": "2026-12-12T19:45:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +124,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33504",
       "source_names": "HD | Ligue 1+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/4e6e888ea52bba471f13aaf31207b1a0-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -241,7 +141,7 @@
       "away_team": "Racing Santander",
       "away_team_icon": "",
       "match_start_time": "2026-12-12T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -249,7 +149,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33464",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/283152a59506332742dad9f6df53897e-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
@@ -266,7 +166,7 @@
       "away_team": "Excelsior",
       "away_team_icon": "",
       "match_start_time": "2026-12-12T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -274,7 +174,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33564",
       "source_names": "HD | ESPN",
       "match_poster": "https://static.ppvservices.st/assets/thumb/d2e2510b40be2c3a953e3ced0a590385-thumbnail.jpg",
-      "crawled_at": "2026-12-07T05:39:15Z"
+      "crawled_at": "2026-12-12T20:39:14Z"
     },
     {
       "source": "livextv",
