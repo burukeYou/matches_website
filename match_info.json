@@ -1,158 +1,6 @@
 {
-  "updated_at": "2026-12-13T14:42:03Z",
+  "updated_at": "2026-12-13T15:42:08Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7fgzcx03hc304eoungk3mg0h7",
-      "apple_event_id": "umc.cse.7fgzcx03hc304eoungk3mg0h7",
-      "title": "Al Faisaly vs Al Khaleej",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Al Majma'ah Sports City Stadium, Al Majma'ah",
-      "home_team": "Al Faisaly",
-      "home_team_id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
-      "home_team_aliases": [
-        "FAI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
-      "away_team": "Al Khaleej",
-      "away_team_id": "umc.cst.5gel4cs372vuxgzj2wpqrnx6t",
-      "away_team_aliases": [
-        "KLJ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O3xuhcAEdatOMrW3Oycvtw/120x120.png",
-      "match_start_time": "2026-12-10T14:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-10T16:41:24Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5vsz242vq3p3jfgkf3tdei2jo",
-      "apple_event_id": "umc.cse.5vsz242vq3p3jfgkf3tdei2jo",
-      "title": "Petrojet Suez vs Pyramids",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Suez Stadium, as-Suways (Suez)",
-      "home_team": "Petrojet Suez",
-      "home_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
-      "home_team_aliases": [
-        "MSP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
-      "away_team": "Pyramids",
-      "away_team_id": "umc.cst.2nzalap6r50vvobe7blgi982a",
-      "away_team_aliases": [
-        "PYR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
-      "match_start_time": "2026-12-10T15:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-10T17:41:29Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6fftdywxk8l34cv7ppr2veh4c",
-      "apple_event_id": "umc.cse.6fftdywxk8l34cv7ppr2veh4c",
-      "title": "Asyut Petrol vs ZED",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Cairo Military Academy Stadium, al-Qahirah (Cairo)",
-      "home_team": "Asyut Petrol",
-      "home_team_id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
-      "home_team_aliases": [
-        "ASP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GfCmYhaWzZzVxe3ygrZkaQ/120x120.png",
-      "away_team": "ZED",
-      "away_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
-      "away_team_aliases": [],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TISuUkM0I-VOkKCbZEUK1A/120x120.png",
-      "match_start_time": "2026-12-10T15:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-10T17:41:29Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6y7mqphlx3p44et2o33awjapm",
-      "apple_event_id": "umc.cse.6y7mqphlx3p44et2o33awjapm",
-      "title": "FC Kairat vs Universitatea Craiova",
-      "sport": "football",
-      "competition": "UEFA Conference League",
-      "competition_id": "umc.csl.4hoxhxkz7ztyraon4n95q76q1",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Central Stadium, Almaty",
-      "home_team": "FC Kairat",
-      "home_team_id": "umc.cst.x74zt7gys4gf1veyqxzun3zm",
-      "home_team_aliases": [
-        "Kairat",
-        "KAI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ue7uW2Uk2D50UM-gLz1wig/120x120.png",
-      "away_team": "Universitatea Craiova",
-      "away_team_id": "umc.cst.2rzuxw501pv7q3ky3lvwwiun9",
-      "away_team_aliases": [
-        "CRA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/w4i28q8z-hnGyx0y3qWHXA/120x120.png",
-      "match_start_time": "2026-12-10T15:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33544",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33544",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33544"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/fc-kairat-vs-universitatea-craiova/umc.cse.6y7mqphlx3p44et2o33awjapm"
-        }
-      ],
-      "crawled_at": "2026-12-11T08:41:52Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.lyuw83hrh2k86qd2k6tjk1g",
@@ -8236,7 +8084,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uNR6_ZfH7Gi215w2JrjtUA/120x120.png",
       "match_start_time": "2026-12-13T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8245,7 +8093,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8274,16 +8122,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/i4kV_7_LM6J9jXJ7fWT-9w/120x120.png",
       "match_start_time": "2026-12-13T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8312,14 +8160,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nDfAJkRU80whe4dN14rEPA/120x120.png",
       "match_start_time": "2026-12-13T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33465",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33465",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f7a619b54b1085f52bc3c83d99672df3-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8330,7 +8178,7 @@
           "url": "https://tv.apple.com/us/sporting-event/atletico-de-madrid-vs-valencia-cf/umc.cse.3fxtpx0j0zf2tldygreko88ta"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8359,7 +8207,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l3VgmpUzfryoX52SEqdjfA/120x120.png",
       "match_start_time": "2026-12-13T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
@@ -8368,7 +8216,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8396,8 +8244,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uPnm5AsyN63lkTOfgSNv7w/120x120.png",
       "match_start_time": "2026-12-13T13:00:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -8405,7 +8253,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8432,7 +8280,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_0jhJGAM3-vgh9hhFc2nqw/120x120.png",
       "match_start_time": "2026-12-13T13:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8446,7 +8294,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33567"
         }
       ],
-      "crawled_at": "2026-12-13T13:42:10Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8475,8 +8323,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3xuRRBedgx1IAHi7VoqS5Q/120x120.png",
       "match_start_time": "2026-12-13T13:30:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -8484,7 +8332,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8512,16 +8360,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gneUestm3mfAi-vjtGrokA/120x120.png",
       "match_start_time": "2026-12-13T13:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8550,9 +8398,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FJTfAy380lqFDRFsLJxiXA/120x120.png",
       "match_start_time": "2026-12-13T13:30:00Z",
-      "status": "live",
-      "home_score": 3,
-      "away_score": 3,
+      "status": "finished",
+      "home_score": 6,
+      "away_score": 5,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33566",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33566",
@@ -8568,7 +8416,7 @@
           "url": "https://tv.apple.com/us/sporting-event/groningen-vs-feyenoord/umc.cse.72i9vm59xcnif3z6wz30fq7sr"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8599,14 +8447,14 @@
       "match_start_time": "2026-12-13T13:45:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 2,
+      "away_score": 4,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8637,14 +8485,14 @@
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8674,14 +8522,14 @@
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8749,8 +8597,8 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33484",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33484",
@@ -8762,7 +8610,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33484"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8840,8 +8688,8 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kRkis3CTU0B4ZxO_22b4pQ/120x120.png",
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 2,
+      "home_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33494",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33494",
@@ -8857,7 +8705,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-internazionale-milano-vs-torino-fc/umc.cse.4uxhmflkkq8sxvsik8jeqfdzs"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8887,8 +8735,8 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ekTE_3I72FwRlfv-LItbcA/120x120.png",
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
-      "home_score": 1,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33485",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33485",
@@ -8904,7 +8752,7 @@
           "url": "https://tv.apple.com/us/sporting-event/sunderland-afc-vs-nottingham-forest/umc.cse.70nhs2ytr12wlqhm41v2uo3ai"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8934,7 +8782,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 4,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33483",
@@ -8951,7 +8799,7 @@
           "url": "https://tv.apple.com/us/sporting-event/arsenal-fc-vs-afc-bournemouth/umc.cse.788dnme53ypd7n52e6fvad8xd"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -8981,7 +8829,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LOdSx4tWRUHTRgs6i7ifpA/120x120.png",
       "match_start_time": "2026-12-13T14:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -8989,7 +8837,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9020,7 +8868,7 @@
       "match_start_time": "2026-12-13T14:30:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33476",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33476",
@@ -9036,7 +8884,7 @@
           "url": "https://tv.apple.com/us/sporting-event/1-fsv-mainz-05-vs-sc-freiburg/umc.cse.4e9m49atkjko4g05l6tb3om6r"
         }
       ],
-      "crawled_at": "2026-12-13T14:42:03Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9064,16 +8912,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vT0QMWubpXvIcbyHN63Ktg/120x120.png",
       "match_start_time": "2026-12-13T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T16:42:09Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9102,16 +8950,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EkD1Ip57OqZjXeQd6k4xBQ/120x120.png",
       "match_start_time": "2026-12-13T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9140,16 +8988,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lQrcuaX8XWCnK92Fe8gh7Q/120x120.png",
       "match_start_time": "2026-12-13T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9178,16 +9026,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LCG3ER21iOf7OvetoQC5kw/120x120.png",
       "match_start_time": "2026-12-13T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9215,9 +9063,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/llRvSOlR52--ABYOWuH-6A/120x120.png",
       "match_start_time": "2026-12-13T15:15:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33466",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33466",
@@ -9233,7 +9081,7 @@
           "url": "https://tv.apple.com/us/sporting-event/deportivo-de-a-coruna-vs-athletic-club/umc.cse.4tgley7y3vbt2ggewabm85llp"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9262,16 +9110,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sBlLGBqR3OpwvzEGtTJtNw/120x120.png",
       "match_start_time": "2026-12-13T15:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9300,16 +9148,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RGlrv03YNQ23HmZ4kQvD9Q/120x120.png",
       "match_start_time": "2026-12-13T15:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9338,16 +9186,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OjcmcJdUqptNQvRPfGeyKg/120x120.png",
       "match_start_time": "2026-12-13T15:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
@@ -9376,16 +9224,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vugHjnP5m2L_NbwmycdXXA/120x120.png",
       "match_start_time": "2026-12-13T15:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-05T00:42:31Z"
+      "crawled_at": "2026-12-13T15:42:08Z"
     },
     {
       "source": "apple",
