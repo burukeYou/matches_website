@@ -1,155 +1,6 @@
 {
-  "updated_at": "2026-12-14T16:41:54Z",
+  "updated_at": "2026-12-14T17:41:55Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.ppqqm8zhx8qdidrvi7fryb27",
-      "apple_event_id": "umc.cse.ppqqm8zhx8qdidrvi7fryb27",
-      "title": "Wisła Płock vs Raków Częstochowa",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Orlen Stadion, Płock",
-      "home_team": "Wisła Płock",
-      "home_team_id": "umc.cst.30u81c1xb9v3u19r523owwdt9",
-      "home_team_aliases": [
-        "WPL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l6iMUH8_njdvd9JZ2B2xnA/120x120.png",
-      "away_team": "Raków Częstochowa",
-      "away_team_id": "umc.cst.6m1ay8tk0wxqfkztfhliyg4te",
-      "away_team_aliases": [
-        "Raków",
-        "RCZ"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8SYE95cUMCpQsfTjvd29mg/120x120.png",
-      "match_start_time": "2026-12-11T17:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T19:41:52Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4jj6d2xzate4j088t61tod4wf",
-      "apple_event_id": "umc.cse.4jj6d2xzate4j088t61tod4wf",
-      "title": "Al Ittihad vs Al Ahli",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "King Abdullah Sports City, Jeddah",
-      "home_team": "Al Ittihad",
-      "home_team_id": "umc.cst.7olk1zi217j1q1q1msoehnyl",
-      "home_team_aliases": [
-        "ITT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4gU_wfDbN6WWFYybpcz67w/120x120.png",
-      "away_team": "Al Ahli",
-      "away_team_id": "umc.cst.1u4mqmb5w3823tsbcqywd54rk",
-      "away_team_aliases": [
-        "AHL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HRIeLLPAojpHZtQc__1IIA/120x120.png",
-      "match_start_time": "2026-12-11T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T19:41:52Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.69aau7j7y3abnv9bc7lb2a2p7",
-      "apple_event_id": "umc.cse.69aau7j7y3abnv9bc7lb2a2p7",
-      "title": "DSC Arminia Bielefeld vs 1. FC Kaiserslautern",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "SchücoArena, Bielefeld",
-      "home_team": "DSC Arminia Bielefeld",
-      "home_team_id": "umc.cst.3uv4okdv1k5qxajeyzo76c3hw",
-      "home_team_aliases": [
-        "Arminia",
-        "DSC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uovNB8Qi8GImem0ZqOOhsg/120x120.png",
-      "away_team": "1. FC Kaiserslautern",
-      "away_team_id": "umc.cst.91tyknsr314pl4y0mu86ge6c",
-      "away_team_aliases": [
-        "Kaiserslautern",
-        "FCK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sU8D8LPNvwnY9xF4r1yYDQ/120x120.png",
-      "match_start_time": "2026-12-11T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T19:41:52Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6vebve24knkik8eu7rvnwbpa7",
-      "apple_event_id": "umc.cse.6vebve24knkik8eu7rvnwbpa7",
-      "title": "1. FC Magdeburg vs 1. FC Nürnberg",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Avnet Arena, Magdeburg",
-      "home_team": "1. FC Magdeburg",
-      "home_team_id": "umc.cst.142zul4axuit059r56p3md396",
-      "home_team_aliases": [
-        "Magdeburg",
-        "FCM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rp-eUsbE6IJtCqCkuABzDg/120x120.png",
-      "away_team": "1. FC Nürnberg",
-      "away_team_id": "umc.cst.1ocnwgam13l7l5p1z4t8lxkm9",
-      "away_team_aliases": [
-        "Nürnberg",
-        "FCN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/02aiMdgTVP1BuztxAtUVCg/120x120.png",
-      "match_start_time": "2026-12-11T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T19:41:52Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.7dzb6lte4a1whuri1ky4on3po",
@@ -9047,7 +8898,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uhH224kezEW6bi1BlVVViA/120x120.png",
       "match_start_time": "2026-12-14T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -9056,7 +8907,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-14T16:41:54Z"
+      "crawled_at": "2026-12-14T17:41:55Z"
     },
     {
       "source": "apple",
@@ -9081,16 +8932,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
       "match_start_time": "2026-12-14T15:00:00Z",
-      "status": "live",
-      "home_score": 2,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 5,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-14T16:41:54Z"
+      "crawled_at": "2026-12-14T17:41:55Z"
     },
     {
       "source": "apple",
@@ -9118,16 +8969,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mz1bGsJEQJWruuL888wVfQ/120x120.png",
       "match_start_time": "2026-12-14T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T17:41:55Z"
     },
     {
       "source": "apple",
@@ -9156,9 +9007,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
       "match_start_time": "2026-12-14T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33497",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33497",
@@ -9174,7 +9025,7 @@
           "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-genoa-cfc/umc.cse.1rbze02r9h5v92bmx3y7fp6y"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-14T17:41:55Z"
     },
     {
       "source": "apple",
