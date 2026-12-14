@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-14T17:41:55Z",
+  "updated_at": "2026-12-14T18:41:56Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7dzb6lte4a1whuri1ky4on3po",
-      "apple_event_id": "umc.cse.7dzb6lte4a1whuri1ky4on3po",
-      "title": "SC Austria Lustenau vs TSV Hartberg",
-      "sport": "football",
-      "competition": "Austrian Bundesliga",
-      "competition_id": "umc.csl.2l76zvp3172st1newp19mz1ql",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "SUN MINIMEAL Arena, Lustenau",
-      "home_team": "SC Austria Lustenau",
-      "home_team_id": "umc.cst.3llj4txqxzfklo3fceooxfctk",
-      "home_team_aliases": [
-        "Lustenau",
-        "ALU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/A7DefDIzNqLrIz-iCwDxcw/120x120.png",
-      "away_team": "TSV Hartberg",
-      "away_team_id": "umc.cst.54rhuf7blbpgv84iykrp8ho6e",
-      "away_team_aliases": [
-        "Hartberg",
-        "HTB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dU2XPWzs3Pmfjn-P4oqvpQ/120x120.png",
-      "match_start_time": "2026-12-11T18:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T20:41:52Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1ea89po7t4icm2q4uaa64wy9r",
@@ -8971,14 +8933,14 @@
       "match_start_time": "2026-12-14T17:00:00Z",
       "status": "live",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-14T17:41:55Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9008,7 +8970,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
       "match_start_time": "2026-12-14T17:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33497",
@@ -9025,7 +8987,7 @@
           "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-genoa-cfc/umc.cse.1rbze02r9h5v92bmx3y7fp6y"
         }
       ],
-      "crawled_at": "2026-12-14T17:41:55Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9054,16 +9016,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y61pcOWI8WajMP6CiFmbUg/120x120.png",
       "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9090,16 +9052,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GfCmYhaWzZzVxe3ygrZkaQ/120x120.png",
       "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9126,16 +9088,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UrLTFpFytV8JNF8-NFHl6Q/120x120.png",
       "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9164,16 +9126,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
       "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9202,16 +9164,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PhM2t1TClrJ_XWiXvB4XCg/120x120.png",
       "match_start_time": "2026-12-14T18:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-06T00:42:17Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
@@ -9403,7 +9365,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33488",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33488",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/b0b8b6c1d5388ecf65082fcd99387cf5-thumbnail.jpg",
       "watch_sources": [
         {
@@ -9415,7 +9377,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-tottenham-hotspur/umc.cse.4se2tukilrihbxd9a6vt7ecmy"
         }
       ],
-      "crawled_at": "2026-12-07T05:42:12Z"
+      "crawled_at": "2026-12-14T18:41:56Z"
     },
     {
       "source": "apple",
