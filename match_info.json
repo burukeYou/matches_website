@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:41:56Z",
+  "updated_at": "2026-12-14T22:41:53Z",
   "matches": [
     {
       "source": "apple",
@@ -8362,8 +8362,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33498",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33498",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f8c4a736816b30679a7e31da12f295c9-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8374,7 +8374,7 @@
           "url": "https://tv.apple.com/us/sporting-event/juventus-fc-vs-ac-monza/umc.cse.8epvbo7nnqtzy7lfxczh3id9"
         }
       ],
-      "crawled_at": "2026-12-14T21:41:56Z"
+      "crawled_at": "2026-12-14T22:41:53Z"
     },
     {
       "source": "apple",
@@ -8403,14 +8403,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
       "match_start_time": "2026-12-14T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33488",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33488",
-      "source_names": "HD | Sky Sports Premier League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/b0b8b6c1d5388ecf65082fcd99387cf5-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8421,7 +8421,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-tottenham-hotspur/umc.cse.4se2tukilrihbxd9a6vt7ecmy"
         }
       ],
-      "crawled_at": "2026-12-14T20:41:56Z"
+      "crawled_at": "2026-12-14T22:41:53Z"
     },
     {
       "source": "apple",
@@ -8445,20 +8445,19 @@
       "away_team": "Celta de Vigo",
       "away_team_id": "umc.cst.7efbo7lplrk96uiv6zrivm1r2",
       "away_team_aliases": [
-        "Celta Vigo",
         "Celta",
         "CEL"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/u2ToNYRDZpxNxowTWY0KrQ/120x120.png",
       "match_start_time": "2026-12-14T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33469",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33469",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/460afc756c57b7624e9ec53e6c7cd781-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8469,7 +8468,7 @@
           "url": "https://tv.apple.com/us/sporting-event/rcd-espanyol-vs-celta-de-vigo/umc.cse.rt2gcnszrzh3li4zya6ddxmz"
         }
       ],
-      "crawled_at": "2026-12-14T20:41:56Z"
+      "crawled_at": "2026-12-14T22:41:53Z"
     },
     {
       "source": "apple",
@@ -8498,8 +8497,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Mu-tSg4MTIgV3rLLZUDn1g/120x120.png",
       "match_start_time": "2026-12-14T20:15:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -8507,7 +8506,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-14T21:41:56Z"
+      "crawled_at": "2026-12-14T22:41:53Z"
     },
     {
       "source": "apple",
