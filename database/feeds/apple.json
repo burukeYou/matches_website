@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:39:15Z",
+  "updated_at": "2026-12-14T23:39:16Z",
   "matches": [
     {
       "source": "apple",
@@ -9334,6 +9334,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5op1vpm32lc5oa3obaiajv25k",
+      "apple_event_id": "umc.cse.5op1vpm32lc5oa3obaiajv25k",
+      "title": "Al Ahli vs. Al Ettifaq",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Prince Abdullah Al Faisal Sports City Stadium, Jeddah",
+      "home_team": "Al Ahli",
+      "home_team_id": "umc.cst.1u4mqmb5w3823tsbcqywd54rk",
+      "home_lookup_names": [
+        "Al Ahli",
+        "AHL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HRIeLLPAojpHZtQc__1IIA/120x120.png",
+      "away_team": "Al Ettifaq",
+      "away_team_id": "umc.cst.5vnuyly1rn2d24o13ulz3wrmc",
+      "away_lookup_names": [
+        "Al Ettifaq",
+        "ETT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bclELLgPl-ynNs-283l36w/120x120.png",
+      "match_start_time": "2026-12-15T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/al-ahli-vs-al-ettifaq/umc.cse.5op1vpm32lc5oa3obaiajv25k",
+      "play_url": "https://tv.apple.com/us/sporting-event/al-ahli-vs-al-ettifaq/umc.cse.5op1vpm32lc5oa3obaiajv25k",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-14T23:39:16Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.1mth8xycpdchlt8cv85uodu8e",
       "apple_event_id": "umc.cse.1mth8xycpdchlt8cv85uodu8e",
       "title": "Kruger United vs. Siwelele",
@@ -9476,43 +9513,6 @@
       "popular": 0,
       "page_url": "",
       "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-07T00:39:16Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5op1vpm32lc5oa3obaiajv25k",
-      "apple_event_id": "umc.cse.5op1vpm32lc5oa3obaiajv25k",
-      "title": "Al Ahli vs. Al Ettifaq",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Prince Abdullah Al Faisal Sports City Stadium, Jeddah",
-      "home_team": "Al Ahli",
-      "home_team_id": "umc.cst.1u4mqmb5w3823tsbcqywd54rk",
-      "home_lookup_names": [
-        "Al Ahli",
-        "AHL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HRIeLLPAojpHZtQc__1IIA/120x120.png",
-      "away_team": "Al Ettifaq",
-      "away_team_id": "umc.cst.5vnuyly1rn2d24o13ulz3wrmc",
-      "away_lookup_names": [
-        "Al Ettifaq",
-        "ETT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bclELLgPl-ynNs-283l36w/120x120.png",
-      "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/al-ahli-vs-al-ettifaq/umc.cse.5op1vpm32lc5oa3obaiajv25k",
-      "play_url": "https://tv.apple.com/us/sporting-event/al-ahli-vs-al-ettifaq/umc.cse.5op1vpm32lc5oa3obaiajv25k",
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-07T00:39:16Z"
@@ -10345,6 +10345,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
+      "apple_event_id": "umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
+      "title": "Al Fayha vs. Al Nassr",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Al Majma'ah Sports City Stadium, Al Majma'ah",
+      "home_team": "Al Fayha",
+      "home_team_id": "umc.cst.auqng03agcu2d43olrl1z1a0",
+      "home_lookup_names": [
+        "Al Fayha",
+        "FYH"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BoEfQz4HG1l8gplc7jtuzg/120x120.png",
+      "away_team": "Al Nassr",
+      "away_team_id": "umc.cst.3usfi3pvx8lpf1k5ntug4xqms",
+      "away_lookup_names": [
+        "Al Nassr",
+        "NAS"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Akx78wLAGFRiGd9W_wkTIA/120x120.png",
+      "match_start_time": "2026-12-16T16:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://tv.apple.com/us/sporting-event/al-fayha-vs-al-nassr/umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
+      "play_url": "https://tv.apple.com/us/sporting-event/al-fayha-vs-al-nassr/umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-14T23:39:16Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6frt200vxbec1gj5k6e0bp9fe",
       "apple_event_id": "umc.cse.6frt200vxbec1gj5k6e0bp9fe",
       "title": "Polokwane City vs. Golden Arrows",
@@ -10415,43 +10452,6 @@
       "popular": 0,
       "page_url": "",
       "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-08T00:39:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
-      "apple_event_id": "umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
-      "title": "Al Fayha vs. Al Nassr",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Al Majma'ah Sports City Stadium, Al Majma'ah",
-      "home_team": "Al Fayha",
-      "home_team_id": "umc.cst.auqng03agcu2d43olrl1z1a0",
-      "home_lookup_names": [
-        "Al Fayha",
-        "FYH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BoEfQz4HG1l8gplc7jtuzg/120x120.png",
-      "away_team": "Al Nassr",
-      "away_team_id": "umc.cst.3usfi3pvx8lpf1k5ntug4xqms",
-      "away_lookup_names": [
-        "Al Nassr",
-        "NAS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Akx78wLAGFRiGd9W_wkTIA/120x120.png",
-      "match_start_time": "2026-12-16T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://tv.apple.com/us/sporting-event/al-fayha-vs-al-nassr/umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
-      "play_url": "https://tv.apple.com/us/sporting-event/al-fayha-vs-al-nassr/umc.cse.1ajapxd0nl0e2u9oxzb9ifyjq",
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-08T00:39:13Z"
@@ -11556,7 +11556,7 @@
         "ABH"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bJcb6WjJk8v5N6ubeJoMkw/120x120.png",
-      "match_start_time": "2026-12-17T17:30:00Z",
+      "match_start_time": "2026-12-17T16:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
@@ -11565,7 +11565,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/al-hilal-vs-abha/umc.cse.2xh9qccx3brzxrcp5yw8c32en",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-09T05:39:18Z"
+      "crawled_at": "2026-12-14T23:39:16Z"
     },
     {
       "source": "apple",
@@ -12644,6 +12644,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.1byoumjq6q8r58ado0upg0rbp",
+      "apple_event_id": "umc.cse.1byoumjq6q8r58ado0upg0rbp",
+      "title": "Al Taawoun vs. Al Faisaly",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Al Taawoun Club Stadium, Buraydah",
+      "home_team": "Al Taawoun",
+      "home_team_id": "umc.cst.3xfae97jjtphmxzen0yvnt4ak",
+      "home_lookup_names": [
+        "Al Taawoun",
+        "TWN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3l0Q4-wVaEXgLtIkEz2Fgg/120x120.png",
+      "away_team": "Al Faisaly",
+      "away_team_id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
+      "away_lookup_names": [
+        "Al Faisaly",
+        "FAI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
+      "match_start_time": "2026-12-18T14:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-14T23:39:16Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.47xt331sppc17l5isdb4mzmnc",
       "apple_event_id": "umc.cse.47xt331sppc17l5isdb4mzmnc",
       "title": "Amedspor vs. Göztepe",
@@ -12870,43 +12907,6 @@
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/frosinone-calcio-vs-ss-lazio/umc.cse.2t7eklec3b42xluq2jx5xms8j",
       "play_url": "https://tv.apple.com/us/sporting-event/frosinone-calcio-vs-ss-lazio/umc.cse.2t7eklec3b42xluq2jx5xms8j",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-10T00:39:18Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3zoyres1lxnsa2wdv8es3sdd4",
-      "apple_event_id": "umc.cse.3zoyres1lxnsa2wdv8es3sdd4",
-      "title": "Al Taawoun vs. Al Faisaly",
-      "sport": "football",
-      "competition": "Saudi Pro League",
-      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Al Taawoun Club Stadium, Buraydah",
-      "home_team": "Al Taawoun",
-      "home_team_id": "umc.cst.3xfae97jjtphmxzen0yvnt4ak",
-      "home_lookup_names": [
-        "Al Taawoun",
-        "TWN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3l0Q4-wVaEXgLtIkEz2Fgg/120x120.png",
-      "away_team": "Al Faisaly",
-      "away_team_id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
-      "away_lookup_names": [
-        "Al Faisaly",
-        "FAI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
-      "match_start_time": "2026-12-18T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-10T00:39:18Z"
@@ -21882,7 +21882,7 @@
         "SHB"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/snpzm2Xn4_6gFGnctx0aaA/120x120.png",
-      "match_start_time": "2026-12-21T17:30:00Z",
+      "match_start_time": "2026-12-21T17:00:00Z",
       "status": "upcoming",
       "home_score": null,
       "away_score": null,
@@ -21891,7 +21891,7 @@
       "play_url": "https://tv.apple.com/us/sporting-event/al-ittihad-vs-al-shabab/umc.cse.hrtm6eqarsq0o7e139gaqqge",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-13T00:39:12Z"
+      "crawled_at": "2026-12-14T23:39:16Z"
     },
     {
       "source": "apple",

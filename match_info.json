@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:41:53Z",
+  "updated_at": "2026-12-14T23:41:54Z",
   "matches": [
     {
       "source": "apple",
@@ -10470,6 +10470,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-10T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1byoumjq6q8r58ado0upg0rbp",
+      "apple_event_id": "umc.cse.1byoumjq6q8r58ado0upg0rbp",
+      "title": "Al Taawoun vs Al Faisaly",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Al Taawoun Club Stadium, Buraydah",
+      "home_team": "Al Taawoun",
+      "home_team_id": "umc.cst.3xfae97jjtphmxzen0yvnt4ak",
+      "home_team_aliases": [
+        "TWN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3l0Q4-wVaEXgLtIkEz2Fgg/120x120.png",
+      "away_team": "Al Faisaly",
+      "away_team_id": "umc.cst.32cd85je4xfvy5j68srqa6drj",
+      "away_team_aliases": [
+        "FAI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
+      "match_start_time": "2026-12-18T14:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-14T23:41:54Z"
     },
     {
       "source": "apple",
