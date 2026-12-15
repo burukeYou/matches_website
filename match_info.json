@@ -1,160 +1,6 @@
 {
-  "updated_at": "2026-12-15T17:41:25Z",
+  "updated_at": "2026-12-15T18:41:32Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6gh08wnjt6z4m60ngmlfalsem",
-      "apple_event_id": "umc.cse.6gh08wnjt6z4m60ngmlfalsem",
-      "title": "Heerenveen vs Go Ahead Eagles",
-      "sport": "football",
-      "competition": "Dutch Eredivisie",
-      "competition_id": "umc.csl.orn27hsx1v8ezdx6pgz5s61b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Abe Lenstra Stadion, Heerenveen",
-      "home_team": "Heerenveen",
-      "home_team_id": "umc.cst.4zfgd41x2xs9yo9ng6bbg98mi",
-      "home_team_aliases": [
-        "HEE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NOGfS_MyOK_mxeqRY-w31g/120x120.png",
-      "away_team": "Go Ahead Eagles",
-      "away_team_id": "umc.cst.eo4p74b5p7ta1ctbhuejdh6s",
-      "away_team_aliases": [
-        "GAE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jrO0q2PZ2nVPD5S5va8Gfg/120x120.png",
-      "match_start_time": "2026-12-12T17:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33563",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33563",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33563"
-        }
-      ],
-      "crawled_at": "2026-12-12T20:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2f7na0ph4bj9yp8ph5ept7116",
-      "apple_event_id": "umc.cse.2f7na0ph4bj9yp8ph5ept7116",
-      "title": "CS Marítimo vs Rio Ave FC",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio do Marítimo, Funchal",
-      "home_team": "CS Marítimo",
-      "home_team_id": "umc.cst.2dtpdet3vkq7fk7m7waqnykpx",
-      "home_team_aliases": [
-        "Marítimo",
-        "MAR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/AMcTPMYZ5gJv_b6u82dSxw/120x120.png",
-      "away_team": "Rio Ave FC",
-      "away_team_id": "umc.cst.fvb4xr00q1yqfwn9x8m1pyuu",
-      "away_team_aliases": [
-        "Rio Ave",
-        "RAV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/B6FWyU1GDc1IhPP3JzrzMA/120x120.png",
-      "match_start_time": "2026-12-12T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T20:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3a4j04ccrg7wjlthlip97war7",
-      "apple_event_id": "umc.cse.3a4j04ccrg7wjlthlip97war7",
-      "title": "SK Rapid Wien vs Ried",
-      "sport": "football",
-      "competition": "Austrian Bundesliga",
-      "competition_id": "umc.csl.2l76zvp3172st1newp19mz1ql",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Allianz Stadion, Vienna",
-      "home_team": "SK Rapid Wien",
-      "home_team_id": "umc.cst.1qxial91pfg181bytjy0jxo2",
-      "home_team_aliases": [
-        "SK Rapid",
-        "SCR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vEDSOtg5VPC8dHJA8EeB2A/120x120.png",
-      "away_team": "Ried",
-      "away_team_id": "umc.cst.6f0apawblnzpz3q4ksi6eln6b",
-      "away_team_aliases": [
-        "SVR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aOrZtVfF4Kp7xyOBtKm2Dw/120x120.png",
-      "match_start_time": "2026-12-12T18:30:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T20:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7jkw850pkiokqvq8eervzq80h",
-      "apple_event_id": "umc.cse.7jkw850pkiokqvq8eervzq80h",
-      "title": "U.C. Sampdoria vs L.R. Vicenza",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Luigi Ferraris, Genova",
-      "home_team": "U.C. Sampdoria",
-      "home_team_id": "umc.cst.5kh47u37s6dyrvd3sqr4q5fvw",
-      "home_team_aliases": [
-        "Sampdoria",
-        "SAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/91FkrxbP-2UQjmtMduKI6w/120x120.png",
-      "away_team": "L.R. Vicenza",
-      "away_team_id": "umc.cst.31gopxqtatqn04gwreba69med",
-      "away_team_aliases": [
-        "Vicenza",
-        "VIC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KC2u0bVgYpkYIgaJGi4eaw/120x120.png",
-      "match_start_time": "2026-12-12T18:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T20:42:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4p8d31hlzjvzwo2dqtv0rcesu",
@@ -4982,7 +4828,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/n43WB0x0YhhYV6svKAYS3Q/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -4990,7 +4836,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5019,14 +4865,14 @@
       "match_start_time": "2026-12-15T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5054,7 +4900,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3cdW9dictSN0GogC5tNABQ/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -5062,7 +4908,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5163,9 +5009,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3Pk5t3aqSboEtTWnoe967w/120x120.png",
       "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33892",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33892",
@@ -5181,7 +5027,7 @@
           "url": "https://tv.apple.com/us/sporting-event/europa-vs-malaga-cf/umc.cse.1zcs50bjaghf4bcajj0x33wnk"
         }
       ],
-      "crawled_at": "2026-12-15T10:41:25Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5210,9 +5056,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
       "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33893",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33893",
@@ -5228,7 +5074,7 @@
           "url": "https://tv.apple.com/us/sporting-event/zamora-vs-real-betis-balompie/umc.cse.2by1dti89ruabljv30su7w0k6"
         }
       ],
-      "crawled_at": "2026-12-15T10:41:25Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5255,16 +5101,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
       "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T00:42:14Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
@@ -5291,16 +5137,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nO9mswnIaFzzWu8-UYFRGQ/120x120.png",
       "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-07T00:42:14Z"
+      "crawled_at": "2026-12-15T18:41:32Z"
     },
     {
       "source": "apple",
