@@ -1,82 +1,6 @@
 {
-  "updated_at": "2026-12-15T20:41:25Z",
+  "updated_at": "2026-12-15T21:41:24Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.67yvl042evmvvba32rm1i88zp",
-      "apple_event_id": "umc.cse.67yvl042evmvvba32rm1i88zp",
-      "title": "Orense SC vs Manta F.C.",
-      "sport": "football",
-      "competition": "Ecuadorian Serie A",
-      "competition_id": "umc.csl.62r6hsdmio8pgsysvxhi2xf8i",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio 9 de Mayo Banco de Machala, Machala",
-      "home_team": "Orense SC",
-      "home_team_id": "umc.cst.2mzy5z2g4i3jtc7sxkp25kapm",
-      "home_team_aliases": [
-        "Orense",
-        "ORE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aDw6BzpUjIFwg5R7QES_JA/120x120.png",
-      "away_team": "Manta F.C.",
-      "away_team_id": "umc.cst.5sb903agy57vniax0rj7zddl1",
-      "away_team_aliases": [
-        "Manta",
-        "MAN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hccGhnzeEcNjKr6RlFI2dw/120x120.png",
-      "match_start_time": "2026-12-12T21:30:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T23:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.ai346xwjzshvnwwxtc38d741",
-      "apple_event_id": "umc.cse.ai346xwjzshvnwwxtc38d741",
-      "title": "Delfín SC vs Club Técnico Universitario",
-      "sport": "football",
-      "competition": "Ecuadorian Serie A",
-      "competition_id": "umc.csl.62r6hsdmio8pgsysvxhi2xf8i",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Jocay, Manta",
-      "home_team": "Delfín SC",
-      "home_team_id": "umc.cst.3c1cyqjya4n6veogaxah72hb5",
-      "home_team_aliases": [
-        "Delfín",
-        "DEL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IQdmg-KfP5geUp02k49ftw/120x120.png",
-      "away_team": "Club Técnico Universitario",
-      "away_team_id": "umc.cst.4mdy83ky95azv150npaeut0c5",
-      "away_team_aliases": [
-        "Técnico U",
-        "TEC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mmkeZw3gCqXCP8O3wZV_zg/120x120.png",
-      "match_start_time": "2026-12-12T21:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T23:42:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.78zvi5dt9mff6veg9hpo4esy3",
@@ -4472,7 +4396,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/rXIxvRLp-g4bO3LYQ0I4uw/120x120.png",
       "match_start_time": "2026-12-15T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -4481,7 +4405,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4508,16 +4432,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mntdifRP5zZSiCJGzX--hg/120x120.png",
       "match_start_time": "2026-12-15T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4548,7 +4472,7 @@
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33891",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33891",
@@ -4564,7 +4488,7 @@
           "url": "https://tv.apple.com/us/sporting-event/bologna-fc-1909-vs-palermo-fc/umc.cse.1fbv6fpldkbipvjzetwg8fsul"
         }
       ],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4594,7 +4518,7 @@
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 2,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33896",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33896",
@@ -4610,7 +4534,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-zaragoza-vs-fc-barcelona/umc.cse.266a1w8h1f9xr5shuk5fcm78q"
         }
       ],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4639,7 +4563,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 5,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33889",
@@ -4656,7 +4580,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-bradford-city/umc.cse.33k15jx4q9kvglxsvhry6vrct"
         }
       ],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4687,7 +4611,7 @@
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33895",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33895",
@@ -4703,7 +4627,7 @@
           "url": "https://tv.apple.com/us/sporting-event/cartagena-vs-sevilla-fc/umc.cse.405q67ka64qewzg0ksok4vphs"
         }
       ],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -4733,7 +4657,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YT6D2ww4ARMvyZuqQRDc1A/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33894",
@@ -4750,7 +4674,7 @@
           "url": "https://tv.apple.com/us/sporting-event/antequera-vs-villarreal-cf/umc.cse.7jhxnbqmgbqcb76xvxs6mixho"
         }
       ],
-      "crawled_at": "2026-12-15T20:41:25Z"
+      "crawled_at": "2026-12-15T21:41:24Z"
     },
     {
       "source": "apple",
@@ -8556,81 +8480,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2gu30ztjylr4cbb6z629nwcl7",
-      "apple_event_id": "umc.cse.2gu30ztjylr4cbb6z629nwcl7",
-      "title": "Aston Villa vs London City Lionesses",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Villa Park, Birmingham",
-      "home_team": "Aston Villa",
-      "home_team_id": "umc.cst.4al1si3k7vaa8upiin45tnu1d",
-      "home_team_aliases": [
-        "AST"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
-      "away_team": "London City Lionesses",
-      "away_team_id": "umc.cst.5lk47kejalg1h1u5vte44n3n0",
-      "away_team_aliases": [
-        "London City",
-        "LCL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/7nQ-aWZ7HbsCx66kLqU5hA/120x120.png",
-      "match_start_time": "2026-12-19T12:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T00:41:58Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6pmbeqlcpv15ffu1dzhju6usm",
-      "apple_event_id": "umc.cse.6pmbeqlcpv15ffu1dzhju6usm",
-      "title": "Brighton & Hove Albion vs Chelsea FC",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Broadfield Stadium, Crawley, West Sussex",
-      "home_team": "Brighton & Hove Albion",
-      "home_team_id": "umc.cst.6y9gd8hsi617lr96v4oca6yfv",
-      "home_team_aliases": [
-        "Brighton",
-        "BHA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9EjrEI1RoylnBhBOvOyEXw/120x120.png",
-      "away_team": "Chelsea FC",
-      "away_team_id": "umc.cst.g50qbbxebaytvsleggag4vol",
-      "away_team_aliases": [
-        "Chelsea",
-        "CHE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/898yMHtkY9F1Ef7qLXsZOQ/120x120.png",
-      "match_start_time": "2026-12-19T12:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-11T00:41:58Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.2trmit52sb1twl62nenb6uofj",
       "apple_event_id": "umc.cse.2trmit52sb1twl62nenb6uofj",
       "title": "CE Sabadell FC vs UD Las Palmas",
@@ -12419,82 +12268,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.1djkkk6gaa22v87p7kw5lvgs8",
-      "apple_event_id": "umc.cse.1djkkk6gaa22v87p7kw5lvgs8",
-      "title": "Charlton Athletic vs Arsenal FC",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "The Valley, London",
-      "home_team": "Charlton Athletic",
-      "home_team_id": "umc.cst.4bjk7kugi1vfs60jvaw4vk0bu",
-      "home_team_aliases": [
-        "Charlton",
-        "CHA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eH-wLmeQJO_jP51jhggcBA/120x120.png",
-      "away_team": "Arsenal FC",
-      "away_team_id": "umc.cst.1rrq6s6vizzfswyfa613r63h0",
-      "away_team_aliases": [
-        "Arsenal",
-        "ARS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/W3CHUflXhcDo3nCUgRtTRg/120x120.png",
-      "match_start_time": "2026-12-20T12:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2ekiqnr1km1jxq829q2za4o3v",
-      "apple_event_id": "umc.cse.2ekiqnr1km1jxq829q2za4o3v",
-      "title": "Manchester City vs Everton FC",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Academy Stadium, Manchester",
-      "home_team": "Manchester City",
-      "home_team_id": "umc.cst.3gefaik41ehw8k629nbvsfj8o",
-      "home_team_aliases": [
-        "Man City",
-        "MCI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GRBqThToVU4QDFQ1YORvjA/120x120.png",
-      "away_team": "Everton FC",
-      "away_team_id": "umc.cst.5yip8nytl0n8xyl8fbzinus13",
-      "away_team_aliases": [
-        "Everton",
-        "EVE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
-      "match_start_time": "2026-12-20T12:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.49uaht1xlwndca1o15kic4yag",
       "apple_event_id": "umc.cse.49uaht1xlwndca1o15kic4yag",
       "title": "Aberdeen FC vs Celtic FC",
@@ -13278,81 +13051,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2m3a6xha3nhv2lzna2jtdw34y",
-      "apple_event_id": "umc.cse.2m3a6xha3nhv2lzna2jtdw34y",
-      "title": "Liverpool FC vs Crystal Palace",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "BrewDog Stadium, St Helens",
-      "home_team": "Liverpool FC",
-      "home_team_id": "umc.cst.2ixxl0hxwbn4vbi8ru7p3whyw",
-      "home_team_aliases": [
-        "Liverpool",
-        "LIV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/X7qN4_U04GtgHU6P8jAX4w/120x120.png",
-      "away_team": "Crystal Palace",
-      "away_team_id": "umc.cst.4wwusbb3hya4z8xo2yiuz3pky",
-      "away_team_aliases": [
-        "CRY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
-      "match_start_time": "2026-12-20T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3u89s6cxzrgivf9zx3qre7236",
-      "apple_event_id": "umc.cse.3u89s6cxzrgivf9zx3qre7236",
-      "title": "West Ham United vs Birmingham City",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Victoria Road Stadium, Dagenham",
-      "home_team": "West Ham United",
-      "home_team_id": "umc.cst.5cnrw0f2ixhfzp84xby8q89m4",
-      "home_team_aliases": [
-        "West Ham",
-        "WHU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dmL2pcmZ6Fn5yIAhKj2CkQ/120x120.png",
-      "away_team": "Birmingham City",
-      "away_team_id": "umc.cst.67dbslfzgvfzbvesoj5f5btr3",
-      "away_team_aliases": [
-        "Birmingham",
-        "BIR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9UU53NB2SfkOHG_dXQ3rcg/120x120.png",
-      "match_start_time": "2026-12-20T14:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.4t8efjojqfb4ph2m0lxxaaao4",
       "apple_event_id": "umc.cse.4t8efjojqfb4ph2m0lxxaaao4",
       "title": "US Catanzaro 1929 vs SS Arezzo",
@@ -13610,44 +13308,6 @@
         }
       ],
       "crawled_at": "2026-12-14T05:41:53Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4f5reku3waeu0zaq4pt0q7t4r",
-      "apple_event_id": "umc.cse.4f5reku3waeu0zaq4pt0q7t4r",
-      "title": "Manchester United vs Tottenham Hotspur",
-      "sport": "football",
-      "competition": "English Women's Super League",
-      "competition_id": "umc.csl.6mwap5v1y9bns4x629scmbimv",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Progress with Unity Stadium, Leigh",
-      "home_team": "Manchester United",
-      "home_team_id": "umc.cst.5qr49d06i1n1uhb1aeqpynu7h",
-      "home_team_aliases": [
-        "Man Utd",
-        "MNU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/602TSr-p3OFUiw4h0YQF9w/120x120.png",
-      "away_team": "Tottenham Hotspur",
-      "away_team_id": "umc.cst.1440rrjdq8ro6pof9hjsfyvb",
-      "away_team_aliases": [
-        "Spurs",
-        "TOT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
-      "match_start_time": "2026-12-20T14:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
     },
     {
       "source": "apple",
