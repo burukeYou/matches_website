@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:41:54Z",
+  "updated_at": "2026-12-15T00:41:26Z",
   "matches": [
     {
       "source": "apple",
@@ -19827,6 +19827,152 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-14T00:41:56Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1eijb335r7rrlcevtyz9sqly8",
+      "apple_event_id": "umc.cse.1eijb335r7rrlcevtyz9sqly8",
+      "title": "Al Masry vs El Gouna",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "New Suez Stadium, as-Suways (Suez)",
+      "home_team": "Al Masry",
+      "home_team_id": "umc.cst.70attbddsbkuvvi123ics0w38",
+      "home_team_aliases": [
+        "MAS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DQJpK09xXhREXlrB_CIj8g/120x120.png",
+      "away_team": "El Gouna",
+      "away_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
+      "away_team_aliases": [
+        "GOU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
+      "match_start_time": "2026-12-23T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-15T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3tedxzjef4cx8xtihmnq1ii9d",
+      "apple_event_id": "umc.cse.3tedxzjef4cx8xtihmnq1ii9d",
+      "title": "Zamalek vs El Gaish",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Suez Canal Stadium, Ismailia",
+      "home_team": "Zamalek",
+      "home_team_id": "umc.cst.3lcro0a0zvu7dc6sjwsyc27dy",
+      "home_team_aliases": [
+        "ZAM"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uhH224kezEW6bi1BlVVViA/120x120.png",
+      "away_team": "El Gaish",
+      "away_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
+      "away_team_aliases": [
+        "TLG"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
+      "match_start_time": "2026-12-23T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-15T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.49q37hyj4epdnchvoqrkw3tql",
+      "apple_event_id": "umc.cse.49q37hyj4epdnchvoqrkw3tql",
+      "title": "Smouha vs Pyramids",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Borg El Arab Stadium, Borg El Arab",
+      "home_team": "Smouha",
+      "home_team_id": "umc.cst.42szkzeaq5vgy4lc0q6kyv7ov",
+      "home_team_aliases": [
+        "SMO"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1vREVEPni8zE94zfE5BGdA/120x120.png",
+      "away_team": "Pyramids",
+      "away_team_id": "umc.cst.2nzalap6r50vvobe7blgi982a",
+      "away_team_aliases": [
+        "PYR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
+      "match_start_time": "2026-12-23T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-15T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.56na06pya0h4r2wut42y8n9fa",
+      "apple_event_id": "umc.cse.56na06pya0h4r2wut42y8n9fa",
+      "title": "Olympiacos FC vs AEK Athens FC",
+      "sport": "football",
+      "competition": "Greek Super League",
+      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "G. Karaiskakis Stadium, Piraeus",
+      "home_team": "Olympiacos FC",
+      "home_team_id": "umc.cst.5yc3ksyjh0skg8amywuxngt13",
+      "home_team_aliases": [
+        "Olympiacos",
+        "OLY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lQrcuaX8XWCnK92Fe8gh7Q/120x120.png",
+      "away_team": "AEK Athens FC",
+      "away_team_id": "umc.cst.6v2avmmc42ag2vjo0ueu8hex5",
+      "away_team_aliases": [
+        "AEK Athens",
+        "AEK"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
+      "match_start_time": "2026-12-23T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-15T00:41:26Z"
     }
   ]
 }
