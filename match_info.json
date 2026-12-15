@@ -1,231 +1,6 @@
 {
-  "updated_at": "2026-12-15T18:41:32Z",
+  "updated_at": "2026-12-15T19:41:22Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4p8d31hlzjvzwo2dqtv0rcesu",
-      "apple_event_id": "umc.cse.4p8d31hlzjvzwo2dqtv0rcesu",
-      "title": "FC Metz vs Stade de Reims",
-      "sport": "football",
-      "competition": "Ligue 2",
-      "competition_id": "umc.csl.4jl5m9pzf237p8qgxazw3fnna",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Saint-Symphorien, Longeville-lès-Metz",
-      "home_team": "FC Metz",
-      "home_team_id": "umc.cst.62tw86o8yz6kv6ny8vf82nal",
-      "home_team_aliases": [
-        "Metz",
-        "METZ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/miHuV8LRPgWgNKP5m0Smgg/120x120.png",
-      "away_team": "Stade de Reims",
-      "away_team_id": "umc.cst.30x5ilx9xbx0kcw8clgl34dgp",
-      "away_team_aliases": [
-        "Reims",
-        "SDR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2AqgQNgiDPHAcP92GbjWxg/120x120.png",
-      "match_start_time": "2026-12-12T19:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6wsmv3zikr0mahgh3he3lp98v",
-      "apple_event_id": "umc.cse.6wsmv3zikr0mahgh3he3lp98v",
-      "title": "Francs Borains vs Patro Eisden",
-      "sport": "football",
-      "competition": "Belgian Challenger Pro League",
-      "competition_id": "umc.csl.4mapkkdiipr98pb689ml0fg45",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Robert Urbain, Boussu",
-      "home_team": "Francs Borains",
-      "home_team_id": "umc.cst.3gtim5myn6aqzcextp9vmdsy",
-      "home_team_aliases": [
-        "FRB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vZIKEbu-Be0ZYpxIQizwLQ/120x120.png",
-      "away_team": "Patro Eisden",
-      "away_team_id": "umc.cst.4qlgliaqwxzxkvbxnh0a5p7qy",
-      "away_team_aliases": [
-        "PAT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ChPTMCo3GMOGOUAc4luNJQ/120x120.png",
-      "match_start_time": "2026-12-12T19:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.230f8pbi7qg6xh3nbdqdnix11",
-      "apple_event_id": "umc.cse.230f8pbi7qg6xh3nbdqdnix11",
-      "title": "WKS Śląsk Wrocław vs Górnik Zabrze",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Tarczyński Arena Wrocław, Wrocław",
-      "home_team": "WKS Śląsk Wrocław",
-      "home_team_id": "umc.cst.5ts7numfv7cuwt1rioww44lsq",
-      "home_team_aliases": [
-        "Śląsk",
-        "SLA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vBHlkXRjurx8wcjiLrRkgQ/120x120.png",
-      "away_team": "Górnik Zabrze",
-      "away_team_id": "umc.cst.61kup9smbhv5ioir784vrxha4",
-      "away_team_aliases": [
-        "GOR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5G9jKsErobOVe_O8_bdz1w/120x120.png",
-      "match_start_time": "2026-12-12T19:15:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5hllacyruwr7jow3ase146kmf",
-      "apple_event_id": "umc.cse.5hllacyruwr7jow3ase146kmf",
-      "title": "Deportivo Alavés vs Real Madrid CF",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mendizorroza, Vitoria-Gasteiz",
-      "home_team": "Deportivo Alavés",
-      "home_team_id": "umc.cst.1btekg63oh5po8usyd6qlxfop",
-      "home_team_aliases": [
-        "Alavés",
-        "ALA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FS3Xi6VTnrcr7-fMDZUiVw/120x120.png",
-      "away_team": "Real Madrid CF",
-      "away_team_id": "umc.cst.266yjzgwm0bogcws3f2ohu853",
-      "away_team_aliases": [
-        "Real Madrid",
-        "RMA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KedR6TDHCrxcK0jdLfIHXQ/120x120.png",
-      "match_start_time": "2026-12-12T19:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6y4tujswytp75sdhi3kyyz24s",
-      "apple_event_id": "umc.cse.6y4tujswytp75sdhi3kyyz24s",
-      "title": "SG Dynamo Dresden vs FC Energie Cottbus",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Rudolf-Harbig-Stadion, Dresden",
-      "home_team": "SG Dynamo Dresden",
-      "home_team_id": "umc.cst.6cgrmhb0ytxbmz93z5yr653r5",
-      "home_team_aliases": [
-        "Dresden",
-        "SGD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/B-j4G_rjmHG8vHYNizv_Qw/120x120.png",
-      "away_team": "FC Energie Cottbus",
-      "away_team_id": "umc.cst.45lvnqbeqo47plvpvb8vgnbjl",
-      "away_team_aliases": [
-        "Energie",
-        "FCE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dGFHJ7rKMUON_vYWZk2-vQ/120x120.png",
-      "match_start_time": "2026-12-12T19:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.y2er7ojcq5w2zvp6c0yyvkbp",
-      "apple_event_id": "umc.cse.y2er7ojcq5w2zvp6c0yyvkbp",
-      "title": "BSC Young Boys vs FC Lausanne-Sport",
-      "sport": "football",
-      "competition": "Swiss Super League",
-      "competition_id": "umc.csl.232nyz2sj7ocetrr8au3j5sfh",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadion Wankdorf, Bern",
-      "home_team": "BSC Young Boys",
-      "home_team_id": "umc.cst.7hyfazlth28a79r0orc04qwik",
-      "home_team_aliases": [
-        "Young Boys",
-        "YB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/23BAq8wOYFkGcxeGMSMOpw/120x120.png",
-      "away_team": "FC Lausanne-Sport",
-      "away_team_id": "umc.cst.3yhohkr94dm30ptoekd9pp9ez",
-      "away_team_aliases": [
-        "Lausanne-Sport",
-        "LS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/aXjgcNuWi4oUtRprYy2B8A/120x120.png",
-      "match_start_time": "2026-12-12T19:30:00Z",
-      "status": "finished",
-      "home_score": 5,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T21:42:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.15lso0del55woboh5j8w5iz5g",
@@ -4827,16 +4602,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/n43WB0x0YhhYV6svKAYS3Q/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T18:41:32Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -4863,16 +4638,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/s_841C8AtZL74-k97M51pw/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T18:41:32Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -4899,16 +4674,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3cdW9dictSN0GogC5tNABQ/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T18:41:32Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -4935,7 +4710,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OyT8u3ZIcKHvjhJvkpIVyg/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -4944,7 +4719,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -4971,16 +4746,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CoB5jOdyqmQDZkg1kGTHVg/120x120.png",
       "match_start_time": "2026-12-15T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -5058,7 +4833,7 @@
       "match_start_time": "2026-12-15T18:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33893",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33893",
@@ -5074,7 +4849,7 @@
           "url": "https://tv.apple.com/us/sporting-event/zamora-vs-real-betis-balompie/umc.cse.2by1dti89ruabljv30su7w0k6"
         }
       ],
-      "crawled_at": "2026-12-15T18:41:32Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
@@ -5102,7 +4877,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
       "match_start_time": "2026-12-15T18:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -5110,7 +4885,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-15T18:41:32Z"
+      "crawled_at": "2026-12-15T19:41:22Z"
     },
     {
       "source": "apple",
