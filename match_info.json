@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:41:24Z",
+  "updated_at": "2026-12-15T22:41:22Z",
   "matches": [
     {
       "source": "apple",
@@ -4470,14 +4470,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iTN994UfSaYuj3i-ZhI7jA/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 3,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33891",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33891",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/8f96482c9283b70550b280bc86d5d747-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4488,7 +4488,7 @@
           "url": "https://tv.apple.com/us/sporting-event/bologna-fc-1909-vs-palermo-fc/umc.cse.1fbv6fpldkbipvjzetwg8fsul"
         }
       ],
-      "crawled_at": "2026-12-15T21:41:24Z"
+      "crawled_at": "2026-12-15T22:41:22Z"
     },
     {
       "source": "apple",
@@ -4516,14 +4516,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOMbcK2UT6E_SHzywKEBw/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33896",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33896",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/5c6dda37da8db5065edebc7f46b4d5c8-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4534,7 +4534,7 @@
           "url": "https://tv.apple.com/us/sporting-event/real-zaragoza-vs-fc-barcelona/umc.cse.266a1w8h1f9xr5shuk5fcm78q"
         }
       ],
-      "crawled_at": "2026-12-15T21:41:24Z"
+      "crawled_at": "2026-12-15T22:41:22Z"
     },
     {
       "source": "apple",
@@ -4562,14 +4562,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 5,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33889",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33889",
-      "source_names": "HD | Sky Sports Football",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/47213b3df722603866f47f4e0a65ed04-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4580,7 +4580,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-bradford-city/umc.cse.33k15jx4q9kvglxsvhry6vrct"
         }
       ],
-      "crawled_at": "2026-12-15T21:41:24Z"
+      "crawled_at": "2026-12-15T22:41:22Z"
     },
     {
       "source": "apple",
@@ -4597,7 +4597,6 @@
       "home_team": "Cartagena",
       "home_team_id": "umc.cst.5wsduxh1kbyay2d4c8o5wn4kf",
       "home_team_aliases": [
-        "FC Cartagena",
         "CAR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2aV8Qy4oeHSwnWpk2Dty3w/120x120.png",
@@ -4610,13 +4609,13 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YwZ4iXd7x7Hd7hhYUeUiog/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33895",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33895",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/eabaea880b993ed58ee61494db71b47a-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4627,7 +4626,7 @@
           "url": "https://tv.apple.com/us/sporting-event/cartagena-vs-sevilla-fc/umc.cse.405q67ka64qewzg0ksok4vphs"
         }
       ],
-      "crawled_at": "2026-12-15T21:41:24Z"
+      "crawled_at": "2026-12-15T22:41:22Z"
     },
     {
       "source": "apple",
@@ -4644,7 +4643,6 @@
       "home_team": "Antequera",
       "home_team_id": "umc.cst.6gcoko9lc8k9dat9qwp6e2g1s",
       "home_team_aliases": [
-        "Antequera CF",
         "ANT"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/U3c6zIZcWJ1qxL4ZvFWcxw/120x120.png",
@@ -4656,14 +4654,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YT6D2ww4ARMvyZuqQRDc1A/120x120.png",
       "match_start_time": "2026-12-15T20:00:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 5,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33894",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33894",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/2bdf9fc84e4236a269a59a2db1fd882f-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -4674,7 +4672,7 @@
           "url": "https://tv.apple.com/us/sporting-event/antequera-vs-villarreal-cf/umc.cse.7jhxnbqmgbqcb76xvxs6mixho"
         }
       ],
-      "crawled_at": "2026-12-15T21:41:24Z"
+      "crawled_at": "2026-12-15T22:41:22Z"
     },
     {
       "source": "apple",
