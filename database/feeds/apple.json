@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:39:17Z",
+  "updated_at": "2026-12-15T08:39:14Z",
   "matches": [
     {
       "source": "apple",
@@ -4577,15 +4577,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kE5sp8zv_iGforGBLFzHmg/120x120.png",
       "match_start_time": "2026-12-15T08:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-brisbane-roar-fc/umc.cse.1yhuctze5froee9z6yxysrild",
       "play_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-brisbane-roar-fc/umc.cse.1yhuctze5froee9z6yxysrild",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-07T00:39:16Z"
+      "crawled_at": "2026-12-15T08:39:14Z"
     },
     {
       "source": "apple",
@@ -8087,6 +8087,44 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
+      "apple_event_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
+      "title": "Reims vs. Rouen",
+      "sport": "football",
+      "competition": "Coupe de France",
+      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stade Auguste-Delaune, Reims",
+      "home_team": "Stade de Reims",
+      "home_team_id": "umc.cst.30x5ilx9xbx0kcw8clgl34dgp",
+      "home_lookup_names": [
+        "Stade de Reims",
+        "Reims",
+        "SDR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2AqgQNgiDPHAcP92GbjWxg/120x120.png",
+      "away_team": "Rouen",
+      "away_team_id": "umc.cst.5pow24w7pinmp70z070ib4via",
+      "away_lookup_names": [
+        "Rouen",
+        "ROU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QfKLQPnipFnYYb9w2_pOLQ/120x120.png",
+      "match_start_time": "2026-12-18T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-15T08:39:14Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6yxighzx738l0co5p408xplmv",
       "apple_event_id": "umc.cse.6yxighzx738l0co5p408xplmv",
       "title": "Kasımpaşa vs. Fenerbahçe",
@@ -9799,43 +9837,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4vs6thibm6gkj8zko2h4z65my",
-      "apple_event_id": "umc.cse.4vs6thibm6gkj8zko2h4z65my",
-      "title": "Thaon vs. Quevilly-Rouen Metropole",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Robert Sayer, Thaon-les-Vosges",
-      "home_team": "Thaon",
-      "home_team_id": "umc.cst.51qp8dqrrfqoaclzngmhqz6w9",
-      "home_lookup_names": [
-        "Thaon",
-        "THA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gEXNP5wC60rxVeVgY-K__w/120x120.png",
-      "away_team": "Quevilly-Rouen Metropole",
-      "away_team_id": "umc.cst.xcrx2k0e1rr9fhxlchmej8q",
-      "away_lookup_names": [
-        "Quevilly-Rouen Metropole",
-        "QRM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/h1-Fn8x9KpTLN2_V5xdUhg/120x120.png",
-      "match_start_time": "2026-12-19T12:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-11T06:39:16Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.5yfyswo0jyp7zw8g4mle9muvo",
       "apple_event_id": "umc.cse.5yfyswo0jyp7zw8g4mle9muvo",
       "title": "St. Pauli vs. Hertha",
@@ -10989,31 +10990,30 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
-      "apple_event_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
-      "title": "Reims vs. Rouen",
+      "source_match_id": "umc.cse.5a6em91r97x7722k44urrm518",
+      "apple_event_id": "umc.cse.5a6em91r97x7722k44urrm518",
+      "title": "Thaon vs. Quevilly-Rouen Metropole",
       "sport": "football",
       "competition": "Coupe de France",
       "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade Auguste-Delaune, Reims",
-      "home_team": "Stade de Reims",
-      "home_team_id": "umc.cst.30x5ilx9xbx0kcw8clgl34dgp",
+      "venue": "Stade Robert Sayer, Thaon-les-Vosges",
+      "home_team": "Thaon",
+      "home_team_id": "umc.cst.51qp8dqrrfqoaclzngmhqz6w9",
       "home_lookup_names": [
-        "Stade de Reims",
-        "Reims",
-        "SDR"
+        "Thaon",
+        "THA"
       ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2AqgQNgiDPHAcP92GbjWxg/120x120.png",
-      "away_team": "Rouen",
-      "away_team_id": "umc.cst.5pow24w7pinmp70z070ib4via",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gEXNP5wC60rxVeVgY-K__w/120x120.png",
+      "away_team": "Quevilly-Rouen Metropole",
+      "away_team_id": "umc.cst.xcrx2k0e1rr9fhxlchmej8q",
       "away_lookup_names": [
-        "Rouen",
-        "ROU"
+        "Quevilly-Rouen Metropole",
+        "QRM"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QfKLQPnipFnYYb9w2_pOLQ/120x120.png",
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/h1-Fn8x9KpTLN2_V5xdUhg/120x120.png",
       "match_start_time": "2026-12-19T14:30:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -11023,7 +11023,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-11T06:39:16Z"
+      "crawled_at": "2026-12-15T08:39:14Z"
     },
     {
       "source": "apple",

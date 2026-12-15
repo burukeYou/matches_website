@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:41:25Z",
+  "updated_at": "2026-12-15T08:41:24Z",
   "matches": [
     {
       "source": "apple",
@@ -10472,6 +10472,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
+      "apple_event_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
+      "title": "Stade de Reims vs Rouen",
+      "sport": "football",
+      "competition": "Coupe de France",
+      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stade Auguste-Delaune, Reims",
+      "home_team": "Stade de Reims",
+      "home_team_id": "umc.cst.30x5ilx9xbx0kcw8clgl34dgp",
+      "home_team_aliases": [
+        "Reims",
+        "SDR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2AqgQNgiDPHAcP92GbjWxg/120x120.png",
+      "away_team": "Rouen",
+      "away_team_id": "umc.cst.5pow24w7pinmp70z070ib4via",
+      "away_team_aliases": [
+        "ROU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QfKLQPnipFnYYb9w2_pOLQ/120x120.png",
+      "match_start_time": "2026-12-18T17:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-15T08:41:24Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.qpffukmno72f5hhuf8y08evd",
       "apple_event_id": "umc.cse.qpffukmno72f5hhuf8y08evd",
       "title": "OGC Nice vs Toulouse FC",
@@ -13264,29 +13301,28 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
-      "apple_event_id": "umc.cse.5oalew8j9jl68vkcjxt7bu9jk",
-      "title": "Stade de Reims vs Rouen",
+      "source_match_id": "umc.cse.5a6em91r97x7722k44urrm518",
+      "apple_event_id": "umc.cse.5a6em91r97x7722k44urrm518",
+      "title": "Thaon vs Quevilly-Rouen Metropole",
       "sport": "football",
       "competition": "Coupe de France",
       "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade Auguste-Delaune, Reims",
-      "home_team": "Stade de Reims",
-      "home_team_id": "umc.cst.30x5ilx9xbx0kcw8clgl34dgp",
+      "venue": "Stade Robert Sayer, Thaon-les-Vosges",
+      "home_team": "Thaon",
+      "home_team_id": "umc.cst.51qp8dqrrfqoaclzngmhqz6w9",
       "home_team_aliases": [
-        "Reims",
-        "SDR"
+        "THA"
       ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2AqgQNgiDPHAcP92GbjWxg/120x120.png",
-      "away_team": "Rouen",
-      "away_team_id": "umc.cst.5pow24w7pinmp70z070ib4via",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gEXNP5wC60rxVeVgY-K__w/120x120.png",
+      "away_team": "Quevilly-Rouen Metropole",
+      "away_team_id": "umc.cst.xcrx2k0e1rr9fhxlchmej8q",
       "away_team_aliases": [
-        "ROU"
+        "QRM"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QfKLQPnipFnYYb9w2_pOLQ/120x120.png",
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/h1-Fn8x9KpTLN2_V5xdUhg/120x120.png",
       "match_start_time": "2026-12-19T14:30:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -13297,7 +13333,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T06:41:52Z"
+      "crawled_at": "2026-12-15T08:41:24Z"
     },
     {
       "source": "apple",
