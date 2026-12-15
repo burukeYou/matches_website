@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-15T08:41:24Z",
+  "updated_at": "2026-12-15T10:41:25Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.336ga8buppx8o03ohl0ndjwtg",
-      "apple_event_id": "umc.cse.336ga8buppx8o03ohl0ndjwtg",
-      "title": "Erzurumspor FK vs Kasımpaşa SK",
-      "sport": "football",
-      "competition": "Turkish Süper Lig",
-      "competition_id": "umc.csl.6h0tzhh97a636dgb3wghss7oi",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Kazım Karabekir Stadium, Erzurum",
-      "home_team": "Erzurumspor FK",
-      "home_team_id": "umc.cst.2is9rt2ia9b5amy79uvtqcjmg",
-      "home_team_aliases": [
-        "Erzurumspor",
-        "ERZ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NEdx_ZrzLjkws4aPYPmkOg/120x120.png",
-      "away_team": "Kasımpaşa SK",
-      "away_team_id": "umc.cst.5chtkc3cyzipum9u44n1e829z",
-      "away_team_aliases": [
-        "Kasımpaşa",
-        "KSP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rky2riV-gE6OJOFFgJBnBA/120x120.png",
-      "match_start_time": "2026-12-12T10:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T12:42:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3nfj6escf0llbrp7k0enn5m9e",
@@ -8614,6 +8576,100 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.1zcs50bjaghf4bcajj0x33wnk",
+      "apple_event_id": "umc.cse.1zcs50bjaghf4bcajj0x33wnk",
+      "title": "Europa vs Málaga CF",
+      "sport": "football",
+      "competition": "Copa del Rey",
+      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Camp Municipal de Futbol Nou Sardenya, Barcelona",
+      "home_team": "Europa",
+      "home_team_id": "umc.cst.37w5rtb18tfipm3i16m423zio",
+      "home_team_aliases": [
+        "CE Europa",
+        "CEE"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Pezpj0zgeu1XwwkHO6AY9A/120x120.png",
+      "away_team": "Málaga CF",
+      "away_team_id": "umc.cst.3aunrjomscvhtdjazdjbrde7d",
+      "away_team_aliases": [
+        "Málaga",
+        "MGA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3Pk5t3aqSboEtTWnoe967w/120x120.png",
+      "match_start_time": "2026-12-15T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33892",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33892",
+      "source_names": "HD | ESPN+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/badc199362f82a370fa8a7792494b0fe-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33892"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/europa-vs-malaga-cf/umc.cse.1zcs50bjaghf4bcajj0x33wnk"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.2by1dti89ruabljv30su7w0k6",
+      "apple_event_id": "umc.cse.2by1dti89ruabljv30su7w0k6",
+      "title": "Zamora vs Real Betis Balompié",
+      "sport": "football",
+      "competition": "Copa del Rey",
+      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Ruta de la Plata, Zamora",
+      "home_team": "Zamora",
+      "home_team_id": "umc.cst.1pi3009voydxgxqbc46qn1sm0",
+      "home_team_aliases": [
+        "Zamora CF",
+        "ZAM"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mOAb0vo7FtdjAgg1zTfBaA/120x120.png",
+      "away_team": "Real Betis Balompié",
+      "away_team_id": "umc.cst.6g7bezea57x4ulvmz59cigy8u",
+      "away_team_aliases": [
+        "Real Betis",
+        "BET"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
+      "match_start_time": "2026-12-15T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33893",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33893",
+      "source_names": "HD | ESPN+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/5ac67c042be46a2a5580d743c01da087-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33893"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/zamora-vs-real-betis-balompie/umc.cse.2by1dti89ruabljv30su7w0k6"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6dd4jnwzrm7p75vvnka9ds3c3",
       "apple_event_id": "umc.cse.6dd4jnwzrm7p75vvnka9ds3c3",
       "title": "Wadi Degla vs Ceramica Cleopatra",
@@ -8755,6 +8811,239 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-07T16:42:09Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.1fbv6fpldkbipvjzetwg8fsul",
+      "apple_event_id": "umc.cse.1fbv6fpldkbipvjzetwg8fsul",
+      "title": "Bologna FC 1909 vs Palermo F.C.",
+      "sport": "football",
+      "competition": "Coppa Italia",
+      "competition_id": "umc.csl.28m35ezjtbj0zrvdbzykkb3pn",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Stadio Renato Dall'Ara, Bologna",
+      "home_team": "Bologna FC 1909",
+      "home_team_id": "umc.cst.4c35a1k205oxq74gzbpnmyb8",
+      "home_team_aliases": [
+        "Bologna",
+        "BOL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bAhN_76BHeoEjs8e4UKtlg/120x120.png",
+      "away_team": "Palermo F.C.",
+      "away_team_id": "umc.cst.1ffyt2yoqz95jessbtft8lnis",
+      "away_team_aliases": [
+        "Palermo",
+        "PAL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iTN994UfSaYuj3i-ZhI7jA/120x120.png",
+      "match_start_time": "2026-12-15T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33891",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33891",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/8f96482c9283b70550b280bc86d5d747-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33891"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/bologna-fc-1909-vs-palermo-fc/umc.cse.1fbv6fpldkbipvjzetwg8fsul"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.266a1w8h1f9xr5shuk5fcm78q",
+      "apple_event_id": "umc.cse.266a1w8h1f9xr5shuk5fcm78q",
+      "title": "Real Zaragoza vs FC Barcelona",
+      "sport": "football",
+      "competition": "Copa del Rey",
+      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Ibercaja Estadio, Zaragoza",
+      "home_team": "Real Zaragoza",
+      "home_team_id": "umc.cst.59dubdnxgjv0jwc85gsxm6ray",
+      "home_team_aliases": [
+        "ZAR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Pm6oEl2se9MxCHIB3s-oUQ/120x120.png",
+      "away_team": "FC Barcelona",
+      "away_team_id": "umc.cst.7avnamosa9lr3qc6jh221e521",
+      "away_team_aliases": [
+        "Barcelona",
+        "BAR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2mOMbcK2UT6E_SHzywKEBw/120x120.png",
+      "match_start_time": "2026-12-15T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33896",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33896",
+      "source_names": "HD | ESPN+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/5c6dda37da8db5065edebc7f46b4d5c8-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33896"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/real-zaragoza-vs-fc-barcelona/umc.cse.266a1w8h1f9xr5shuk5fcm78q"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.33k15jx4q9kvglxsvhry6vrct",
+      "apple_event_id": "umc.cse.33k15jx4q9kvglxsvhry6vrct",
+      "title": "Manchester City vs Bradford City",
+      "sport": "football",
+      "competition": "EFL Cup",
+      "competition_id": "umc.csl.5ov6bu2n4d1bj367ssgk9bty",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Etihad Stadium, Manchester",
+      "home_team": "Manchester City",
+      "home_team_id": "umc.cst.184a5s97yhb7k4mgkt66wvamo",
+      "home_team_aliases": [
+        "Man City",
+        "MCI"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zsudBtQ9EjQWFD9-hv15vA/120x120.png",
+      "away_team": "Bradford City",
+      "away_team_id": "umc.cst.74eru0oh4lg2cxpx5ny348boz",
+      "away_team_aliases": [
+        "BRA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ToTDTWEzuIGgZUpDLMrA1A/120x120.png",
+      "match_start_time": "2026-12-15T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33889",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33889",
+      "source_names": "HD | Sky Sports Football",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/47213b3df722603866f47f4e0a65ed04-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33889"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/manchester-city-vs-bradford-city/umc.cse.33k15jx4q9kvglxsvhry6vrct"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.405q67ka64qewzg0ksok4vphs",
+      "apple_event_id": "umc.cse.405q67ka64qewzg0ksok4vphs",
+      "title": "Cartagena vs Sevilla FC",
+      "sport": "football",
+      "competition": "Copa del Rey",
+      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio Municipal Cartagonova, Cartagena",
+      "home_team": "Cartagena",
+      "home_team_id": "umc.cst.5wsduxh1kbyay2d4c8o5wn4kf",
+      "home_team_aliases": [
+        "FC Cartagena",
+        "CAR"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2aV8Qy4oeHSwnWpk2Dty3w/120x120.png",
+      "away_team": "Sevilla FC",
+      "away_team_id": "umc.cst.3jlfy4pzdu47lozdacsusel88",
+      "away_team_aliases": [
+        "Sevilla",
+        "SEV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YwZ4iXd7x7Hd7hhYUeUiog/120x120.png",
+      "match_start_time": "2026-12-15T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33895",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33895",
+      "source_names": "HD | ESPN+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/eabaea880b993ed58ee61494db71b47a-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33895"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/cartagena-vs-sevilla-fc/umc.cse.405q67ka64qewzg0ksok4vphs"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7jhxnbqmgbqcb76xvxs6mixho",
+      "apple_event_id": "umc.cse.7jhxnbqmgbqcb76xvxs6mixho",
+      "title": "Antequera vs Villarreal CF",
+      "sport": "football",
+      "competition": "Copa del Rey",
+      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Estadio El Mauli, Antequera",
+      "home_team": "Antequera",
+      "home_team_id": "umc.cst.6gcoko9lc8k9dat9qwp6e2g1s",
+      "home_team_aliases": [
+        "Antequera CF",
+        "ANT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/U3c6zIZcWJ1qxL4ZvFWcxw/120x120.png",
+      "away_team": "Villarreal CF",
+      "away_team_id": "umc.cst.7d0mdqieuhz6o07etypoadqeb",
+      "away_team_aliases": [
+        "Villarreal",
+        "VIL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/YT6D2ww4ARMvyZuqQRDc1A/120x120.png",
+      "match_start_time": "2026-12-15T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33894",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33894",
+      "source_names": "HD | ESPN+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/2bdf9fc84e4236a269a59a2db1fd882f-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33894"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/antequera-vs-villarreal-cf/umc.cse.7jhxnbqmgbqcb76xvxs6mixho"
+        }
+      ],
+      "crawled_at": "2026-12-15T10:41:25Z"
     },
     {
       "source": "apple",
