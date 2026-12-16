@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-16T21:40:58Z",
+  "updated_at": "2026-12-16T22:40:56Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
-      "apple_event_id": "umc.cse.765u4dlrbe2jmnpcpp7aidcic",
-      "title": "Alianza Lima vs Universitario de Deportes",
-      "sport": "football",
-      "competition": "Peruvian Primera División",
-      "competition_id": "umc.csl.3lfy79tgm7gnpm41qym97htvg",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Alejandro Villanueva, Lima",
-      "home_team": "Alianza Lima",
-      "home_team_id": "umc.cst.p0lfk5s4kxesdzv9e10lzz9j",
-      "home_team_aliases": [
-        "ALI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/eGlZSWzqUPKEzQekqht_zw/120x120.png",
-      "away_team": "Universitario de Deportes",
-      "away_team_id": "umc.cst.14pflc4ppxreztkl94yt0dz2y",
-      "away_team_aliases": [
-        "Universitario",
-        "UNI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G-JE3lLHldefNIQ2PiAt_Q/120x120.png",
-      "match_start_time": "2026-12-13T22:00:00Z",
-      "status": "finished",
-      "home_score": 6,
-      "away_score": 6,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T00:41:56Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6m9loxf0w26r7f0zqw3mncpgu",
@@ -1970,8 +1933,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33912",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33912",
-      "source_names": "HD | Sky Sports+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -1982,7 +1945,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-sunderland-afc/umc.cse.yb4hmp3jf1kffnrtrpmitdw6"
         }
       ],
-      "crawled_at": "2026-12-16T21:40:58Z"
+      "crawled_at": "2026-12-16T22:40:56Z"
     },
     {
       "source": "apple",
@@ -2011,14 +1974,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
       "match_start_time": "2026-12-16T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33913",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33913",
-      "source_names": "HD | Sky Sports Football",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -2029,7 +1992,7 @@
           "url": "https://tv.apple.com/us/sporting-event/liverpool-fc-vs-afc-bournemouth/umc.cse.7ju7g8dn368rf11domld0nv96"
         }
       ],
-      "crawled_at": "2026-12-16T21:40:58Z"
+      "crawled_at": "2026-12-16T22:40:56Z"
     },
     {
       "source": "apple",
@@ -4392,7 +4355,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Toyota Stadium, Toyota",
+      "venue": "Paloma Mizuho Stadium, Nagoya",
       "home_team": "Nagoya Grampus",
       "home_team_id": "umc.cst.6abcqej00pgdynsy3iagv7u3k",
       "home_team_aliases": [
@@ -4417,7 +4380,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T00:41:58Z"
+      "crawled_at": "2026-12-16T22:40:56Z"
     },
     {
       "source": "apple",
