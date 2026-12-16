@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:41:30Z",
+  "updated_at": "2026-12-16T00:41:01Z",
   "matches": [
     {
       "source": "apple",
@@ -15551,6 +15551,112 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-15T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5v34xatvv1no5ixkboik3yblo",
+      "apple_event_id": "umc.cse.5v34xatvv1no5ixkboik3yblo",
+      "title": "Al Ittihad vs ZED",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Alexandria Stadium, Al-Iskandariah (Alexandria)",
+      "home_team": "Al Ittihad",
+      "home_team_id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
+      "home_team_aliases": [
+        "ITT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nO9mswnIaFzzWu8-UYFRGQ/120x120.png",
+      "away_team": "ZED",
+      "away_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
+      "away_team_aliases": [],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TISuUkM0I-VOkKCbZEUK1A/120x120.png",
+      "match_start_time": "2026-12-24T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-16T00:41:01Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3nyafe2u7n1s0i74mv8phile8",
+      "apple_event_id": "umc.cse.3nyafe2u7n1s0i74mv8phile8",
+      "title": "Petrojet Suez vs Modern",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "New Suez Stadium, as-Suways (Suez)",
+      "home_team": "Petrojet Suez",
+      "home_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
+      "home_team_aliases": [
+        "MSP"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
+      "away_team": "Modern",
+      "away_team_id": "umc.cst.4g6xm526eeignt687ce1k71ar",
+      "away_team_aliases": [
+        "MOD"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Fyt4l6EdMdHIbyrgB_w-Cg/120x120.png",
+      "match_start_time": "2026-12-24T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-16T00:41:01Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5kh1ufgd3ws8v8exio84qrn8g",
+      "apple_event_id": "umc.cse.5kh1ufgd3ws8v8exio84qrn8g",
+      "title": "Ceramica Cleopatra vs Al Ahly",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
+      "home_team": "Ceramica Cleopatra",
+      "home_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "home_team_aliases": [
+        "CER"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
+      "away_team": "Al Ahly",
+      "away_team_id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
+      "away_team_aliases": [
+        "AHL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2Lx0JU_UYk3HgGYAtG_LA/120x120.png",
+      "match_start_time": "2026-12-24T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-16T00:41:01Z"
     }
   ]
 }
