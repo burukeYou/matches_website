@@ -1,120 +1,6 @@
 {
-  "updated_at": "2026-12-16T11:41:04Z",
+  "updated_at": "2026-12-16T12:41:05Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2gcp25ap5fi72kmatk4fa4g86",
-      "apple_event_id": "umc.cse.2gcp25ap5fi72kmatk4fa4g86",
-      "title": "SpVgg Greuther Fürth vs VfL Wolfsburg",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sportpark Ronhof | Thomas Sommer, Fürth",
-      "home_team": "SpVgg Greuther Fürth",
-      "home_team_id": "umc.cst.5wwmldwgoyahnlzgs6k2k7qdf",
-      "home_team_aliases": [
-        "Fürth",
-        "SGF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HNQafa8m9FLrz15CdMiEMQ/120x120.png",
-      "away_team": "VfL Wolfsburg",
-      "away_team_id": "umc.cst.2vb6tvdffm7syeds4y93mq3jw",
-      "away_team_aliases": [
-        "Wolfsburg",
-        "WOB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zGWf49rPOPkZkuj1Aka51w/120x120.png",
-      "match_start_time": "2026-12-13T12:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3wzqenq6q16ti3xzqmx0z7sl0",
-      "apple_event_id": "umc.cse.3wzqenq6q16ti3xzqmx0z7sl0",
-      "title": "VfL Osnabrück vs FC St. Pauli",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Bremer Brücke, Osnabrück",
-      "home_team": "VfL Osnabrück",
-      "home_team_id": "umc.cst.6px3cz4iu7ukktgtephzyzm8z",
-      "home_team_aliases": [
-        "Osnabrück",
-        "OSN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wFyoks6U-yz5EoQD0fWB1Q/120x120.png",
-      "away_team": "FC St. Pauli",
-      "away_team_id": "umc.cst.2jrnvkaak0eejgrkansks3r7z",
-      "away_team_aliases": [
-        "St. Pauli",
-        "STP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/cUWTx1ctFz4GqI1DMz5B6g/120x120.png",
-      "match_start_time": "2026-12-13T12:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5x16o9ku5p2ajm8o1a3hcp6tw",
-      "apple_event_id": "umc.cse.5x16o9ku5p2ajm8o1a3hcp6tw",
-      "title": "VfL Bochum 1848 vs 1. FC Heidenheim 1846",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ruhrstadion, Bochum",
-      "home_team": "VfL Bochum 1848",
-      "home_team_id": "umc.cst.ki4e2k1g796wk5dor9fj1uq5",
-      "home_team_aliases": [
-        "Bochum",
-        "BOC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/C5R5o0q0q_uqTYTZkp0BTA/120x120.png",
-      "away_team": "1. FC Heidenheim 1846",
-      "away_team_id": "umc.cst.38lhqtbw712rth4ivnjzzxxlr",
-      "away_team_aliases": [
-        "Heidenheim",
-        "FCH"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Nqw6cey71nTBOs0vTeUq7g/120x120.png",
-      "match_start_time": "2026-12-13T12:30:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T14:42:03Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2rsaexgmdljf74zhv1h8hti0h",
@@ -4160,7 +4046,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bzqcTD0NbltH7U2_S-LUWw/120x120.png",
       "match_start_time": "2026-12-16T10:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -4169,7 +4055,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T11:41:04Z"
+      "crawled_at": "2026-12-16T12:41:05Z"
     },
     {
       "source": "apple",
@@ -4197,7 +4083,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T-XebvqNruNaepkRldN5JA/120x120.png",
       "match_start_time": "2026-12-16T10:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -4206,7 +4092,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T11:41:04Z"
+      "crawled_at": "2026-12-16T12:41:05Z"
     },
     {
       "source": "apple",
@@ -4235,7 +4121,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xcxx6DMADu0OnUGq1mLI8Q/120x120.png",
       "match_start_time": "2026-12-16T11:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -4243,7 +4129,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T11:41:04Z"
+      "crawled_at": "2026-12-16T12:41:05Z"
     },
     {
       "source": "apple",
@@ -12175,7 +12061,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Richards Bay Sports Stadium, Richards Bay, KN",
+      "venue": "Sugar Ray Xulu Stadium, Durban",
       "home_team": "Richards Bay",
       "home_team_id": "umc.cst.6ojwozpsxpjplesfxjjvrcjm3",
       "home_team_aliases": [
@@ -12198,7 +12084,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
+      "crawled_at": "2026-12-16T12:41:05Z"
     },
     {
       "source": "apple",
