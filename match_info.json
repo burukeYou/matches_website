@@ -1,251 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:41:02Z",
+  "updated_at": "2026-12-16T17:41:00Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.12nw86uxygmqjxpotj5wteeez",
-      "apple_event_id": "umc.cse.12nw86uxygmqjxpotj5wteeez",
-      "title": "AEK Athens FC vs Volos NFC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Allwyn Arena, Athens",
-      "home_team": "AEK Athens FC",
-      "home_team_id": "umc.cst.6v2avmmc42ag2vjo0ueu8hex5",
-      "home_team_aliases": [
-        "AEK Athens",
-        "AEK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
-      "away_team": "Volos NFC",
-      "away_team_id": "umc.cst.4dg989ekh2n5n3jvgylx5b1rz",
-      "away_team_aliases": [
-        "Volos",
-        "VOL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d_FlcrXd7QWfsDAgma7jwg/120x120.png",
-      "match_start_time": "2026-12-13T17:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T19:42:04Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6xgdbo1s20rtee4azz5fugme1",
-      "apple_event_id": "umc.cse.6xgdbo1s20rtee4azz5fugme1",
-      "title": "Parma Calcio 1913 vs ACF Fiorentina",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Ennio Tardini, Parma",
-      "home_team": "Parma Calcio 1913",
-      "home_team_id": "umc.cst.525y4uck876etxile2h1o3n1t",
-      "home_team_aliases": [
-        "Parma",
-        "PAR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/fNwrS9k47yEwnU_TXhyQqg/120x120.png",
-      "away_team": "ACF Fiorentina",
-      "away_team_id": "umc.cst.6hr6lwfvl86lxxydu8yi5r41r",
-      "away_team_aliases": [
-        "Fiorentina",
-        "FIO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/KEnaiOmaxefAcVFigPXZ4w/120x120.png",
-      "match_start_time": "2026-12-13T17:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33495",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33495",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33495"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/parma-calcio-1913-vs-acf-fiorentina/umc.cse.6xgdbo1s20rtee4azz5fugme1"
-        }
-      ],
-      "crawled_at": "2026-12-13T19:42:04Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2rtah5ltqd70rc63zfjawsla6",
-      "apple_event_id": "umc.cse.2rtah5ltqd70rc63zfjawsla6",
-      "title": "DUX Logroño vs Deportivo de A Coruña",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal Las Gaunas, Logrono",
-      "home_team": "DUX Logroño",
-      "home_team_id": "umc.cst.591lhrj7ax6p31zcq5tnpxowe",
-      "home_team_aliases": [
-        "Logroño",
-        "DUX"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/geyKUfseP3d7U1hbsDTgOA/120x120.png",
-      "away_team": "Deportivo de A Coruña",
-      "away_team_id": "umc.cst.5z6a47jajjf3jfz2fa4aq2kz3",
-      "away_team_aliases": [
-        "Deportivo",
-        "DEP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZgKroiB01bQqJvvJOOZ_kA/120x120.png",
-      "match_start_time": "2026-12-13T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T19:42:04Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3dcnsdr77c6bkfe1pwqq1kaiw",
-      "apple_event_id": "umc.cse.3dcnsdr77c6bkfe1pwqq1kaiw",
-      "title": "Real Sociedad de Fútbol vs Getafe CF",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Anoeta, Donostia / San Sebastián",
-      "home_team": "Real Sociedad de Fútbol",
-      "home_team_id": "umc.cst.ddguix84asnwdr2lobvhy9dv",
-      "home_team_aliases": [
-        "Real Sociedad",
-        "RSO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uvN3oPuDgR8Ium4_VIbKyw/120x120.png",
-      "away_team": "Getafe CF",
-      "away_team_id": "umc.cst.2dt6yw7tslneqir4ypr4iy73x",
-      "away_team_aliases": [
-        "Getafe",
-        "GET"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wuWWCTMb8fNNn9_Tss-w0Q/120x120.png",
-      "match_start_time": "2026-12-13T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33467",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33467",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33467"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/real-sociedad-de-futbol-vs-getafe-cf/umc.cse.3dcnsdr77c6bkfe1pwqq1kaiw"
-        }
-      ],
-      "crawled_at": "2026-12-13T20:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5eawixw815on34q3y5zl3gox5",
-      "apple_event_id": "umc.cse.5eawixw815on34q3y5zl3gox5",
-      "title": "PAOK FC vs Panathinaikos FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Toumba Stadium, Thessaloniki",
-      "home_team": "PAOK FC",
-      "home_team_id": "umc.cst.7ipfk79otjzqmuxei6lh0vv35",
-      "home_team_aliases": [
-        "PAOK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3o4il55tzgiUCF2z-dkc1g/120x120.png",
-      "away_team": "Panathinaikos FC",
-      "away_team_id": "umc.cst.22icy56wwv81jnw0ks5p5b8bg",
-      "away_team_aliases": [
-        "Panathinaikos",
-        "PAO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JgYWNY__hHW6O0n2VNGBCQ/120x120.png",
-      "match_start_time": "2026-12-13T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T19:42:04Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6jqgj6z95ehs6zz6h2ighd38x",
-      "apple_event_id": "umc.cse.6jqgj6z95ehs6zz6h2ighd38x",
-      "title": "KV Mechelen vs Union Saint-Gilloise",
-      "sport": "football",
-      "competition": "Belgian Pro League",
-      "competition_id": "umc.csl.2k3bz9kri2j1xk8urrheb141w",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Achter De Kazerne, Mechelen",
-      "home_team": "KV Mechelen",
-      "home_team_id": "umc.cst.6umcuyruprfcd6hxtras3xiky",
-      "home_team_aliases": [
-        "Mechelen",
-        "KVM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ho0R10YTBAJ4-yOzWDSjPQ/120x120.png",
-      "away_team": "Union Saint-Gilloise",
-      "away_team_id": "umc.cst.2x634kx0v0r4zxki946ytxve9",
-      "away_team_aliases": [
-        "Union SG",
-        "USG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/E-LTnV7Te3KrspEJk2NaIA/120x120.png",
-      "match_start_time": "2026-12-13T17:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 4,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T19:42:04Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.jkqypzdl5kcvn2xyxjmkjtax",
@@ -2457,7 +2212,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3x-L6e9m3Q96vx6V0GNH_g/120x120.png",
       "match_start_time": "2026-12-16T14:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 4,
       "away_score": 2,
       "popular": 0,
@@ -2466,7 +2221,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T16:41:02Z"
+      "crawled_at": "2026-12-16T17:41:00Z"
     },
     {
       "source": "apple",
@@ -2493,16 +2248,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Fyt4l6EdMdHIbyrgB_w-Cg/120x120.png",
       "match_start_time": "2026-12-16T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 3,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T15:41:04Z"
+      "crawled_at": "2026-12-16T17:41:00Z"
     },
     {
       "source": "apple",
@@ -2567,16 +2322,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
       "match_start_time": "2026-12-16T17:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T00:41:52Z"
+      "crawled_at": "2026-12-16T17:41:00Z"
     },
     {
       "source": "apple",
