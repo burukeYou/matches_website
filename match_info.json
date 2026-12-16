@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-16T00:41:01Z",
+  "updated_at": "2026-12-16T04:41:03Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.78zvi5dt9mff6veg9hpo4esy3",
-      "apple_event_id": "umc.cse.78zvi5dt9mff6veg9hpo4esy3",
-      "title": "Yokohama F·Marinos vs V-Varen Nagasaki",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Nissan Stadium, Yokohama",
-      "home_team": "Yokohama F·Marinos",
-      "home_team_id": "umc.cst.61t56qdkez4kwp70b1dyzy5qq",
-      "home_team_aliases": [
-        "Yokohama FM",
-        "YFM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iwniEaoHoa00Zv92iCsZxg/120x120.png",
-      "away_team": "V-Varen Nagasaki",
-      "away_team_id": "umc.cst.4qjfdvzcgayzdpzbyq931o95w",
-      "away_team_aliases": [
-        "Nagasaki",
-        "NGS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gBnTXdDWrib-anZqq5m2Tg/120x120.png",
-      "match_start_time": "2026-12-13T04:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T06:42:03Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4bc3c7d9x1nvvnxes38knl7mi",
@@ -12996,9 +12958,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33799"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/sunderland-afc-vs-crystal-palace/umc.cse.10igamju3zb6yru8upvbojm3p"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-16T04:41:03Z"
     },
     {
       "source": "apple",
@@ -13171,9 +13137,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33798"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/nottingham-forest-vs-everton-fc/umc.cse.78hmyhzpougcngedkiico4rix"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-16T04:41:03Z"
     },
     {
       "source": "apple",
