@@ -1,246 +1,6 @@
 {
-  "updated_at": "2026-12-16T10:41:02Z",
+  "updated_at": "2026-12-16T11:41:04Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.11s0a5ij27noiehmj3ok147xv",
-      "apple_event_id": "umc.cse.11s0a5ij27noiehmj3ok147xv",
-      "title": "Real Sociedad vs Atlético de Madrid",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Zubieta, Donostia / San Sebastián",
-      "home_team": "Real Sociedad",
-      "home_team_id": "umc.cst.1e8akb6c5xyqsw0khdflzy27d",
-      "home_team_aliases": [
-        "RSO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/MPh1i3RtZA3T_tYoZUWGzg/120x120.png",
-      "away_team": "Atlético de Madrid",
-      "away_team_id": "umc.cst.1qwbqh459v3y4g3spp6ai4fw8",
-      "away_team_aliases": [
-        "Atlético Madrid",
-        "ATM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BpW7bXUf5CIz5YUPYraPuA/120x120.png",
-      "match_start_time": "2026-12-13T11:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.73083copeqw6yxz0jnx0vl2f5",
-      "apple_event_id": "umc.cse.73083copeqw6yxz0jnx0vl2f5",
-      "title": "Granada CF vs Athletic Club",
-      "sport": "football",
-      "competition": "Spanish Liga F",
-      "competition_id": "umc.csl.6hen3b57v1n924yqnf21p5qz3",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Ciudad Deportiva del Granada CF, Granada",
-      "home_team": "Granada CF",
-      "home_team_id": "umc.cst.apm1mwrd85e8qd1kq1fl4tdm",
-      "home_team_aliases": [
-        "Granada",
-        "GRA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jYATgqiZf-SRwSxKLwpUow/120x120.png",
-      "away_team": "Athletic Club",
-      "away_team_id": "umc.cst.1dz7ixzh6alx7jsndi8jj1zlw",
-      "away_team_aliases": [
-        "ATH"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FnupUxc9QcZYCb-Lzv2ajA/120x120.png",
-      "match_start_time": "2026-12-13T11:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1igls64fu6q80m1w4hh1j938d",
-      "apple_event_id": "umc.cse.1igls64fu6q80m1w4hh1j938d",
-      "title": "Korona Kielce vs Jagiellonia Białystok",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "EXBUD Arena, Kielce",
-      "home_team": "Korona Kielce",
-      "home_team_id": "umc.cst.7aepebmdl6vc3m39hswija5i8",
-      "home_team_aliases": [
-        "Korona",
-        "KOR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uxSuxWpQYCC7R7d4_Z2iAA/120x120.png",
-      "away_team": "Jagiellonia Białystok",
-      "away_team_id": "umc.cst.5gpsppg9p5nzpcfcl3wn2goxk",
-      "away_team_aliases": [
-        "Jagiellonia",
-        "JAG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/IzFXqIDmdRDhVKsk9kmGSQ/120x120.png",
-      "match_start_time": "2026-12-13T11:15:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4phzx9j9zeqsvhk0a7hqw6otr",
-      "apple_event_id": "umc.cse.4phzx9j9zeqsvhk0a7hqw6otr",
-      "title": "PSV vs Telstar",
-      "sport": "football",
-      "competition": "Dutch Eredivisie",
-      "competition_id": "umc.csl.orn27hsx1v8ezdx6pgz5s61b",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Philips Stadion, Eindhoven",
-      "home_team": "PSV",
-      "home_team_id": "umc.cst.2qaz4c6xss6vo1gagbohmla64",
-      "home_team_aliases": [],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
-      "away_team": "Telstar",
-      "away_team_id": "umc.cst.1gvnpgb0t5vr72zit12svvlb",
-      "away_team_aliases": [
-        "TEL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EryOOFKqPWuCbIGfj7kAbQ/120x120.png",
-      "match_start_time": "2026-12-13T11:15:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33565",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33565",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33565"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/psv-vs-telstar/umc.cse.4phzx9j9zeqsvhk0a7hqw6otr"
-        }
-      ],
-      "crawled_at": "2026-12-13T14:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3m2awnsg8gsk1lpictqn59yd5",
-      "apple_event_id": "umc.cse.3m2awnsg8gsk1lpictqn59yd5",
-      "title": "S.S. Lazio vs AS Roma",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Olimpico, Rome",
-      "home_team": "S.S. Lazio",
-      "home_team_id": "umc.cst.189v8kai5k5lxre2c2nageu4v",
-      "home_team_aliases": [
-        "Lazio",
-        "LAZ"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/X02Bn9Saglq5cC76nn5Plg/120x120.png",
-      "away_team": "AS Roma",
-      "away_team_id": "umc.cst.5p16yuv30j28od0oj18k98lpd",
-      "away_team_aliases": [
-        "Roma",
-        "ROM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EAE_4pkP4zX4gBfYg37Ecw/120x120.png",
-      "match_start_time": "2026-12-13T11:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33493",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33493",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33493"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/ss-lazio-vs-as-roma/umc.cse.3m2awnsg8gsk1lpictqn59yd5"
-        }
-      ],
-      "crawled_at": "2026-12-13T14:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4vl66yqoehiehsxlq0sbbzten",
-      "apple_event_id": "umc.cse.4vl66yqoehiehsxlq0sbbzten",
-      "title": "Mumbai City FC vs East Bengal FC",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mumbai Football Arena, Mumbai",
-      "home_team": "Mumbai City FC",
-      "home_team_id": "umc.cst.287vlks3qanzg7zbvyji1cuoe",
-      "home_team_aliases": [
-        "Mumbai City",
-        "MCFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_5mB2o2yjJrcbCHqrTpQMg/120x120.png",
-      "away_team": "East Bengal FC",
-      "away_team_id": "umc.cst.3054ntb3rtajheyo7zzor064o",
-      "away_team_aliases": [
-        "East Bengal",
-        "EBFC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/o4tFz9qkCK004O1gZdIm4A/120x120.png",
-      "match_start_time": "2026-12-13T11:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T13:42:10Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2gcp25ap5fi72kmatk4fa4g86",
@@ -4401,7 +4161,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bzqcTD0NbltH7U2_S-LUWw/120x120.png",
       "match_start_time": "2026-12-16T10:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -4409,7 +4169,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T10:41:02Z"
+      "crawled_at": "2026-12-16T11:41:04Z"
     },
     {
       "source": "apple",
@@ -4438,7 +4198,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T-XebvqNruNaepkRldN5JA/120x120.png",
       "match_start_time": "2026-12-16T10:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -4446,7 +4206,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T10:41:02Z"
+      "crawled_at": "2026-12-16T11:41:04Z"
     },
     {
       "source": "apple",
@@ -4474,16 +4234,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xcxx6DMADu0OnUGq1mLI8Q/120x120.png",
       "match_start_time": "2026-12-16T11:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-08T00:41:52Z"
+      "crawled_at": "2026-12-16T11:41:04Z"
     },
     {
       "source": "apple",
@@ -4924,6 +4684,99 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-08T00:41:52Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.yb4hmp3jf1kffnrtrpmitdw6",
+      "apple_event_id": "umc.cse.yb4hmp3jf1kffnrtrpmitdw6",
+      "title": "Crystal Palace vs Sunderland AFC",
+      "sport": "football",
+      "competition": "EFL Cup",
+      "competition_id": "umc.csl.5ov6bu2n4d1bj367ssgk9bty",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Selhurst Park, London",
+      "home_team": "Crystal Palace",
+      "home_team_id": "umc.cst.40hf9q5wpwc8gjff99vahk5fd",
+      "home_team_aliases": [
+        "CRY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
+      "away_team": "Sunderland AFC",
+      "away_team_id": "umc.cst.4qv409j6p2wwfw3vmz4nc8grs",
+      "away_team_aliases": [
+        "Sunderland",
+        "SUN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
+      "match_start_time": "2026-12-16T19:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33912",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33912",
+      "source_names": "HD | Sky Sports+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/c7660adc4b99d964698152722452c8f4-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33912"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-sunderland-afc/umc.cse.yb4hmp3jf1kffnrtrpmitdw6"
+        }
+      ],
+      "crawled_at": "2026-12-16T11:41:04Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7ju7g8dn368rf11domld0nv96",
+      "apple_event_id": "umc.cse.7ju7g8dn368rf11domld0nv96",
+      "title": "Liverpool FC vs AFC Bournemouth",
+      "sport": "football",
+      "competition": "EFL Cup",
+      "competition_id": "umc.csl.5ov6bu2n4d1bj367ssgk9bty",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Anfield, Liverpool",
+      "home_team": "Liverpool FC",
+      "home_team_id": "umc.cst.tn8stv1q1733klw2lhjlhd5u",
+      "home_team_aliases": [
+        "Liverpool",
+        "LIV"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
+      "away_team": "AFC Bournemouth",
+      "away_team_id": "umc.cst.4ypx1hxe5c9olw57rzorq0td",
+      "away_team_aliases": [
+        "Bournemouth",
+        "BOU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
+      "match_start_time": "2026-12-16T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33913",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33913",
+      "source_names": "HD | Sky Sports Football",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/924c5c1252ce09c46aa7e22c354b6f09-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33913"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/liverpool-fc-vs-afc-bournemouth/umc.cse.7ju7g8dn368rf11domld0nv96"
+        }
+      ],
+      "crawled_at": "2026-12-16T11:41:04Z"
     },
     {
       "source": "apple",
