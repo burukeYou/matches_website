@@ -1,223 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:41:18Z",
+  "updated_at": "2026-12-16T20:40:56Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2o63lol9e9d67cgxi8whn8e9",
-      "apple_event_id": "umc.cse.2o63lol9e9d67cgxi8whn8e9",
-      "title": "Olympique Lyonnais vs Olympique de Marseille",
-      "sport": "football",
-      "competition": "Ligue 1",
-      "competition_id": "umc.csl.1uj0l389fay3c1igfnev1zqog",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Groupama Stadium, Décines-Charpieu",
-      "home_team": "Olympique Lyonnais",
-      "home_team_id": "umc.cst.1brsctcykhwvv4q4wzgfmohnx",
-      "home_team_aliases": [
-        "Lyon",
-        "OL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/trLjPw59-3gTa6rwQPwQNw/120x120.png",
-      "away_team": "Olympique de Marseille",
-      "away_team_id": "umc.cst.27ss8s49kz4omeab438y02sec",
-      "away_team_aliases": [
-        "Marseille",
-        "OM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iZrclINAL38H42yeun2JlQ/120x120.png",
-      "match_start_time": "2026-12-13T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33507",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33507",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33507"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/olympique-lyonnais-vs-olympique-de-marseille/umc.cse.2o63lol9e9d67cgxi8whn8e9"
-        }
-      ],
-      "crawled_at": "2026-12-13T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3af89zb4ebllbjwz123lt4p9i",
-      "apple_event_id": "umc.cse.3af89zb4ebllbjwz123lt4p9i",
-      "title": "SSC Napoli vs AC Milan",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Diego Armando Maradona, Napoli",
-      "home_team": "SSC Napoli",
-      "home_team_id": "umc.cst.q3zeanqqj3rll7lo4bl3agsl",
-      "home_team_aliases": [
-        "Napoli",
-        "NAP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XWAgrHjx4qVQRP7TMUdQMg/120x120.png",
-      "away_team": "AC Milan",
-      "away_team_id": "umc.cst.483nnfncbuo3ktd2xj8znvkks",
-      "away_team_aliases": [
-        "Milan",
-        "MIL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9ZuaEhtWGQb7qFKpsz65Bw/120x120.png",
-      "match_start_time": "2026-12-13T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33496",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33496",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33496"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/ssc-napoli-vs-ac-milan/umc.cse.3af89zb4ebllbjwz123lt4p9i"
-        }
-      ],
-      "crawled_at": "2026-12-13T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2ejdbeihgt3vh2oyt5o5va7a1",
-      "apple_event_id": "umc.cse.2ejdbeihgt3vh2oyt5o5va7a1",
-      "title": "Real Madrid CF vs CA Osasuna",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Bernabeu, Madrid",
-      "home_team": "Real Madrid CF",
-      "home_team_id": "umc.cst.3xz4r1d0gchxtw46ufnv7061n",
-      "home_team_aliases": [
-        "Real Madrid",
-        "RMA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JdKp_zWLNsKq1r73Wa2Rag/120x120.png",
-      "away_team": "CA Osasuna",
-      "away_team_id": "umc.cst.1t1e5gj0h7d3oagztcto2uwje",
-      "away_team_aliases": [
-        "Osasuna",
-        "OSA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/osXqqcxTO_B-2ujq0fz9Tg/120x120.png",
-      "match_start_time": "2026-12-13T20:00:00Z",
-      "status": "finished",
-      "home_score": 5,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33468",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33468",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33468"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/real-madrid-cf-vs-ca-osasuna/umc.cse.2ejdbeihgt3vh2oyt5o5va7a1"
-        }
-      ],
-      "crawled_at": "2026-12-13T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4pguezfjtvh775qi8qs7ifskm",
-      "apple_event_id": "umc.cse.4pguezfjtvh775qi8qs7ifskm",
-      "title": "Real Valladolid CF vs CD Tenerife",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio José Zorrilla, Valladolid",
-      "home_team": "Real Valladolid CF",
-      "home_team_id": "umc.cst.5jbjuw4q35sli42dzkqjlyy00",
-      "home_team_aliases": [
-        "Valladolid",
-        "VLL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sleWqOu2Q4h3D0twtr8T_Q/120x120.png",
-      "away_team": "CD Tenerife",
-      "away_team_id": "umc.cst.35un93y1jqi3pnun42fz7vaol",
-      "away_team_aliases": [
-        "Tenerife",
-        "TEN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xF6BRMjg_nFtFk1Oi67wmA/120x120.png",
-      "match_start_time": "2026-12-13T20:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T22:42:03Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1jh2bwnh0n81ja3xasb8fwqb",
-      "apple_event_id": "umc.cse.1jh2bwnh0n81ja3xasb8fwqb",
-      "title": "FC Porto vs CF Estrela da Amadora",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio do Dragão, Porto",
-      "home_team": "FC Porto",
-      "home_team_id": "umc.cst.kigrdh9981eh8ix3o1fjzd4u",
-      "home_team_aliases": [
-        "Porto",
-        "POR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Rs0YMpJQL48NJdA6fhpF0w/120x120.png",
-      "away_team": "CF Estrela da Amadora",
-      "away_team_id": "umc.cst.76y0y3ey0veqyppqbonevoaf4",
-      "away_team_aliases": [
-        "Estrela",
-        "AMA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hKBgmbQg-KCpxO5GSYpHjA/120x120.png",
-      "match_start_time": "2026-12-13T20:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-13T22:42:03Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1wpao76fcyh1k5nvs5flf9ojj",
@@ -2071,8 +1854,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uO1nyMUI9AdSAzsy8f78_Q/120x120.png",
       "match_start_time": "2026-12-16T18:00:00Z",
-      "status": "live",
-      "home_score": 1,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -2080,7 +1863,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2107,7 +1890,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
       "match_start_time": "2026-12-16T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -2116,7 +1899,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2146,7 +1929,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/WHdYQxADOeRJkPw6O31SxQ/120x120.png",
       "match_start_time": "2026-12-16T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2154,7 +1937,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2184,7 +1967,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FS3Xi6VTnrcr7-fMDZUiVw/120x120.png",
       "match_start_time": "2026-12-16T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2192,7 +1975,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2220,7 +2003,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l875e_6ZAkuGSpCwEPRb8w/120x120.png",
       "match_start_time": "2026-12-16T19:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2228,7 +2011,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2257,7 +2040,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
       "match_start_time": "2026-12-16T19:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33912",
@@ -2274,7 +2057,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-sunderland-afc/umc.cse.yb4hmp3jf1kffnrtrpmitdw6"
         }
       ],
-      "crawled_at": "2026-12-16T19:41:18Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
@@ -2303,9 +2086,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
       "match_start_time": "2026-12-16T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33913",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33913",
@@ -2321,7 +2104,7 @@
           "url": "https://tv.apple.com/us/sporting-event/liverpool-fc-vs-afc-bournemouth/umc.cse.7ju7g8dn368rf11domld0nv96"
         }
       ],
-      "crawled_at": "2026-12-16T11:41:04Z"
+      "crawled_at": "2026-12-16T20:40:56Z"
     },
     {
       "source": "apple",
