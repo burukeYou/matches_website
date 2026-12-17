@@ -1,192 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:41:05Z",
+  "updated_at": "2026-12-17T18:40:54Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.12qpfbswtrhu3t7youctq17qs",
-      "apple_event_id": "umc.cse.12qpfbswtrhu3t7youctq17qs",
-      "title": "GKS Piast Gliwice vs Zagłębie Lubin",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Piotr Wieczorek Municipal Stadium, Gliwice",
-      "home_team": "GKS Piast Gliwice",
-      "home_team_id": "umc.cst.5hrj8lua71y3irphxnar6nwy2",
-      "home_team_aliases": [
-        "Piast",
-        "PIA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nHrPZHeDHi31OXIRw9yiyw/120x120.png",
-      "away_team": "Zagłębie Lubin",
-      "away_team_id": "umc.cst.5fvbigiwoghcyf20sgd772iig",
-      "away_team_aliases": [
-        "Zagłębie",
-        "ZAG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y61pcOWI8WajMP6CiFmbUg/120x120.png",
-      "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.17j91jsn535f8eqxql8udrt2y",
-      "apple_event_id": "umc.cse.17j91jsn535f8eqxql8udrt2y",
-      "title": "Al Ahly vs Asyut Petrol",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Al Salam Stadium, al-Qahirah (Cairo)",
-      "home_team": "Al Ahly",
-      "home_team_id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
-      "home_team_aliases": [
-        "AHL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2Lx0JU_UYk3HgGYAtG_LA/120x120.png",
-      "away_team": "Asyut Petrol",
-      "away_team_id": "umc.cst.20ver5dve2gq2o7kjufrcbffe",
-      "away_team_aliases": [
-        "ASP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GfCmYhaWzZzVxe3ygrZkaQ/120x120.png",
-      "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1wnylqyt1az8s9okrcw7jktux",
-      "apple_event_id": "umc.cse.1wnylqyt1az8s9okrcw7jktux",
-      "title": "Pyramids vs National Bank of Egypt",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "30 June Air Defence Stadium, al-Qahirah (Cairo)",
-      "home_team": "Pyramids",
-      "home_team_id": "umc.cst.2nzalap6r50vvobe7blgi982a",
-      "home_team_aliases": [
-        "PYR"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
-      "away_team": "National Bank of Egypt",
-      "away_team_id": "umc.cst.6yk2a74168909lx87vabz9qpq",
-      "away_team_aliases": [
-        "NBE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UrLTFpFytV8JNF8-NFHl6Q/120x120.png",
-      "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3vp35hu5aiuughiuyo1zkwtxd",
-      "apple_event_id": "umc.cse.3vp35hu5aiuughiuyo1zkwtxd",
-      "title": "Hapoel Haifa FC vs Hapoel Beer-Sheeva FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sammy Ofer Stadium, Haifa",
-      "home_team": "Hapoel Haifa FC",
-      "home_team_id": "umc.cst.285nwxxwh0etg9aok192uhg24",
-      "home_team_aliases": [
-        "H. Haifa",
-        "HHA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BAjdqxTI54EaALohOCTxsA/120x120.png",
-      "away_team": "Hapoel Beer-Sheeva FC",
-      "away_team_id": "umc.cst.36tmh5k1thf76mh2712wksrf7",
-      "away_team_aliases": [
-        "H. Beer-Sheva",
-        "HBS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
-      "match_start_time": "2026-12-14T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.18r8wxqi9kdxueqetlee3p3uy",
-      "apple_event_id": "umc.cse.18r8wxqi9kdxueqetlee3p3uy",
-      "title": "Beitar Jerusalem FC vs Hapoel Tel Aviv FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Teddy Stadium, Jerusalem",
-      "home_team": "Beitar Jerusalem FC",
-      "home_team_id": "umc.cst.1h3nj3l886k0ufeyv02akyuyc",
-      "home_team_aliases": [
-        "Beitar",
-        "BEI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/V7zg2sF0b4thez_qSInxtw/120x120.png",
-      "away_team": "Hapoel Tel Aviv FC",
-      "away_team_id": "umc.cst.1vul62ate0u8579tcm8cuckkw",
-      "away_team_aliases": [
-        "H. Tel Aviv",
-        "HTA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/PhM2t1TClrJ_XWiXvB4XCg/120x120.png",
-      "match_start_time": "2026-12-14T18:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.3tqz5eohv7capnnrkjomhdl50",
@@ -1941,9 +1755,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xF6BRMjg_nFtFk1Oi67wmA/120x120.png",
       "match_start_time": "2026-12-17T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33941",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33941",
@@ -1959,7 +1773,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-andorra-vs-cd-tenerife/umc.cse.5gnx2yvdfusfxxhjargifuzo"
         }
       ],
-      "crawled_at": "2026-12-17T10:41:05Z"
+      "crawled_at": "2026-12-17T18:40:54Z"
     },
     {
       "source": "apple",
@@ -1989,9 +1803,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uNR6_ZfH7Gi215w2JrjtUA/120x120.png",
       "match_start_time": "2026-12-17T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33940",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33940",
@@ -2007,7 +1821,7 @@
           "url": "https://tv.apple.com/us/sporting-event/cadiz-cf-vs-real-sporting-de-gijon/umc.cse.7i6oj1dzmuhmggwiiufw11eto"
         }
       ],
-      "crawled_at": "2026-12-17T10:41:05Z"
+      "crawled_at": "2026-12-17T18:40:54Z"
     },
     {
       "source": "apple",
