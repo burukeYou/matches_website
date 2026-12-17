@@ -1,78 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:40:54Z",
+  "updated_at": "2026-12-17T19:41:03Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3tqz5eohv7capnnrkjomhdl50",
-      "apple_event_id": "umc.cse.3tqz5eohv7capnnrkjomhdl50",
-      "title": "Volendam vs Eindhoven",
-      "sport": "football",
-      "competition": "Dutch Eerste Divisie",
-      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Kras Stadion, Volendam",
-      "home_team": "Volendam",
-      "home_team_id": "umc.cst.2gx0ccpumzjf1udfstnfwn117",
-      "home_team_aliases": [
-        "VOL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9xyQNnY1imawAKgJ8FMBBQ/120x120.png",
-      "away_team": "Eindhoven",
-      "away_team_id": "umc.cst.4r2jjzikn53gkr98vrde7kavy",
-      "away_team_aliases": [
-        "EIN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/x86hf4tCDmVZR17QuiHRbw/120x120.png",
-      "match_start_time": "2026-12-14T19:00:00Z",
-      "status": "finished",
-      "home_score": 4,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T21:41:56Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4qovd3iih2lb2xgbdn4eo4r50",
-      "apple_event_id": "umc.cse.4qovd3iih2lb2xgbdn4eo4r50",
-      "title": "Emmen vs Helmond Sport",
-      "sport": "football",
-      "competition": "Dutch Eerste Divisie",
-      "competition_id": "umc.csl.13j5fhuu7d4asm1lxqlvrjyj6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "De Oude Meerdijk, Emmen",
-      "home_team": "Emmen",
-      "home_team_id": "umc.cst.22xvmn889zre1m4yek98upxn6",
-      "home_team_aliases": [
-        "EMM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4yJpl1heirmS0XbxqS9ltQ/120x120.png",
-      "away_team": "Helmond Sport",
-      "away_team_id": "umc.cst.433fmdr9o94c9bmnkqk8r5zts",
-      "away_team_aliases": [
-        "HEL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dIT7Sny7h4Rbsje8emnVVw/120x120.png",
-      "match_start_time": "2026-12-14T19:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T21:41:56Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.57otw1yascygqlwql46l0ckld",
@@ -1849,16 +1777,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SDwTzgZ1BdDcwhaqsSibqQ/120x120.png",
       "match_start_time": "2026-12-17T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-09T00:41:36Z"
+      "crawled_at": "2026-12-17T19:41:03Z"
     },
     {
       "source": "livextv",
@@ -3477,7 +3405,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Burg Van De Wielestadion, Deinze",
+      "venue": "Dakota Arena, Deinze",
       "home_team": "Anderlecht II",
       "home_team_id": "umc.cst.54unb3nnhafx6zrx1qa1qy9m5",
       "home_team_aliases": [
@@ -3500,7 +3428,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-10T00:41:26Z"
+      "crawled_at": "2026-12-17T19:41:03Z"
     },
     {
       "source": "apple",
