@@ -1,56 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:39:16Z",
+  "updated_at": "2026-12-17T20:39:15Z",
   "matches": [
-    {
-      "source": "livextv",
-      "source_match_id": "33940",
-      "title": "Cádiz vs Sporting Gijón",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "Cádiz",
-      "home_team_icon": "",
-      "away_team": "Sporting Gijón",
-      "away_team_icon": "https://flagcdn.com/w80/pt.png",
-      "match_start_time": "2026-12-17T18:00:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33940",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33940",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/905da8a0371717924d01634d046f8049-thumbnail.jpg",
-      "crawled_at": "2026-12-17T18:39:16Z"
-    },
-    {
-      "source": "livextv",
-      "source_match_id": "33941",
-      "title": "FC Andorra vs Tenerife",
-      "sport": "football",
-      "competition": null,
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": null,
-      "home_team": "FC Andorra",
-      "home_team_icon": "https://flagcdn.com/w80/ad.png",
-      "away_team": "Tenerife",
-      "away_team_icon": "",
-      "match_start_time": "2026-12-17T18:00:00Z",
-      "status": "live",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33941",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33941",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/b916b4e4d62ffa03e414b0c28c3e71e7-thumbnail.jpg",
-      "crawled_at": "2026-12-17T18:39:16Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33813",
@@ -66,7 +16,7 @@
       "away_team": "Getafe",
       "away_team_icon": "https://flagcdn.com/w80/es.png",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -74,7 +24,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33813",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/85b6f460cd4bc35ce9a5360ebb628ad5-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -91,7 +41,7 @@
       "away_team": "Lincoln Red Imps",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -99,7 +49,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33814",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/2dc6ed08900f1b31bbc45ac4bce858c1-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -116,7 +66,7 @@
       "away_team": "Mjällby AIF",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -124,7 +74,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33815",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/eb5de743956a91c9334e34e076bcbdaa-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -141,7 +91,7 @@
       "away_team": "Riga FC",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -149,7 +99,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33816",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/78a10cd996f78f3673b8d702c3d69afc-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -166,7 +116,7 @@
       "away_team": "Egnatia",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -174,7 +124,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33817",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/25b6072674783bbc59c756145e68b7ee-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -191,7 +141,7 @@
       "away_team": "FC Thun",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -199,7 +149,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33818",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/7354c781bbb29f3e51ef7853c52851cb-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -216,7 +166,7 @@
       "away_team": "Sint-Truidense",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -224,7 +174,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33819",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/f8dfebcb3b402872a1ebf85ae4edeae9-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -241,7 +191,7 @@
       "away_team": "Hajduk Split",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -249,7 +199,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33820",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/650ddb22c45223e0ae24e4c5e3b77b88-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -266,7 +216,7 @@
       "away_team": "KuPS Kuopio",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -274,7 +224,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33821",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/52bb42efbee40919d67fd91034ff51ef-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -291,7 +241,7 @@
       "away_team": "Kairat Almaty",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -299,7 +249,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33822",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/056183aaf00d583f8a3a30494e959429-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -316,7 +266,7 @@
       "away_team": "AGF",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -324,7 +274,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33823",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/dad55d0ca2130d145a7c42f036b73d0a-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -341,7 +291,7 @@
       "away_team": "Iberia 1999",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -349,7 +299,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33824",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/265b0ea8c6885a82d7f921a1bdf5edcf-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -366,7 +316,7 @@
       "away_team": "SK Brann",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -374,7 +324,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33825",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/dcb0215ce7695cd7838e7be9d99f3a42-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -391,7 +341,7 @@
       "away_team": "SC Freiburg",
       "away_team_icon": "https://flagcdn.com/w80/de.png",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -399,7 +349,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33826",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/476f5e1e546e94e4776b84b503e6b5ba-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -416,7 +366,7 @@
       "away_team": "Heart of Midlothian",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -424,7 +374,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33827",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a9498906c2edc3810979b6a378452c8b-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -441,7 +391,7 @@
       "away_team": "Brighton & Hove Albion",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -449,7 +399,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33828",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/5bd53c43473e9cdee4f60ab111ff84ee-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -466,7 +416,7 @@
       "away_team": "Trabzonspor",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -474,7 +424,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33829",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/15e595fc8988601fe2499d1b9aca064f-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -491,7 +441,7 @@
       "away_team": "F.C. København",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -499,7 +449,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33830",
       "source_names": "HD | Paramount+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/c6b4e94b159f8ddc92997a4129f6dbfe-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -516,7 +466,7 @@
       "away_team": "Everton",
       "away_team_icon": "https://flagcdn.com/w80/gb-eng.png",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -524,7 +474,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33939",
       "source_names": "HD | Sky Sports Main Event",
       "match_poster": "https://static.ppvservices.st/assets/thumb/64e3ea8c7b15321e9cf3b9c188b8d5a7-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -541,7 +491,7 @@
       "away_team": "Athletic Club",
       "away_team_icon": "",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -549,7 +499,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33942",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/4f2d190fb4245737e72a0b6c5758696f-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
@@ -566,7 +516,7 @@
       "away_team": "Real Madrid",
       "away_team_icon": "https://flagcdn.com/w80/es.png",
       "match_start_time": "2026-12-17T20:00:00Z",
-      "status": "upcoming",
+      "status": "live",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -574,7 +524,7 @@
       "play_url": "https://livextv.hybrows.workers.dev/watch/33943",
       "source_names": "HD | ESPN+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/fec2b0bc7e7df2e4f5928b11f4a3a40e-thumbnail.jpg",
-      "crawled_at": "2026-12-17T10:39:27Z"
+      "crawled_at": "2026-12-17T20:39:15Z"
     },
     {
       "source": "livextv",
