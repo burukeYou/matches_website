@@ -1,90 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:40:54Z",
+  "updated_at": "2026-12-17T17:41:05Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.159nm21s0gjms77v52oqnfrx2",
-      "apple_event_id": "umc.cse.159nm21s0gjms77v52oqnfrx2",
-      "title": "Kifisia FC vs OFI Crete FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Apostolos Nikolaidis Stadium, Athens",
-      "home_team": "Kifisia FC",
-      "home_team_id": "umc.cst.34v1unpiiongti5iqm0jzkt39",
-      "home_team_aliases": [
-        "Kifisia",
-        "KIF"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hpqi0ooYf28mEU3ayI6PMw/120x120.png",
-      "away_team": "OFI Crete FC",
-      "away_team_id": "umc.cst.1vq7dwv98oxyj5p6ie8uan48",
-      "away_team_aliases": [
-        "OFI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mz1bGsJEQJWruuL888wVfQ/120x120.png",
-      "match_start_time": "2026-12-14T17:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-14T19:41:55Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1rbze02r9h5v92bmx3y7fp6y",
-      "apple_event_id": "umc.cse.1rbze02r9h5v92bmx3y7fp6y",
-      "title": "Atalanta BC vs Genoa CFC",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Balance Arena, Bergamo",
-      "home_team": "Atalanta BC",
-      "home_team_id": "umc.cst.1sxkedrbsszhxq4uhkjawmocy",
-      "home_team_aliases": [
-        "Atalanta",
-        "ATA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
-      "away_team": "Genoa CFC",
-      "away_team_id": "umc.cst.31dtg782sq2r3rqulrpo7dj09",
-      "away_team_aliases": [
-        "Genoa",
-        "GEN"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
-      "match_start_time": "2026-12-14T17:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33497",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33497",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33497"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-genoa-cfc/umc.cse.1rbze02r9h5v92bmx3y7fp6y"
-        }
-      ],
-      "crawled_at": "2026-12-14T20:41:56Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.12qpfbswtrhu3t7youctq17qs",
@@ -1987,7 +1903,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4gU_wfDbN6WWFYybpcz67w/120x120.png",
       "match_start_time": "2026-12-17T14:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
@@ -1996,7 +1912,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-17T15:41:01Z"
+      "crawled_at": "2026-12-17T17:41:05Z"
     },
     {
       "source": "apple",
@@ -7220,7 +7136,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Seacon Stadion ? De Koel ?, Venlo",
+      "venue": "Seacon Stadion - De Koel -, Venlo",
       "home_team": "VVV",
       "home_team_id": "umc.cst.7h183oc5je31yea2k4dhxv0e4",
       "home_team_aliases": [],
@@ -7241,7 +7157,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T00:41:58Z"
+      "crawled_at": "2026-12-17T17:41:05Z"
     },
     {
       "source": "apple",
