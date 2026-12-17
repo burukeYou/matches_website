@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:40:54Z",
+  "updated_at": "2026-12-17T12:40:57Z",
   "matches": [
     {
       "source": "apple",
@@ -2022,7 +2022,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/j_8q0VPynE1oYxUkPrbAxw/120x120.png",
       "match_start_time": "2026-12-17T11:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -2030,7 +2030,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-17T11:40:54Z"
+      "crawled_at": "2026-12-17T12:40:57Z"
     },
     {
       "source": "apple",
@@ -10267,42 +10267,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
-      "apple_event_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
-      "title": "Durban City vs Chippa United",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Chatsworth Stadium, Durban, KN",
-      "home_team": "Durban City",
-      "home_team_id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
-      "home_team_aliases": [
-        "DBN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I2e8QJdxVUdW1rke2NG-Rg/120x120.png",
-      "away_team": "Chippa United",
-      "away_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
-      "away_team_aliases": [
-        "CHP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nysbaAnlwpNLMRMQFwrjA/120x120.png",
-      "match_start_time": "2026-12-20T16:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-12T00:42:13Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6fejcm491n9vh9rbd3q69tx6t",
       "apple_event_id": "umc.cse.6fejcm491n9vh9rbd3q69tx6t",
       "title": "Palermo F.C. vs Virtus Entella",
@@ -11966,6 +11930,42 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-15T00:41:26Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
+      "apple_event_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
+      "title": "Durban City vs Chippa United",
+      "sport": "football",
+      "competition": "South African Premiership",
+      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Chatsworth Stadium, Durban, KN",
+      "home_team": "Durban City",
+      "home_team_id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
+      "home_team_aliases": [
+        "DBN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I2e8QJdxVUdW1rke2NG-Rg/120x120.png",
+      "away_team": "Chippa United",
+      "away_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
+      "away_team_aliases": [
+        "CHP"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nysbaAnlwpNLMRMQFwrjA/120x120.png",
+      "match_start_time": "2026-12-23T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-17T12:40:57Z"
     },
     {
       "source": "apple",
