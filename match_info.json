@@ -1,170 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:41:12Z",
+  "updated_at": "2026-12-18T18:41:18Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1zcs50bjaghf4bcajj0x33wnk",
-      "apple_event_id": "umc.cse.1zcs50bjaghf4bcajj0x33wnk",
-      "title": "Europa vs Málaga CF",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Camp Municipal de Futbol Nou Sardenya, Barcelona",
-      "home_team": "Europa",
-      "home_team_id": "umc.cst.37w5rtb18tfipm3i16m423zio",
-      "home_team_aliases": [
-        "CEE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Pezpj0zgeu1XwwkHO6AY9A/120x120.png",
-      "away_team": "Málaga CF",
-      "away_team_id": "umc.cst.3aunrjomscvhtdjazdjbrde7d",
-      "away_team_aliases": [
-        "Málaga",
-        "MGA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3Pk5t3aqSboEtTWnoe967w/120x120.png",
-      "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33892",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33892",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33892"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/europa-vs-malaga-cf/umc.cse.1zcs50bjaghf4bcajj0x33wnk"
-        }
-      ],
-      "crawled_at": "2026-12-15T20:41:25Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2by1dti89ruabljv30su7w0k6",
-      "apple_event_id": "umc.cse.2by1dti89ruabljv30su7w0k6",
-      "title": "Zamora vs Real Betis Balompié",
-      "sport": "football",
-      "competition": "Copa del Rey",
-      "competition_id": "umc.csl.3zoenusetbfgf2bdoh4fimwum",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Ruta de la Plata, Zamora",
-      "home_team": "Zamora",
-      "home_team_id": "umc.cst.1pi3009voydxgxqbc46qn1sm0",
-      "home_team_aliases": [
-        "ZAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mOAb0vo7FtdjAgg1zTfBaA/120x120.png",
-      "away_team": "Real Betis Balompié",
-      "away_team_id": "umc.cst.6g7bezea57x4ulvmz59cigy8u",
-      "away_team_aliases": [
-        "Real Betis",
-        "BET"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
-      "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33893",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33893",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33893"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/zamora-vs-real-betis-balompie/umc.cse.2by1dti89ruabljv30su7w0k6"
-        }
-      ],
-      "crawled_at": "2026-12-15T20:41:25Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6dd4jnwzrm7p75vvnka9ds3c3",
-      "apple_event_id": "umc.cse.6dd4jnwzrm7p75vvnka9ds3c3",
-      "title": "Wadi Degla vs Ceramica Cleopatra",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Al Salam Stadium, al-Qahirah (Cairo)",
-      "home_team": "Wadi Degla",
-      "home_team_id": "umc.cst.6w26kkphz8i4r0xxe3uqfa6z1",
-      "home_team_aliases": [
-        "WDFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wyycko35rGw8yF356wqn4Q/120x120.png",
-      "away_team": "Ceramica Cleopatra",
-      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
-      "away_team_aliases": [
-        "CER"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
-      "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-15T20:41:25Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.73ejiwl05h99g7pspucrd9jkp",
-      "apple_event_id": "umc.cse.73ejiwl05h99g7pspucrd9jkp",
-      "title": "El Qanah vs Al Ittihad",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Suez Canal Stadium, Ismailia",
-      "home_team": "El Qanah",
-      "home_team_id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
-      "home_team_aliases": [
-        "QAN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
-      "away_team": "Al Ittihad",
-      "away_team_id": "umc.cst.58f4bbc78l86rkfy345coiwhl",
-      "away_team_aliases": [
-        "ITT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nO9mswnIaFzzWu8-UYFRGQ/120x120.png",
-      "match_start_time": "2026-12-15T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-15T20:41:25Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4ta6mytpr57v0ihyxxi3crjq6",
@@ -2488,14 +2324,14 @@
       "match_start_time": "2026-12-18T17:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T17:41:12Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
@@ -2524,15 +2360,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QfKLQPnipFnYYb9w2_pOLQ/120x120.png",
       "match_start_time": "2026-12-18T17:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "home_score": 2,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T17:41:12Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
@@ -2562,15 +2398,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZP1WuQrozATHqzYmbQRGqQ/120x120.png",
       "match_start_time": "2026-12-18T17:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T17:41:12Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
@@ -2638,7 +2474,7 @@
       "match_start_time": "2026-12-18T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33802",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33802",
@@ -2654,7 +2490,7 @@
           "url": "https://tv.apple.com/us/sporting-event/frosinone-calcio-vs-ss-lazio/umc.cse.2t7eklec3b42xluq2jx5xms8j"
         }
       ],
-      "crawled_at": "2026-12-18T17:41:12Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
@@ -2720,7 +2556,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wFyoks6U-yz5EoQD0fWB1Q/120x120.png",
       "match_start_time": "2026-12-18T17:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2728,7 +2564,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T17:41:12Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
@@ -3497,7 +3333,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Stade Leo-Lagrange, Bescanon",
+      "venue": "Stade Leo-Lagrange, Besançon",
       "home_team": "Pontarlier",
       "home_team_id": "umc.cst.2f6ooqsqbh5ikuv93lovjwbt0",
       "home_team_aliases": [
@@ -3521,7 +3357,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T09:41:03Z"
+      "crawled_at": "2026-12-18T18:41:18Z"
     },
     {
       "source": "apple",
