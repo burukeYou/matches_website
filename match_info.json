@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:41:12Z",
+  "updated_at": "2026-12-18T15:41:12Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3va203xri5fqqi29cywy04mwh",
-      "apple_event_id": "umc.cse.3va203xri5fqqi29cywy04mwh",
-      "title": "El Gouna vs Abu Qair Semad",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Khaled Bichara Stadium, El-Gouna",
-      "home_team": "El Gouna",
-      "home_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
-      "home_team_aliases": [
-        "GOU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
-      "away_team": "Abu Qair Semad",
-      "away_team_id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
-      "away_team_aliases": [
-        "AQF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
-      "match_start_time": "2026-12-15T15:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-15T17:41:25Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1mth8xycpdchlt8cv85uodu8e",
@@ -2591,7 +2555,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I6gDoWh1qcb-4mexaJqEcA/120x120.png",
       "match_start_time": "2026-12-18T13:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 5,
       "popular": 0,
@@ -2600,7 +2564,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T14:41:12Z"
+      "crawled_at": "2026-12-18T15:41:12Z"
     },
     {
       "source": "apple",
@@ -2627,16 +2591,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HeNfopLpMYnxZTMlQSTByw/120x120.png",
       "match_start_time": "2026-12-18T14:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-14T23:41:54Z"
+      "crawled_at": "2026-12-18T15:41:12Z"
     },
     {
       "source": "apple",
@@ -3155,7 +3119,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33832",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33832",
-      "source_names": "HD | ESPN",
+      "source_names": "HD | ESPN2",
       "match_poster": "https://static.ppvservices.st/assets/thumb/ae3bdfd9050fc518218e41defebe707d-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3163,7 +3127,7 @@
           "url": "https://livextv.hybrows.workers.dev/watch/33832"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-18T15:41:12Z"
     },
     {
       "source": "apple",
@@ -3418,7 +3382,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33783",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33783",
-      "source_names": "HD | Bundesliga",
+      "source_names": "HD | Fandango",
       "match_poster": "https://static.ppvservices.st/assets/thumb/db0357b3f5e7dd75c83521ce61958d9c-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3430,7 +3394,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-sv-werder-bremen/umc.cse.6v6a9lr2ww8bnmbd4l7wp089"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-18T15:41:12Z"
     },
     {
       "source": "apple",
@@ -3738,6 +3702,52 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-16T09:41:03Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.fti0joukvkwk8ond3wj4aoow",
+      "apple_event_id": "umc.cse.fti0joukvkwk8ond3wj4aoow",
+      "title": "West Bromwich Albion vs Sheffield United",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "The Hawthorns, West Bromwich",
+      "home_team": "West Bromwich Albion",
+      "home_team_id": "umc.cst.2p5txqwq35jkideldyr8968",
+      "home_team_aliases": [
+        "West Brom",
+        "WBA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ukr1URfK6UJbTvQnjXEoaA/120x120.png",
+      "away_team": "Sheffield United",
+      "away_team_id": "umc.cst.va9fq9gnnr7w554ql0x2tb1w",
+      "away_team_aliases": [
+        "SHU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sOwtW2GSO5t5A6JapG9WgA/120x120.png",
+      "match_start_time": "2026-12-18T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/33962",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/33962",
+      "source_names": "HD | Sky Sports Football",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/03c21af69980e4bac5a71b6146d2c744-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/33962"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/west-bromwich-albion-vs-sheffield-united/umc.cse.fti0joukvkwk8ond3wj4aoow"
+        }
+      ],
+      "crawled_at": "2026-12-18T15:41:12Z"
     },
     {
       "source": "apple",
