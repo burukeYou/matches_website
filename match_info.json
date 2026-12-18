@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:41:15Z",
+  "updated_at": "2026-12-18T22:41:15Z",
   "matches": [
     {
       "source": "apple",
@@ -2715,7 +2715,6 @@
       "home_team": "FC Bayern München",
       "home_team_id": "umc.cst.vttrl922xqne4dwimttux951",
       "home_team_aliases": [
-        "Bayern Munich",
         "Bayern",
         "FCB"
       ],
@@ -2723,7 +2722,6 @@
       "away_team": "SV Werder Bremen",
       "away_team_id": "umc.cst.2edy7lj836e8dbx3j0ttuoh07",
       "away_team_aliases": [
-        "Werder Bremen",
         "Bremen",
         "SVW"
       ],
@@ -2735,8 +2733,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33783",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33783",
-      "source_names": "HD | Fandango",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/db0357b3f5e7dd75c83521ce61958d9c-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -2747,7 +2745,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-bayern-munchen-vs-sv-werder-bremen/umc.cse.6v6a9lr2ww8bnmbd4l7wp089"
         }
       ],
-      "crawled_at": "2026-12-18T21:41:15Z"
+      "crawled_at": "2026-12-18T22:41:15Z"
     },
     {
       "source": "apple",
@@ -2771,7 +2769,6 @@
       "away_team": "FC Internazionale Milano",
       "away_team_id": "umc.cst.41es4bokvoqbqip596xikf2pj",
       "away_team_aliases": [
-        "Inter Milan",
         "Inter",
         "INT"
       ],
@@ -2783,8 +2780,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33803",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33803",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/f92ab02d0c72f637aa91cb8ed38f9f82-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -2795,7 +2792,7 @@
           "url": "https://tv.apple.com/us/sporting-event/us-lecce-vs-fc-internazionale-milano/umc.cse.182cz7nwfe91z53muwvl29t0n"
         }
       ],
-      "crawled_at": "2026-12-18T21:41:15Z"
+      "crawled_at": "2026-12-18T22:41:15Z"
     },
     {
       "source": "apple",
@@ -2823,7 +2820,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UMi_cZvLrEG4zUPafeNgfw/120x120.png",
       "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 0,
       "popular": 0,
@@ -2832,7 +2829,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
+      "crawled_at": "2026-12-18T22:41:15Z"
     },
     {
       "source": "apple",
@@ -3045,16 +3042,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yUozlnewl9vVN4p3MGJCWA/120x120.png",
       "match_start_time": "2026-12-18T20:00:00Z",
-      "status": "live",
-      "home_score": 0,
-      "away_score": 1,
+      "status": "finished",
+      "home_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
+      "crawled_at": "2026-12-18T22:41:15Z"
     },
     {
       "source": "apple",
@@ -3082,14 +3079,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sOwtW2GSO5t5A6JapG9WgA/120x120.png",
       "match_start_time": "2026-12-18T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33962",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33962",
-      "source_names": "HD | Sky Sports Football",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/03c21af69980e4bac5a71b6146d2c744-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -3100,7 +3097,7 @@
           "url": "https://tv.apple.com/us/sporting-event/west-bromwich-albion-vs-sheffield-united/umc.cse.fti0joukvkwk8ond3wj4aoow"
         }
       ],
-      "crawled_at": "2026-12-18T21:41:15Z"
+      "crawled_at": "2026-12-18T22:41:15Z"
     },
     {
       "source": "apple",
