@@ -1,79 +1,6 @@
 {
-  "updated_at": "2026-12-19T09:41:13Z",
+  "updated_at": "2026-12-19T10:41:09Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1lid4wcr0qc0fvegzk0oyo61v",
-      "apple_event_id": "umc.cse.1lid4wcr0qc0fvegzk0oyo61v",
-      "title": "Gamba Osaka vs Kashiwa Reysol",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Panasonic Stadium Suita, Suita",
-      "home_team": "Gamba Osaka",
-      "home_team_id": "umc.cst.7beswc7vbbaywcsh5r8pmsdef",
-      "home_team_aliases": [
-        "GAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3lnlWQkMLWlFbazGNO7j7w/120x120.png",
-      "away_team": "Kashiwa Reysol",
-      "away_team_id": "umc.cst.5s878ih0q6149qlee8w86cxnp",
-      "away_team_aliases": [
-        "KSW"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bzqcTD0NbltH7U2_S-LUWw/120x120.png",
-      "match_start_time": "2026-12-16T10:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-16T12:41:05Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.35g660u4filudx4mvep81svuv",
-      "apple_event_id": "umc.cse.35g660u4filudx4mvep81svuv",
-      "title": "Kashima Antlers vs FC Machida Zelvia",
-      "sport": "football",
-      "competition": "Japanese J1 League",
-      "competition_id": "umc.csl.8k2s9sajwrtx34os3wht9xl9",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mercari Stadium, Kashima",
-      "home_team": "Kashima Antlers",
-      "home_team_id": "umc.cst.hp2pqpwkjb4dlftgjd73xdfo",
-      "home_team_aliases": [
-        "KAS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LQamJgT5_hIML8xEkJ0FAg/120x120.png",
-      "away_team": "FC Machida Zelvia",
-      "away_team_id": "umc.cst.5ggbix6v8q0q0fqxaywbijj2x",
-      "away_team_aliases": [
-        "Machida",
-        "MAC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/T-XebvqNruNaepkRldN5JA/120x120.png",
-      "match_start_time": "2026-12-16T10:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-16T12:41:05Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6w7cpnquuhnv2hmlpxwx7djsw",
@@ -3545,16 +3472,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TK0hs0c0zIdyMhxEx55YTQ/120x120.png",
       "match_start_time": "2026-12-19T10:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-11T00:41:58Z"
+      "crawled_at": "2026-12-19T10:41:09Z"
     },
     {
       "source": "apple",
