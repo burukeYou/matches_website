@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:41:14Z",
+  "updated_at": "2026-12-19T22:41:11Z",
   "matches": [
     {
       "source": "apple",
@@ -6509,8 +6509,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33806",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33806",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/22a29408c1bc17dfed525ed251be1294-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6521,7 +6521,7 @@
           "url": "https://tv.apple.com/us/sporting-event/as-roma-vs-juventus-fc/umc.cse.3n5esem1vggsxc25qwzn44ua8"
         }
       ],
-      "crawled_at": "2026-12-19T21:41:14Z"
+      "crawled_at": "2026-12-19T22:41:11Z"
     },
     {
       "source": "apple",
@@ -6585,16 +6585,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dt2VZseLwc920ij2BmOXwQ/120x120.png",
       "match_start_time": "2026-12-19T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 3,
+      "away_score": 6,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-19T21:41:14Z"
+      "crawled_at": "2026-12-19T22:41:11Z"
     },
     {
       "source": "apple",
@@ -6611,7 +6611,6 @@
       "home_team": "Utrecht",
       "home_team_id": "umc.cst.6vq6mslmtoj63od7i5a0jz2qm",
       "home_team_aliases": [
-        "FC Utrecht",
         "UTR"
       ],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/b6XhWyg3JJ7YfZS0nqjdoQ/120x120.png",
@@ -6622,21 +6621,21 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NOGfS_MyOK_mxeqRY-w31g/120x120.png",
       "match_start_time": "2026-12-19T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33835",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33835",
-      "source_names": "HD | ESPN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/dda6b36ce9e612065e9b57638b2e4fe1-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/33835"
         }
       ],
-      "crawled_at": "2026-12-19T20:41:12Z"
+      "crawled_at": "2026-12-19T22:41:11Z"
     },
     {
       "source": "apple",
@@ -6665,14 +6664,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uvN3oPuDgR8Ium4_VIbKyw/120x120.png",
       "match_start_time": "2026-12-19T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33776",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33776",
-      "source_names": "HD | ESPN+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/b72468fbd6419026c3a2674544800b1e-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -6683,7 +6682,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-barcelona-vs-real-sociedad-de-futbol/umc.cse.5af4b7hnex1urzq7icoj2c856"
         }
       ],
-      "crawled_at": "2026-12-19T21:41:14Z"
+      "crawled_at": "2026-12-19T22:41:11Z"
     },
     {
       "source": "apple",
@@ -6712,7 +6711,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CUp2g0UXtBH4-lulq1nLfQ/120x120.png",
       "match_start_time": "2026-12-19T20:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -6721,7 +6720,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-19T21:41:14Z"
+      "crawled_at": "2026-12-19T22:41:11Z"
     },
     {
       "source": "apple",
