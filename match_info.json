@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-19T10:41:09Z",
+  "updated_at": "2026-12-19T11:41:19Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6w7cpnquuhnv2hmlpxwx7djsw",
-      "apple_event_id": "umc.cse.6w7cpnquuhnv2hmlpxwx7djsw",
-      "title": "Chennaiyin FC vs Inter Kashi",
-      "sport": "football",
-      "competition": "Indian Super League",
-      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Jawaharlal Nehru Stadium, Chennai",
-      "home_team": "Chennaiyin FC",
-      "home_team_id": "umc.cst.484x2f013sk1d4arzvjekjb3t",
-      "home_team_aliases": [
-        "Chennaiyin",
-        "CFC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8PsxDknIaXDUoesGGj3-_g/120x120.png",
-      "away_team": "Inter Kashi",
-      "away_team_id": "umc.cst.5u01qxthgz48v3lb4665qt0ii",
-      "away_team_aliases": [
-        "KSHI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xcxx6DMADu0OnUGq1mLI8Q/120x120.png",
-      "match_start_time": "2026-12-16T11:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-16T13:41:14Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.6578qg28c9lehzdmjtlqm0dqs",
@@ -3473,7 +3436,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TK0hs0c0zIdyMhxEx55YTQ/120x120.png",
       "match_start_time": "2026-12-19T10:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -3481,7 +3444,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-19T10:41:09Z"
+      "crawled_at": "2026-12-19T11:41:19Z"
     },
     {
       "source": "apple",
@@ -3702,7 +3665,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33792",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33792",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | TNT Sports 1",
       "match_poster": "https://static.ppvservices.st/assets/thumb/09141ba7117eca0db4164ba834856017-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3714,7 +3677,7 @@
           "url": "https://tv.apple.com/us/sporting-event/brentford-fc-vs-newcastle-united/umc.cse.2yxdfn6bthus38g1ugz3nc27z"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-19T11:41:19Z"
     },
     {
       "source": "apple",
