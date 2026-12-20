@@ -1,43 +1,6 @@
 {
-  "updated_at": "2026-12-20T18:41:13Z",
+  "updated_at": "2026-12-20T19:41:14Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.28nqo255ksgwqfm2t72o0ucjs",
-      "apple_event_id": "umc.cse.28nqo255ksgwqfm2t72o0ucjs",
-      "title": "Wisła Płock vs KKS Lech Poznań",
-      "sport": "football",
-      "competition": "Polish Ekstraklasa",
-      "competition_id": "umc.csl.61ojwu6n8aikxwxktv2y33xv7",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Orlen Stadion, Płock",
-      "home_team": "Wisła Płock",
-      "home_team_id": "umc.cst.30u81c1xb9v3u19r523owwdt9",
-      "home_team_aliases": [
-        "WPL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/l6iMUH8_njdvd9JZ2B2xnA/120x120.png",
-      "away_team": "KKS Lech Poznań",
-      "away_team_id": "umc.cst.4r00gq05fla6uvzyo1ushs400",
-      "away_team_aliases": [
-        "Lech Poznań",
-        "LPO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/SDwTzgZ1BdDcwhaqsSibqQ/120x120.png",
-      "match_start_time": "2026-12-17T19:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-17T21:40:59Z"
-    },
     {
       "source": "livextv",
       "source_match_id": "33829",
@@ -8333,8 +8296,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33800",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33800",
-      "source_names": "HD | Sky Sports Premier League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/0624187795595a2b8703131c9ac38f48-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8345,7 +8308,7 @@
           "url": "https://tv.apple.com/us/sporting-event/arsenal-fc-vs-manchester-united/umc.cse.6envbj9erplsfsdcifpdgkdih"
         }
       ],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8369,7 +8332,6 @@
       "away_team": "TSG 1899 Hoffenheim",
       "away_team_id": "umc.cst.4e8pdvpzf5l3s2hbvme1ws9c4",
       "away_team_aliases": [
-        "TSG Hoffenheim",
         "Hoffenheim",
         "TSG"
       ],
@@ -8381,8 +8343,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33790",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33790",
-      "source_names": "HD | Fandango",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/4f8533389cb5e878aec2cd3ee25feabb-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8393,7 +8355,7 @@
           "url": "https://tv.apple.com/us/sporting-event/1-fc-union-berlin-vs-tsg-1899-hoffenheim/umc.cse.6iqftr3a1xkzmt57swdsnml0d"
         }
       ],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8495,14 +8457,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Smsb6SJ-twptTuDdmoNRw/120x120.png",
       "match_start_time": "2026-12-20T17:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33810",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33810",
-      "source_names": "HD | Paramount+",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/9e94620a1fa2eec0577f7050aa5b059e-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -8513,7 +8475,7 @@
           "url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-udinese-calcio/umc.cse.5qz1yc1azsswc0rzgerx91wez"
         }
       ],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8542,8 +8504,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZDkT-hYCUBgiB_q-zcaUMw/120x120.png",
       "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "live",
-      "home_score": 2,
+      "status": "finished",
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -8551,7 +8513,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8580,8 +8542,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qoLx_6HvYw1YFXz-WANMjg/120x120.png",
       "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33779",
@@ -8598,7 +8560,7 @@
           "url": "https://tv.apple.com/us/sporting-event/deportivo-alaves-vs-elche-cf/umc.cse.5oous9ew8s7rxnowipt0kuemc"
         }
       ],
-      "crawled_at": "2026-12-20T17:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8627,7 +8589,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
       "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -8636,7 +8598,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T17:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8665,8 +8627,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O8N51rPL7KDa8ZFl75VIVA/120x120.png",
       "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -8674,7 +8636,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T17:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8703,8 +8665,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G1XQdDb9N4tRB_kR8gg9iA/120x120.png",
       "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33780",
@@ -8721,7 +8683,7 @@
           "url": "https://tv.apple.com/us/sporting-event/getafe-cf-vs-levante-ud/umc.cse.t9kwt4a26lwdl3irnwe9ic70"
         }
       ],
-      "crawled_at": "2026-12-20T17:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8751,7 +8713,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/AMcTPMYZ5gJv_b6u82dSxw/120x120.png",
       "match_start_time": "2026-12-20T18:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -8759,7 +8721,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8789,7 +8751,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6zRU0iEDbo9zbJY9btz2eg/120x120.png",
       "match_start_time": "2026-12-20T18:15:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -8797,7 +8759,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8828,14 +8790,14 @@
       "match_start_time": "2026-12-20T18:15:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8863,15 +8825,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5EUtEpO6HnnY9Jmm7D53SQ/120x120.png",
       "match_start_time": "2026-12-20T18:15:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8902,8 +8864,8 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_ezCisrpUfK3zd8F_invSA/120x120.png",
       "match_start_time": "2026-12-20T18:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33791",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33791",
@@ -8919,7 +8881,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-schalke-04-vs-borussia-monchengladbach/umc.cse.1zz94hoiu65dfqvrwhhxebxuf"
         }
       ],
-      "crawled_at": "2026-12-20T18:41:13Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
@@ -8946,9 +8908,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vrVD0PVsQVLyKt3_LkBmiQ/120x120.png",
       "match_start_time": "2026-12-20T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33840",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33840",
@@ -8964,7 +8926,7 @@
           "url": "https://tv.apple.com/us/sporting-event/psv-vs-pec-zwolle/umc.cse.41qhri8f8uqmfw56h59kjr3u2"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-20T19:41:14Z"
     },
     {
       "source": "apple",
