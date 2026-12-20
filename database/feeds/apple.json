@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:39:22Z",
+  "updated_at": "2026-12-20T09:39:22Z",
   "matches": [
     {
       "source": "apple",
@@ -6135,13 +6135,13 @@
       "match_start_time": "2026-12-20T08:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-newcastle-jets/umc.cse.66901zwrc9a2wgv7efx0jc15l",
       "play_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-newcastle-jets/umc.cse.66901zwrc9a2wgv7efx0jc15l",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-20T08:39:22Z"
+      "crawled_at": "2026-12-20T09:39:22Z"
     },
     {
       "source": "apple",
@@ -6170,15 +6170,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/tknkLziJgShfJ-bJzFjxJA/120x120.png",
       "match_start_time": "2026-12-20T09:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-19T18:39:27Z"
+      "crawled_at": "2026-12-20T09:39:22Z"
     },
     {
       "source": "apple",
