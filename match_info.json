@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:41:11Z",
+  "updated_at": "2026-12-20T21:41:14Z",
   "matches": [
     {
       "source": "apple",
@@ -7892,7 +7892,6 @@
       "home_team": "FC Schalke 04",
       "home_team_id": "umc.cst.ockeeqh1y977ltidkhy2rz36",
       "home_team_aliases": [
-        "Schalke 04",
         "Schalke",
         "S04"
       ],
@@ -7911,8 +7910,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33791",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33791",
-      "source_names": "HD | Fandango",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/3b83912a295fd85f889517613a18ae33-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7923,7 +7922,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fc-schalke-04-vs-borussia-monchengladbach/umc.cse.1zz94hoiu65dfqvrwhhxebxuf"
         }
       ],
-      "crawled_at": "2026-12-20T20:41:11Z"
+      "crawled_at": "2026-12-20T21:41:14Z"
     },
     {
       "source": "apple",
@@ -7939,9 +7938,7 @@
       "venue": "Philips Stadion, Eindhoven",
       "home_team": "PSV",
       "home_team_id": "umc.cst.2qaz4c6xss6vo1gagbohmla64",
-      "home_team_aliases": [
-        "PSV Eindhoven"
-      ],
+      "home_team_aliases": [],
       "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/v8Z_XEDjhNsFsHUnRjNDbQ/120x120.png",
       "away_team": "PEC Zwolle",
       "away_team_id": "umc.cst.4eji366uqytoqabpuf9o3xk66",
@@ -7950,14 +7947,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vrVD0PVsQVLyKt3_LkBmiQ/120x120.png",
       "match_start_time": "2026-12-20T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33840",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33840",
-      "source_names": "HD | ESPN",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/20b326320e779516af5902028fa2fae4-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -7968,7 +7965,7 @@
           "url": "https://tv.apple.com/us/sporting-event/psv-vs-pec-zwolle/umc.cse.41qhri8f8uqmfw56h59kjr3u2"
         }
       ],
-      "crawled_at": "2026-12-20T20:41:11Z"
+      "crawled_at": "2026-12-20T21:41:14Z"
     },
     {
       "source": "apple",
@@ -7998,7 +7995,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XWAgrHjx4qVQRP7TMUdQMg/120x120.png",
       "match_start_time": "2026-12-20T19:45:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33811",
@@ -8015,7 +8012,7 @@
           "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-ssc-napoli/umc.cse.de1jk3dmzofgp7snjzhgj2os"
         }
       ],
-      "crawled_at": "2026-12-20T20:41:11Z"
+      "crawled_at": "2026-12-20T21:41:14Z"
     },
     {
       "source": "apple",
@@ -8046,7 +8043,7 @@
       "match_start_time": "2026-12-20T20:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 3,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33781",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33781",
@@ -8062,7 +8059,7 @@
           "url": "https://tv.apple.com/us/sporting-event/deportivo-de-a-coruna-vs-real-madrid-cf/umc.cse.2dwupjs5rbapx7lvps48sz25t"
         }
       ],
-      "crawled_at": "2026-12-20T20:41:11Z"
+      "crawled_at": "2026-12-20T21:41:14Z"
     },
     {
       "source": "apple",
