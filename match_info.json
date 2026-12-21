@@ -1,358 +1,6 @@
 {
-  "updated_at": "2026-12-21T19:41:19Z",
+  "updated_at": "2026-12-21T20:41:22Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.182cz7nwfe91z53muwvl29t0n",
-      "apple_event_id": "umc.cse.182cz7nwfe91z53muwvl29t0n",
-      "title": "US Lecce vs FC Internazionale Milano",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Ettore Giardiniero - Via del Mare, Lecce",
-      "home_team": "US Lecce",
-      "home_team_id": "umc.cst.70ialz2um4e5ucgxvnxlbu0sr",
-      "home_team_aliases": [
-        "Lecce",
-        "LEC"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ED6r3-pWmgkJCnIDbWvOnA/120x120.png",
-      "away_team": "FC Internazionale Milano",
-      "away_team_id": "umc.cst.41es4bokvoqbqip596xikf2pj",
-      "away_team_aliases": [
-        "Inter",
-        "INT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NCnrZAs3CFAkwAjEEK0LyA/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33803",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33803",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33803"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/us-lecce-vs-fc-internazionale-milano/umc.cse.182cz7nwfe91z53muwvl29t0n"
-        }
-      ],
-      "crawled_at": "2026-12-18T22:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.27j1lv79l33fc0ztr4r1r3ovq",
-      "apple_event_id": "umc.cse.27j1lv79l33fc0ztr4r1r3ovq",
-      "title": "Aviron Bayonnais vs Angers SCO",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Didier-Deschamps, Bayonne",
-      "home_team": "Aviron Bayonnais",
-      "home_team_id": "umc.cst.tz2uxi4qyabwo3tpq25zj2cc",
-      "home_team_aliases": [
-        "BAY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6Woi-rufFX-Xnt_jd9FvYw/120x120.png",
-      "away_team": "Angers SCO",
-      "away_team_id": "umc.cst.8o0ld37jy08unz3wjj43pk0j",
-      "away_team_aliases": [
-        "Angers",
-        "SCO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/UMi_cZvLrEG4zUPafeNgfw/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T22:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2hzfec1no55lh8v56rlwbhclp",
-      "apple_event_id": "umc.cse.2hzfec1no55lh8v56rlwbhclp",
-      "title": "Stade Bordelais vs FC Lorient",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Sainte-Germaine, Le-Bouscat",
-      "home_team": "Stade Bordelais",
-      "home_team_id": "umc.cst.32079t05t6zw2jmpz2nuo7d3y",
-      "home_team_aliases": [
-        "SBO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xCI3Y3fXtJY5dznSrdbc0w/120x120.png",
-      "away_team": "FC Lorient",
-      "away_team_id": "umc.cst.2c4yshvi7q2jeozivrtcrauxm",
-      "away_team_aliases": [
-        "Lorient",
-        "FCL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/noFp5uKKNNpTqQOcrs74yg/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3wap3zimy2sle65fbzym8fmw7",
-      "apple_event_id": "umc.cse.3wap3zimy2sle65fbzym8fmw7",
-      "title": "Royal Antwerp FC vs OH Leuven",
-      "sport": "football",
-      "competition": "Belgian Pro League",
-      "competition_id": "umc.csl.2k3bz9kri2j1xk8urrheb141w",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Bosuilstadion, Antwerp",
-      "home_team": "Royal Antwerp FC",
-      "home_team_id": "umc.cst.f3wkze8nrgt7cpuf5200lvub",
-      "home_team_aliases": [
-        "Antwerp",
-        "ANT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DX7HAh2Vacfg8VwzHv6iTA/120x120.png",
-      "away_team": "OH Leuven",
-      "away_team_id": "umc.cst.62k3wr91saygg6gts8buw76ti",
-      "away_team_aliases": [
-        "OHL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6NTpp5traZBsNUYfqCHVCw/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.45539uczzw59mdwl3ytdclm6r",
-      "apple_event_id": "umc.cse.45539uczzw59mdwl3ytdclm6r",
-      "title": "Versailles vs FC Nantes",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Charléty, Paris",
-      "home_team": "Versailles",
-      "home_team_id": "umc.cst.gvfno05m6b3c9dfbygenvpp",
-      "home_team_aliases": [
-        "VRS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/x-cVyboDAzwu8WCtwzrSuQ/120x120.png",
-      "away_team": "FC Nantes",
-      "away_team_id": "umc.cst.3tqlv2gk3r66wsjw2egdftubi",
-      "away_team_aliases": [
-        "Nantes",
-        "NANT"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2YERWxlaQiD7y2e-ZWl52w/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6pye2dz87alcb55ahbrrwrplp",
-      "apple_event_id": "umc.cse.6pye2dz87alcb55ahbrrwrplp",
-      "title": "Clermont Foot 63 vs Red Star",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Gabriel-Montpied, Clermont-Ferrand",
-      "home_team": "Clermont Foot 63",
-      "home_team_id": "umc.cst.171onqhkahwtzbficxco40rsi",
-      "home_team_aliases": [
-        "Clermont",
-        "CF63"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/y3gCmsVozE6PMtcEacMP0g/120x120.png",
-      "away_team": "Red Star",
-      "away_team_id": "umc.cst.4tclxan90djp77kl5h8kh8nzb",
-      "away_team_aliases": [
-        "RED"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_mTeTNZvBxeN6W25CzkhNw/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 6,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.v6xxfhrlff1iyhvvwjfiuw5x",
-      "apple_event_id": "umc.cse.v6xxfhrlff1iyhvvwjfiuw5x",
-      "title": "Oberlauterbach vs RC Strasbourg",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade de la Meinau, Strasbourg",
-      "home_team": "Oberlauterbach",
-      "home_team_id": "umc.cst.6sjeacnr1uroka175v11qf546",
-      "home_team_aliases": [
-        "OBE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/FgR9gLMXFh29QT48n0t0kg/120x120.png",
-      "away_team": "RC Strasbourg",
-      "away_team_id": "umc.cst.zz6efvc1xipyickxs3r992n7",
-      "away_team_aliases": [
-        "Strasbourg",
-        "RCS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1FVluRObS0orhPOvpQ6QBg/120x120.png",
-      "match_start_time": "2026-12-18T19:45:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 8,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T21:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5848uktvs4zb893kr38ms0jim",
-      "apple_event_id": "umc.cse.5848uktvs4zb893kr38ms0jim",
-      "title": "Pontarlier vs AS Saint-Étienne",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Leo-Lagrange, Besançon",
-      "home_team": "Pontarlier",
-      "home_team_id": "umc.cst.2f6ooqsqbh5ikuv93lovjwbt0",
-      "home_team_aliases": [
-        "PON"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/i_AyR1jJ08rECqd_uyb_fA/120x120.png",
-      "away_team": "AS Saint-Étienne",
-      "away_team_id": "umc.cst.7diwdyvvygglq07gqzhr0zxj1",
-      "away_team_aliases": [
-        "Saint-Étienne",
-        "ASSE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yUozlnewl9vVN4p3MGJCWA/120x120.png",
-      "match_start_time": "2026-12-18T20:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T22:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.fti0joukvkwk8ond3wj4aoow",
-      "apple_event_id": "umc.cse.fti0joukvkwk8ond3wj4aoow",
-      "title": "West Bromwich Albion vs Sheffield United",
-      "sport": "football",
-      "competition": "EFL Championship",
-      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "The Hawthorns, West Bromwich",
-      "home_team": "West Bromwich Albion",
-      "home_team_id": "umc.cst.2p5txqwq35jkideldyr8968",
-      "home_team_aliases": [
-        "West Brom",
-        "WBA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ukr1URfK6UJbTvQnjXEoaA/120x120.png",
-      "away_team": "Sheffield United",
-      "away_team_id": "umc.cst.va9fq9gnnr7w554ql0x2tb1w",
-      "away_team_aliases": [
-        "SHU"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sOwtW2GSO5t5A6JapG9WgA/120x120.png",
-      "match_start_time": "2026-12-18T20:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33962",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33962",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33962"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/west-bromwich-albion-vs-sheffield-united/umc.cse.fti0joukvkwk8ond3wj4aoow"
-        }
-      ],
-      "crawled_at": "2026-12-18T22:41:15Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.64ubhyjt6dk5ffqapfhfetvn9",
@@ -7298,7 +6946,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1UKcK8PYhw26SHLMiuq1SA/120x120.png",
       "match_start_time": "2026-12-21T18:30:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -7307,7 +6955,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-21T19:41:19Z"
+      "crawled_at": "2026-12-21T20:41:22Z"
     },
     {
       "source": "apple",
@@ -7336,16 +6984,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/axtpCo_DA2ZHf5Rz6rFYYA/120x120.png",
       "match_start_time": "2026-12-21T18:45:00Z",
-      "status": "live",
-      "home_score": 1,
-      "away_score": 2,
+      "status": "finished",
+      "home_score": 2,
+      "away_score": 5,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-21T19:41:19Z"
+      "crawled_at": "2026-12-21T20:41:22Z"
     },
     {
       "source": "apple",
@@ -7373,9 +7021,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
       "match_start_time": "2026-12-21T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33801",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33801",
@@ -7391,7 +7039,7 @@
           "url": "https://tv.apple.com/us/sporting-event/chelsea-fc-vs-aston-villa/umc.cse.5jpklazttv6hu64mlsdg1z908"
         }
       ],
-      "crawled_at": "2026-12-21T11:41:19Z"
+      "crawled_at": "2026-12-21T20:41:22Z"
     },
     {
       "source": "apple",
@@ -7419,9 +7067,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
       "match_start_time": "2026-12-21T20:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/33782",
       "play_url": "https://livextv.hybrows.workers.dev/watch/33782",
@@ -7437,7 +7085,7 @@
           "url": "https://tv.apple.com/us/sporting-event/athletic-club-vs-real-betis-balompie/umc.cse.6161fatomkfnikrkho87psvbe"
         }
       ],
-      "crawled_at": "2026-12-14T05:41:53Z"
+      "crawled_at": "2026-12-21T20:41:22Z"
     },
     {
       "source": "apple",
