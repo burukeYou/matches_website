@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:41:26Z",
+  "updated_at": "2026-12-21T05:41:18Z",
   "matches": [
     {
       "source": "apple",
@@ -9074,6 +9074,52 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.2fxl305071h09xp6qmd8xto83",
+      "apple_event_id": "umc.cse.2fxl305071h09xp6qmd8xto83",
+      "title": "Aston Villa vs Leeds United",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Villa Park, Birmingham",
+      "home_team": "Aston Villa",
+      "home_team_id": "umc.cst.720g8og0wnwwb1oi2ydk6q7rh",
+      "home_team_aliases": [
+        "AVL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
+      "away_team": "Leeds United",
+      "away_team_id": "umc.cst.62yqybrdww796c82xfk7w69xb",
+      "away_team_aliases": [
+        "Leeds",
+        "LEE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sGuZCOx0o_pAHp-2rsQDLw/120x120.png",
+      "match_start_time": "2026-12-26T12:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34094",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34094",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/655bcff8c5e4c38dc53cb62635cc1373-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34094"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-leeds-united/umc.cse.2fxl305071h09xp6qmd8xto83"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.sbssk1933qgxdc8x8z83tvoq",
       "apple_event_id": "umc.cse.sbssk1933qgxdc8x8z83tvoq",
       "title": "Bolton Wanderers vs Burnley FC",
@@ -9109,6 +9155,53 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-18T00:41:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.13mrbf4ca3ag6zsrggyafvjg9",
+      "apple_event_id": "umc.cse.13mrbf4ca3ag6zsrggyafvjg9",
+      "title": "Everton FC vs Sunderland AFC",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Hill Dickinson Stadium, Liverpool",
+      "home_team": "Everton FC",
+      "home_team_id": "umc.cst.5h16hq3tgxhy5pimzbijen1xw",
+      "home_team_aliases": [
+        "Everton",
+        "EVE"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
+      "away_team": "Sunderland AFC",
+      "away_team_id": "umc.cst.4qv409j6p2wwfw3vmz4nc8grs",
+      "away_team_aliases": [
+        "Sunderland",
+        "SUN"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
+      "match_start_time": "2026-12-26T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34095",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34095",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/2b09accff6a13b590562debaef956f3c-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34095"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/everton-fc-vs-sunderland-afc/umc.cse.13mrbf4ca3ag6zsrggyafvjg9"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
     },
     {
       "source": "apple",
@@ -9662,6 +9755,53 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.3x3w3p9l03eed8yhfazwsx9au",
+      "apple_event_id": "umc.cse.3x3w3p9l03eed8yhfazwsx9au",
+      "title": "Fulham FC vs Brighton & Hove Albion",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Craven Cottage, London",
+      "home_team": "Fulham FC",
+      "home_team_id": "umc.cst.5enc8iy8cp7ixymi6nz3gz2kp",
+      "home_team_aliases": [
+        "Fulham",
+        "FUL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NGfzVLcXXVN3ITdkwRvQsA/120x120.png",
+      "away_team": "Brighton & Hove Albion",
+      "away_team_id": "umc.cst.2jal91trvev8rgqvup3r7sdhg",
+      "away_team_aliases": [
+        "Brighton",
+        "BHA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_FG8pRBQl57wc0cCG5FpUQ/120x120.png",
+      "match_start_time": "2026-12-26T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34096",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34096",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/509f935b3f45dbe772b323724a07cf60-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34096"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/fulham-fc-vs-brighton--hove-albion/umc.cse.3x3w3p9l03eed8yhfazwsx9au"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.41y41kkhrdbl53bgi5sdbs6i6",
       "apple_event_id": "umc.cse.41y41kkhrdbl53bgi5sdbs6i6",
       "title": "West Ham United vs Norwich City",
@@ -10033,6 +10173,53 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.5mv6b6zk2hercraqwlgwzccs",
+      "apple_event_id": "umc.cse.5mv6b6zk2hercraqwlgwzccs",
+      "title": "Tottenham Hotspur vs AFC Bournemouth",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Tottenham Hotspur Stadium, London",
+      "home_team": "Tottenham Hotspur",
+      "home_team_id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
+      "home_team_aliases": [
+        "Spurs",
+        "TOT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
+      "away_team": "AFC Bournemouth",
+      "away_team_id": "umc.cst.4ypx1hxe5c9olw57rzorq0td",
+      "away_team_aliases": [
+        "Bournemouth",
+        "BOU"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
+      "match_start_time": "2026-12-26T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34098",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34098",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/f01e4566384babe0f774482ff81b366c-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34098"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/tottenham-hotspur-vs-afc-bournemouth/umc.cse.5mv6b6zk2hercraqwlgwzccs"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.5n29e1zzw7uye9qiwjlrge0iz",
       "apple_event_id": "umc.cse.5n29e1zzw7uye9qiwjlrge0iz",
       "title": "KV Kortrijk vs Cercle Brugge KSV",
@@ -10178,6 +10365,53 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-18T00:41:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.60a49u5vv61e15cqwopzv3lw",
+      "apple_event_id": "umc.cse.60a49u5vv61e15cqwopzv3lw",
+      "title": "Ipswich Town vs Brentford FC",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Portman Road, Ipswich",
+      "home_team": "Ipswich Town",
+      "home_team_id": "umc.cst.4i8i3tfixiwolx62q9v620ecu",
+      "home_team_aliases": [
+        "Ipswich",
+        "IPS"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OwA2Jjloi_vIRzuHjEgmXw/120x120.png",
+      "away_team": "Brentford FC",
+      "away_team_id": "umc.cst.khsjhj4riz9umhfud2nv3o7x",
+      "away_team_aliases": [
+        "Brentford",
+        "BRE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Awi1MpOjD5oYKtctTK-URA/120x120.png",
+      "match_start_time": "2026-12-26T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34097",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34097",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/672e16a2d683ec93aeda769d6651b384-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34097"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/ipswich-town-vs-brentford-fc/umc.cse.60a49u5vv61e15cqwopzv3lw"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
     },
     {
       "source": "apple",
@@ -10620,6 +10854,53 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.v0192eui4e4tpiztiviwrm6k",
+      "apple_event_id": "umc.cse.v0192eui4e4tpiztiviwrm6k",
+      "title": "Hull City vs Liverpool FC",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "MKM Stadium, Hull",
+      "home_team": "Hull City",
+      "home_team_id": "umc.cst.3735qjle7lejce4800winlh0f",
+      "home_team_aliases": [
+        "Hull",
+        "HUL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3PikQKuXIZPkqNnvd3R2cQ/120x120.png",
+      "away_team": "Liverpool FC",
+      "away_team_id": "umc.cst.tn8stv1q1733klw2lhjlhd5u",
+      "away_team_aliases": [
+        "Liverpool",
+        "LIV"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
+      "match_start_time": "2026-12-26T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34099",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34099",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/7531b652158f7be30ebd27cc153a97fd-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34099"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-liverpool-fc/umc.cse.v0192eui4e4tpiztiviwrm6k"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.11cvrwv4xttt3p7tapm0fcswl",
       "apple_event_id": "umc.cse.11cvrwv4xttt3p7tapm0fcswl",
       "title": "Kilmarnock FC vs Rangers FC",
@@ -10730,6 +11011,53 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-18T00:41:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.61br0nxqew8eoplm5uscrqr4a",
+      "apple_event_id": "umc.cse.61br0nxqew8eoplm5uscrqr4a",
+      "title": "Newcastle United vs Manchester City",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "St. James' Park, Newcastle upon Tyne",
+      "home_team": "Newcastle United",
+      "home_team_id": "umc.cst.432bgmfmkjske4itjswcz2rts",
+      "home_team_aliases": [
+        "Newcastle",
+        "NEW"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9-mN2NXeZNmdL9yu4KXjNQ/120x120.png",
+      "away_team": "Manchester City",
+      "away_team_id": "umc.cst.184a5s97yhb7k4mgkt66wvamo",
+      "away_team_aliases": [
+        "Man City",
+        "MCI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zsudBtQ9EjQWFD9-hv15vA/120x120.png",
+      "match_start_time": "2026-12-26T20:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34100",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34100",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/5b6b193c22e5a5f422d5c6d64354f46d-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34100"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/newcastle-united-vs-manchester-city/umc.cse.61br0nxqew8eoplm5uscrqr4a"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
     },
     {
       "source": "apple",
@@ -10844,6 +11172,53 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-19T00:41:17Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.3ipygl41s3agyq6aajjx2npl5",
+      "apple_event_id": "umc.cse.3ipygl41s3agyq6aajjx2npl5",
+      "title": "Coventry City vs Chelsea FC",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Coventry Building Society Arena, Coventry",
+      "home_team": "Coventry City",
+      "home_team_id": "umc.cst.2c58bnxft6uyzqfzlharj5n9",
+      "home_team_aliases": [
+        "Coventry",
+        "COV"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GFHd7WpX8lH0cea3TmW-Qg/120x120.png",
+      "away_team": "Chelsea FC",
+      "away_team_id": "umc.cst.u9w6g9xe3dmz9xue38m8d16p",
+      "away_team_aliases": [
+        "Chelsea",
+        "CHE"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JCgPvF3oBYZ_1Jska2zO6g/120x120.png",
+      "match_start_time": "2026-12-27T14:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34101",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34101",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/cf3efa7819ff3670993583d48f8fce94-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34101"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/coventry-city-vs-chelsea-fc/umc.cse.3ipygl41s3agyq6aajjx2npl5"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
     },
     {
       "source": "apple",
@@ -11186,6 +11561,53 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.62afs6uw7yn776ta4h8u62hqy",
+      "apple_event_id": "umc.cse.62afs6uw7yn776ta4h8u62hqy",
+      "title": "Manchester United vs Nottingham Forest",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Old Trafford, Manchester",
+      "home_team": "Manchester United",
+      "home_team_id": "umc.cst.4ijswm8js8lhy53ornprs9hwl",
+      "home_team_aliases": [
+        "Man United",
+        "MUN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/602TSr-p3OFUiw4h0YQF9w/120x120.png",
+      "away_team": "Nottingham Forest",
+      "away_team_id": "umc.cst.14a0jt4ssg9cl0lmw9hmzk82o",
+      "away_team_aliases": [
+        "Nott'm Forest",
+        "NFO"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ekTE_3I72FwRlfv-LItbcA/120x120.png",
+      "match_start_time": "2026-12-27T16:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34102",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34102",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/ea7b05a8e10da5423eb028f21ae11881-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34102"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/manchester-united-vs-nottingham-forest/umc.cse.62afs6uw7yn776ta4h8u62hqy"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.2w9wsa1hjabqsfk0xqz38f2wb",
       "apple_event_id": "umc.cse.2w9wsa1hjabqsfk0xqz38f2wb",
       "title": "Pyramids vs Zamalek",
@@ -11295,6 +11717,52 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-19T00:41:17Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.76q1ash8m271ba6iuuhalby2h",
+      "apple_event_id": "umc.cse.76q1ash8m271ba6iuuhalby2h",
+      "title": "Crystal Palace vs Arsenal FC",
+      "sport": "football",
+      "competition": "Premier League",
+      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Selhurst Park, London",
+      "home_team": "Crystal Palace",
+      "home_team_id": "umc.cst.40hf9q5wpwc8gjff99vahk5fd",
+      "home_team_aliases": [
+        "CRY"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
+      "away_team": "Arsenal FC",
+      "away_team_id": "umc.cst.5gx97l2c8jun1ibioji2x3i0y",
+      "away_team_aliases": [
+        "Arsenal",
+        "ARS"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
+      "match_start_time": "2026-12-27T19:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34103",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34103",
+      "source_names": "HD | Premier League",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/69813345d31496ef7db3b55725a46446-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34103"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-arsenal-fc/umc.cse.76q1ash8m271ba6iuuhalby2h"
+        }
+      ],
+      "crawled_at": "2026-12-21T05:41:18Z"
     },
     {
       "source": "apple",
