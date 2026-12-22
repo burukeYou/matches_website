@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:40:48Z",
+  "updated_at": "2026-12-22T23:40:58Z",
   "matches": [
     {
       "source": "apple",
@@ -3295,7 +3295,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gvD-2IschjKUnZMAF4LLSQ/120x120.png",
       "match_start_time": "2026-12-22T20:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
       "away_score": 1,
       "popular": 0,
@@ -3304,7 +3304,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-22T22:40:48Z"
+      "crawled_at": "2026-12-22T23:40:58Z"
     },
     {
       "source": "apple",
@@ -5631,6 +5631,78 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4oylv9212dj1npytbxxzerwzr",
+      "apple_event_id": "umc.cse.4oylv9212dj1npytbxxzerwzr",
+      "title": "El Gouna vs Ghazl El Mahalla",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Khaled Bichara Stadium, El-Gouna",
+      "home_team": "El Gouna",
+      "home_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
+      "home_team_aliases": [
+        "GOU"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
+      "away_team": "Ghazl El Mahalla",
+      "away_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
+      "away_team_aliases": [
+        "GMH"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uO1nyMUI9AdSAzsy8f78_Q/120x120.png",
+      "match_start_time": "2026-12-27T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-22T23:40:58Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
+      "apple_event_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
+      "title": "Al Mokawloon vs Abu Qair Semad",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
+      "home_team": "Al Mokawloon",
+      "home_team_id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
+      "home_team_aliases": [
+        "MOK"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/25zUTeLUsI-Ct61tM7veWg/120x120.png",
+      "away_team": "Abu Qair Semad",
+      "away_team_id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
+      "away_team_aliases": [
+        "AQF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
+      "match_start_time": "2026-12-27T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-22T23:40:58Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6bb1ac0f7eotkbpcb2omaikua",
       "apple_event_id": "umc.cse.6bb1ac0f7eotkbpcb2omaikua",
       "title": "CD Santa Clara vs CF Estrela da Amadora",
@@ -5909,78 +5981,6 @@
         }
       ],
       "crawled_at": "2026-12-21T05:41:18Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4oylv9212dj1npytbxxzerwzr",
-      "apple_event_id": "umc.cse.4oylv9212dj1npytbxxzerwzr",
-      "title": "El Gouna vs Ghazl El Mahalla",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Khaled Bichara Stadium, El-Gouna",
-      "home_team": "El Gouna",
-      "home_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
-      "home_team_aliases": [
-        "GOU"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
-      "away_team": "Ghazl El Mahalla",
-      "away_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
-      "away_team_aliases": [
-        "GMH"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uO1nyMUI9AdSAzsy8f78_Q/120x120.png",
-      "match_start_time": "2026-12-28T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T00:41:15Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
-      "apple_event_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
-      "title": "Al Mokawloon vs Abu Qair Semad",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
-      "home_team": "Al Mokawloon",
-      "home_team_id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
-      "home_team_aliases": [
-        "MOK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/25zUTeLUsI-Ct61tM7veWg/120x120.png",
-      "away_team": "Abu Qair Semad",
-      "away_team_id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
-      "away_team_aliases": [
-        "AQF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
-      "match_start_time": "2026-12-28T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T00:41:15Z"
     },
     {
       "source": "apple",
