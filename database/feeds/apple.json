@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:39:26Z",
+  "updated_at": "2026-12-22T16:39:23Z",
   "matches": [
     {
       "source": "apple",
@@ -3448,7 +3448,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/j_8q0VPynE1oYxUkPrbAxw/120x120.png",
       "match_start_time": "2026-12-22T14:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 1,
       "popular": 0,
@@ -3456,7 +3456,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-22T15:39:26Z"
+      "crawled_at": "2026-12-22T16:39:23Z"
     },
     {
       "source": "apple",
@@ -3524,13 +3524,13 @@
       "match_start_time": "2026-12-22T15:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-22T15:39:26Z"
+      "crawled_at": "2026-12-22T16:39:23Z"
     },
     {
       "source": "apple",
@@ -3757,43 +3757,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-15T00:39:17Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
-      "apple_event_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
-      "title": "Durban City vs. Chippa United",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Chatsworth Stadium, Durban, KN",
-      "home_team": "Durban City",
-      "home_team_id": "umc.cst.1g7hvwu6zuyl5vebyhl4sf36",
-      "home_lookup_names": [
-        "Durban City",
-        "DBN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/I2e8QJdxVUdW1rke2NG-Rg/120x120.png",
-      "away_team": "Chippa United",
-      "away_team_id": "umc.cst.8w3hltleapcdayleyobts97h",
-      "away_lookup_names": [
-        "Chippa United",
-        "CHP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nysbaAnlwpNLMRMQFwrjA/120x120.png",
-      "match_start_time": "2026-12-23T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-17T12:39:20Z"
     },
     {
       "source": "apple",
