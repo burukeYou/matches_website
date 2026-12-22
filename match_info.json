@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:40:53Z",
+  "updated_at": "2026-12-22T22:40:48Z",
   "matches": [
     {
       "source": "apple",
@@ -3221,15 +3221,15 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34159",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34159",
-      "source_names": "HD | Sky Sports",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/67c621ad2cc73e27acd315ac15342c25-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/34159"
         }
       ],
-      "crawled_at": "2026-12-22T21:40:53Z"
+      "crawled_at": "2026-12-22T22:40:48Z"
     },
     {
       "source": "livextv",
@@ -3252,7 +3252,7 @@
       "away_team_aliases": [],
       "away_team_icon": "https://flagcdn.com/w80/it.png",
       "match_start_time": "2026-12-22T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
@@ -3296,7 +3296,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/gvD-2IschjKUnZMAF4LLSQ/120x120.png",
       "match_start_time": "2026-12-22T20:45:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 3,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -3304,7 +3304,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-22T21:40:53Z"
+      "crawled_at": "2026-12-22T22:40:48Z"
     },
     {
       "source": "apple",
