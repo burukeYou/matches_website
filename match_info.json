@@ -1,120 +1,6 @@
 {
-  "updated_at": "2026-12-23T11:40:32Z",
+  "updated_at": "2026-12-23T12:40:35Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3qe7x9d12v0efkwh7xs8tjwql",
-      "apple_event_id": "umc.cse.3qe7x9d12v0efkwh7xs8tjwql",
-      "title": "Hannover 96 vs 1. FC Kaiserslautern",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Heinz von Heiden Arena, Hannover",
-      "home_team": "Hannover 96",
-      "home_team_id": "umc.cst.675a52u2m9qu0zzwkczt5fvza",
-      "home_team_aliases": [
-        "Hannover",
-        "H96"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GaxDZBg0_LbObNy36xt3_g/120x120.png",
-      "away_team": "1. FC Kaiserslautern",
-      "away_team_id": "umc.cst.91tyknsr314pl4y0mu86ge6c",
-      "away_team_aliases": [
-        "Kaiserslautern",
-        "FCK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sU8D8LPNvwnY9xF4r1yYDQ/120x120.png",
-      "match_start_time": "2026-12-20T12:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T14:41:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4bz4ievjl9oupslhgvodxbfzj",
-      "apple_event_id": "umc.cse.4bz4ievjl9oupslhgvodxbfzj",
-      "title": "1. FC Heidenheim 1846 vs Eintracht Braunschweig",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Voith-Arena, Heidenheim",
-      "home_team": "1. FC Heidenheim 1846",
-      "home_team_id": "umc.cst.38lhqtbw712rth4ivnjzzxxlr",
-      "home_team_aliases": [
-        "Heidenheim",
-        "FCH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Nqw6cey71nTBOs0vTeUq7g/120x120.png",
-      "away_team": "Eintracht Braunschweig",
-      "away_team_id": "umc.cst.6b7x6pvjn1hblmx1r2ge57i1e",
-      "away_team_aliases": [
-        "Braunschweig",
-        "EBS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XGGCLL1nS3nBpfg-bDQtGA/120x120.png",
-      "match_start_time": "2026-12-20T12:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T14:41:13Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4hdnm20t2jjwhzeiysbmlwxgz",
-      "apple_event_id": "umc.cse.4hdnm20t2jjwhzeiysbmlwxgz",
-      "title": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
-      "sport": "football",
-      "competition": "2. Bundesliga",
-      "competition_id": "umc.csl.1p07e6horhioegtoku83vot8u",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Merck-Stadion am Böllenfalltor, Darmstadt",
-      "home_team": "SV Darmstadt 98",
-      "home_team_id": "umc.cst.244gcjzz9m863zqiq153x83i1",
-      "home_team_aliases": [
-        "Darmstadt",
-        "SVD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/j3q2riQcav5eKzihZIraZg/120x120.png",
-      "away_team": "SpVgg Greuther Fürth",
-      "away_team_id": "umc.cst.5wwmldwgoyahnlzgs6k2k7qdf",
-      "away_team_aliases": [
-        "Fürth",
-        "SGF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/HNQafa8m9FLrz15CdMiEMQ/120x120.png",
-      "match_start_time": "2026-12-20T12:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T14:41:13Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1ny9uf7xv2vgfqm3oiz3d32qc",
@@ -3145,6 +3031,43 @@
       "crawled_at": "2026-12-15T00:41:26Z"
     },
     {
+      "source": "livextv",
+      "source_match_id": "34162",
+      "apple_event_id": null,
+      "title": "Al Ahli vs Al Nassr",
+      "sport": "football",
+      "competition": null,
+      "competition_id": null,
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": null,
+      "home_team": "Al Ahli",
+      "home_team_id": null,
+      "home_team_aliases": [],
+      "home_team_icon": "https://flagcdn.com/w80/sa.png",
+      "away_team": "Al Nassr",
+      "away_team_id": null,
+      "away_team_aliases": [],
+      "away_team_icon": "https://flagcdn.com/w80/sa.png",
+      "match_start_time": "2026-12-23T16:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34162",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34162",
+      "source_names": "HD | FS2",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/5b2845d590d67257cf9f8f23cb94566a-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34162"
+        }
+      ],
+      "crawled_at": "2026-12-23T12:40:35Z"
+    },
+    {
       "source": "apple",
       "source_match_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
       "apple_event_id": "umc.cse.td0jzkc9rq4a44kvorkjwubx",
@@ -4151,12 +4074,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-18T00:41:06Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34164",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34164",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/9e4e633734623117495f15bdc733b330-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34164"
+        }
+      ],
+      "crawled_at": "2026-12-23T12:40:35Z"
     },
     {
       "source": "apple",
@@ -4764,6 +4692,54 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-18T00:41:06Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.g8smagjmmtbtcmfqfurry7su",
+      "apple_event_id": "umc.cse.g8smagjmmtbtcmfqfurry7su",
+      "title": "Wolverhampton Wanderers vs Swansea City",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Molineux Stadium, Wolverhampton",
+      "home_team": "Wolverhampton Wanderers",
+      "home_team_id": "umc.cst.24tqmsscj74b03zhjvb6g2z1c",
+      "home_team_aliases": [
+        "Wolverhampton Wanderers",
+        "Wolves",
+        "WOL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q_eI0I0FXXLb8Xn_Mg_MaQ/120x120.png",
+      "away_team": "Swansea City",
+      "away_team_id": "umc.cst.b1fu217eel3429e7eyjpnh5b",
+      "away_team_aliases": [
+        "Swansea",
+        "SWA"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vHxng0XKUya-SyxOfGkQlQ/120x120.png",
+      "match_start_time": "2026-12-26T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34163",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34163",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/4abe12af87aa5f4b2985a6d6194888ac-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34163"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/wolverhampton-wanderers-vs-swansea-city/umc.cse.g8smagjmmtbtcmfqfurry7su"
+        }
+      ],
+      "crawled_at": "2026-12-23T12:40:35Z"
     },
     {
       "source": "apple",
