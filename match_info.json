@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:40:58Z",
+  "updated_at": "2026-12-23T00:40:33Z",
   "matches": [
     {
       "source": "apple",
@@ -8273,6 +8273,78 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-22T00:40:57Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.5ow259zbsqhdxql8y700pu3bn",
+      "apple_event_id": "umc.cse.5ow259zbsqhdxql8y700pu3bn",
+      "title": "Al Ettifaq vs Al Fayha",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Prince Mohammed Bin Fahd Stadium, Ad Dammam (Dammam)",
+      "home_team": "Al Ettifaq",
+      "home_team_id": "umc.cst.5vnuyly1rn2d24o13ulz3wrmc",
+      "home_team_aliases": [
+        "ETT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/bclELLgPl-ynNs-283l36w/120x120.png",
+      "away_team": "Al Fayha",
+      "away_team_id": "umc.cst.auqng03agcu2d43olrl1z1a0",
+      "away_team_aliases": [
+        "FYH"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BoEfQz4HG1l8gplc7jtuzg/120x120.png",
+      "match_start_time": "2026-12-31T13:10:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-23T00:40:33Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6c6co4kfaer7mrgz2f80a9gzz",
+      "apple_event_id": "umc.cse.6c6co4kfaer7mrgz2f80a9gzz",
+      "title": "Al Kholood vs Al Hazem",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Ar-Rass Stadium (Al Hazm Club Stadium), Ar Rass",
+      "home_team": "Al Kholood",
+      "home_team_id": "umc.cst.465jx94c6or82hr0q2dpxmm5n",
+      "home_team_aliases": [
+        "KLD"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q1fP6fzZP2C-BoIqlqC8oA/120x120.png",
+      "away_team": "Al Hazem",
+      "away_team_id": "umc.cst.5puozvtt9mjvevajky2lrbd3y",
+      "away_team_aliases": [
+        "HAZ"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/0DwZPiltqGNZ9oGB8ce78Q/120x120.png",
+      "match_start_time": "2026-12-31T15:10:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-23T00:40:33Z"
     }
   ]
 }
