@@ -1,175 +1,6 @@
 {
-  "updated_at": "2026-12-23T19:40:40Z",
+  "updated_at": "2026-12-23T20:40:37Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.de1jk3dmzofgp7snjzhgj2os",
-      "apple_event_id": "umc.cse.de1jk3dmzofgp7snjzhgj2os",
-      "title": "Atalanta BC vs SSC Napoli",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Balance Arena, Bergamo",
-      "home_team": "Atalanta BC",
-      "home_team_id": "umc.cst.1sxkedrbsszhxq4uhkjawmocy",
-      "home_team_aliases": [
-        "Atalanta",
-        "ATA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QXrAoucpygeG5j9ZOYOHUg/120x120.png",
-      "away_team": "SSC Napoli",
-      "away_team_id": "umc.cst.q3zeanqqj3rll7lo4bl3agsl",
-      "away_team_aliases": [
-        "Napoli",
-        "NAP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/XWAgrHjx4qVQRP7TMUdQMg/120x120.png",
-      "match_start_time": "2026-12-20T19:45:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33811",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33811",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33811"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/atalanta-bc-vs-ssc-napoli/umc.cse.de1jk3dmzofgp7snjzhgj2os"
-        }
-      ],
-      "crawled_at": "2026-12-20T22:41:11Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2dwupjs5rbapx7lvps48sz25t",
-      "apple_event_id": "umc.cse.2dwupjs5rbapx7lvps48sz25t",
-      "title": "Deportivo de A Coruña vs Real Madrid CF",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Riazor, La Coruña",
-      "home_team": "Deportivo de A Coruña",
-      "home_team_id": "umc.cst.2guvt9fmmhcvsjeuctrvxvb5q",
-      "home_team_aliases": [
-        "Deportivo",
-        "DEP"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1hfzj-pQNR2Hy-8B_cQ8Fg/120x120.png",
-      "away_team": "Real Madrid CF",
-      "away_team_id": "umc.cst.3xz4r1d0gchxtw46ufnv7061n",
-      "away_team_aliases": [
-        "Real Madrid",
-        "RMA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JdKp_zWLNsKq1r73Wa2Rag/120x120.png",
-      "match_start_time": "2026-12-20T20:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 3,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33781",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33781",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33781"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/deportivo-de-a-coruna-vs-real-madrid-cf/umc.cse.2dwupjs5rbapx7lvps48sz25t"
-        }
-      ],
-      "crawled_at": "2026-12-20T22:41:11Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7hlbz8ls0s3uoj2mmmf7ji32p",
-      "apple_event_id": "umc.cse.7hlbz8ls0s3uoj2mmmf7ji32p",
-      "title": "RC Lens vs Reipertswiller",
-      "sport": "football",
-      "competition": "Coupe de France",
-      "competition_id": "umc.csl.5h04fms935bqph8a1wtpuqmef",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stade Bollaert-Delelis, Lens",
-      "home_team": "RC Lens",
-      "home_team_id": "umc.cst.471a1pw2xtb9ylg957k6n6ard",
-      "home_team_aliases": [
-        "Lens",
-        "LENS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dBqAEZWagtiU52cwFv_5wQ/120x120.png",
-      "away_team": "Reipertswiller",
-      "away_team_id": "umc.cst.2b7r02v61rivbjj9of9zmtag7",
-      "away_team_aliases": [
-        "REP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/tO0MW7nLpGVPtgrMVslIVw/120x120.png",
-      "match_start_time": "2026-12-20T20:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T22:41:11Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4zgw3eu3d3ifmpc8pa0tdihrc",
-      "apple_event_id": "umc.cse.4zgw3eu3d3ifmpc8pa0tdihrc",
-      "title": "CD Santa Clara vs Vitória S.C.",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio de São Miguel, Ponta Delgada",
-      "home_team": "CD Santa Clara",
-      "home_team_id": "umc.cst.53kcux6lryoj18qcaj96ef045",
-      "home_team_aliases": [
-        "Santa Clara",
-        "STA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q4Eq5JlhRNPSB3fmcMyFIg/120x120.png",
-      "away_team": "Vitória S.C.",
-      "away_team_id": "umc.cst.2db5srbjqwn55d0fm92p8cuuy",
-      "away_team_aliases": [
-        "Vitória",
-        "VSC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/zGR0favvPCoPrsTVUmqM_A/120x120.png",
-      "match_start_time": "2026-12-20T20:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T22:41:11Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.72yknzfl0ypwmt4mcmftapgz4",
@@ -994,7 +825,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
       "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 0,
       "popular": 0,
@@ -1003,7 +834,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-23T18:40:35Z"
+      "crawled_at": "2026-12-23T20:40:37Z"
     },
     {
       "source": "apple",
@@ -1030,7 +861,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
       "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -1039,7 +870,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-23T18:40:35Z"
+      "crawled_at": "2026-12-23T20:40:37Z"
     },
     {
       "source": "apple",
@@ -1068,16 +899,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
       "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-23T18:40:35Z"
+      "crawled_at": "2026-12-23T20:40:37Z"
     },
     {
       "source": "apple",
@@ -5716,44 +5547,6 @@
         "STM"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/z5v6F4-bn9vNEepvXEEGww/120x120.png",
-      "match_start_time": "2026-12-30T19:45:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-22T00:40:57Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4q3s71pa84x5b4b4ycaj6ay1b",
-      "apple_event_id": "umc.cse.4q3s71pa84x5b4b4ycaj6ay1b",
-      "title": "Dundee United FC vs Celtic FC",
-      "sport": "football",
-      "competition": "Scottish Premiership",
-      "competition_id": "umc.csl.33npcjbjq28vy9bf2y0w93vmb",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "CalForth Construction Arena at Tannadice Park, Dundee",
-      "home_team": "Dundee United FC",
-      "home_team_id": "umc.cst.mcdbkqmfn65q95a87egxfnnh",
-      "home_team_aliases": [
-        "Dundee United",
-        "DUTD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mQchfkz4Q-b7T2aqM6gMdA/120x120.png",
-      "away_team": "Celtic FC",
-      "away_team_id": "umc.cst.6qvfnwqgukv9swndbfr8c25bk",
-      "away_team_aliases": [
-        "Celtic",
-        "CEL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LiFzSh1Sf4-xLLp1tec6cQ/120x120.png",
       "match_start_time": "2026-12-30T19:45:00Z",
       "status": "upcoming",
       "home_score": null,
