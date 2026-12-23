@@ -1,261 +1,6 @@
 {
-  "updated_at": "2026-12-23T16:40:37Z",
+  "updated_at": "2026-12-23T17:40:33Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5qz1yc1azsswc0rzgerx91wez",
-      "apple_event_id": "umc.cse.5qz1yc1azsswc0rzgerx91wez",
-      "title": "Genoa CFC vs Udinese Calcio",
-      "sport": "football",
-      "competition": "Serie A",
-      "competition_id": "umc.csl.1wr618hvywicw1y9ib4uen974",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Luigi Ferraris, Genova",
-      "home_team": "Genoa CFC",
-      "home_team_id": "umc.cst.31dtg782sq2r3rqulrpo7dj09",
-      "home_team_aliases": [
-        "Genoa",
-        "GEN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/pZcAE-fUZOsq22YeyeKnBw/120x120.png",
-      "away_team": "Udinese Calcio",
-      "away_team_id": "umc.cst.1jck2e4u4yx842b81fg51s9uk",
-      "away_team_aliases": [
-        "Udinese",
-        "UDI"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/2Smsb6SJ-twptTuDdmoNRw/120x120.png",
-      "match_start_time": "2026-12-20T17:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33810",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33810",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33810"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-udinese-calcio/umc.cse.5qz1yc1azsswc0rzgerx91wez"
-        }
-      ],
-      "crawled_at": "2026-12-20T19:41:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.58vxgrrqngf11q26ni8pgb5al",
-      "apple_event_id": "umc.cse.58vxgrrqngf11q26ni8pgb5al",
-      "title": "Real Sporting de Gijón vs CD Leganés",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Municipal El Molinón-Enrique Castro “Quini\", Gijón",
-      "home_team": "Real Sporting de Gijón",
-      "home_team_id": "umc.cst.6nw68x8u4kpopmx5sx58acxvn",
-      "home_team_aliases": [
-        "Gijón",
-        "RSG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uNR6_ZfH7Gi215w2JrjtUA/120x120.png",
-      "away_team": "CD Leganés",
-      "away_team_id": "umc.cst.6io1gw5khw20fl4w1opfurzjz",
-      "away_team_aliases": [
-        "Leganés",
-        "LEG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ZDkT-hYCUBgiB_q-zcaUMw/120x120.png",
-      "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T19:41:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5oous9ew8s7rxnowipt0kuemc",
-      "apple_event_id": "umc.cse.5oous9ew8s7rxnowipt0kuemc",
-      "title": "Deportivo Alavés vs Elche CF",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Mendizorroza, Vitoria-Gasteiz",
-      "home_team": "Deportivo Alavés",
-      "home_team_id": "umc.cst.5to2a9pmw3ulq24dknl3yq4ly",
-      "home_team_aliases": [
-        "Alavés",
-        "ALA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/VIedW_xb3ZG_1MmMXgeUdA/120x120.png",
-      "away_team": "Elche CF",
-      "away_team_id": "umc.cst.psvk1vrv06h4pvblnu16hnrd",
-      "away_team_aliases": [
-        "Elche",
-        "ELC"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/qoLx_6HvYw1YFXz-WANMjg/120x120.png",
-      "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33779",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33779",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33779"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/deportivo-alaves-vs-elche-cf/umc.cse.5oous9ew8s7rxnowipt0kuemc"
-        }
-      ],
-      "crawled_at": "2026-12-20T20:41:11Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.69vi2vpcmhttusvhx96u0n9en",
-      "apple_event_id": "umc.cse.69vi2vpcmhttusvhx96u0n9en",
-      "title": "Aris Thessaloniki FC vs AEK Athens FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Kleanthis Vikelidis Stadium, Thessaloniki",
-      "home_team": "Aris Thessaloniki FC",
-      "home_team_id": "umc.cst.4mfx0utstxbuk5qmcrpqedg3h",
-      "home_team_aliases": [
-        "Aris",
-        "ARIS"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DFV1XGjvkSEfmnjuXHu6xw/120x120.png",
-      "away_team": "AEK Athens FC",
-      "away_team_id": "umc.cst.6v2avmmc42ag2vjo0ueu8hex5",
-      "away_team_aliases": [
-        "AEK Athens",
-        "AEK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
-      "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T19:41:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6m4w03pj8o9109kgiq38m8thp",
-      "apple_event_id": "umc.cse.6m4w03pj8o9109kgiq38m8thp",
-      "title": "FC Andorra vs Cádiz CF",
-      "sport": "football",
-      "competition": "Segunda División",
-      "competition_id": "umc.csl.43tfqezeza1qmf9gidaplf1it",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadi de la FAF, Encamp",
-      "home_team": "FC Andorra",
-      "home_team_id": "umc.cst.4l9cbki4zxpy0z9exfhci5mxb",
-      "home_team_aliases": [
-        "Andorra",
-        "AND"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/D79MZj_BWFPs3gDRNXucqQ/120x120.png",
-      "away_team": "Cádiz CF",
-      "away_team_id": "umc.cst.43wk0p3620vf4qo6qtx94pywt",
-      "away_team_aliases": [
-        "Cádiz",
-        "CAD"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/O8N51rPL7KDa8ZFl75VIVA/120x120.png",
-      "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-20T19:41:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.t9kwt4a26lwdl3irnwe9ic70",
-      "apple_event_id": "umc.cse.t9kwt4a26lwdl3irnwe9ic70",
-      "title": "Getafe CF vs Levante UD",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio Coliseum, Getafe",
-      "home_team": "Getafe CF",
-      "home_team_id": "umc.cst.2dt6yw7tslneqir4ypr4iy73x",
-      "home_team_aliases": [
-        "Getafe",
-        "GET"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/wuWWCTMb8fNNn9_Tss-w0Q/120x120.png",
-      "away_team": "Levante UD",
-      "away_team_id": "umc.cst.2n33940e06yj12oh6uecqhq8f",
-      "away_team_aliases": [
-        "Levante",
-        "LEV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/G1XQdDb9N4tRB_kR8gg9iA/120x120.png",
-      "match_start_time": "2026-12-20T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33780",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33780",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33780"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/getafe-cf-vs-levante-ud/umc.cse.t9kwt4a26lwdl3irnwe9ic70"
-        }
-      ],
-      "crawled_at": "2026-12-20T20:41:11Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.365xobi9a00wtm84b7oh175ij",
@@ -1380,8 +1125,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
       "match_start_time": "2026-12-23T15:00:00Z",
-      "status": "live",
-      "home_score": 4,
+      "status": "finished",
+      "home_score": 5,
       "away_score": 2,
       "popular": 0,
       "page_url": "",
@@ -1389,7 +1134,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-23T16:40:37Z"
+      "crawled_at": "2026-12-23T17:40:33Z"
     },
     {
       "source": "livextv",
@@ -1453,7 +1198,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6nysbaAnlwpNLMRMQFwrjA/120x120.png",
       "match_start_time": "2026-12-23T17:30:00Z",
-      "status": "upcoming",
+      "status": "finished",
       "home_score": null,
       "away_score": null,
       "popular": 0,
