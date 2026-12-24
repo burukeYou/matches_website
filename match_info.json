@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-24T17:40:40Z",
+  "updated_at": "2026-12-24T18:40:40Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5cpwmkah18x7l5wjqtcthphmn",
-      "apple_event_id": "umc.cse.5cpwmkah18x7l5wjqtcthphmn",
-      "title": "Maccabi Haifa FC vs Maccabi Tel Aviv FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Sammy Ofer Stadium, Haifa",
-      "home_team": "Maccabi Haifa FC",
-      "home_team_id": "umc.cst.3hlxq5v12rvra7jjrhdtk28ji",
-      "home_team_aliases": [
-        "M. Haifa",
-        "MHA"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oIbk0Ha5ZElFddDXn0jLAQ/120x120.png",
-      "away_team": "Maccabi Tel Aviv FC",
-      "away_team_id": "umc.cst.v4dy8ilqog3y3ofs6tzexo59",
-      "away_team_aliases": [
-        "M. Tel-Aviv",
-        "MTA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1UKcK8PYhw26SHLMiuq1SA/120x120.png",
-      "match_start_time": "2026-12-21T18:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-21T20:41:22Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5vgx11z2cnyjs1vfkszn2s73i",
@@ -932,16 +894,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Fyt4l6EdMdHIbyrgB_w-Cg/120x120.png",
       "match_start_time": "2026-12-24T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T00:41:01Z"
+      "crawled_at": "2026-12-24T18:40:40Z"
     },
     {
       "source": "apple",
@@ -968,16 +930,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2Lx0JU_UYk3HgGYAtG_LA/120x120.png",
       "match_start_time": "2026-12-24T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 2,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-16T00:41:01Z"
+      "crawled_at": "2026-12-24T18:40:40Z"
     },
     {
       "source": "apple",
