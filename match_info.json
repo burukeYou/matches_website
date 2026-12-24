@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-24T18:40:40Z",
+  "updated_at": "2026-12-24T19:40:42Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5vgx11z2cnyjs1vfkszn2s73i",
-      "apple_event_id": "umc.cse.5vgx11z2cnyjs1vfkszn2s73i",
-      "title": "Rio Ave FC vs SL Benfica",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio do Rio Ave FC, Vila do Conde",
-      "home_team": "Rio Ave FC",
-      "home_team_id": "umc.cst.fvb4xr00q1yqfwn9x8m1pyuu",
-      "home_team_aliases": [
-        "Rio Ave",
-        "RAV"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/B6FWyU1GDc1IhPP3JzrzMA/120x120.png",
-      "away_team": "SL Benfica",
-      "away_team_id": "umc.cst.3al4vuierk5q3qfnptcjt27ec",
-      "away_team_aliases": [
-        "Benfica",
-        "SLB"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/axtpCo_DA2ZHf5Rz6rFYYA/120x120.png",
-      "match_start_time": "2026-12-21T18:45:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-21T20:41:22Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5jpklazttv6hu64mlsdg1z908",
@@ -896,14 +858,14 @@
       "match_start_time": "2026-12-24T18:00:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-24T18:40:40Z"
+      "crawled_at": "2026-12-24T19:40:42Z"
     },
     {
       "source": "apple",
@@ -932,14 +894,14 @@
       "match_start_time": "2026-12-24T18:00:00Z",
       "status": "live",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 2,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-24T18:40:40Z"
+      "crawled_at": "2026-12-24T19:40:42Z"
     },
     {
       "source": "apple",
