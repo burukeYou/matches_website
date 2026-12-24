@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:39:27Z",
+  "updated_at": "2026-12-24T16:39:21Z",
   "matches": [
     {
       "source": "apple",
@@ -3273,43 +3273,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
-      "apple_event_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
-      "title": "Al Mokawloon vs. Abu Qair Semad",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
-      "home_team": "Al Mokawloon",
-      "home_team_id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
-      "home_lookup_names": [
-        "Al Mokawloon",
-        "MOK"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/25zUTeLUsI-Ct61tM7veWg/120x120.png",
-      "away_team": "Abu Qair Semad",
-      "away_team_id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
-      "away_lookup_names": [
-        "Abu Qair Semad",
-        "AQF"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
-      "match_start_time": "2026-12-27T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-22T23:39:33Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.6bb1ac0f7eotkbpcb2omaikua",
       "apple_event_id": "umc.cse.6bb1ac0f7eotkbpcb2omaikua",
       "title": "Santa Clara vs. Estrela",
@@ -3654,6 +3617,43 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-20T00:39:25Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
+      "apple_event_id": "umc.cse.61nnha5gi4targ340ethd5cxa",
+      "title": "Al Mokawloon vs. Abu Qair Semad",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
+      "home_team": "Al Mokawloon",
+      "home_team_id": "umc.cst.jgna4zb93nx52ks37x0e66xt",
+      "home_lookup_names": [
+        "Al Mokawloon",
+        "MOK"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/25zUTeLUsI-Ct61tM7veWg/120x120.png",
+      "away_team": "Abu Qair Semad",
+      "away_team_id": "umc.cst.5fkbat52sqh8kwb16hyz1ysuq",
+      "away_lookup_names": [
+        "Abu Qair Semad",
+        "AQF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3gAyuu15-aYa6h53sPfrjQ/120x120.png",
+      "match_start_time": "2026-12-28T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-24T16:39:21Z"
     },
     {
       "source": "apple",
