@@ -1,98 +1,6 @@
 {
-  "updated_at": "2026-12-24T19:40:42Z",
+  "updated_at": "2026-12-24T20:40:41Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.5jpklazttv6hu64mlsdg1z908",
-      "apple_event_id": "umc.cse.5jpklazttv6hu64mlsdg1z908",
-      "title": "Chelsea FC vs Aston Villa",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stamford Bridge, London",
-      "home_team": "Chelsea FC",
-      "home_team_id": "umc.cst.u9w6g9xe3dmz9xue38m8d16p",
-      "home_team_aliases": [
-        "Chelsea",
-        "CHE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JCgPvF3oBYZ_1Jska2zO6g/120x120.png",
-      "away_team": "Aston Villa",
-      "away_team_id": "umc.cst.720g8og0wnwwb1oi2ydk6q7rh",
-      "away_team_aliases": [
-        "AVL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
-      "match_start_time": "2026-12-21T20:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33801",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33801",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33801"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/chelsea-fc-vs-aston-villa/umc.cse.5jpklazttv6hu64mlsdg1z908"
-        }
-      ],
-      "crawled_at": "2026-12-21T22:41:24Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6161fatomkfnikrkho87psvbe",
-      "apple_event_id": "umc.cse.6161fatomkfnikrkho87psvbe",
-      "title": "Athletic Club vs Real Betis Balompié",
-      "sport": "football",
-      "competition": "LaLiga",
-      "competition_id": "umc.csl.3237y6rbrl2qen7f7szomv16p",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estadio San Mamés, Bilbao",
-      "home_team": "Athletic Club",
-      "home_team_id": "umc.cst.2iorc3gnau0r66re9j4bsovo9",
-      "home_team_aliases": [
-        "ATH"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/llRvSOlR52--ABYOWuH-6A/120x120.png",
-      "away_team": "Real Betis Balompié",
-      "away_team_id": "umc.cst.6g7bezea57x4ulvmz59cigy8u",
-      "away_team_aliases": [
-        "Real Betis",
-        "BET"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/L-0A8E4zejTgRmuY4Jou6Q/120x120.png",
-      "match_start_time": "2026-12-21T20:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/33782",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/33782",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/33782"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/athletic-club-vs-real-betis-balompie/umc.cse.6161fatomkfnikrkho87psvbe"
-        }
-      ],
-      "crawled_at": "2026-12-21T22:41:24Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5hhqetbtov2zhio1niyvx9l10",
@@ -856,7 +764,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Fyt4l6EdMdHIbyrgB_w-Cg/120x120.png",
       "match_start_time": "2026-12-24T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 1,
       "popular": 0,
@@ -865,7 +773,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-24T19:40:42Z"
+      "crawled_at": "2026-12-24T20:40:41Z"
     },
     {
       "source": "apple",
@@ -892,7 +800,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2Lx0JU_UYk3HgGYAtG_LA/120x120.png",
       "match_start_time": "2026-12-24T18:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 2,
       "away_score": 2,
       "popular": 0,
@@ -901,7 +809,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-24T19:40:42Z"
+      "crawled_at": "2026-12-24T20:40:41Z"
     },
     {
       "source": "apple",
