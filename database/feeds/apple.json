@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:39:28Z",
+  "updated_at": "2026-12-25T05:39:28Z",
   "matches": [
     {
       "source": "apple",
@@ -3355,43 +3355,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
-      "apple_event_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
-      "title": "El Qanah vs. Petrojet Suez",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Suez Canal Stadium, Ismailia",
-      "home_team": "El Qanah",
-      "home_team_id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
-      "home_lookup_names": [
-        "El Qanah",
-        "QAN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
-      "away_team": "Petrojet Suez",
-      "away_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
-      "away_lookup_names": [
-        "Petrojet Suez",
-        "MSP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
-      "match_start_time": "2026-12-28T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-20T00:39:25Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.gsv62ksopxnn90m2xf56jcdt",
       "apple_event_id": "umc.cse.gsv62ksopxnn90m2xf56jcdt",
       "title": "Al Ahly vs. Al Ittihad",
@@ -3583,30 +3546,30 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.4mezawkdpja4eyvwy0si47uy",
-      "apple_event_id": "umc.cse.4mezawkdpja4eyvwy0si47uy",
-      "title": "El Gaish vs. Ceramica Cleopatra",
+      "source_match_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
+      "apple_event_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
+      "title": "El Qanah vs. Petrojet Suez",
       "sport": "football",
       "competition": "Egyptian Premier League",
       "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Gehaz El Reyada Stadium, al-Qahirah (Cairo)",
-      "home_team": "El Gaish",
-      "home_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
+      "venue": "Suez Canal Stadium, Ismailia",
+      "home_team": "El Qanah",
+      "home_team_id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
       "home_lookup_names": [
-        "El Gaish",
-        "TLG"
+        "El Qanah",
+        "QAN"
       ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
-      "away_team": "Ceramica Cleopatra",
-      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
+      "away_team": "Petrojet Suez",
+      "away_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
       "away_lookup_names": [
-        "Ceramica Cleopatra",
-        "CER"
+        "Petrojet Suez",
+        "MSP"
       ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
       "match_start_time": "2026-12-29T15:00:00Z",
       "status": "upcoming",
       "home_score": null,
@@ -3616,7 +3579,7 @@
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-21T00:39:29Z"
+      "crawled_at": "2026-12-25T05:39:28Z"
     },
     {
       "source": "apple",
@@ -3846,6 +3809,43 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-21T00:39:29Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
+      "apple_event_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
+      "title": "El Gaish vs. Ceramica Cleopatra",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Gehaz El Reyada Stadium, al-Qahirah (Cairo)",
+      "home_team": "El Gaish",
+      "home_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
+      "home_lookup_names": [
+        "El Gaish",
+        "TLG"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
+      "away_team": "Ceramica Cleopatra",
+      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "away_lookup_names": [
+        "Ceramica Cleopatra",
+        "CER"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
+      "match_start_time": "2026-12-29T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-25T05:39:28Z"
     },
     {
       "source": "apple",
