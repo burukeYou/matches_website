@@ -1,116 +1,6 @@
 {
-  "updated_at": "2026-12-26T17:40:49Z",
+  "updated_at": "2026-12-26T18:40:48Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3tedxzjef4cx8xtihmnq1ii9d",
-      "apple_event_id": "umc.cse.3tedxzjef4cx8xtihmnq1ii9d",
-      "title": "Zamalek vs El Gaish",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Suez Canal Stadium, Ismailia",
-      "home_team": "Zamalek",
-      "home_team_id": "umc.cst.3lcro0a0zvu7dc6sjwsyc27dy",
-      "home_team_aliases": [
-        "ZAM"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uhH224kezEW6bi1BlVVViA/120x120.png",
-      "away_team": "El Gaish",
-      "away_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
-      "away_team_aliases": [
-        "TLG"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
-      "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-23T20:40:37Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.49q37hyj4epdnchvoqrkw3tql",
-      "apple_event_id": "umc.cse.49q37hyj4epdnchvoqrkw3tql",
-      "title": "Smouha vs Pyramids",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Borg El Arab Stadium, Borg El Arab",
-      "home_team": "Smouha",
-      "home_team_id": "umc.cst.42szkzeaq5vgy4lc0q6kyv7ov",
-      "home_team_aliases": [
-        "SMO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1vREVEPni8zE94zfE5BGdA/120x120.png",
-      "away_team": "Pyramids",
-      "away_team_id": "umc.cst.2nzalap6r50vvobe7blgi982a",
-      "away_team_aliases": [
-        "PYR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/g0RE7GiLXdG1GyNrwq4U5Q/120x120.png",
-      "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-23T20:40:37Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.56na06pya0h4r2wut42y8n9fa",
-      "apple_event_id": "umc.cse.56na06pya0h4r2wut42y8n9fa",
-      "title": "Olympiacos FC vs AEK Athens FC",
-      "sport": "football",
-      "competition": "Greek Super League",
-      "competition_id": "umc.csl.1t23qkhg5b41y53ic4lmcsxvy",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "G. Karaiskakis Stadium, Piraeus",
-      "home_team": "Olympiacos FC",
-      "home_team_id": "umc.cst.5yc3ksyjh0skg8amywuxngt13",
-      "home_team_aliases": [
-        "Olympiacos",
-        "OLY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lQrcuaX8XWCnK92Fe8gh7Q/120x120.png",
-      "away_team": "AEK Athens FC",
-      "away_team_id": "umc.cst.6v2avmmc42ag2vjo0ueu8hex5",
-      "away_team_aliases": [
-        "AEK Athens",
-        "AEK"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CyRhqIVYK6jADnO2bN6qrA/120x120.png",
-      "match_start_time": "2026-12-23T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-23T20:40:37Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.5v34xatvv1no5ixkboik3yblo",
@@ -1701,8 +1591,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yN0vNNL4c84mE-hEbMW1tw/120x120.png",
       "match_start_time": "2026-12-26T16:15:00Z",
-      "status": "live",
-      "home_score": 3,
+      "status": "finished",
+      "home_score": 6,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -1710,7 +1600,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-26T17:40:49Z"
+      "crawled_at": "2026-12-26T18:40:48Z"
     },
     {
       "source": "apple",
@@ -1778,7 +1668,7 @@
       "match_start_time": "2026-12-26T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34099",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34099",
@@ -1794,7 +1684,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-liverpool-fc/umc.cse.v0192eui4e4tpiztiviwrm6k"
         }
       ],
-      "crawled_at": "2026-12-26T17:40:49Z"
+      "crawled_at": "2026-12-26T18:40:48Z"
     },
     {
       "source": "apple",
