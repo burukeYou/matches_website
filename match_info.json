@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:40:48Z",
+  "updated_at": "2026-12-26T19:40:50Z",
   "matches": [
     {
       "source": "apple",
@@ -1628,7 +1628,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OV6Mb8Z4l1rnk5DrzarEcA/120x120.png",
       "match_start_time": "2026-12-26T17:15:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
       "away_score": 0,
       "popular": 0,
@@ -1637,7 +1637,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-26T17:40:49Z"
+      "crawled_at": "2026-12-26T19:40:50Z"
     },
     {
       "source": "apple",
@@ -1666,8 +1666,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
       "match_start_time": "2026-12-26T17:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34099",
@@ -1684,7 +1684,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-liverpool-fc/umc.cse.v0192eui4e4tpiztiviwrm6k"
         }
       ],
-      "crawled_at": "2026-12-26T18:40:48Z"
+      "crawled_at": "2026-12-26T19:40:50Z"
     },
     {
       "source": "apple",
