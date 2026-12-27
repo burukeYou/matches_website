@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:39:22Z",
+  "updated_at": "2026-12-27T13:39:24Z",
   "matches": [
     {
       "source": "apple",
@@ -2198,15 +2198,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/iTN994UfSaYuj3i-ZhI7jA/120x120.png",
       "match_start_time": "2026-12-27T11:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 1,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-27T12:39:22Z"
+      "crawled_at": "2026-12-27T13:39:24Z"
     },
     {
       "source": "apple",
@@ -2238,14 +2238,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/QOjlIHv7sNwPoDNij9NLWA/120x120.png",
       "match_start_time": "2026-12-27T12:00:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/heart-of-midlothian-fc-vs-hibernian-fc/umc.cse.ts79b79bbx907ujv6uq3ff0g",
       "play_url": "https://tv.apple.com/us/sporting-event/heart-of-midlothian-fc-vs-hibernian-fc/umc.cse.ts79b79bbx907ujv6uq3ff0g",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-27T12:39:22Z"
+      "crawled_at": "2026-12-27T13:39:24Z"
     },
     {
       "source": "apple",
@@ -2276,14 +2276,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj50MLNFS70nuaxfc4orMQ/120x120.png",
       "match_start_time": "2026-12-27T12:30:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/rsc-anderlecht-vs-sint-truiden/umc.cse.4wtj7l16z9mmv6o8zb9wjd6y3",
       "play_url": "https://tv.apple.com/us/sporting-event/rsc-anderlecht-vs-sint-truiden/umc.cse.4wtj7l16z9mmv6o8zb9wjd6y3",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-27T12:39:22Z"
+      "crawled_at": "2026-12-27T13:39:24Z"
     },
     {
       "source": "apple",
@@ -3095,6 +3095,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
+      "apple_event_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
+      "title": "El Qanah vs. Petrojet Suez",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Suez Canal Stadium, Ismailia",
+      "home_team": "El Qanah",
+      "home_team_id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
+      "home_lookup_names": [
+        "El Qanah",
+        "QAN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
+      "away_team": "Petrojet Suez",
+      "away_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
+      "away_lookup_names": [
+        "Petrojet Suez",
+        "MSP"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
+      "match_start_time": "2026-12-28T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-27T13:39:24Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.gsv62ksopxnn90m2xf56jcdt",
       "apple_event_id": "umc.cse.gsv62ksopxnn90m2xf56jcdt",
       "title": "Al Ahly vs. Al Ittihad",
@@ -3283,43 +3320,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-21T00:39:29Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
-      "apple_event_id": "umc.cse.3ry9x0ktcaqi5hdqotbr48xi3",
-      "title": "El Qanah vs. Petrojet Suez",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Suez Canal Stadium, Ismailia",
-      "home_team": "El Qanah",
-      "home_team_id": "umc.cst.2cib36j2kvk36fsqeskzo107h",
-      "home_lookup_names": [
-        "El Qanah",
-        "QAN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mj8XW8rK5rLXzfV29aWr3g/120x120.png",
-      "away_team": "Petrojet Suez",
-      "away_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
-      "away_lookup_names": [
-        "Petrojet Suez",
-        "MSP"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
-      "match_start_time": "2026-12-29T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-25T05:39:28Z"
     },
     {
       "source": "apple",
