@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:39:25Z",
+  "updated_at": "2026-12-27T10:39:24Z",
   "matches": [
     {
       "source": "apple",
@@ -2160,14 +2160,14 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sh8aFk-4PHZfCG_7c7FlBw/120x120.png",
       "match_start_time": "2026-12-27T09:00:00Z",
       "status": "live",
-      "home_score": 1,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-central-coast-mariners-fc/umc.cse.56p739ue7yoni9175tdorfluk",
       "play_url": "https://tv.apple.com/us/sporting-event/adelaide-united-vs-central-coast-mariners-fc/umc.cse.56p739ue7yoni9175tdorfluk",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-27T09:39:25Z"
+      "crawled_at": "2026-12-27T10:39:24Z"
     },
     {
       "source": "apple",
@@ -3323,6 +3323,43 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
+      "apple_event_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
+      "title": "El Gaish vs. Ceramica Cleopatra",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Gehaz El Reyada Stadium, al-Qahirah (Cairo)",
+      "home_team": "El Gaish",
+      "home_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
+      "home_lookup_names": [
+        "El Gaish",
+        "TLG"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
+      "away_team": "Ceramica Cleopatra",
+      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
+      "away_lookup_names": [
+        "Ceramica Cleopatra",
+        "CER"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
+      "match_start_time": "2026-12-29T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "crawled_at": "2026-12-27T10:39:24Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.1qeb0i6s6sogxpro59vctmy01",
       "apple_event_id": "umc.cse.1qeb0i6s6sogxpro59vctmy01",
       "title": "Tiberias vs. M. Petah Tikva",
@@ -3549,43 +3586,6 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-21T00:39:29Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
-      "apple_event_id": "umc.cse.4d2ibuv0eanx7v7chg3axw4pv",
-      "title": "El Gaish vs. Ceramica Cleopatra",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Gehaz El Reyada Stadium, al-Qahirah (Cairo)",
-      "home_team": "El Gaish",
-      "home_team_id": "umc.cst.7digjtnf0cvlw366rj2koiqi7",
-      "home_lookup_names": [
-        "El Gaish",
-        "TLG"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Yv5C7G7JdxojcwXFjVU18Q/120x120.png",
-      "away_team": "Ceramica Cleopatra",
-      "away_team_id": "umc.cst.47tbgycemmrj599brvbypqezt",
-      "away_lookup_names": [
-        "Ceramica Cleopatra",
-        "CER"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
-      "match_start_time": "2026-12-29T18:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-25T05:39:28Z"
     },
     {
       "source": "apple",
