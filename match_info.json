@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:40:52Z",
+  "updated_at": "2026-12-27T02:40:55Z",
   "matches": [
     {
       "source": "apple",
@@ -6077,44 +6077,6 @@
     },
     {
       "source": "apple",
-      "source_match_id": "umc.cse.2321r0bnyoduirnoo3303785f",
-      "apple_event_id": "umc.cse.2321r0bnyoduirnoo3303785f",
-      "title": "Nottingham Forest vs Fulham FC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "The City Ground, Nottingham",
-      "home_team": "Nottingham Forest",
-      "home_team_id": "umc.cst.14a0jt4ssg9cl0lmw9hmzk82o",
-      "home_team_aliases": [
-        "Nott'm Forest",
-        "NFO"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ekTE_3I72FwRlfv-LItbcA/120x120.png",
-      "away_team": "Fulham FC",
-      "away_team_id": "umc.cst.5enc8iy8cp7ixymi6nz3gz2kp",
-      "away_team_aliases": [
-        "Fulham",
-        "FUL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/NGfzVLcXXVN3ITdkwRvQsA/120x120.png",
-      "match_start_time": "2027-01-02T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-25T00:41:00Z"
-    },
-    {
-      "source": "apple",
       "source_match_id": "umc.cse.2ow0ntvqlqr6d5pv6pap71gyb",
       "apple_event_id": "umc.cse.2ow0ntvqlqr6d5pv6pap71gyb",
       "title": "Stockport County vs Burton Albion",
@@ -6137,81 +6099,6 @@
         "BUR"
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ycqd_Mv5tbXzTdhheB61EA/120x120.png",
-      "match_start_time": "2027-01-02T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-25T00:41:00Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2vuzyliq4q9u4jsu7ul7cj8j8",
-      "apple_event_id": "umc.cse.2vuzyliq4q9u4jsu7ul7cj8j8",
-      "title": "Brentford FC vs Crystal Palace",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Gtech Community Stadium, Brentford",
-      "home_team": "Brentford FC",
-      "home_team_id": "umc.cst.khsjhj4riz9umhfud2nv3o7x",
-      "home_team_aliases": [
-        "Brentford",
-        "BRE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Awi1MpOjD5oYKtctTK-URA/120x120.png",
-      "away_team": "Crystal Palace",
-      "away_team_id": "umc.cst.40hf9q5wpwc8gjff99vahk5fd",
-      "away_team_aliases": [
-        "CRY"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
-      "match_start_time": "2027-01-02T15:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-25T00:41:00Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.33r0slkcb71gahf1c39ulkmen",
-      "apple_event_id": "umc.cse.33r0slkcb71gahf1c39ulkmen",
-      "title": "Sunderland AFC vs Hull City",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadium of Light, Sunderland",
-      "home_team": "Sunderland AFC",
-      "home_team_id": "umc.cst.4qv409j6p2wwfw3vmz4nc8grs",
-      "home_team_aliases": [
-        "Sunderland",
-        "SUN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
-      "away_team": "Hull City",
-      "away_team_id": "umc.cst.3735qjle7lejce4800winlh0f",
-      "away_team_aliases": [
-        "Hull",
-        "HUL"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3PikQKuXIZPkqNnvd3R2cQ/120x120.png",
       "match_start_time": "2027-01-02T15:00:00Z",
       "status": "upcoming",
       "home_score": null,
