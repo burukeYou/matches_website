@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:40:51Z",
+  "updated_at": "2026-12-27T19:40:57Z",
   "matches": [
     {
       "source": "apple",
@@ -2197,8 +2197,8 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34102",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34102",
-      "source_names": "HD | Sky Sports Premier League",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/ea7b05a8e10da5423eb028f21ae11881-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -2209,7 +2209,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-united-vs-nottingham-forest/umc.cse.62afs6uw7yn776ta4h8u62hqy"
         }
       ],
-      "crawled_at": "2026-12-27T18:40:51Z"
+      "crawled_at": "2026-12-27T19:40:57Z"
     },
     {
       "source": "apple",
@@ -2275,7 +2275,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dOi_KGurPTGGpm_o05XWOQ/120x120.png",
       "match_start_time": "2026-12-27T18:15:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2283,7 +2283,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-27T18:40:51Z"
+      "crawled_at": "2026-12-27T19:40:57Z"
     },
     {
       "source": "apple",
@@ -2313,7 +2313,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lh0CuGJeEWi7kWc7w8go2w/120x120.png",
       "match_start_time": "2026-12-27T18:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "popular": 0,
       "page_url": "",
@@ -2321,7 +2321,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-27T18:40:51Z"
+      "crawled_at": "2026-12-27T19:40:57Z"
     },
     {
       "source": "apple",
@@ -2349,9 +2349,9 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
       "match_start_time": "2026-12-27T19:00:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34103",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34103",
@@ -2367,7 +2367,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-arsenal-fc/umc.cse.76q1ash8m271ba6iuuhalby2h"
         }
       ],
-      "crawled_at": "2026-12-27T10:40:51Z"
+      "crawled_at": "2026-12-27T19:40:57Z"
     },
     {
       "source": "apple",
