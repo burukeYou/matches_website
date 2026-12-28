@@ -426,9 +426,16 @@ function kickoffMs(){
   const kickoff = stamp ? new Date(stamp).getTime() : NaN;
   return kickoff;
 }
+function hasAppleMatch(){
+  if(EVENT_ID.test(matchId)) return true;
+  const id = String((catalog && (catalog.apple_event_id || catalog.source_match_id)) || "");
+  return EVENT_ID.test(id);
+}
 function staleLive(){
+  if(detail && detail.status) return false;
+  if(hasAppleMatch()) return false;
   const kickoff = kickoffMs();
-  return Number.isFinite(kickoff) && Date.now() > kickoff + 3*60*60*1000;
+  return Number.isFinite(kickoff) && Date.now() > kickoff + 5*60*60*1000;
 }
 function statusKey(){
   const raw = String((detail && detail.status) || (catalog && catalog.status) || "unknown").toLowerCase();

@@ -652,13 +652,52 @@ async function refreshLive(){
   }catch(e){ /* keep the scores already on the card */ }
 }
 
+function appleEventId(match){
+  const id = String((match && (match.apple_event_id || match.source_match_id)) || "");
+  return EVENT_ID.test(id) ? id : "";
+}
+
+async function confirmAppleLive(){
+  if(document.hidden) return;
+  const now = Date.now();
+  const queue = M.filter(match => {
+    const status = String(match.status || "").toLowerCase();
+    if(status !== "live" && status !== "halftime") return false;
+    if(!appleEventId(match)) return false;
+    const kickoff = new Date(match.match_start_time).getTime();
+    return Number.isFinite(kickoff) && now >= kickoff;
+  });
+  if(!queue.length) return;
+  const cache = readScoreCache();
+  let changed = false;
+  for(const match of queue){
+    const id = appleEventId(match);
+    try{
+      const row = await fetchEventScore(id);
+      if(row && applyScoreRow(match, row)){
+        cache[id] = row;
+        changed = true;
+      }
+    }catch(e){}
+  }
+  if(changed){
+    writeScoreCache(cache);
+    render();
+  }
+}
+
 function startLive(){
   refreshLive();
+  confirmAppleLive();
   fillPastScores();
-  setInterval(refreshLive, 45000);
+  setInterval(() => {
+    refreshLive();
+    confirmAppleLive();
+  }, 45000);
   document.addEventListener("visibilitychange", ()=>{
     if(document.hidden) return;
     refreshLive();
+    confirmAppleLive();
     fillPastScores();
   });
 }
@@ -844,7 +883,7 @@ function openMatch(m){
 }
 
 const MATCH_LEN_CLUB = 120*60*1000;
-const LIVE_STALE_MS = 3*60*60*1000;
+const LIVE_FORCE_END_MS = 5*60*60*1000;
 
 function esc(value){
   return String(value ?? "").replace(/[&<>"']/g, ch => ({
@@ -865,15 +904,19 @@ function matchScore(m){
 
 // Status comes from match_info.json. A still-"upcoming" row whose kickoff
 // window has passed is treated as finished so the Upcoming filter can hide it.
-// A "live" row whose kickoff is more than 3 hours ago is also treated as finished,
-// so a stale schedule cannot keep showing a match as in progress.
+// A live row with an Apple event id stays live until Apple says it ended.
+// A live row with no Apple data is forced finished 5 hours after kickoff.
 function matchState(m, now){
   const t = new Date(m.match_start_time).getTime();
   const score = matchScore(m);
   const status = String(m.status || "").toLowerCase();
-  const staleLive = Number.isFinite(t) && now > t + LIVE_STALE_MS;
-  if((status==="live" || status==="halftime") && !staleLive) return { live:true, finished:false, score, min:scoreMinute(m) };
-  if(status==="finished" || status==="postponed" || status==="cancelled" || ((status==="live" || status==="halftime") && staleLive)) return { live:false, finished:true, score, min:"" };
+  if(status==="live" || status==="halftime"){
+    if(!appleEventId(m) && Number.isFinite(t) && now > t + LIVE_FORCE_END_MS){
+      return { live:false, finished:true, score, min:"" };
+    }
+    return { live:true, finished:false, score, min:scoreMinute(m) };
+  }
+  if(status==="finished" || status==="postponed" || status==="cancelled") return { live:false, finished:true, score, min:"" };
   const started = Number.isFinite(t) && now>=t;
   const ended = Number.isFinite(t) && now>t+MATCH_LEN_CLUB;
   return { live: started && !ended && !score, finished: !!score || ended, score, min:"" };
