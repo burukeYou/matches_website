@@ -104,6 +104,19 @@ def poster_url(poster) -> str:
     return poster.strip()
 
 
+def category_names(payload: dict) -> list[str]:
+    names = []
+    for category in payload.get("streams") or []:
+        if not isinstance(category, dict):
+            continue
+        name = str(
+            category.get("category") or category.get("category_name") or category.get("name") or ""
+        ).strip()
+        if name:
+            names.append(name)
+    return names
+
+
 def parse_feed(payload: dict, *, now_ms: int, crawled_at: str) -> list[dict]:
     """只保留足球分类。跳过常驻直播，队名从标题拆开。"""
     seen_ids: set[str] = set()
@@ -232,6 +245,10 @@ def main() -> None:
     payload = load_feed(proxy)
     records = parse_feed(payload, now_ms=int(now.timestamp() * 1000), crawled_at=crawled_at)
     print(f"football matches {len(records)}")
+    if not records:
+        seen = ", ".join(category_names(payload)) or "(none)"
+        print(f"no football matches, keep existing livextv feed; categories: {seen}")
+        return
     if dry_run:
         return
     total, wrote = write_feed(records, crawled_at)

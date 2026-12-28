@@ -844,6 +844,7 @@ function openMatch(m){
 }
 
 const MATCH_LEN_CLUB = 120*60*1000;
+const LIVE_STALE_MS = 3*60*60*1000;
 
 function esc(value){
   return String(value ?? "").replace(/[&<>"']/g, ch => ({
@@ -864,12 +865,15 @@ function matchScore(m){
 
 // Status comes from match_info.json. A still-"upcoming" row whose kickoff
 // window has passed is treated as finished so the Upcoming filter can hide it.
+// A "live" row whose kickoff is more than 3 hours ago is also treated as finished,
+// so a stale schedule cannot keep showing a match as in progress.
 function matchState(m, now){
   const t = new Date(m.match_start_time).getTime();
   const score = matchScore(m);
   const status = String(m.status || "").toLowerCase();
-  if(status==="live" || status==="halftime") return { live:true, finished:false, score, min:scoreMinute(m) };
-  if(status==="finished" || status==="postponed" || status==="cancelled") return { live:false, finished:true, score, min:"" };
+  const staleLive = Number.isFinite(t) && now > t + LIVE_STALE_MS;
+  if((status==="live" || status==="halftime") && !staleLive) return { live:true, finished:false, score, min:scoreMinute(m) };
+  if(status==="finished" || status==="postponed" || status==="cancelled" || ((status==="live" || status==="halftime") && staleLive)) return { live:false, finished:true, score, min:"" };
   const started = Number.isFinite(t) && now>=t;
   const ended = Number.isFinite(t) && now>t+MATCH_LEN_CLUB;
   return { live: started && !ended && !score, finished: !!score || ended, score, min:"" };

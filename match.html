@@ -421,8 +421,18 @@ function formatStat(name, value){
   if(/percentage|accuracy/i.test(name) && !text.endsWith("%")) return `${text}%`;
   return text;
 }
+function kickoffMs(){
+  const stamp = (detail && detail.startTime) || (catalog && catalog.match_start_time);
+  const kickoff = stamp ? new Date(stamp).getTime() : NaN;
+  return kickoff;
+}
+function staleLive(){
+  const kickoff = kickoffMs();
+  return Number.isFinite(kickoff) && Date.now() > kickoff + 3*60*60*1000;
+}
 function statusKey(){
   const raw = String((detail && detail.status) || (catalog && catalog.status) || "unknown").toLowerCase();
+  if((raw === "live" || raw === "halftime" || raw === "inprogress") && staleLive()) return "final";
   if(raw === "upcoming" || raw === "scheduled") return "scheduled";
   if(raw === "finished" || raw === "final") return "final";
   if(raw === "inprogress") return "live";
@@ -461,7 +471,7 @@ function sourceLabel(provider){
 }
 function matchOver(){
   const raw = String((detail && detail.status) || (catalog && catalog.status) || "").toLowerCase();
-  if(raw === "live" || raw === "halftime" || raw === "inprogress" || raw === "suspended") return false;
+  if((raw === "live" || raw === "halftime" || raw === "inprogress" || raw === "suspended") && !staleLive()) return false;
   if(raw === "finished" || raw === "final" || raw === "postponed" || raw === "cancelled" || raw === "canceled") return true;
   const stamp = (catalog && catalog.match_start_time) || (detail && detail.startTime);
   const kickoff = stamp ? new Date(stamp).getTime() : NaN;
