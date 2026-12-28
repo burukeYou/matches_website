@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:40:51Z",
+  "updated_at": "2026-12-28T03:14:46Z",
   "matches": [
     {
       "source": "apple",
@@ -554,7 +554,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Kenilworth Road, Luton, Bedfordshire",
+      "venue": "Kenilworth Road, Luton",
       "home_team": "Luton Town",
       "home_team_id": "umc.cst.2vvcje0b5cggh059hc9jo5fvr",
       "home_team_aliases": [
@@ -577,7 +577,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-26T17:40:49Z"
+      "crawled_at": "2026-12-28T03:14:46Z"
     },
     {
       "source": "apple",
@@ -2349,7 +2349,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
       "match_start_time": "2026-12-27T19:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -2367,7 +2367,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-arsenal-fc/umc.cse.76q1ash8m271ba6iuuhalby2h"
         }
       ],
-      "crawled_at": "2026-12-27T20:40:51Z"
+      "crawled_at": "2026-12-28T03:14:46Z"
     },
     {
       "source": "apple",
@@ -7395,6 +7395,148 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-27T00:40:52Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.7g8z5urcqu8b6qzfxdpv17o15",
+      "apple_event_id": "umc.cse.7g8z5urcqu8b6qzfxdpv17o15",
+      "title": "El Gouna vs Al Ahly",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Khaled Bichara Stadium, El-Gouna",
+      "home_team": "El Gouna",
+      "home_team_id": "umc.cst.443ov2fqk61ifr26s2t5phpq4",
+      "home_team_aliases": [
+        "GOU"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/hqgw4P-Ki7D2tn6ITArBHw/120x120.png",
+      "away_team": "Al Ahly",
+      "away_team_id": "umc.cst.xnk4y64y6w7ovigyc5yosbo7",
+      "away_team_aliases": [
+        "AHL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f2Lx0JU_UYk3HgGYAtG_LA/120x120.png",
+      "match_start_time": "2027-01-05T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-28T03:14:46Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.37fx7ux8duo7cm9xs8vcr7bl3",
+      "apple_event_id": "umc.cse.37fx7ux8duo7cm9xs8vcr7bl3",
+      "title": "Mamelodi Sundowns vs Orlando Pirates",
+      "sport": "football",
+      "competition": "South African Premiership",
+      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Loftus Versfeld Stadium, Pretoria (Tshwane)",
+      "home_team": "Mamelodi Sundowns",
+      "home_team_id": "umc.cst.1d8xuelagxeirp9k2d4rllx1p",
+      "home_team_aliases": [
+        "SUN"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5_G1aO-WIaCf6DbGQAYpUQ/120x120.png",
+      "away_team": "Orlando Pirates",
+      "away_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
+      "away_team_aliases": [
+        "PIR"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EAOqHnNaggmVGbyu80d9sg/120x120.png",
+      "match_start_time": "2027-01-05T17:30:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-28T03:14:46Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4smpvyp3znvwt9ejf6hk2qxhw",
+      "apple_event_id": "umc.cse.4smpvyp3znvwt9ejf6hk2qxhw",
+      "title": "Petrojet Suez vs El Sharqiya ENPPI",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "New Suez Stadium, as-Suways (Suez)",
+      "home_team": "Petrojet Suez",
+      "home_team_id": "umc.cst.4uhupq1diwqij2tlp0csy8wug",
+      "home_team_aliases": [
+        "MSP"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/vzJhs_QeHnvSRpDB1MgqoA/120x120.png",
+      "away_team": "El Sharqiya ENPPI",
+      "away_team_id": "umc.cst.41qd87ybootzkii6aelfxyfa5",
+      "away_team_aliases": [
+        "SEF"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/nICd30NSGCYmRCaiD45IBA/120x120.png",
+      "match_start_time": "2027-01-05T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-28T03:14:46Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4wyb7yf60268slfulk5ta8ulf",
+      "apple_event_id": "umc.cse.4wyb7yf60268slfulk5ta8ulf",
+      "title": "Ghazl El Mahalla vs ZED",
+      "sport": "football",
+      "competition": "Egyptian Premier League",
+      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "El Mahalla Stadium, El-Mahalla El-Kubra",
+      "home_team": "Ghazl El Mahalla",
+      "home_team_id": "umc.cst.38rnog5an3a9j9dxeggooj3o6",
+      "home_team_aliases": [
+        "GMH"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/uO1nyMUI9AdSAzsy8f78_Q/120x120.png",
+      "away_team": "ZED",
+      "away_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
+      "away_team_aliases": [],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TISuUkM0I-VOkKCbZEUK1A/120x120.png",
+      "match_start_time": "2027-01-05T18:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-28T03:14:46Z"
     }
   ]
 }
