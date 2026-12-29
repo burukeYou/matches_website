@@ -1,90 +1,6 @@
 {
-  "updated_at": "2026-12-29T16:40:34Z",
+  "updated_at": "2026-12-29T17:40:34Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.52vex2cz6xj8khhjyyf7l4e93",
-      "apple_event_id": "umc.cse.52vex2cz6xj8khhjyyf7l4e93",
-      "title": "OH Leuven vs KVC Westerlo",
-      "sport": "football",
-      "competition": "Belgian Pro League",
-      "competition_id": "umc.csl.2k3bz9kri2j1xk8urrheb141w",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "King Power at Den Dreef Stadion, Leuven",
-      "home_team": "OH Leuven",
-      "home_team_id": "umc.cst.62k3wr91saygg6gts8buw76ti",
-      "home_team_aliases": [
-        "OHL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6NTpp5traZBsNUYfqCHVCw/120x120.png",
-      "away_team": "KVC Westerlo",
-      "away_team_id": "umc.cst.4fjbti2ausu5fnhuuuohti3fl",
-      "away_team_aliases": [
-        "Westerlo",
-        "WES"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/OV6Mb8Z4l1rnk5DrzarEcA/120x120.png",
-      "match_start_time": "2026-12-26T17:15:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-26T19:40:50Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.v0192eui4e4tpiztiviwrm6k",
-      "apple_event_id": "umc.cse.v0192eui4e4tpiztiviwrm6k",
-      "title": "Hull City vs Liverpool FC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "MKM Stadium, Hull",
-      "home_team": "Hull City",
-      "home_team_id": "umc.cst.3735qjle7lejce4800winlh0f",
-      "home_team_aliases": [
-        "Hull",
-        "HUL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3PikQKuXIZPkqNnvd3R2cQ/120x120.png",
-      "away_team": "Liverpool FC",
-      "away_team_id": "umc.cst.tn8stv1q1733klw2lhjlhd5u",
-      "away_team_aliases": [
-        "Liverpool",
-        "LIV"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/61FOxVgkUwmTnQ5-t-w6JQ/120x120.png",
-      "match_start_time": "2026-12-26T17:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34099",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34099",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34099"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-liverpool-fc/umc.cse.v0192eui4e4tpiztiviwrm6k"
-        }
-      ],
-      "crawled_at": "2026-12-26T20:40:47Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.582ik6bzm7qlsex6gxci1tazy",
@@ -1157,7 +1073,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GfCmYhaWzZzVxe3ygrZkaQ/120x120.png",
       "match_start_time": "2026-12-29T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -1166,7 +1082,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-29T16:40:34Z"
+      "crawled_at": "2026-12-29T17:40:34Z"
     },
     {
       "source": "apple",
@@ -1193,7 +1109,7 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
       "match_start_time": "2026-12-29T15:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 1,
       "away_score": 1,
       "popular": 0,
@@ -1202,7 +1118,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-29T16:40:34Z"
+      "crawled_at": "2026-12-29T17:40:34Z"
     },
     {
       "source": "apple",
@@ -1267,16 +1183,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1LgNZs97pNSMqwHBDSY4-w/120x120.png",
       "match_start_time": "2026-12-29T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-21T00:41:26Z"
+      "crawled_at": "2026-12-29T17:40:34Z"
     },
     {
       "source": "apple",
@@ -1305,16 +1221,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4aqNZAeI6D713CU5G1aexQ/120x120.png",
       "match_start_time": "2026-12-29T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-21T00:41:26Z"
+      "crawled_at": "2026-12-29T17:40:34Z"
     },
     {
       "source": "apple",
