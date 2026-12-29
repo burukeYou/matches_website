@@ -1,44 +1,6 @@
 {
-  "updated_at": "2026-12-29T15:40:32Z",
+  "updated_at": "2026-12-29T16:40:34Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.7a8z0jvrsfvn1a1hbstqvt15r",
-      "apple_event_id": "umc.cse.7a8z0jvrsfvn1a1hbstqvt15r",
-      "title": "US Avellino 1912 vs S.S. Juve Stabia",
-      "sport": "football",
-      "competition": "Serie B",
-      "competition_id": "umc.csl.4umhyiubl7oyoekhbgs7o7yw2",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Stadio Partenio-Adriano Lombardi, Avellino",
-      "home_team": "US Avellino 1912",
-      "home_team_id": "umc.cst.2bgvenv028qtc85k3ototptyj",
-      "home_team_aliases": [
-        "Avellino",
-        "AVE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/lkm2eBKqqEGmFmBM9lcI7w/120x120.png",
-      "away_team": "S.S. Juve Stabia",
-      "away_team_id": "umc.cst.3f0jji878gpnv58i85tqqboz",
-      "away_team_aliases": [
-        "Juve Stabia",
-        "JST"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/yN0vNNL4c84mE-hEbMW1tw/120x120.png",
-      "match_start_time": "2026-12-26T16:15:00Z",
-      "status": "finished",
-      "home_score": 6,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-26T18:40:48Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.52vex2cz6xj8khhjyyf7l4e93",
@@ -1197,14 +1159,14 @@
       "match_start_time": "2026-12-29T15:00:00Z",
       "status": "live",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-29T15:40:32Z"
+      "crawled_at": "2026-12-29T16:40:34Z"
     },
     {
       "source": "apple",
@@ -1232,15 +1194,15 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/GcrUQKDqp02aHnqiLxWTEQ/120x120.png",
       "match_start_time": "2026-12-29T15:00:00Z",
       "status": "live",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 1,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-29T15:40:32Z"
+      "crawled_at": "2026-12-29T16:40:34Z"
     },
     {
       "source": "apple",
