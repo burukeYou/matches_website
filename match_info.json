@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-29T00:40:39Z",
+  "updated_at": "2026-12-29T12:40:39Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.2fxl305071h09xp6qmd8xto83",
-      "apple_event_id": "umc.cse.2fxl305071h09xp6qmd8xto83",
-      "title": "Aston Villa vs Leeds United",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Villa Park, Birmingham",
-      "home_team": "Aston Villa",
-      "home_team_id": "umc.cst.720g8og0wnwwb1oi2ydk6q7rh",
-      "home_team_aliases": [
-        "AVL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/JLuSdGOO0IeGIr28LS09SQ/120x120.png",
-      "away_team": "Leeds United",
-      "away_team_id": "umc.cst.62yqybrdww796c82xfk7w69xb",
-      "away_team_aliases": [
-        "Leeds",
-        "LEE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sGuZCOx0o_pAHp-2rsQDLw/120x120.png",
-      "match_start_time": "2026-12-26T12:30:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34094",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34094",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34094"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-leeds-united/umc.cse.2fxl305071h09xp6qmd8xto83"
-        }
-      ],
-      "crawled_at": "2026-12-26T15:41:00Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.13mrbf4ca3ag6zsrggyafvjg9",
@@ -7709,7 +7663,7 @@
       "competition_country": null,
       "season": null,
       "round_name": null,
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "venue": "Kishore Bharati Krirangan, Kolkata",
       "home_team": "East Bengal FC",
       "home_team_id": "umc.cst.3054ntb3rtajheyo7zzor064o",
       "home_team_aliases": [
@@ -7734,7 +7688,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-26T00:40:57Z"
+      "crawled_at": "2026-12-29T12:40:39Z"
     },
     {
       "source": "apple",
