@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:40:39Z",
+  "updated_at": "2026-12-29T14:40:34Z",
   "matches": [
     {
       "source": "apple",
@@ -2982,7 +2982,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34347",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34347",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Main Event",
       "match_poster": "https://static.ppvservices.st/assets/thumb/25b6ccce29af9369a9b0b067baa06df6-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2994,7 +2994,7 @@
           "url": "https://tv.apple.com/us/sporting-event/tottenham-hotspur-vs-brighton--hove-albion/umc.cse.1ya8b6omffw6sap8de97dfhpc"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-29T14:40:34Z"
     },
     {
       "source": "apple",
@@ -3029,7 +3029,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34346",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34346",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/34e0ed585581217e73dbe80911fb1c80-thumbnail.jpg",
       "watch_sources": [
         {
@@ -3041,7 +3041,7 @@
           "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-leeds-united/umc.cse.28mt3an0uine8kuntaormuinm"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-29T14:40:34Z"
     },
     {
       "source": "apple",
@@ -3691,12 +3691,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-21T00:41:26Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34428",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34428",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/e59f010b81dceeb114321b4d11cf959a-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34428"
+        }
+      ],
+      "crawled_at": "2026-12-29T14:40:34Z"
     },
     {
       "source": "apple",
@@ -3844,6 +3849,54 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.8m95psgnxyyqmwv7akjq5ciy",
+      "apple_event_id": "umc.cse.8m95psgnxyyqmwv7akjq5ciy",
+      "title": "Watford FC vs Wolverhampton Wanderers",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Vicarage Road, Watford",
+      "home_team": "Watford FC",
+      "home_team_id": "umc.cst.3m6mw6f5ri90rw45jqzvrg9eh",
+      "home_team_aliases": [
+        "Watford",
+        "WAT"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/8AnaQr9nNxdXc2QBU4YuXA/120x120.png",
+      "away_team": "Wolverhampton Wanderers",
+      "away_team_id": "umc.cst.24tqmsscj74b03zhjvb6g2z1c",
+      "away_team_aliases": [
+        "Wolverhampton Wanderers",
+        "Wolves",
+        "WOL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q_eI0I0FXXLb8Xn_Mg_MaQ/120x120.png",
+      "match_start_time": "2026-12-29T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34427",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34427",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/d8047ab4718ed1fc2852ed39088cf048-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34427"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/watford-fc-vs-wolverhampton-wanderers/umc.cse.8m95psgnxyyqmwv7akjq5ciy"
+        }
+      ],
+      "crawled_at": "2026-12-29T14:40:34Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.h1rqlheo136q1dnkxtzh8j41",
       "apple_event_id": "umc.cse.h1rqlheo136q1dnkxtzh8j41",
       "title": "Newport County vs Shrewsbury Town",
@@ -3981,12 +4034,17 @@
       "home_score": null,
       "away_score": null,
       "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-21T00:41:26Z"
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34426",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34426",
+      "source_names": "HD | Sky Sports",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/4116f1341e7f91c531e612ec2f68d038-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34426"
+        }
+      ],
+      "crawled_at": "2026-12-29T14:40:34Z"
     },
     {
       "source": "apple",
@@ -4129,7 +4187,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34348",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34348",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/354ab3e35e823e86137ea6b4709aaea9-thumbnail.jpg",
       "watch_sources": [
         {
@@ -4141,7 +4199,7 @@
           "url": "https://tv.apple.com/us/sporting-event/everton-fc-vs-manchester-city/umc.cse.4w6s9gg03iojgl5sl83kqt0j9"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-29T14:40:34Z"
     },
     {
       "source": "apple",
