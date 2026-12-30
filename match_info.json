@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:40:33Z",
+  "updated_at": "2026-12-30T00:40:31Z",
   "matches": [
     {
       "source": "apple",
@@ -8032,6 +8032,115 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-29T00:40:39Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.j8ses4ungs53pbwu0bqufch4",
+      "apple_event_id": "umc.cse.j8ses4ungs53pbwu0bqufch4",
+      "title": "Al Fayha vs NEOM",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Al Majma'ah Sports City Stadium, Al Majma'ah",
+      "home_team": "Al Fayha",
+      "home_team_id": "umc.cst.auqng03agcu2d43olrl1z1a0",
+      "home_team_aliases": [
+        "FYH"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/BoEfQz4HG1l8gplc7jtuzg/120x120.png",
+      "away_team": "NEOM",
+      "away_team_id": "umc.cst.6bbiqipkvp2vhf654183nl9vg",
+      "away_team_aliases": [
+        "NEO"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3x-L6e9m3Q96vx6V0GNH_g/120x120.png",
+      "match_start_time": "2027-01-07T13:35:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-30T00:40:31Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.4dxbupnvsvs0khlfidgexsw5l",
+      "apple_event_id": "umc.cse.4dxbupnvsvs0khlfidgexsw5l",
+      "title": "Punjab FC vs Inter Kashi",
+      "sport": "football",
+      "competition": "Indian Super League",
+      "competition_id": "umc.csl.3udcuktndulbshqymevs1yfao",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Jawaharlal Nehru Stadium, New Delhi",
+      "home_team": "Punjab FC",
+      "home_team_id": "umc.cst.42qn6sayne2iof531slewef7n",
+      "home_team_aliases": [
+        "Punjab",
+        "PFC"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/6gyvkVhetPgkSTnWvQ1O3g/120x120.png",
+      "away_team": "Inter Kashi",
+      "away_team_id": "umc.cst.5u01qxthgz48v3lb4665qt0ii",
+      "away_team_aliases": [
+        "KSHI"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/xcxx6DMADu0OnUGq1mLI8Q/120x120.png",
+      "match_start_time": "2027-01-07T14:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-30T00:40:31Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.29stdf6kmbjpo2kpyh5dvnx4c",
+      "apple_event_id": "umc.cse.29stdf6kmbjpo2kpyh5dvnx4c",
+      "title": "Al Kholood vs Al Ittihad",
+      "sport": "football",
+      "competition": "Saudi Pro League",
+      "competition_id": "umc.csl.3tyyzlytpywvmwyrhoi57b5e4",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "Ar-Rass Stadium (Al Hazm Club Stadium), Ar Rass",
+      "home_team": "Al Kholood",
+      "home_team_id": "umc.cst.465jx94c6or82hr0q2dpxmm5n",
+      "home_team_aliases": [
+        "KLD"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q1fP6fzZP2C-BoIqlqC8oA/120x120.png",
+      "away_team": "Al Ittihad",
+      "away_team_id": "umc.cst.7olk1zi217j1q1q1msoehnyl",
+      "away_team_aliases": [
+        "ITT"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/4gU_wfDbN6WWFYybpcz67w/120x120.png",
+      "match_start_time": "2027-01-07T15:10:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "",
+      "play_url": "",
+      "source_names": "AppleTV",
+      "match_poster": "",
+      "watch_sources": [],
+      "crawled_at": "2026-12-30T00:40:31Z"
     }
   ]
 }
