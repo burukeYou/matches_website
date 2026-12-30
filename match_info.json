@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-30T18:40:31Z",
+  "updated_at": "2026-12-30T19:40:31Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.76q1ash8m271ba6iuuhalby2h",
-      "apple_event_id": "umc.cse.76q1ash8m271ba6iuuhalby2h",
-      "title": "Crystal Palace vs Arsenal FC",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Selhurst Park, London",
-      "home_team": "Crystal Palace",
-      "home_team_id": "umc.cst.40hf9q5wpwc8gjff99vahk5fd",
-      "home_team_aliases": [
-        "CRY"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oE-fJl08_ATqT5KujTtzJw/120x120.png",
-      "away_team": "Arsenal FC",
-      "away_team_id": "umc.cst.5gx97l2c8jun1ibioji2x3i0y",
-      "away_team_aliases": [
-        "Arsenal",
-        "ARS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
-      "match_start_time": "2026-12-27T19:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34103",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34103",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34103"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-arsenal-fc/umc.cse.76q1ash8m271ba6iuuhalby2h"
-        }
-      ],
-      "crawled_at": "2026-12-28T05:40:51Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.4oylv9212dj1npytbxxzerwzr",
@@ -2134,16 +2088,16 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d-OK32CVbo2JCkJBxS9sjA/120x120.png",
       "match_start_time": "2026-12-30T17:45:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "",
       "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-30T18:40:31Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2211,7 +2165,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/d7mNQc3qoDN7Ct9q28NW4w/120x120.png",
       "match_start_time": "2026-12-30T18:30:00Z",
       "status": "live",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 1,
       "popular": 0,
       "page_url": "",
@@ -2219,7 +2173,7 @@
       "source_names": "AppleTV",
       "match_poster": "",
       "watch_sources": [],
-      "crawled_at": "2026-12-30T18:40:31Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2248,13 +2202,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Awi1MpOjD5oYKtctTK-URA/120x120.png",
       "match_start_time": "2026-12-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34349",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34349",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Tennis",
       "match_poster": "https://static.ppvservices.st/assets/thumb/a97340198b872d65d0b72757f76668c1-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2266,7 +2220,7 @@
           "url": "https://tv.apple.com/us/sporting-event/coventry-city-vs-brentford-fc/umc.cse.1duqxsvsm6v7epqyhk9upteqx"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2294,13 +2248,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/9jLBukMeEQ9bh3wKNA0NOw/120x120.png",
       "match_start_time": "2026-12-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34350",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34350",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Golf",
       "match_poster": "https://static.ppvservices.st/assets/thumb/abf8050bf09480fca543dedfbd74702b-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2312,7 +2266,7 @@
           "url": "https://tv.apple.com/us/sporting-event/crystal-palace-vs-afc-bournemouth/umc.cse.2str5sya4j74bnowjn9uuo415"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2341,13 +2295,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/-77ahOx7u6ul1p96ydXPCQ/120x120.png",
       "match_start_time": "2026-12-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 1,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34352",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34352",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Main Event",
       "match_poster": "https://static.ppvservices.st/assets/thumb/ec17aae319e05e08f3e762ceaae727c0-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2359,7 +2313,7 @@
           "url": "https://tv.apple.com/us/sporting-event/manchester-united-vs-sunderland-afc/umc.cse.6scmgjtzdawzflilq5m2zy41q"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2388,13 +2342,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ekTE_3I72FwRlfv-LItbcA/120x120.png",
       "match_start_time": "2026-12-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34353",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34353",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports+",
       "match_poster": "https://static.ppvservices.st/assets/thumb/dc18ded93c406d7f5db03ca0a849e7e4-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2406,7 +2360,7 @@
           "url": "https://tv.apple.com/us/sporting-event/newcastle-united-vs-nottingham-forest/umc.cse.6taz3bjlwq9cd1bovviqbjsr"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2435,13 +2389,13 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/itmnFZlocFWaPij0UB_dyg/120x120.png",
       "match_start_time": "2026-12-30T19:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34351",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34351",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Football",
       "match_poster": "https://static.ppvservices.st/assets/thumb/4f1dcb28db4cd3bd26d0a78048d3bfac-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2453,7 +2407,7 @@
           "url": "https://tv.apple.com/us/sporting-event/fulham-fc-vs-arsenal-fc/umc.cse.xhr8040wjcdiyqpdidriw4o4"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2571,6 +2525,53 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.4q3s71pa84x5b4b4ycaj6ay1b",
+      "apple_event_id": "umc.cse.4q3s71pa84x5b4b4ycaj6ay1b",
+      "title": "Dundee United FC vs Celtic FC",
+      "sport": "football",
+      "competition": "Scottish Premiership",
+      "competition_id": "umc.csl.33npcjbjq28vy9bf2y0w93vmb",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "CalForth Construction Arena at Tannadice Park, Dundee",
+      "home_team": "Dundee United FC",
+      "home_team_id": "umc.cst.mcdbkqmfn65q95a87egxfnnh",
+      "home_team_aliases": [
+        "Dundee United",
+        "DUTD"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/mQchfkz4Q-b7T2aqM6gMdA/120x120.png",
+      "away_team": "Celtic FC",
+      "away_team_id": "umc.cst.6qvfnwqgukv9swndbfr8c25bk",
+      "away_team_aliases": [
+        "Celtic",
+        "CEL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/LiFzSh1Sf4-xLLp1tec6cQ/120x120.png",
+      "match_start_time": "2026-12-30T19:45:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34482",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34482",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/f459b85a4bc2e9f3bacb6e5606276b9a-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34482"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/dundee-united-fc-vs-celtic-fc/umc.cse.4q3s71pa84x5b4b4ycaj6ay1b"
+        }
+      ],
+      "crawled_at": "2026-12-30T19:40:31Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.6g3h4wtmhc9zr8f3grimc89yt",
       "apple_event_id": "umc.cse.6g3h4wtmhc9zr8f3grimc89yt",
       "title": "Aberdeen FC vs Motherwell FC",
@@ -2678,7 +2679,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34355",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34355",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Cricket",
       "match_poster": "https://static.ppvservices.st/assets/thumb/05bb9a07991fe152b67f8273b5846ab9-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2690,7 +2691,7 @@
           "url": "https://tv.apple.com/us/sporting-event/ipswich-town-vs-chelsea-fc/umc.cse.13xk383ea5ze2widv4m29sqpz"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
@@ -2724,7 +2725,7 @@
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34354",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34354",
-      "source_names": "HD | Premier League",
+      "source_names": "HD | Sky Sports Premier League",
       "match_poster": "https://static.ppvservices.st/assets/thumb/854a0872329c7177f3a04796e278c222-thumbnail.jpg",
       "watch_sources": [
         {
@@ -2736,7 +2737,7 @@
           "url": "https://tv.apple.com/us/sporting-event/aston-villa-vs-liverpool-fc/umc.cse.1cbjgsr1fr5q92afjylhzlw9u"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2026-12-30T19:40:31Z"
     },
     {
       "source": "apple",
