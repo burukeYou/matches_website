@@ -1,199 +1,6 @@
 {
-  "updated_at": "2027-01-01T17:40:35Z",
+  "updated_at": "2027-01-01T18:40:35Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.kn725jfmc6sfdks76zod1j5p",
-      "apple_event_id": "umc.cse.kn725jfmc6sfdks76zod1j5p",
-      "title": "Hapoel Petah Tikva FC vs Maccabi Haifa FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Shlomo Insurance Stadium, Petah Tikva",
-      "home_team": "Hapoel Petah Tikva FC",
-      "home_team_id": "umc.cst.ob7m05y90vowwh4s1vmdvlao",
-      "home_team_aliases": [
-        "H. Petah Tikva",
-        "HPT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/w46IHUV5vBVF9mgFRgfRng/120x120.png",
-      "away_team": "Maccabi Haifa FC",
-      "away_team_id": "umc.cst.3hlxq5v12rvra7jjrhdtk28ji",
-      "away_team_aliases": [
-        "M. Haifa",
-        "MHA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oIbk0Ha5ZElFddDXn0jLAQ/120x120.png",
-      "match_start_time": "2026-12-29T17:45:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T19:40:33Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.20n959ahuoa0zvzez312ggdkl",
-      "apple_event_id": "umc.cse.20n959ahuoa0zvzez312ggdkl",
-      "title": "ZED vs Smouha",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Arab Contractors Stadium (Osman Ahmed Osman Stadiu, al-Qahirah (Cairo)",
-      "home_team": "ZED",
-      "home_team_id": "umc.cst.zoftapez12kz5qtwzer03fu7",
-      "home_team_aliases": [],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/TISuUkM0I-VOkKCbZEUK1A/120x120.png",
-      "away_team": "Smouha",
-      "away_team_id": "umc.cst.42szkzeaq5vgy4lc0q6kyv7ov",
-      "away_team_aliases": [
-        "SMO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/1vREVEPni8zE94zfE5BGdA/120x120.png",
-      "match_start_time": "2026-12-29T18:00:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T20:40:39Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3dex8l9tc896mlzspumxic562",
-      "apple_event_id": "umc.cse.3dex8l9tc896mlzspumxic562",
-      "title": "Modern vs Al Masry",
-      "sport": "football",
-      "competition": "Egyptian Premier League",
-      "competition_id": "umc.csl.38nqo1b0x972fertfay93fh4k",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "New Suez Stadium, as-Suways (Suez)",
-      "home_team": "Modern",
-      "home_team_id": "umc.cst.4g6xm526eeignt687ce1k71ar",
-      "home_team_aliases": [
-        "MOD"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Fyt4l6EdMdHIbyrgB_w-Cg/120x120.png",
-      "away_team": "Al Masry",
-      "away_team_id": "umc.cst.70attbddsbkuvvi123ics0w38",
-      "away_team_aliases": [
-        "MAS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/DQJpK09xXhREXlrB_CIj8g/120x120.png",
-      "match_start_time": "2026-12-29T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T20:40:39Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.3fk4432oluzbgm7cwm3fb66d7",
-      "apple_event_id": "umc.cse.3fk4432oluzbgm7cwm3fb66d7",
-      "title": "Beitar Jerusalem FC vs Bnei Sakhnin FC",
-      "sport": "football",
-      "competition": "Israeli Premier League",
-      "competition_id": "umc.csl.c4wtiu5ry2yijb87qmbuqo17",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Teddy Stadium, Jerusalem",
-      "home_team": "Beitar Jerusalem FC",
-      "home_team_id": "umc.cst.1h3nj3l886k0ufeyv02akyuyc",
-      "home_team_aliases": [
-        "Beitar",
-        "BEI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/V7zg2sF0b4thez_qSInxtw/120x120.png",
-      "away_team": "Bnei Sakhnin FC",
-      "away_team_id": "umc.cst.31xfgw33cdoldbts16cgg5ubv",
-      "away_team_aliases": [
-        "Sakhnin",
-        "BNS"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_ynhJlJ5N2s6Ri-FbH5zBg/120x120.png",
-      "match_start_time": "2026-12-29T18:00:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 0,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T20:40:39Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.6snf676q1flauvgc8x4muozap",
-      "apple_event_id": "umc.cse.6snf676q1flauvgc8x4muozap",
-      "title": "Wrexham AFC vs Blackburn Rovers",
-      "sport": "football",
-      "competition": "EFL Championship",
-      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Racecourse Ground, Wrexham",
-      "home_team": "Wrexham AFC",
-      "home_team_id": "umc.cst.5225e9udim3aw4ov7qsrnw08c",
-      "home_team_aliases": [
-        "Wrexham",
-        "WRE"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Xi4lA8x17p1jjZfujCnPoA/120x120.png",
-      "away_team": "Blackburn Rovers",
-      "away_team_id": "umc.cst.3w15kvwspktoqyivz9bhpadde",
-      "away_team_aliases": [
-        "Blackburn",
-        "BLA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CHuI4y90W7c3hyK91LsTCQ/120x120.png",
-      "match_start_time": "2026-12-29T18:00:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34430",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34430",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34430"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/wrexham-afc-vs-blackburn-rovers/umc.cse.6snf676q1flauvgc8x4muozap"
-        }
-      ],
-      "crawled_at": "2026-12-29T20:40:39Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.49ur75znr77u88x9j6d292vwh",
@@ -3403,7 +3210,7 @@
       "match_start_time": "2027-01-01T17:30:00Z",
       "status": "live",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34560",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34560",
@@ -3419,7 +3226,7 @@
           "url": "https://tv.apple.com/us/sporting-event/burnley-fc-vs-sheffield-united/umc.cse.2st9bfte5n4hafv74ogypuzvm"
         }
       ],
-      "crawled_at": "2027-01-01T17:40:35Z"
+      "crawled_at": "2027-01-01T18:40:35Z"
     },
     {
       "source": "apple",
