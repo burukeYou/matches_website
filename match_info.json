@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:40:35Z",
+  "updated_at": "2027-01-01T12:40:33Z",
   "matches": [
     {
       "source": "apple",
@@ -2593,6 +2593,54 @@
     },
     {
       "source": "apple",
+      "source_match_id": "umc.cse.7b1ybzko14vmkzcz2ve6itcg0",
+      "apple_event_id": "umc.cse.7b1ybzko14vmkzcz2ve6itcg0",
+      "title": "Millwall FC vs Wolverhampton Wanderers",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "The Den, London",
+      "home_team": "Millwall FC",
+      "home_team_id": "umc.cst.5jr8j92qeszxl6mds01w2eoc3",
+      "home_team_aliases": [
+        "Millwall",
+        "MIL"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/jP2cbKMsi3p1uN-zP7dKPw/120x120.png",
+      "away_team": "Wolverhampton Wanderers",
+      "away_team_id": "umc.cst.24tqmsscj74b03zhjvb6g2z1c",
+      "away_team_aliases": [
+        "Wolverhampton Wanderers",
+        "Wolves",
+        "WOL"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/Q_eI0I0FXXLb8Xn_Mg_MaQ/120x120.png",
+      "match_start_time": "2027-01-01T12:30:00Z",
+      "status": "live",
+      "home_score": 0,
+      "away_score": 0,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34558",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34558",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/c89f20f4e6a657f29ff61cf3215f49cb-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34558"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/millwall-fc-vs-wolverhampton-wanderers/umc.cse.7b1ybzko14vmkzcz2ve6itcg0"
+        }
+      ],
+      "crawled_at": "2027-01-01T12:40:33Z"
+    },
+    {
+      "source": "apple",
       "source_match_id": "umc.cse.5bto0yoeaj5bffrs05ev67jjb",
       "apple_event_id": "umc.cse.5bto0yoeaj5bffrs05ev67jjb",
       "title": "Abha vs Al Fateh",
@@ -3283,6 +3331,53 @@
       "match_poster": "",
       "watch_sources": [],
       "crawled_at": "2026-12-24T00:40:44Z"
+    },
+    {
+      "source": "apple",
+      "source_match_id": "umc.cse.6ijh15q6wh92vr64gpmh7qvfp",
+      "apple_event_id": "umc.cse.6ijh15q6wh92vr64gpmh7qvfp",
+      "title": "West Bromwich Albion vs Stoke City",
+      "sport": "football",
+      "competition": "EFL Championship",
+      "competition_id": "umc.csl.59w1rdae5wd4y5384jfbfda32",
+      "competition_country": null,
+      "season": null,
+      "round_name": null,
+      "venue": "The Hawthorns, West Bromwich",
+      "home_team": "West Bromwich Albion",
+      "home_team_id": "umc.cst.2p5txqwq35jkideldyr8968",
+      "home_team_aliases": [
+        "West Brom",
+        "WBA"
+      ],
+      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/ukr1URfK6UJbTvQnjXEoaA/120x120.png",
+      "away_team": "Stoke City",
+      "away_team_id": "umc.cst.mvyqy7ulaiwfzv1yz09ybm9d",
+      "away_team_aliases": [
+        "Stoke",
+        "STO"
+      ],
+      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/oljGJsrNvdOXi7q8MNhq3w/120x120.png",
+      "match_start_time": "2027-01-01T15:00:00Z",
+      "status": "upcoming",
+      "home_score": null,
+      "away_score": null,
+      "popular": 0,
+      "page_url": "https://livextv.hybrows.workers.dev/watch/34559",
+      "play_url": "https://livextv.hybrows.workers.dev/watch/34559",
+      "source_names": "HD | Paramount+",
+      "match_poster": "https://static.ppvservices.st/assets/thumb/fbadc3b09477cb49c5a75f04673368ac-thumbnail.jpg",
+      "watch_sources": [
+        {
+          "provider": "LivexTV",
+          "url": "https://livextv.hybrows.workers.dev/watch/34559"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/west-bromwich-albion-vs-stoke-city/umc.cse.6ijh15q6wh92vr64gpmh7qvfp"
+        }
+      ],
+      "crawled_at": "2027-01-01T12:40:33Z"
     },
     {
       "source": "apple",
