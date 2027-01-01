@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:40:36Z",
+  "updated_at": "2027-01-01T22:40:34Z",
   "matches": [
     {
       "source": "apple",
@@ -1830,14 +1830,14 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
       "match_start_time": "2027-01-01T20:00:00Z",
-      "status": "live",
+      "status": "finished",
       "home_score": 3,
-      "away_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34356",
       "play_url": "https://livextv.hybrows.workers.dev/watch/34356",
-      "source_names": "HD | Stan Sport",
-      "match_poster": "https://static.ppvservices.st/assets/thumb/d9af1da0e92b0d310cfe90170d84f344-thumbnail.jpg",
+      "source_names": "AppleTV",
+      "match_poster": "",
       "watch_sources": [
         {
           "provider": "LivexTV",
@@ -1848,7 +1848,7 @@
           "url": "https://tv.apple.com/us/sporting-event/leeds-united-vs-everton-fc/umc.cse.6me1c4w6hkvy9yyl0fqmv79ac"
         }
       ],
-      "crawled_at": "2027-01-01T21:40:36Z"
+      "crawled_at": "2027-01-01T22:40:34Z"
     },
     {
       "source": "apple",
