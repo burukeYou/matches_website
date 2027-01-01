@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:40:52Z",
+  "updated_at": "2027-01-01T01:40:35Z",
   "matches": [
     {
       "source": "apple",
@@ -5927,9 +5927,13 @@
         {
           "provider": "LivexTV",
           "url": "https://livextv.hybrows.workers.dev/watch/34382"
+        },
+        {
+          "provider": "AppleTV",
+          "url": "https://tv.apple.com/us/sporting-event/lille-osc-vs-rc-strasbourg/umc.cse.vnnrg2ujlyqlvrq90yxyaell"
         }
       ],
-      "crawled_at": "2026-12-28T05:40:51Z"
+      "crawled_at": "2027-01-01T01:40:35Z"
     },
     {
       "source": "apple",
