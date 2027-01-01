@@ -1,44 +1,6 @@
 {
-  "updated_at": "2027-01-01T20:40:35Z",
+  "updated_at": "2027-01-01T21:40:36Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.4e2f89fpd1hl604gc3d9pyfh2",
-      "apple_event_id": "umc.cse.4e2f89fpd1hl604gc3d9pyfh2",
-      "title": "SL Benfica vs Sporting CP",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio do Sport Lisboa e Benfica, Lisbon",
-      "home_team": "SL Benfica",
-      "home_team_id": "umc.cst.3al4vuierk5q3qfnptcjt27ec",
-      "home_team_aliases": [
-        "Benfica",
-        "SLB"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/axtpCo_DA2ZHf5Rz6rFYYA/120x120.png",
-      "away_team": "Sporting CP",
-      "away_team_id": "umc.cst.2l3nar9blsvwekkayuyhy13e2",
-      "away_team_aliases": [
-        "Sporting",
-        "SPO"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/a3sa6PAEFJWqKsLMUTXFTw/120x120.png",
-      "match_start_time": "2026-12-29T20:45:00Z",
-      "status": "finished",
-      "home_score": 3,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T23:40:33Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.2bidhkador97u0li0i8b8gtad",
@@ -1869,7 +1831,7 @@
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/f5RG3Z5tTrPbW4IR1BX5Yg/120x120.png",
       "match_start_time": "2027-01-01T20:00:00Z",
       "status": "live",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 0,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34356",
@@ -1886,7 +1848,7 @@
           "url": "https://tv.apple.com/us/sporting-event/leeds-united-vs-everton-fc/umc.cse.6me1c4w6hkvy9yyl0fqmv79ac"
         }
       ],
-      "crawled_at": "2027-01-01T20:40:35Z"
+      "crawled_at": "2027-01-01T21:40:36Z"
     },
     {
       "source": "apple",
