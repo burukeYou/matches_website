@@ -1,138 +1,6 @@
 {
-  "updated_at": "2027-01-01T18:40:35Z",
+  "updated_at": "2027-01-01T19:40:35Z",
   "matches": [
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.49ur75znr77u88x9j6d292vwh",
-      "apple_event_id": "umc.cse.49ur75znr77u88x9j6d292vwh",
-      "title": "Casa Pia AC vs FC Famalicão",
-      "sport": "football",
-      "competition": "Primeira Liga",
-      "competition_id": "umc.csl.2ytn9mu4y9n03vgvwgypgnwuu",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Estádio Municipal de Rio Maior, Rio Maior",
-      "home_team": "Casa Pia AC",
-      "home_team_id": "umc.cst.11zxgfvzh4nlx63t1p9ppaiz",
-      "home_team_aliases": [
-        "Casa Pia",
-        "CPI"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/CUp2g0UXtBH4-lulq1nLfQ/120x120.png",
-      "away_team": "FC Famalicão",
-      "away_team_id": "umc.cst.1ddz10ah3c117hs9pypgnk3fa",
-      "away_team_aliases": [
-        "Famalicão",
-        "FAM"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/RGlrv03YNQ23HmZ4kQvD9Q/120x120.png",
-      "match_start_time": "2026-12-29T18:45:00Z",
-      "status": "finished",
-      "home_score": 2,
-      "away_score": 2,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [],
-      "crawled_at": "2026-12-29T20:40:39Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.1ya8b6omffw6sap8de97dfhpc",
-      "apple_event_id": "umc.cse.1ya8b6omffw6sap8de97dfhpc",
-      "title": "Tottenham Hotspur vs Brighton & Hove Albion",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Tottenham Hotspur Stadium, London",
-      "home_team": "Tottenham Hotspur",
-      "home_team_id": "umc.cst.42baiyedzrudv4cvlamo8hoez",
-      "home_team_aliases": [
-        "Spurs",
-        "TOT"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/dnF9OwFtOwI2XPZZGmDCpA/120x120.png",
-      "away_team": "Brighton & Hove Albion",
-      "away_team_id": "umc.cst.2jal91trvev8rgqvup3r7sdhg",
-      "away_team_aliases": [
-        "Brighton",
-        "BHA"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/_FG8pRBQl57wc0cCG5FpUQ/120x120.png",
-      "match_start_time": "2026-12-29T19:30:00Z",
-      "status": "finished",
-      "home_score": 1,
-      "away_score": 1,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34347",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34347",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34347"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/tottenham-hotspur-vs-brighton--hove-albion/umc.cse.1ya8b6omffw6sap8de97dfhpc"
-        }
-      ],
-      "crawled_at": "2026-12-29T22:40:49Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.28mt3an0uine8kuntaormuinm",
-      "apple_event_id": "umc.cse.28mt3an0uine8kuntaormuinm",
-      "title": "Hull City vs Leeds United",
-      "sport": "football",
-      "competition": "Premier League",
-      "competition_id": "umc.csl.4uhb3gez2l9v5y5u4nz5zwft6",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "MKM Stadium, Hull",
-      "home_team": "Hull City",
-      "home_team_id": "umc.cst.3735qjle7lejce4800winlh0f",
-      "home_team_aliases": [
-        "Hull",
-        "HUL"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/3PikQKuXIZPkqNnvd3R2cQ/120x120.png",
-      "away_team": "Leeds United",
-      "away_team_id": "umc.cst.62yqybrdww796c82xfk7w69xb",
-      "away_team_aliases": [
-        "Leeds",
-        "LEE"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sGuZCOx0o_pAHp-2rsQDLw/120x120.png",
-      "match_start_time": "2026-12-29T19:30:00Z",
-      "status": "finished",
-      "home_score": 0,
-      "away_score": 5,
-      "popular": 0,
-      "page_url": "https://livextv.hybrows.workers.dev/watch/34346",
-      "play_url": "https://livextv.hybrows.workers.dev/watch/34346",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "watch_sources": [
-        {
-          "provider": "LivexTV",
-          "url": "https://livextv.hybrows.workers.dev/watch/34346"
-        },
-        {
-          "provider": "AppleTV",
-          "url": "https://tv.apple.com/us/sporting-event/hull-city-vs-leeds-united/umc.cse.28mt3an0uine8kuntaormuinm"
-        }
-      ],
-      "crawled_at": "2026-12-29T22:40:49Z"
-    },
     {
       "source": "apple",
       "source_match_id": "umc.cse.1cajynwpx1j9auvz4gdzkvii1",
@@ -3208,8 +3076,8 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/sOwtW2GSO5t5A6JapG9WgA/120x120.png",
       "match_start_time": "2027-01-01T17:30:00Z",
-      "status": "live",
-      "home_score": 0,
+      "status": "finished",
+      "home_score": 4,
       "away_score": 2,
       "popular": 0,
       "page_url": "https://livextv.hybrows.workers.dev/watch/34560",
@@ -3226,7 +3094,7 @@
           "url": "https://tv.apple.com/us/sporting-event/burnley-fc-vs-sheffield-united/umc.cse.2st9bfte5n4hafv74ogypuzvm"
         }
       ],
-      "crawled_at": "2027-01-01T18:40:35Z"
+      "crawled_at": "2027-01-01T19:40:35Z"
     },
     {
       "source": "apple",
