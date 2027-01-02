@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:39:15Z",
+  "updated_at": "2027-01-02T09:39:14Z",
   "matches": [
     {
       "source": "apple",
@@ -1539,15 +1539,15 @@
       ],
       "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/kE5sp8zv_iGforGBLFzHmg/120x120.png",
       "match_start_time": "2027-01-02T08:40:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
+      "status": "live",
+      "home_score": 0,
+      "away_score": 1,
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/sydney-fc-vs-brisbane-roar-fc/umc.cse.4p0r4i32ogsri0tmgj1m22ffu",
       "play_url": "https://tv.apple.com/us/sporting-event/sydney-fc-vs-brisbane-roar-fc/umc.cse.4p0r4i32ogsri0tmgj1m22ffu",
       "source_names": "AppleTV",
       "match_poster": "",
-      "crawled_at": "2026-12-25T00:39:28Z"
+      "crawled_at": "2027-01-02T09:39:14Z"
     },
     {
       "source": "apple",
@@ -5061,43 +5061,6 @@
       "popular": 0,
       "page_url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-ac-monza/umc.cse.175knvzc3jko4x101gkhbo4sc",
       "play_url": "https://tv.apple.com/us/sporting-event/genoa-cfc-vs-ac-monza/umc.cse.175knvzc3jko4x101gkhbo4sc",
-      "source_names": "AppleTV",
-      "match_poster": "",
-      "crawled_at": "2026-12-28T03:13:14Z"
-    },
-    {
-      "source": "apple",
-      "source_match_id": "umc.cse.37fx7ux8duo7cm9xs8vcr7bl3",
-      "apple_event_id": "umc.cse.37fx7ux8duo7cm9xs8vcr7bl3",
-      "title": "Mamelodi Sundowns vs. Orlando Pirates",
-      "sport": "football",
-      "competition": "South African Premiership",
-      "competition_id": "umc.csl.5utnjwssnt59xaosd2w76z9vj",
-      "competition_country": null,
-      "season": null,
-      "round_name": null,
-      "venue": "Loftus Versfeld Stadium, Pretoria (Tshwane)",
-      "home_team": "Mamelodi Sundowns",
-      "home_team_id": "umc.cst.1d8xuelagxeirp9k2d4rllx1p",
-      "home_lookup_names": [
-        "Mamelodi Sundowns",
-        "SUN"
-      ],
-      "home_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/5_G1aO-WIaCf6DbGQAYpUQ/120x120.png",
-      "away_team": "Orlando Pirates",
-      "away_team_id": "umc.cst.2op8pwbknef3xr5hyi7em7tby",
-      "away_lookup_names": [
-        "Orlando Pirates",
-        "PIR"
-      ],
-      "away_team_icon": "https://is1-ssl.mzstatic.com/image/thumb/EAOqHnNaggmVGbyu80d9sg/120x120.png",
-      "match_start_time": "2027-01-05T17:30:00Z",
-      "status": "upcoming",
-      "home_score": null,
-      "away_score": null,
-      "popular": 0,
-      "page_url": "",
-      "play_url": "",
       "source_names": "AppleTV",
       "match_poster": "",
       "crawled_at": "2026-12-28T03:13:14Z"
